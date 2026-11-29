@@ -1105,10 +1105,17 @@ The `<xf:assetuploadrow>` tag renders a combined text input and file upload for 
 
 ### Captcha row
 
-The `<xf:captcharow>` tag renders a CAPTCHA challenge. Only displays when required by the visitor's permissions.
+The `<xf:captcharow>` tag renders a CAPTCHA challenge in a form row. By default it renders only for guests, and only when a CAPTCHA provider is enabled and configured. When it renders nothing, the row is left out entirely.
 
-- `force` - If `true`, always shows the CAPTCHA.
-- `force-visible` - If `true`, forces the CAPTCHA to be visible.
+```html title="Template"
+<xf:captcharow label="{{ phrase('verification') }}" context="my_addon_form" />
+```
+
+- `force` - If `true`, also shows the CAPTCHA to logged-in members. This only affects display: to check a forced CAPTCHA, your controller must call `captchaIsValid(true)`.
+- `force-visible` - If `true`, shows the widget even when an invisible hCaptcha or reCAPTCHA is configured.
+- `context` - An identifier for where the CAPTCHA is used. Cloudflare Turnstile reports it as the action. Core forms use identifiers starting with `xf_`, such as `xf_register`, so give your own forms their own identifiers.
+
+It also accepts the standard row attributes, such as `label`, `hint`, and `rowtype`.
 
 ### Submit row
 
@@ -1141,9 +1148,7 @@ The `<xf:captcha>` tag renders a standalone CAPTCHA challenge outside of a form 
 <xf:captcha />
 ```
 
-- `force` - If `true`, always shows the CAPTCHA regardless of visitor permissions.
-- `force-visible` - If `true`, forces the CAPTCHA to be visible.
-- `context` - A context identifier for the CAPTCHA.
+It takes the same `force`, `force-visible`, and `context` attributes as `<xf:captcharow>`.
 
 ### Redirect input
 
@@ -1281,7 +1286,7 @@ The `phrase()` function requires a string literal for the name. Using a variable
 | ---------- | ------------- |
 | `csrf_input()` | Returns a hidden `<input>` element containing the CSRF token. Required in manually built forms. |
 | `csrf_token()` | Returns the raw CSRF token string. |
-| `captcha($force)` | Renders a CAPTCHA challenge if required. |
+| `captcha($force)` | Renders a CAPTCHA challenge for guests, or for everyone if `$force` is `true`. |
 
 ```html title="Template"
 <form action="{{ link('my-action') }}" method="post">

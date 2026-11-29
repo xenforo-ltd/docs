@@ -25,8 +25,8 @@ A spammer may manage to bypass the automated registration checks and successfull
 
 ### CAPTCHA
 
-There are two CAPTCHA systems available, only one of which can be used at any one time. They work by requiring visitors to carry out tasks that are difficult for machines to perform in the case of ReCAPTCHA, or answering specific questions for the Question & Answer CAPTCHA.
+A CAPTCHA asks guests to complete a challenge before they register, post, or use the contact form. XenForo supports several providers, including hCaptcha, Cloudflare Turnstile, and reCAPTCHA, as well as its own question and answer CAPTCHA. You can enable only one at a time.
 
-If you decide to use the XenForo question and answer CATCHA system, you will need to define a set of questions and answers which visitors will have to answer correctly when registering or posting messages, if guest posting is allowed. This can be done by clicking on **Q\&A CAPTCHA** in the **Setup** section of the Admin control panel.
+Choose a provider with **Enable CAPTCHA for guests** at **Setup > Options > Spam management**. It's an advanced option, so if you don't see it, select **Enable advanced mode.** at the bottom of the page.
 
-[More about the XenForo question and answer CATCHA system](../options-list/captcha.mdx)
+If you use the question and answer CAPTCHA, write your questions at **Setup > Q&A CAPTCHA**. See [CAPTCHA](../options-list/captcha.mdx) for each provider's setup and where CAPTCHAs are shown.
