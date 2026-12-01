@@ -32,7 +32,7 @@ jobs:
         run: sudo rm -f $(which yarn)
 
       - name: Set up pnpm and Node.js
-        uses: pnpm/setup@v3.1.2
+        uses: pnpm/setup@v3.2.0
         with:
           cache: true
           require-lockfile: true
