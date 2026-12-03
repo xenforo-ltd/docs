@@ -1,6 +1,8 @@
 import type { SidebarsConfig } from "@docusaurus/plugin-content-docs";
 import rawApi from "./docs/api/sidebar";
 
+/* eslint-disable @typescript-eslint/no-deprecated -- false positive on `link`, see https://github.com/typescript-eslint/typescript-eslint/issues/13134 */
+
 const sidebars: SidebarsConfig = {
   manual: [
     {
