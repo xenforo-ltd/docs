@@ -359,7 +359,7 @@ Developer mode is another advanced feature, this time for XenForo add-on develop
 
 The `enabled` setting switches developer mode on and off. The `defaultAddOn` setting allows you to specify the ID of an add-on, which will then automatically set the _Add on_ setting for newly-created material in the admin control panel to the add-on you specify.
 
-- `$config['development']['skipAddOns]` = `null`;
+- `$config['development']['skipAddOns']` = `null`;
 
 To use this setting, set the value to an array of add-on IDs, such as `['addOn1', 'addOn2']`. Any add-ons specified within the `skipAddOns` array will be skipped when it comes to running development tools such as importing and exporting master data.
 
