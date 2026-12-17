@@ -5,18 +5,18 @@ sidebar_position: 10
 
 # Install and update the XenForo CLI
 
-The XenForo CLI runs on macOS, Windows and Linux. You install it once on your computer, together with Docker, and use it from a terminal: Terminal on macOS, PowerShell or Windows Terminal on Windows, or your usual shell on Linux.
+The XenForo CLI runs on macOS, Windows and Linux. You install it once on your computer, together with a container app, and use it from a terminal: Terminal on macOS, PowerShell or Windows Terminal on Windows, or your usual shell on Linux.
 
 ## Requirements
 
-- **Docker with Docker Compose.** The CLI runs every environment in Docker containers.
-  - **macOS:** [Docker Desktop](https://docs.docker.com/desktop/) or [OrbStack](https://orbstack.dev/). With OrbStack, each environment gets its own web address, such as `https://my-forum.xf.local`, instead of a `localhost` address with a changing port number, and `xf db` can open the database in a database app.
+- **A container app**, which runs the containers that make up each environment:
+  - **macOS:** [OrbStack](https://orbstack.dev/), which we recommend, or [Docker Desktop](https://docs.docker.com/desktop/). With OrbStack, each environment gets its own web address, such as `https://my-forum.xf.local`, instead of a `localhost` address with a changing port number, and `xf db` can open the database in a database app.
   - **Windows:** [Docker Desktop](https://docs.docker.com/desktop/).
   - **Linux:** [Docker Engine](https://docs.docker.com/engine/install/) with the [Compose plugin](https://docs.docker.com/compose/install/linux/).
 - **[Git](https://git-scm.com/downloads)**, if you use [worktrees](add-on-development.mdx#work-on-a-change-separately). Nothing else in the CLI uses Git, so if you don't use worktrees, you can ignore the error `xf doctor` reports when Git is missing.
 - **A XenForo license** with download access, to download XenForo and its add-ons. You don't need to sign in to set up an environment for XenForo files you already have.
 
-Docker must be running whenever you use the CLI to start, stop or work with an environment.
+Your container app must be running whenever you use the CLI to start, stop or work with an environment.
 
 ## Install the CLI
 
@@ -54,7 +54,7 @@ Confirm that the CLI is installed:
 xf version
 ```
 
-Then run the health check, which checks Docker, Git, your sign-in status, disk space and the connections to XenForo and GitHub:
+Then run the health check, which checks your container app, Git, your sign-in status, disk space and the connections to XenForo and GitHub:
 
 ```sh title="Terminal"
 xf doctor
@@ -74,7 +74,7 @@ Update the CLI with the same method you used to install it.
 
 `xf self-update --check-only` shows whether a new version is available without installing it. New versions can reach WinGet later than GitHub, because each one goes through Microsoft's review before it's published.
 
-Updating the CLI doesn't change environments you've already created: each environment keeps a copy of the Docker configuration from when it was created. To bring an environment up to date with the CLI, run `xf update` in its folder. See [Update an environment](environments.mdx#update-an-environment).
+Updating the CLI doesn't change environments you've already created: each environment keeps the configuration files it was created with. To bring an environment up to date with the CLI, run `xf update` in its folder. See [Update an environment](environments.mdx#update-an-environment).
 
 ## Uninstall the CLI
 

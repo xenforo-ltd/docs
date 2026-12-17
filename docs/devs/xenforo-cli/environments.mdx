@@ -5,13 +5,13 @@ sidebar_position: 30
 
 # Create and manage environments
 
-An environment is one XenForo installation managed by the XenForo CLI: a folder of XenForo files on your computer, and the Docker containers and database that run it. This page covers creating an environment, opening the forum, the commands you use day to day, and changing, updating and removing environments.
+An environment is one XenForo installation managed by the XenForo CLI: a folder of XenForo files on your computer, and the containers and database that run it. This page covers creating an environment, opening the forum, the commands you use day to day, and changing, updating and removing environments.
 
 Commands that work on an environment use the environment in the current folder, or in any folder above it. You can also give an environment's folder as the first argument, as in `xf up ./my-forum`.
 
 ## Create an environment
 
-Before you start, [install the CLI and Docker](install.mdx), make sure Docker is running, and [sign in](account-and-licenses.mdx).
+Before you start, [install the CLI and a container app](install.mdx), make sure the container app is running, and [sign in](account-and-licenses.mdx).
 
 1. Run `xf init` with the name of a new folder for the installation:
 
@@ -27,26 +27,26 @@ Before you start, [install the CLI and Docker](install.mdx), make sure Docker is
 
 3. Review the summary. Choose **Continue** to create the environment, or one of the **Edit** options to change your answers or the [environment settings](#change-environment-settings).
 
-The CLI then downloads XenForo, starts the containers and installs XenForo. The first environment you create takes several minutes longer than later ones, because Docker downloads and builds the images it uses.
+The CLI then downloads XenForo, starts the containers and installs XenForo. The first environment you create takes several minutes longer than later ones, because the container images have to be downloaded and built first. Later environments reuse most of that work.
 
 When it finishes, the CLI prints the forum's address. Open it in your browser, and log in with the administrator account you chose. The control panel is at `/admin.php`.
 
-The environment's name comes from its folder name. The name identifies the environment's containers and database in Docker, and appears in the forum's web address when you use OrbStack on macOS.
+The environment's name comes from its folder name. The name identifies the environment's containers and database in your container app, and appears in the forum's web address when you use OrbStack.
 
 :::tip
-You can also set up an environment for XenForo files you already have, such as a Git checkout or a copy of a live forum, without downloading anything. Run `xf init` on the folder that contains them: the CLI detects the XenForo files and only adds the Docker configuration. Add `--up` to start the environment straight away. This route doesn't install XenForo or need you to sign in.
+You can also set up an environment for XenForo files you already have, such as a Git checkout or a copy of a live forum, without downloading anything. Run `xf init` on the folder that contains them: the CLI detects the XenForo files and only adds the environment's configuration files. Add `--up` to start the environment straight away. This route doesn't install XenForo or need you to sign in.
 :::
 
 ## Open the forum and its mailbox
 
 `xf up` prints the forum's address each time it starts the environment.
 
-| Docker                        | Forum                       | Test mailbox                     |
+| Container app                 | Forum                       | Test mailbox                     |
 | ----------------------------- | --------------------------- | -------------------------------- |
 | OrbStack (macOS)              | `https://my-forum.xf.local` | `https://mail.my-forum.xf.local` |
 | Docker Desktop, Docker Engine | `http://localhost:55001`    | `http://localhost:55002`         |
 
-With Docker Desktop and Docker Engine, Docker picks the port numbers, so yours will differ from the example, and they can change each time the containers are recreated, such as after `xf down` and `xf up`. Run `xf ps` to see the ports in use: the forum is on the `caddy` service, and the mailbox is on the `mailpit` service.
+With Docker Desktop and Docker Engine, the port numbers are picked when the containers start, so yours will differ from the example, and they can change each time the containers are recreated, such as after `xf down` and `xf up`. Run `xf ps` to see the ports in use: the forum is on the `caddy` service, and the mailbox is on the `mailpit` service.
 
 The test mailbox is [Mailpit](https://mailpit.axllent.org/). It catches every email the forum sends, such as registration and password reset emails, so you can read them without anything being delivered.
 
@@ -61,7 +61,7 @@ The test mailbox is [Mailpit](https://mailpit.axllent.org/). It catches every em
 | `xf logs`      | Show the containers' logs. Add `--follow` to keep watching, or service names to filter.   |
 | `xf db`        | Open the database in a database app (see [Work with the database](#work-with-the-database)) |
 | `xf upgrade`   | Upgrade the environment to a newer XenForo release                                        |
-| `xf update`    | Bring the environment's Docker configuration up to date with the CLI                      |
+| `xf update`    | Bring the environment's configuration files up to date with the CLI                      |
 
 Stopped environments don't use memory or processor time, so you can keep as many as you have disk space for.
 
@@ -145,13 +145,13 @@ The [settings reference](https://github.com/xenforo-ltd/cli#environment-configur
 
 ## Update an environment
 
-When you create an environment, the CLI copies its Docker configuration into the environment's folder. Updating the CLI doesn't change that copy, so after a CLI update, bring each environment up to date by running this in its folder:
+When you create an environment, the CLI copies the configuration files that describe its containers into the environment's folder. Updating the CLI doesn't change that copy, so after a CLI update, bring each environment up to date by running this in its folder:
 
 ```sh title="Terminal"
 xf update
 ```
 
-This rewrites the environment's Docker configuration files, rebuilds its images and restarts its running containers on the new images. Stopped environments stay stopped. Your `.env` file is kept, and the CLI's current default is saved beside it as `.env.default`, so you can compare them for new settings. Other configuration files are replaced, so keep your own changes in `src/config.override.php` and `compose.override.yaml`, which `xf update` doesn't touch.
+This rewrites the environment's configuration files, rebuilds its images and restarts its running containers on the new images. Stopped environments stay stopped. Your `.env` file is kept, and the CLI's current default is saved beside it as `.env.default`, so you can compare them for new settings. Other configuration files are replaced, so keep your own changes in `src/config.override.php` and `compose.override.yaml`, which `xf update` doesn't touch.
 
 ## Run more than one environment
 

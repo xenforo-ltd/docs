@@ -13,7 +13,7 @@ The XenForo CLI is a separate download from XenForo. It isn't the same as XenFor
 
 ## How it works
 
-The XenForo CLI uses [Docker](https://www.docker.com/) to run each installation. Docker runs software in containers: isolated, preconfigured environments that run on your computer without being installed on it. Each installation the CLI creates, which these pages call an _environment_, has containers for the web server, PHP, the database and other services, plus a folder of XenForo files on your computer.
+The XenForo CLI runs each installation in containers: isolated, preconfigured environments that run on your computer without being installed on it. A container app, such as OrbStack or Docker Desktop, runs the containers. [Install and update the XenForo CLI](install.mdx#requirements) says which to use on your system. Each installation the CLI creates, which these pages call an _environment_, has containers for the web server, PHP, the database and other services, plus a folder of XenForo files on your computer.
 
 Because the files stay on your computer, you edit them with your usual editor and the running forum sees your changes. Anything that runs in the containers, such as XenForo's own commands, uses the container's PHP, so you don't need PHP or a database server installed on your computer. You can run several environments at once, each with its own database, and with different XenForo or PHP versions.
 
@@ -41,7 +41,7 @@ Environments use predictable database and service passwords, and development set
 
 To start using the XenForo CLI:
 
-1. [Install the XenForo CLI](install.mdx) and Docker.
+1. [Install the XenForo CLI](install.mdx) and a container app.
 2. [Sign in to your customer account](account-and-licenses.mdx).
 3. [Create an environment](environments.mdx#create-an-environment).
 
