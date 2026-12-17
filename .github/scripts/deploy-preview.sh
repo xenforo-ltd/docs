@@ -20,9 +20,10 @@ fi
 name="pr-$pr"
 
 pnpm exec wrangler preview --name "$name" --json | tee preview.json
-# List every URL in the output: the Preview URL and the deployment URL
+# List the workers.dev URLs in the output: the Preview URL and the deployment
+# URL. The output also has other links, such as the repository's.
 # shellcheck disable=SC2016 # JavaScript, not shell, in single quotes
-urls=$(node -e 'const t = require("fs").readFileSync("preview.json", "utf8"); for (const u of new Set(t.match(/https:\/\/[^"\s]+/g) ?? [])) console.log(`- ${u}`)')
+urls=$(node -e 'const t = require("fs").readFileSync("preview.json", "utf8"); for (const u of new Set(t.match(/https:\/\/[^"\s/]+\.workers\.dev\b[^"\s]*/g) ?? [])) console.log(`- ${u}`)')
 
 {
   echo "### Preview \`$name\`"
