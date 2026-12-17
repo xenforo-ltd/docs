@@ -1,0 +1,104 @@
+name: Fork preview
+
+# Deploys a Preview for a pull request from a fork, once a staff member
+# approves the `fork-preview` environment. Fork runs of CI get no secrets, so
+# CI builds the site and this workflow, running the base branch's code with the
+# secrets, deploys that build.
+#
+# Never run anything from the fork here: no checkout of the pull request, no
+# install or script from the artifact. The artifact is only uploaded as static
+# files.
+on:
+  workflow_run: # zizmor: ignore[dangerous-triggers] see the comment above
+    workflows: [CI]
+    types: [completed]
+
+run-name: Fork preview for ${{ github.event.workflow_run.display_title }}
+
+# A newer push to the same fork branch replaces a run still waiting for approval
+concurrency:
+  group:
+    "${{ github.workflow }}@${{
+    github.event.workflow_run.head_repository.full_name }}:${{
+    github.event.workflow_run.head_branch }}"
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  find-pull-request:
+    name: Find pull request
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name != github.repository
+    runs-on: blacksmith-2vcpu-ubuntu-2604
+    permissions:
+      pull-requests: read
+    outputs:
+      number: ${{ steps.find.outputs.number }}
+    steps:
+      # workflow_run doesn't list pull requests from forks, so look up the open
+      # pull request whose head is still the commit CI built
+      - name: Find the open pull request for this commit
+        id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_OWNER:
+            ${{ github.event.workflow_run.head_repository.owner.login }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          number=$(gh api -X GET "repos/$GITHUB_REPOSITORY/pulls" \
+            -f state=open -f head="$HEAD_OWNER:$HEAD_BRANCH" \
+            --jq "map(select(.head.sha == \"$HEAD_SHA\")) | first | .number // empty")
+          if [[ -z "$number" ]]; then
+            echo "No open pull request has $HEAD_SHA as its head; a newer push has its own run."
+          fi
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    name: Deploy a Preview
+    needs: find-pull-request
+    if: needs.find-pull-request.outputs.number != ''
+    runs-on: blacksmith-2vcpu-ubuntu-2604
+    permissions:
+      actions: read # download the artifact from the CI run
+      contents: read
+      pull-requests: write # comment the Preview URLs on the pull request
+    # Required reviewers on this environment approve each deploy
+    environment:
+      name: fork-preview
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: "false"
+
+    steps:
+      # The base branch, for wrangler.jsonc, the lockfile and the script
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up pnpm and Node.js
+        uses: pnpm/setup@v3.2.0
+        with:
+          cache: true
+          require-lockfile: true
+
+      # After installing, so nothing from the fork is present until now
+      - name: Download build artifact
+        uses: actions/download-artifact@v8.0.2
+        with:
+          name: site
+          path: build
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+
+      - name: Deploy a Preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ needs.find-pull-request.outputs.number }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: bash .github/scripts/deploy-preview.sh "$PR_NUMBER" "$HEAD_SHA"

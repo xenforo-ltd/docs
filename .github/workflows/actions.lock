@@ -13,6 +13,10 @@ workflows:
         - 'actions/deploy-pages@v5.0.1'
         - 'actions/upload-pages-artifact@v5.0.0'
         - 'pnpm/setup@v3.2.0'
+    '.github/workflows/fork-preview.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'actions/download-artifact@v8.0.2'
+        - 'pnpm/setup@v3.2.0'
     '.github/workflows/lint.yml':
         - 'actions/checkout@v7.0.1'
         - 'pnpm/setup@v3.2.0'
