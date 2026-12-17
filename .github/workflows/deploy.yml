@@ -1,5 +1,8 @@
 name: Deploy
 
+# GitHub Pages, until docs.xenforo.com moves to the Cloudflare Worker that ci.yml
+# deploys. The Algolia recrawl moves to ci.yml at that point, and this workflow
+# is then deleted.
 on:
   workflow_dispatch:
 

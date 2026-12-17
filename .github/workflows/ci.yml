@@ -1,0 +1,107 @@
+name: CI
+
+on:
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+concurrency:
+  group: "${{ github.workflow }}@${{ github.head_ref || github.ref_name }}"
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  build:
+    name: Build
+    runs-on: blacksmith-4vcpu-ubuntu-2604
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      # related to postmanlabs/postman-code-generators#792
+      - name: Uninstall yarn
+        run: sudo rm -f $(which yarn)
+
+      - name: Set up pnpm and Node.js
+        uses: pnpm/setup@v3.2.0
+        with:
+          cache: true
+          require-lockfile: true
+
+      - name: Build website
+        run: pnpm build
+
+      # fork-preview.yml also downloads this to deploy fork pull requests
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: site
+          path: build
+          retention-days: 3
+          if-no-files-found: error
+
+  deploy:
+    name: Deploy
+    needs: build
+    # Production from main, or a Preview for pull requests from branches in
+    # this repository. Fork and Dependabot runs get no secrets, so they skip
+    # it; fork-preview.yml deploys fork pull requests after approval.
+    if: >-
+      (github.event_name != 'pull_request' && github.ref == 'refs/heads/main')
+      || (github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.actor != 'dependabot[bot]')
+    runs-on: blacksmith-2vcpu-ubuntu-2604
+    permissions:
+      contents: read
+      pull-requests: write # comment the Preview URLs on the pull request
+    environment:
+      name:
+        ${{ github.event_name == 'pull_request' && 'preview' || 'production' }}
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: "false"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up pnpm and Node.js
+        uses: pnpm/setup@v3.2.0
+        with:
+          cache: true
+          require-lockfile: true
+
+      - name: Download build artifact
+        uses: actions/download-artifact@v8.0.2
+        with:
+          name: site
+          path: build
+
+      - name: Deploy to production
+        if: github.event_name != 'pull_request'
+        run: pnpm exec wrangler deploy
+
+      - name: Deploy a Preview
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: bash .github/scripts/deploy-preview.sh "$PR_NUMBER" "$HEAD_SHA"
