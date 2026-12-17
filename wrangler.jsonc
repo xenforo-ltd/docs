@@ -14,18 +14,19 @@
 		"html_handling": "auto-trailing-slash",
 	},
 
-	// Production URL until the custom domain below is attached:
-	// public-docs.<subdomain>.workers.dev. Set this to false once
-	// docs.xenforo.com serves from this Worker.
+	// public-docs.<subdomain>.workers.dev. Set this to false a week after
+	// docs.xenforo.com moved here, when GitHub Pages is retired.
 	"workers_dev": true,
 
 	// Preview URLs for pull requests: pr-<number>-public-docs.<subdomain>.workers.dev
 	"preview_urls": true,
 
-	// Attaching the custom domain changes routes, so deploy that change locally
-	// with an account that can edit Workers routes and DNS on the zone; the CI
-	// token can't.
-	// "routes": [{ "pattern": "docs.xenforo.com", "custom_domain": true }],
+	// The custom domain. Only a local `wrangler deploy`, by an account that can
+	// edit Workers routes and DNS on the xenforo.com zone, applies changes to
+	// it (and to workers_dev and preview_urls). CI uses `wrangler versions
+	// upload` and `wrangler versions deploy`, which leave them alone, because
+	// its token is scoped to this Worker.
+	"routes": [{ "pattern": "docs.xenforo.com", "custom_domain": true }],
 
 	// Required for `wrangler preview`. Previews need no separate settings
 	// because the site has no bindings, variables or secrets.

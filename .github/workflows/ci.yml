@@ -94,9 +94,18 @@ jobs:
           name: site
           path: build
 
+      # Upload and deploy a version rather than `wrangler deploy`, which would
+      # also sync the custom domain in wrangler.jsonc. The CI token can't change
+      # domains or routes; see the comment there.
       - name: Deploy to production
         if: github.event_name != 'pull_request'
-        run: pnpm exec wrangler deploy
+        env:
+          WRANGLER_OUTPUT_FILE_PATH: ${{ runner.temp }}/wrangler-output.ndjson
+        run: |
+          pnpm exec wrangler versions upload --message "$GITHUB_SHA"
+          # shellcheck disable=SC2016 # JavaScript, not shell, in single quotes
+          version_id=$(node -e 'const lines = require("fs").readFileSync(process.env.WRANGLER_OUTPUT_FILE_PATH, "utf8").trim().split("\n").map((l) => JSON.parse(l)); const v = lines.findLast((l) => l.type === "version-upload")?.version_id; if (!v) process.exit(1); console.log(v)')
+          pnpm exec wrangler versions deploy "${version_id}@100%" --message "$GITHUB_SHA" --yes
 
       - name: Deploy a Preview
         if: github.event_name == 'pull_request'
@@ -105,3 +114,60 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: bash .github/scripts/deploy-preview.sh "$PR_NUMBER" "$HEAD_SHA"
+
+  recrawl:
+    name: Algolia recrawl
+    runs-on: blacksmith-2vcpu-ubuntu-2604
+    needs: deploy
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+
+      - name: Check for documentation changes
+        id: docs-changed
+        run: |
+          CHANGED_FILES=$(git diff --name-only HEAD~1 HEAD)
+          echo "Changed files:"
+          echo "$CHANGED_FILES"
+
+          if echo "$CHANGED_FILES" | grep -qE '^docs/.*\.(md|mdx)$|^docusaurus\.config\.|^sidebars\.|^static/api/openapi\.json$|^src/openapi/'; then
+            echo "docs_changed=true" >> $GITHUB_OUTPUT
+            echo "Documentation changes detected - will trigger recrawl"
+          else
+            echo "docs_changed=false" >> $GITHUB_OUTPUT
+            echo "No documentation changes - skipping recrawl"
+          fi
+
+      - name: Trigger Algolia Crawler reindex
+        if: steps.docs-changed.outputs.docs_changed == 'true'
+        env:
+          CRAWLER_USER_ID: ${{ secrets.CRAWLER_USER_ID }}
+          CRAWLER_API_KEY: ${{ secrets.CRAWLER_API_KEY }}
+          CRAWLER_ID: ${{ secrets.CRAWLER_ID }}
+        run: |
+          AUTH=$(printf '%s:%s' "${CRAWLER_USER_ID}" "${CRAWLER_API_KEY}" | base64 -w 0)
+
+          RESPONSE=$(curl -s -w "\n%{http_code}" -X POST \
+            "https://crawler.algolia.com/api/1/crawlers/${CRAWLER_ID}/reindex" \
+            -H "Authorization: Basic ${AUTH}" \
+            -H "Content-Type: application/json")
+
+          HTTP_CODE=$(echo "$RESPONSE" | tail -n1)
+          BODY=$(echo "$RESPONSE" | sed '$d')
+
+          echo "Response: $BODY"
+          echo "HTTP Status: $HTTP_CODE"
+
+          if [ "$HTTP_CODE" -ge 200 ] && [ "$HTTP_CODE" -lt 300 ]; then
+            echo "Algolia crawler reindex triggered successfully"
+          else
+            echo "Failed to trigger Algolia crawler reindex"
+            exit 1
+          fi
