@@ -1,0 +1,33 @@
+// Cloudflare Workers configuration for docs.xenforo.com. It serves the
+// Docusaurus build as static assets only; there is no Worker script (`main`).
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "public-docs",
+	"compatibility_date": "2026-12-17",
+
+	"assets": {
+		"directory": "./build",
+		// Docusaurus emits build/404.html
+		"not_found_handling": "404-page",
+		// trailingSlash: false builds /devs as devs.html, which
+		// auto-trailing-slash serves without a trailing slash
+		"html_handling": "auto-trailing-slash",
+	},
+
+	// Production URL until the custom domain below is attached:
+	// public-docs.<subdomain>.workers.dev. Set this to false once
+	// docs.xenforo.com serves from this Worker.
+	"workers_dev": true,
+
+	// Preview URLs for pull requests: pr-<number>-public-docs.<subdomain>.workers.dev
+	"preview_urls": true,
+
+	// Attaching the custom domain changes routes, so deploy that change locally
+	// with an account that can edit Workers routes and DNS on the zone; the CI
+	// token can't.
+	// "routes": [{ "pattern": "docs.xenforo.com", "custom_domain": true }],
+
+	// Required for `wrangler preview`. Previews need no separate settings
+	// because the site has no bindings, variables or secrets.
+	"previews": {},
+}

@@ -6,6 +6,9 @@ allowBuilds:
   core-js: true
   core-js-pure: true
   postman-code-generators: true
+  # Wrangler only uploads static files here; no local Workers runtime needed
+  esbuild: false
+  workerd: false
 
 trustPolicy: no-downgrade
 trustPolicyExclude:

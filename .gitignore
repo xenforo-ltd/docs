@@ -12,3 +12,6 @@
 # misc
 .idea
 .DS_Store
+
+# wrangler
+/.wrangler

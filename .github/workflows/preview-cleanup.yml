@@ -1,0 +1,52 @@
+name: Preview cleanup
+
+# Deletes a pull request's Worker Preview when the pull request closes.
+# Previews are also deleted automatically, oldest first, at Cloudflare's limit.
+#
+# pull_request_target, so fork pull requests get the secret too. It's safe
+# because this workflow runs the base branch's code and never checks out the
+# pull request.
+on:
+  pull_request_target: # zizmor: ignore[dangerous-triggers] see the comment above
+    types: [closed]
+    branches:
+      - main
+
+permissions: {}
+
+jobs:
+  cleanup:
+    name: Delete Preview
+    # Dependabot runs get no Actions secrets and never have a Preview
+    if: github.event.pull_request.user.login != 'dependabot[bot]'
+    runs-on: blacksmith-2vcpu-ubuntu-2604
+    permissions:
+      contents: read
+    environment:
+      name: preview
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: "false"
+
+    steps:
+      # The base branch, not the pull request
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up pnpm and Node.js
+        uses: pnpm/setup@v3.2.0
+        with:
+          cache: true
+          require-lockfile: true
+
+      # A missing Preview (for example, a fork's that was never approved) isn't
+      # a failure
+      - name: Delete Preview
+        env:
+          PREVIEW_NAME: pr-${{ github.event.pull_request.number }}
+        run: |
+          pnpm exec wrangler preview delete --name "$PREVIEW_NAME" --skip-confirmation \
+            || echo "::warning::Could not delete Preview $PREVIEW_NAME; it may not exist"
