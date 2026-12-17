@@ -1,13 +1,19 @@
 name: Preview cleanup
 
-# Deletes a pull request's Worker Preview when the pull request closes.
-# Previews are also deleted automatically, oldest first, at Cloudflare's limit.
+# Deletes the Worker Previews of closed pull requests. Previews are also
+# deleted automatically, least recently deployed first, at Cloudflare's limit.
 #
-# pull_request_target, so fork pull requests get the secret too. It's safe
-# because this workflow runs the base branch's code and never checks out the
-# pull request.
+# Pull requests from branches in this repository are cleaned up when they
+# close. Runs for fork pull requests get no secrets, and this organization
+# doesn't allow pull_request_target, so a daily run deletes the Previews of
+# every pull request closed in the last three days instead.
 on:
-  pull_request_target: # zizmor: ignore[dangerous-triggers] see the comment above
+  workflow_dispatch:
+
+  schedule:
+    - cron: "17 3 * * *"
+
+  pull_request:
     types: [closed]
     branches:
       - main
@@ -16,12 +22,16 @@ permissions: {}
 
 jobs:
   cleanup:
-    name: Delete Preview
-    # Dependabot runs get no Actions secrets and never have a Preview
-    if: github.event.pull_request.user.login != 'dependabot[bot]'
+    name: Delete Previews
+    # On close, only pull requests that could have had a Preview from ci.yml
+    if: >-
+      github.event_name != 'pull_request' ||
+      (github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]')
     runs-on: blacksmith-2vcpu-ubuntu-2604
     permissions:
       contents: read
+      pull-requests: read # list recently closed pull requests
     environment:
       name: preview
     env:
@@ -30,7 +40,6 @@ jobs:
       WRANGLER_SEND_METRICS: "false"
 
     steps:
-      # The base branch, not the pull request
       - name: Checkout repository
         uses: actions/checkout@v7.0.1
         with:
@@ -42,11 +51,34 @@ jobs:
           cache: true
           require-lockfile: true
 
-      # A missing Preview (for example, a fork's that was never approved) isn't
-      # a failure
-      - name: Delete Preview
+      - name: List closed pull requests
+        id: list
         env:
-          PREVIEW_NAME: pr-${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          pnpm exec wrangler preview delete --name "$PREVIEW_NAME" --skip-confirmation \
-            || echo "::warning::Could not delete Preview $PREVIEW_NAME; it may not exist"
+          if [[ "$GITHUB_EVENT_NAME" == "pull_request" ]]; then
+            numbers="$PR_NUMBER"
+          else
+            since=$(date -u -d '3 days ago' +%F)
+            numbers=$(gh pr list --repo "$GITHUB_REPOSITORY" --state closed \
+              --search "closed:>=$since" --limit 200 --json number \
+              --jq '.[].number' | tr '\n' ' ')
+          fi
+          echo "Pull requests: ${numbers:-none}"
+          echo "numbers=$numbers" >> "$GITHUB_OUTPUT"
+
+      # A missing Preview (for example, a fork's that was never approved, or
+      # one already deleted) isn't a failure
+      - name: Delete Previews
+        env:
+          NUMBERS: ${{ steps.list.outputs.numbers }}
+        run: |
+          for number in $NUMBERS; do
+            if [[ ! "$number" =~ ^[0-9]+$ ]]; then
+              echo "::error::Not a pull request number: $number"
+              exit 1
+            fi
+            pnpm exec wrangler preview delete --name "pr-$number" --skip-confirmation \
+              || echo "No Preview pr-$number to delete"
+          done
