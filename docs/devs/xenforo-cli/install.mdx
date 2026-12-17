@@ -1,0 +1,89 @@
+---
+sidebar_label: Install and update
+sidebar_position: 10
+---
+
+# Install and update the XenForo CLI
+
+The XenForo CLI runs on macOS, Windows and Linux. You install it once on your computer, together with Docker, and use it from a terminal: Terminal on macOS, PowerShell or Windows Terminal on Windows, or your usual shell on Linux.
+
+## Requirements
+
+- **Docker with Docker Compose.** The CLI runs every environment in Docker containers.
+  - **macOS:** [Docker Desktop](https://docs.docker.com/desktop/) or [OrbStack](https://orbstack.dev/). With OrbStack, each environment gets its own web address, such as `https://my-forum.xf.local`, instead of a `localhost` address with a changing port number, and `xf db` can open the database in a database app.
+  - **Windows:** [Docker Desktop](https://docs.docker.com/desktop/).
+  - **Linux:** [Docker Engine](https://docs.docker.com/engine/install/) with the [Compose plugin](https://docs.docker.com/compose/install/linux/).
+- **[Git](https://git-scm.com/downloads)**, if you use [worktrees](add-on-development.mdx#work-on-a-change-separately). Nothing else in the CLI uses Git, so if you don't use worktrees, you can ignore the error `xf doctor` reports when Git is missing.
+- **A XenForo license** with download access, to download XenForo and its add-ons. You don't need to sign in to set up an environment for XenForo files you already have.
+
+Docker must be running whenever you use the CLI to start, stop or work with an environment.
+
+## Install the CLI
+
+Install the XenForo CLI with the package manager for your system. The package manager also takes care of updates.
+
+### macOS
+
+Install with [Homebrew](https://brew.sh/):
+
+```sh title="Terminal"
+brew install xenforo-ltd/tap/xf-cli
+```
+
+Homebrew also installs shell completion, so you can press <kbd>Tab</kbd> to complete commands and options.
+
+### Windows
+
+Install with WinGet, which is included with Windows 11 and recent versions of Windows 10:
+
+```powershell title="PowerShell"
+winget install XenForo.CLI
+```
+
+Open a new terminal window afterwards, so it finds the `xf` command.
+
+### Linux and manual installation
+
+Download the archive for your system from the [releases page on GitHub](https://github.com/xenforo-ltd/cli/releases), extract it, and move the `xf` program (`xf.exe` on Windows) from its `bin` folder to a folder on your `PATH`, such as `/usr/local/bin`. This also works on macOS and Windows if you'd rather not use a package manager.
+
+## Check the installation
+
+Confirm that the CLI is installed:
+
+```sh title="Terminal"
+xf version
+```
+
+Then run the health check, which checks Docker, Git, your sign-in status, disk space and the connections to XenForo and GitHub:
+
+```sh title="Terminal"
+xf doctor
+```
+
+Each check prints a suggestion if it fails. The authentication check shows a warning until you [sign in](account-and-licenses.mdx).
+
+## Update the CLI
+
+Update the CLI with the same method you used to install it.
+
+| Installed with  | Update command                |
+| --------------- | ----------------------------- |
+| Homebrew        | `brew upgrade xf-cli`         |
+| WinGet          | `winget upgrade XenForo.CLI`  |
+| Manual download | `xf self-update`              |
+
+`xf self-update --check-only` shows whether a new version is available without installing it. New versions can reach WinGet later than GitHub, because each one goes through Microsoft's review before it's published.
+
+Updating the CLI doesn't change environments you've already created: each environment keeps a copy of the Docker configuration from when it was created. To bring an environment up to date with the CLI, run `xf update` in its folder. See [Update an environment](environments.mdx#update-an-environment).
+
+## Uninstall the CLI
+
+Uninstalling the CLI doesn't remove your environments or their databases. Stop or [remove your environments](environments.mdx#remove-an-environment) first if you no longer need them.
+
+| Installed with  | Uninstall command               |
+| --------------- | ------------------------------- |
+| Homebrew        | `brew uninstall xf-cli`         |
+| WinGet          | `winget uninstall XenForo.CLI`  |
+| Manual download | Delete the `xf` program.        |
+
+With Homebrew, `brew uninstall --zap xf-cli` also removes the CLI's settings and downloaded packages.

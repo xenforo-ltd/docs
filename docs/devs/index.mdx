@@ -13,16 +13,15 @@ installation, doing a clean install of XenForo, and run through some of the conc
 
 ## Getting started
 
-Getting started with XenForo development is easy. You just need to download the files, upload them to a web server and
-trigger the install.
-
-If you don't have a web server, yet, don't worry, you can set one up on your local machine.
+To develop add-ons, you need a XenForo installation of your own to work on. We recommend running it on your computer with the [XenForo CLI](xenforo-cli/index.mdx), which downloads XenForo with your license, installs it, and runs it with a web server, PHP and a database already configured. See [Setting up a local server](#setting-up-a-local-server).
 
 ## Downloading
 
 To download XenForo, just visit the [Customer Area](https://xenforo.com/customers) and log in as normal. Locate the
 correct license and click the "Download XenForo" link. Select the version you wish to download, the package type and
 accept the license agreement. Finally, click the Download button to download the files.
+
+You don't need to download XenForo yourself if you use the XenForo CLI: it downloads the version you choose when it creates an environment.
 
 ## XenForo system requirements
 
@@ -36,20 +35,15 @@ The recommended requirements are as follows:
 
 ## Setting up a local server
 
-It's often more convenient to set up a local web server for development. There are generally two approaches for this:
+Develop add-ons on a XenForo installation on your own computer, rather than on a live forum.
 
-1. Install Apache (or nginx), MySQL or MariaDB, and PHP yourself.
-2. Install a pre-built virtual machine
-3. Install a pre-built stack.
+We recommend the [XenForo CLI](xenforo-cli/index.mdx). It uses [Docker](https://www.docker.com/) to run each installation in containers with the web server, PHP and database already configured, so you don't need to install or configure them yourself. Debug mode and development mode are on, email is caught by a test mailbox, and Xdebug is available for debugging. To get started:
 
-Setting things up yourself is more complicated, but tends to give you more control over how everything is set up.
+1. [Install the XenForo CLI](xenforo-cli/install.mdx) and Docker.
+2. [Sign in to your customer account](xenforo-cli/account-and-licenses.mdx).
+3. [Create an environment](xenforo-cli/environments.mdx#create-an-environment), which downloads and installs XenForo.
 
-### Pre-built stack
-
-There are many pre-built stacks out there and they may vary in feature set, performance and reliability. Bitnami maintain a number of stacks, including [LAMP](https://bitnami.com/stack/lamp),
-[MAMP](https://bitnami.com/stack/mamp) and [WAMP](https://bitnami.com/stack/wamp) stacks for use on Linux, Mac and
-Windows respectively. They all include a fully configured installation of Apache, MySQL or MariaDB and PHP and include PhpMyAdmin for
-managing MySQL or MariaDB.
+The XenForo CLI takes care of the uploading, configuration, file permission and installation steps in the rest of this page. Those steps apply if you set up a web server, PHP and MySQL or MariaDB yourself instead. In those steps, "the CLI" means XenForo's own command-line interface, `cmd.php`, not the XenForo CLI.
 
 ## Uploading
 

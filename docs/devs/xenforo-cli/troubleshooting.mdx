@@ -1,0 +1,33 @@
+---
+sidebar_label: Troubleshooting
+sidebar_position: 50
+---
+
+# Troubleshoot the XenForo CLI
+
+Most problems with the XenForo CLI come from Docker not running, a command run from the wrong folder, or an expired sign-in. Start with the health check, which tests each of the CLI's requirements and suggests a fix for any that fail:
+
+```sh title="Terminal"
+xf doctor
+```
+
+To see more detail about what a command is doing, add `--verbose` before the command name, as in `xf --verbose up`.
+
+## Common problems
+
+| Problem | What to do |
+| --- | --- |
+| An error says `docker not running`, or `docker compose not available`. | Start Docker Desktop or OrbStack, or the Docker service on Linux, and try again. On Linux, install the Docker Compose plugin if it's missing. |
+| An error says `not in a XenForo directory`. | Run the command from the environment's folder, or one of its subfolders, or give the folder as the first argument, as in `xf up ./my-forum`. |
+| An error says `not authenticated` or `authentication expired`. | Run `xf auth login` to sign in again. |
+| `xf auth login` doesn't finish. | Complete the sign-in within 5 minutes, in a browser on the same computer as the CLI. If the browser didn't open, open the link the CLI printed. |
+| `xf doctor` reports a problem with credential storage. | Your system doesn't have a credential store the CLI can use, which is common on Linux servers. [Store your sign-in in a file](account-and-licenses.mdx#how-your-sign-in-is-stored) instead. |
+| An error says `no licenses with download access found`. | Your licenses can't currently download releases. Check their status in your [customer account](https://xenforo.com/customers/), or with `xf licenses`. |
+| You can't find the forum's address. | Run `xf up`, which prints it, or `xf ps` to see the ports in use. See [Open the forum and its mailbox](environments.mdx#open-the-forum-and-its-mailbox). |
+| `xf db` says it requires OrbStack. | Use `xf db shell`, which works with any Docker setup. |
+| An option such as `--verbose` has no effect, or is passed to PHP or Composer. | Put the CLI's options before the command name: `xf --verbose php -v`, not `xf php -v --verbose`. Options after `php`, `composer`, `compose`, `exec`, `debug` and `php-debug` belong to the program they run. |
+| After a CLI update, an environment doesn't behave as these pages describe. | Run `xf update` in the environment's folder to update its Docker configuration. See [Update an environment](environments.mdx#update-an-environment). |
+
+## Get help
+
+Ask questions about the XenForo CLI in the [XenForo development discussions forum](https://xenforo.com/community/forums/xenforo-development-discussions.34/). Report bugs and request features in the CLI's [GitHub issues](https://github.com/xenforo-ltd/cli/issues). Include the output of `xf doctor` and `xf version`, and the full output of the command that failed, run with `--verbose`.
