@@ -1,0 +1,85 @@
+---
+sidebar_label: Account and licenses
+sidebar_position: 20
+---
+
+# Sign in and download XenForo
+
+The XenForo CLI downloads XenForo using your [XenForo customer account](https://xenforo.com/customers/), the same account you use to download XenForo from the website. You sign in once on each computer, and the CLI then has access to the licenses on your account and the releases and add-ons each license can download.
+
+You need to sign in to create a new installation, upgrade one, list your licenses or download packages. You don't need to sign in to set up an environment for XenForo files you already have, or to run commands in an existing environment.
+
+## Sign in
+
+1. Run:
+
+   ```sh title="Terminal"
+   xf auth login
+   ```
+
+   The CLI opens your web browser at xenforo.com. If the browser doesn't open, the CLI prints a link to open yourself.
+
+2. Log in to your customer account, if you aren't already, and follow the instructions in the browser.
+
+3. Return to the terminal. The CLI receives the authorization automatically and confirms that you're signed in.
+
+Complete the sign-in within 5 minutes, and in a browser on the same computer as the CLI: the browser sends the authorization back to the CLI on that computer.
+
+To check whether you're signed in, and until when, run `xf auth status`. To sign out, run `xf auth logout`. Signing out also revokes the CLI's access to your account.
+
+### How your sign-in is stored
+
+The CLI doesn't store your password. Signing in gives it an access token, which it renews automatically, and which it keeps in your system's credential store: Keychain on macOS, Credential Manager on Windows, or the Secret Service keyring (such as GNOME Keyring) on Linux.
+
+Some systems don't have a credential store, such as Linux servers without a desktop. On those, set the `XF_AUTH_STORAGE` environment variable to `file`, or set `auth.storage` to `file` in the CLI's [configuration file](https://github.com/xenforo-ltd/cli#cli-configuration). The CLI then keeps the token in an `auth.json` file beside the configuration file, unencrypted. Keep that file private and out of version control.
+
+For automated jobs, such as building add-on releases in a continuous integration service, you can supply an access token in the `XF_TOKEN` environment variable instead of signing in. The CLI can't renew a token supplied this way, so replace it when it expires.
+
+## List your licenses
+
+```sh title="Terminal"
+xf licenses
+```
+
+This lists each license on your account with its key, product, status, expiry date and the site it's registered to. The **Download** column shows whether the license can currently download releases. Add `--verbose` for more detail, including the add-ons each license includes, or `--json` for output that scripts can read.
+
+You don't usually need a license key: `xf init` and `xf upgrade` ask you to choose a license when they need one. The download commands below need one, and `xf licenses` shows it.
+
+## Download packages
+
+`xf init` and `xf upgrade` download what they need themselves. To download a XenForo package without creating an environment, use `xf download` in three steps, replacing `XF123-ABCD-1234` with your license key:
+
+1. List the packages the license can download, such as XenForo and XenForo Media Gallery:
+
+   ```sh title="Terminal"
+   xf download --license XF123-ABCD-1234
+   ```
+
+2. List the versions of one package, using its ID from the first list:
+
+   ```sh title="Terminal"
+   xf download --license XF123-ABCD-1234 --download xenforo
+   ```
+
+   Each version is listed with its version number and a numeric ID, such as `2030871`.
+
+3. Download that version:
+
+   ```sh title="Terminal"
+   xf download --license XF123-ABCD-1234 --download xenforo --version 2030871
+   ```
+
+   The CLI prints where it saved the ZIP file.
+
+## Downloaded packages
+
+The CLI keeps every package it downloads in a cache folder and checks each download against its checksum. When an environment needs a version that's already in the cache, the CLI uses the cached copy instead of downloading it again.
+
+| Command                                 | What it does                                   |
+| --------------------------------------- | ---------------------------------------------- |
+| `xf cache list`                         | List cached packages                           |
+| `xf cache path`                         | Show the cache folder                          |
+| `xf cache purge --license <key>`        | Delete the cached packages for one license     |
+| `xf cache purge --all`                  | Delete all cached packages, to free disk space |
+
+Deleting cached packages doesn't affect environments you've already created.

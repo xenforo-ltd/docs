@@ -92,6 +92,7 @@ const config: Config = {
       {
         createRedirects: () => [],
         redirects: [
+          { from: "/devs/appendix/cli", to: "/devs/xenforo-cli" },
           { from: "/devs/appendix/linux-dev", to: "/devs" },
           { from: "/devs/appendix/macos-dev", to: "/devs" },
           { from: "/devs/appendix/windows-dev", to: "/devs" },
