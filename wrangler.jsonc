@@ -14,9 +14,9 @@
 		"html_handling": "auto-trailing-slash",
 	},
 
-	// public-docs.<subdomain>.workers.dev. Set this to false a week after
-	// docs.xenforo.com moved here, when GitHub Pages is retired.
-	"workers_dev": true,
+	// Off, so docs.xenforo.com is the only production hostname. Preview URLs
+	// below stay on.
+	"workers_dev": false,
 
 	// Preview URLs for pull requests: pr-<number>-public-docs.<subdomain>.workers.dev
 	"preview_urls": true,
