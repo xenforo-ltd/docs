@@ -24,7 +24,8 @@ import { normalizeUrl } from "./list-site-urls.mjs";
 
 /**
  * @typedef {object} Redirects
- * @property {string[]} lines `<old> <new> 301`, sorted by old URL.
+ * @property {string[]} lines `<old> <new> 301`, sorted by old URL, each followed
+ * by the same rule for `<old>/`.
  * @property {string[]} unmapped Old URLs that no page serves or replaces.
  * @property {Conflict[]} conflicts URLs that more than one page replaces.
  * @property {Invalid[]} invalid Pages that can't be fully used.
@@ -120,6 +121,9 @@ export function buildRedirects({ docsDir, oldUrlsPath }) {
 
     const url = pageUrl(page, frontMatter);
     served.add(url);
+    if (!URL_PATH.test(url)) {
+      invalid.push({ page, reason: `not a URL path: ${JSON.stringify(url)}` });
+    }
 
     const replaces = frontMatter.replaces ?? [];
     if (!Array.isArray(replaces)) {
@@ -155,14 +159,17 @@ export function buildRedirects({ docsDir, oldUrlsPath }) {
       conflicts.push({ url: old, pages: [...pages.keys()] });
     } else if (!served.has(old) && !isKept(old)) {
       for (const url of pages.values()) {
-        lines.push(`${old} ${url} 301`);
+        if (URL_PATH.test(url)) {
+          // Cloudflare matches the path exactly, so each form needs a rule.
+          lines.push(`${old} ${url} 301`, `${old}/ ${url} 301`);
+        }
       }
     }
   }
 
   if (lines.length > MAX_REDIRECTS) {
     throw new Error(
-      `${String(lines.length)} redirects, over Cloudflare's limit of ${String(MAX_REDIRECTS)}`,
+      `${String(lines.length)} redirect rules, over Cloudflare's limit of ${String(MAX_REDIRECTS)}`,
     );
   }
 
@@ -202,7 +209,7 @@ function main(args) {
 
   console.log(
     [
-      `Redirects: ${String(lines.length)}`,
+      `Redirects: ${String(lines.length / 2)} old URLs, ${String(lines.length)} rules`,
       `  unmapped old URLs: ${String(unmapped.length)}`,
       `  URLs replaced by more than one page: ${String(conflicts.length)}`,
       `  invalid pages or entries: ${String(invalid.length)}`,

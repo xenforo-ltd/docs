@@ -176,8 +176,9 @@ reply, never in a pull request or the repository.
   `data/old-urls.txt` is neither a page nor in a page's `replaces`, when two
   pages replace the same URL, or when a `replaces` entry isn't a URL path. The
   home page, `/search` and `/api` URLs count as served. `pnpm build` ends by
-  writing `build/_redirects` from every page's `replaces`, and `pnpm lint` runs
-  the check as a report (`pnpm lint:redirects`) until every page is written.
+  writing `build/_redirects` from every page's `replaces`, with and without a
+  trailing slash, and `pnpm lint` runs the check as a report
+  (`pnpm lint:redirects`) until every page is written.
 
 ## Skills
 

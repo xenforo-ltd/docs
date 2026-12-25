@@ -68,7 +68,10 @@ describe("buildRedirects", () => {
     );
 
     assert.deepEqual(result, {
-      lines: ["/manual/forums /guides/forums 301"],
+      lines: [
+        "/manual/forums /guides/forums 301",
+        "/manual/forums/ /guides/forums 301",
+      ],
       unmapped: [],
       conflicts: [],
       invalid: [],
@@ -95,7 +98,7 @@ describe("buildRedirects", () => {
     );
 
     assert.deepEqual(result.conflicts, []);
-    assert.deepEqual(result.lines, ["/old /a 301"]);
+    assert.deepEqual(result.lines, ["/old /a 301", "/old/ /a 301"]);
   });
 
   it("reports an old URL that no page replaces", (t) => {
@@ -170,7 +173,10 @@ describe("buildRedirects", () => {
 
     assert.deepEqual(
       [...result.lines].sort(),
-      Object.values(pages).map((url, i) => `/old-${String(i)} ${url} 301`),
+      Object.values(pages).flatMap((url, i) => [
+        `/old-${String(i)} ${url} 301`,
+        `/old-${String(i)}/ ${url} 301`,
+      ]),
     );
   });
 
@@ -220,8 +226,29 @@ describe("buildRedirects", () => {
     assert.deepEqual(result.lines, []);
   });
 
-  it("allows 2,000 redirects and fails on more", (t) => {
-    const urls = Array.from({ length: 2001 }, (_, i) => `/old-${String(i)}`);
+  it("reports a page whose own URL can't be a target", (t) => {
+    const result = buildRedirects(
+      fixture(
+        t,
+        {
+          "a.md": page({ slug: "/a b", replaces: ["/one"] }),
+          "c:d.md": replacing("/two"),
+          "e*.md": page(),
+        },
+        ["/one", "/two"],
+      ),
+    );
+
+    assert.deepEqual(result.invalid, [
+      { page: "a.md", reason: 'not a URL path: "/a b"' },
+      { page: "c:d.md", reason: 'not a URL path: "/c:d"' },
+      { page: "e*.md", reason: 'not a URL path: "/e*"' },
+    ]);
+    assert.deepEqual(result.lines, []);
+  });
+
+  it("allows 2,000 rules and fails on more", (t) => {
+    const urls = Array.from({ length: 1001 }, (_, i) => `/old-${String(i)}`);
 
     assert.equal(
       buildRedirects(fixture(t, { "a.md": replacing(...urls.slice(1)) }, urls))
@@ -230,7 +257,7 @@ describe("buildRedirects", () => {
     );
     assert.throws(
       () => buildRedirects(fixture(t, { "a.md": replacing(...urls) }, urls)),
-      /2001 redirects.*2000/,
+      /2002 redirect rules.*2000/,
     );
   });
 });
@@ -290,7 +317,8 @@ describe("build-redirects command", () => {
     const result = run(paths, "--out", out);
 
     assert.equal(result.status, 0, result.stderr);
-    assert.equal(readFileSync(out, "utf8"), "/old /a 301\n");
+    assert.equal(readFileSync(out, "utf8"), "/old /a 301\n/old/ /a 301\n");
+    assert.match(result.stdout, /Redirects: 1 old URLs, 2 rules/);
   });
 
   it("writes nothing without --out", (t) => {
