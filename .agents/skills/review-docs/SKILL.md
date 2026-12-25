@@ -18,7 +18,8 @@ Your prompt gives you the batch (its name, the `batch` value in
 the private folder, where your report goes. It may also give you the source
 checkout: don't read it. Never write any of these paths, or any path outside
 the repository, into a page, a commit message or a pull request. If you have no
-private folder, don't create one: give your report in your reply.
+private folder, don't create one: put your report and questions in your reply,
+never in a pull request or the repository.
 
 ## Conditions
 
@@ -102,6 +103,10 @@ Keep these exactly as they are: UI labels, paths, commands, values, warnings,
 constraints, exceptions, every `:::warning[Unconfirmed]` admonition (you may
 move one to where the style guide places it), and the front matter apart from
 `description`. If one looks wrong, list it under "Needs verification".
+
+Never edit between `<!-- generated:start -->` and `<!-- generated:end -->`. A
+wrong value there is a data or generator problem: report it under "Plan
+problems".
 
 Then run the checks and fix what they report in your pages:
 

@@ -22,9 +22,9 @@ Each add-on's data is in `src/addons/<add-on ID>/_data/`, and its code in
 | `XF301VB` | XenForo Redirects for vBulletin |
 
 These are the only add-ons the docs describe. The checkout holds others. Never
-document or name them, apart from the two add-ons your prompt names for XenForo
-Cloud notes and customer-area steps, and those only within the limits in your
-skill.
+document or name them. Your prompt may name two of them, the add-ons behind
+XenForo Cloud and the xenforo.com customer area: you may read those two
+add-ons, within your skill's limits; never name them on a page.
 
 ## Where things are
 
@@ -66,8 +66,9 @@ the XML is the source: check there, and report the difference.
   reader looks for on screen.
 - **A default in `options.xml`** is what a new board starts with. The installer
   or an upgrade can set another value.
-- **Version.** Compare with the last 2.3 release tag, `2314`, using
-  `git -C <source> show 2314:<path>`, when something may be new since 2.3.14.
-  Read; never check out another commit.
+- **Version.** When something may be new since XenForo 2.3.14, compare with
+  the last 2.3 release tag, the `baseTag` in `data/2.3/source.json`, using
+  `git -C <source> show <baseTag>:<path>`. Read; never check out another
+  commit.
 - **Add-on phrases.** An add-on's labels are in its own `_data/phrases.xml`, not
   in `XF`'s.

@@ -27,7 +27,8 @@ Your prompt gives you:
 Never write any of these paths, or any path outside the repository, into a
 page, a commit message or a pull request. If you have no source checkout or no
 page list, stop and say so. If you have no private folder, don't create one:
-give your report in your reply.
+put your report, questions and bugs (security-relevant ones first) in your
+reply, never in a pull request or the repository.
 
 ## Before you start
 
@@ -70,7 +71,8 @@ other batches at the same time. Never verify a page you wrote or reviewed.
   A Cloud note that describes more than a Cloud customer sees in their own
   admin control panel, or more than xenforo.com publishes, is cut back to that,
   and anything about either add-on's internals is removed. Never name either
-  add-on on a page.
+  add-on on a page. If your prompt didn't name an add-on's folder, mark the
+  Cloud difference or customer-area step that depends on it as Unconfirmed.
 
 ## 1. List the claims
 
@@ -125,8 +127,12 @@ lists more.
   explanation): keep it if the inference is direct, and list it in your report.
   If it isn't, treat it like the case above.
 - **A gap from the review report** that the evidence answers in a sentence or
-  a table row: you may add it, as a Confirmed fact. Anything bigger goes under
-  "Missing from the page".
+  a table row: you may add it, as a Confirmed fact. List each one you add under
+  "Added facts (unreviewed)" in your report, as no reviewer has read it.
+  Anything bigger goes under "Missing from the page".
+- **A generated block:** never edit between `<!-- generated:start -->` and
+  `<!-- generated:end -->`. A wrong value there is a data or generator
+  problem: report it under "Missing from the page".
 
 Your edits correct facts and nothing else. Leave wording, order and structure
 alone, and don't add other material. If the evidence shows something a page
@@ -177,6 +183,8 @@ Checked against: the pinned source at <version>@<short commit>; the local
 | Page | Claim | Status | Evidence | Change made |
 
 Corrections: <page: each change, with its evidence>
+Added facts (unreviewed): <page: each sentence or row added from a review gap,
+  with its evidence>
 Unconfirmed on the pages: <page: each fact marked, with its questions.md line>
 Resolved questions: <questions.md lines this run answered>
 Missing from the page: <page: what the evidence shows that the page doesn't cover>

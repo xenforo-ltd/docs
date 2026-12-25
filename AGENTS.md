@@ -145,14 +145,22 @@ repository. It holds:
 
 ### Paths you're given
 
-The person or orchestrator running you gives you three paths: the checkout of
-the pinned XenForo source, the private working folder, and the list of pages
-you're working on (a batch from `data/page-plan.json`). You may also be given a
-local XenForo install. Never write any of these paths into this repository, a
-commit message or a pull request.
+The person or orchestrator running you gives you:
 
-If you weren't given a private folder, don't create one. Leave the private
-items out, and raise questions in the pull request in public terms.
+- the path of the checkout of the pinned XenForo source;
+- the path of the private working folder;
+- the list of pages you're working on (a batch from `data/page-plan.json`);
+- optionally, a local XenForo install;
+- optionally, the folder names of the add-ons behind XenForo Cloud and the
+  xenforo.com customer area, which you may read within your skill's limits
+  but never name on a page.
+
+Never write any of these paths into this repository, a commit message or a
+pull request.
+
+If you weren't given a private folder, don't create one. Put your report,
+questions and bugs (anything that may be security-relevant first) in your
+reply, never in a pull request or the repository.
 
 ## Checks
 

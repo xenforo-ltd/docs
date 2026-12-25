@@ -28,7 +28,8 @@ Your prompt gives you:
 Never write any of these paths, or any path outside the repository, into a
 page, a commit message or a pull request. If you have no source checkout or no
 page list, stop and say so. If you have no private folder, don't create one:
-give your report in your reply, as `AGENTS.md` describes.
+put your report, questions and bugs (security-relevant ones first) in your
+reply, never in a pull request or the repository.
 
 ## Before you start
 
@@ -124,22 +125,26 @@ docs/manual/options/board-title.md | Shown in the PWA name         | lead from t
    then the page in `data/page-plan.json` whose `covers` lists that id.
    Link to that page, even if it's still a stub, and say only what your page
    needs. If the subject has no home, don't add a section for it; report it.
-   Never edit a generated block on a reference page; write only the context
-   around it.
-5. **Mark what you couldn't confirm.** A fact with no source in your ledger is
+5. **Leave generated blocks alone.** Never edit between
+   `<!-- generated:start -->` and `<!-- generated:end -->` on a reference page;
+   write only the context around it. A wrong value there is a data or generator
+   problem: report it under "Plan problems".
+6. **Mark what you couldn't confirm.** A fact with no source in your ledger is
    either left out, if the page works without it, or kept with the
    `:::warning[Unconfirmed]` admonition, placed as the style guide's Facts
    section and "When admonitions meet" say. Either way, append a line to
    `questions.md` (see [Private files](#private-files)).
-6. **Items marked `newSince2314`** say which version they need, as the style
+7. **Items marked `newSince2314`** say which version they need, as the style
    guide's Language section says.
 
 ## Check
 
-1. Re-read each page as its reader: for the manual, an administrator who has
-   never used XenForo, and perhaps never used a forum; for the developer docs,
-   a PHP developer who has never seen XenForo. List every name, abbreviation
-   and assumption the page doesn't explain, and fix each one.
+1. Re-read each page as its reader, assuming they know nothing the page
+   doesn't tell them. For the manual, that's an administrator, member or
+   moderator who has never used XenForo, and perhaps never run a board or used
+   forum software as a member. For the developer docs, it's a PHP developer
+   who has never seen XenForo. List every name, abbreviation and assumption
+   the page doesn't explain, and fix each one.
 
 2. Check each procedure against the style guide's Procedures section: its six
    parts, each where the section's table puts it for the page's type.
