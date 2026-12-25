@@ -248,6 +248,9 @@ importers:
       jiti:
         specifier: ^2.7.0
         version: 2.7.0
+      mdast-util-to-markdown:
+        specifier: ^2.1.2
+        version: 2.1.2
       node:
         specifier: runtime:^26.12.1
         version: runtime:26.12.1
@@ -329,6 +332,9 @@ importers:
       wrangler:
         specifier: 4.168.0
         version: 4.168.0(@types/node@26.6.5)
+      yaml:
+        specifier: ^2.9.1
+        version: 2.9.1
 
 packages:
 

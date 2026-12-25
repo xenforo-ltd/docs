@@ -368,8 +368,8 @@ the code, such as the `XF\Entity\User` class.
 
 - **Labels in bold**, exactly as the phrase reads, including its
   capitalization: **Save**, **Board title**.
-- **Admin control panel paths** go in one bold run with ` > ` between the
-  items, from the top-level menu down to the page, as the admin navigation
+- **Admin control panel paths** go in one bold run with `>` between the items
+  and a space on each side of it, from the top-level menu down to the page, as the admin navigation
   shows them: "go to **Forums > Nodes**". Check every item against
   `_data/admin_navigation.xml` and its `admin_navigation.*` phrases. Then:
   - **Options**: the last item of the path is the option group's title, from

@@ -12,6 +12,7 @@ import remarkLintTablePipeAlignment from "remark-lint-table-pipe-alignment";
 import remarkPresetLintConsistent from "remark-preset-lint-consistent";
 import remarkPresetLintMarkdownStyleGuide from "remark-preset-lint-markdown-style-guide";
 import remarkPresetLintRecommended from "remark-preset-lint-recommended";
+import remarkFixAsWritten from "./scripts/remark-fix-as-written.mjs";
 import remarkLintProse from "./scripts/remark-lint-prose.mjs";
 
 // For `.md` files, which are CommonMark. `.remarkrc.mdx.mjs` adapts this for
@@ -29,6 +30,7 @@ export default {
     remarkFrontmatter,
     [remarkGfm, { tablePipeAlign: false }], // Tables and task lists
     remarkDirective, // Docusaurus admonitions (:::note)
+    remarkFixAsWritten, // No needless escapes or table rewrites from `pnpm fix`
     remarkPresetLintConsistent,
     remarkPresetLintMarkdownStyleGuide,
     remarkPresetLintRecommended,

@@ -216,3 +216,19 @@ test("ignores other front matter fields", async () => {
     "---\nslug: /manual/addons\ncovers:\n  - option:XF:addons\n---\n\nText.\n";
   assert.deepEqual(await lint(markdown), []);
 });
+
+test("checks a multi-line front matter value", async () => {
+  for (const [markdown, line, column] of /** @type {const} */ ([
+    ["---\ndescription: >-\n  TODO\n---\n", 3, 3],
+    ["---\ndescription: |\n  Tag a thread.\n  TODO\n---\n", 4, 3],
+    ["---\ndescription: Tag a thread,\n  then TODO\n---\n", 3, 8],
+    ['---\ntitle: "Tag a thread,\n  TODO"\n---\n', 3, 3],
+  ])) {
+    const messages = await lint(markdown);
+    assert.deepEqual(
+      messages.map((message) => [message.line, message.column]),
+      [[line, column]],
+      markdown,
+    );
+  }
+});

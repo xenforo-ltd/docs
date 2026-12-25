@@ -14,6 +14,7 @@
 import { lintRule } from "unified-lint-rule";
 import { SKIP, visit } from "unist-util-visit";
 import { location } from "vfile-location";
+import { isScalar, parseDocument } from "yaml";
 import { RULES } from "./prose-rules.mjs";
 
 /** Link text that says nothing about where the link goes. */
@@ -31,12 +32,32 @@ const VAGUE_LINK_TEXT = new Set([
 /** URLs in plain text, which aren't prose. */
 const URL = /[a-z][a-z\d+.-]*:\/\/\S+/giu;
 
+/** The front matter fields that readers see. */
+const FRONT_MATTER_PROSE = ["title", "description"];
+
 /**
- * The front matter fields that readers see. The key, including any opening
- * quote around the value, is captured apart from the value.
+ * Finds where each prose field's value is written in some front matter,
+ * without its quotes or block header. The YAML is parsed, so a value may run
+ * over several lines.
+ * @param {string} yaml The front matter, with its `---` fences
+ * @returns {[start: number, end: number][]}
  */
-const FRONT_MATTER_PROSE =
-  /^((?:title|description):[ \t]*["']?)(.*?)["']?[ \t]*$/gmu;
+function proseValues(yaml) {
+  // Blank the fences rather than removing them, so offsets still match
+  const document = parseDocument(yaml.replaceAll(/^---/gmu, "   "));
+  return FRONT_MATTER_PROSE.flatMap((field) => {
+    const node = document.get(field, true);
+    if (!isScalar(node) || !node.range) return [];
+    let [start, end] = node.range;
+    if (node.type === "QUOTE_DOUBLE" || node.type === "QUOTE_SINGLE") {
+      start++;
+      end--;
+    } else if (node.type === "BLOCK_FOLDED" || node.type === "BLOCK_LITERAL") {
+      start = yaml.indexOf("\n", start) + 1;
+    }
+    return [[start, end]];
+  });
+}
 
 /**
  * Makes each space in a pattern match any whitespace, including a line break
@@ -154,10 +175,8 @@ const remarkLintProse = lintRule(
         const offset = node.position?.start.offset;
         const end = node.position?.end.offset;
         if (offset === undefined || end === undefined) return;
-        const yaml = source.slice(offset, end);
-        for (const field of yaml.matchAll(FRONT_MATTER_PROSE)) {
-          const [, key = "", value = ""] = field;
-          check(offset + field.index + key.length, value, true);
+        for (const [from, to] of proseValues(source.slice(offset, end))) {
+          check(offset + from, source.slice(offset + from, offset + to), true);
         }
         return;
       }
