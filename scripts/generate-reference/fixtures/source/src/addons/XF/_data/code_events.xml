@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<code_events>
+  <event event_id="app_setup" arguments="[{&quot;name&quot;:&quot;\\XF\\App $app&quot;,&quot;type&quot;:&quot;\\XF\\App&quot;,&quot;description&quot;:&quot;Global App object.&quot;}]" hint_description="The app class"><![CDATA[<p>Called when the app is set up.</p>]]></event>
+  <event event_id="app_complete" arguments="[]"><![CDATA[<p>Called at the end.</p>]]></event>
+</code_events>

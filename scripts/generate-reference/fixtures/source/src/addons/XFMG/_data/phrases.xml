@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<phrases>
+  <phrase title="admin_navigation.xfmgOptions" version_id="2000010"><![CDATA[Media options]]></phrase>
+  <phrase title="custom_bb_code_title.gallery" version_id="2000010"><![CDATA[Gallery]]></phrase>
+  <phrase title="custom_bb_code_desc.gallery" version_id="2000010"><![CDATA[Embeds an item.]]></phrase>
+  <phrase title="xfmg_user_has_added_at_least_x_media_items" version_id="2000010"><![CDATA[User has added at least X media items]]></phrase>
+</phrases>

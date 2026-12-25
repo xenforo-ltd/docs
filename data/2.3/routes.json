@@ -1,0 +1,2070 @@
+{
+  "kind": "route",
+  "items": [
+    {
+      "id": "route:XF:admin:account",
+      "addOn": "XF",
+      "nativeId": "admin:account",
+      "title": "account",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:activity-summary",
+      "addOn": "XF",
+      "nativeId": "admin:activity-summary",
+      "title": "activity-summary",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:activity-summary/definitions",
+      "addOn": "XF",
+      "nativeId": "admin:activity-summary/definitions",
+      "title": "activity-summary/definitions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:add-ons",
+      "addOn": "XF",
+      "nativeId": "admin:add-ons",
+      "title": "add-ons",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:admin-navigation",
+      "addOn": "XF",
+      "nativeId": "admin:admin-navigation",
+      "title": "admin-navigation",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:admin-permissions",
+      "addOn": "XF",
+      "nativeId": "admin:admin-permissions",
+      "title": "admin-permissions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:admins",
+      "addOn": "XF",
+      "nativeId": "admin:admins",
+      "title": "admins",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:advertising",
+      "addOn": "XF",
+      "nativeId": "admin:advertising",
+      "title": "advertising",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:advertising/positions",
+      "addOn": "XF",
+      "nativeId": "admin:advertising/positions",
+      "title": "advertising/positions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:api-keys",
+      "addOn": "XF",
+      "nativeId": "admin:api-keys",
+      "title": "api-keys",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:api-scopes",
+      "addOn": "XF",
+      "nativeId": "admin:api-scopes",
+      "title": "api-scopes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:appearance",
+      "addOn": "XF",
+      "nativeId": "admin:appearance",
+      "title": "appearance",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:assets",
+      "addOn": "XF",
+      "nativeId": "admin:assets",
+      "title": "assets",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:attachments",
+      "addOn": "XF",
+      "nativeId": "admin:attachments",
+      "title": "attachments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:banning",
+      "addOn": "XF",
+      "nativeId": "admin:banning",
+      "title": "banning",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:banning/users",
+      "addOn": "XF",
+      "nativeId": "admin:banning/users",
+      "title": "banning/users",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:bb-code-media-sites",
+      "addOn": "XF",
+      "nativeId": "admin:bb-code-media-sites",
+      "title": "bb-code-media-sites",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:bb-codes",
+      "addOn": "XF",
+      "nativeId": "admin:bb-codes",
+      "title": "bb-codes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:button-manager",
+      "addOn": "XF",
+      "nativeId": "admin:button-manager",
+      "title": "button-manager",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:button-manager/dropdown",
+      "addOn": "XF",
+      "nativeId": "admin:button-manager/dropdown",
+      "title": "button-manager/dropdown",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:captcha-questions",
+      "addOn": "XF",
+      "nativeId": "admin:captcha-questions",
+      "title": "captcha-questions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:categories",
+      "addOn": "XF",
+      "nativeId": "admin:categories",
+      "title": "categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:class-extensions",
+      "addOn": "XF",
+      "nativeId": "admin:class-extensions",
+      "title": "class-extensions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:code-events",
+      "addOn": "XF",
+      "nativeId": "admin:code-events",
+      "title": "code-events",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:code-events/listeners",
+      "addOn": "XF",
+      "nativeId": "admin:code-events/listeners",
+      "title": "code-events/listeners",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:communication",
+      "addOn": "XF",
+      "nativeId": "admin:communication",
+      "title": "communication",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:connected-accounts",
+      "addOn": "XF",
+      "nativeId": "admin:connected-accounts",
+      "title": "connected-accounts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:content",
+      "addOn": "XF",
+      "nativeId": "admin:content",
+      "title": "content",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:content-types",
+      "addOn": "XF",
+      "nativeId": "admin:content-types",
+      "title": "content-types",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:cron",
+      "addOn": "XF",
+      "nativeId": "admin:cron",
+      "title": "cron",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:custom-thread-fields",
+      "addOn": "XF",
+      "nativeId": "admin:custom-thread-fields",
+      "title": "custom-thread-fields",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:custom-user-fields",
+      "addOn": "XF",
+      "nativeId": "admin:custom-user-fields",
+      "title": "custom-user-fields",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:data-portability",
+      "addOn": "XF",
+      "nativeId": "admin:data-portability",
+      "title": "data-portability",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:development",
+      "addOn": "XF",
+      "nativeId": "admin:development",
+      "title": "development",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:feeds",
+      "addOn": "XF",
+      "nativeId": "admin:feeds",
+      "title": "feeds",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:force-agreement",
+      "addOn": "XF",
+      "nativeId": "admin:force-agreement",
+      "title": "force-agreement",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:forums",
+      "addOn": "XF",
+      "nativeId": "admin:forums",
+      "title": "forums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:groups-permissions",
+      "addOn": "XF",
+      "nativeId": "admin:groups-permissions",
+      "title": "groups-permissions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:help-pages",
+      "addOn": "XF",
+      "nativeId": "admin:help-pages",
+      "title": "help-pages",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:import",
+      "addOn": "XF",
+      "nativeId": "admin:import",
+      "title": "import",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:index",
+      "addOn": "XF",
+      "nativeId": "admin:index",
+      "title": "index",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:languages",
+      "addOn": "XF",
+      "nativeId": "admin:languages",
+      "title": "languages",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:link-forums",
+      "addOn": "XF",
+      "nativeId": "admin:link-forums",
+      "title": "link-forums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:login",
+      "addOn": "XF",
+      "nativeId": "admin:login",
+      "title": "login",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs",
+      "addOn": "XF",
+      "nativeId": "admin:logs",
+      "title": "logs",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/admin",
+      "addOn": "XF",
+      "nativeId": "admin:logs/admin",
+      "title": "logs/admin",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/cookie-consent",
+      "addOn": "XF",
+      "nativeId": "admin:logs/cookie-consent",
+      "title": "logs/cookie-consent",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/image-proxy",
+      "addOn": "XF",
+      "nativeId": "admin:logs/image-proxy",
+      "title": "logs/image-proxy",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/link-proxy",
+      "addOn": "XF",
+      "nativeId": "admin:logs/link-proxy",
+      "title": "logs/link-proxy",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/moderator",
+      "addOn": "XF",
+      "nativeId": "admin:logs/moderator",
+      "title": "logs/moderator",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/oembed",
+      "addOn": "XF",
+      "nativeId": "admin:logs/oembed",
+      "title": "logs/oembed",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/payment-provider",
+      "addOn": "XF",
+      "nativeId": "admin:logs/payment-provider",
+      "title": "logs/payment-provider",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/rejected-users",
+      "addOn": "XF",
+      "nativeId": "admin:logs/rejected-users",
+      "title": "logs/rejected-users",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/server-errors",
+      "addOn": "XF",
+      "nativeId": "admin:logs/server-errors",
+      "title": "logs/server-errors",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/sitemap",
+      "addOn": "XF",
+      "nativeId": "admin:logs/sitemap",
+      "title": "logs/sitemap",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/spam-cleaner",
+      "addOn": "XF",
+      "nativeId": "admin:logs/spam-cleaner",
+      "title": "logs/spam-cleaner",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/spam-trigger",
+      "addOn": "XF",
+      "nativeId": "admin:logs/spam-trigger",
+      "title": "logs/spam-trigger",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:logs/username-change",
+      "addOn": "XF",
+      "nativeId": "admin:logs/username-change",
+      "title": "logs/username-change",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:member-stats",
+      "addOn": "XF",
+      "nativeId": "admin:member-stats",
+      "title": "member-stats",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:misc",
+      "addOn": "XF",
+      "nativeId": "admin:misc",
+      "title": "misc",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:moderators",
+      "addOn": "XF",
+      "nativeId": "admin:moderators",
+      "title": "moderators",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:moderators/content",
+      "addOn": "XF",
+      "nativeId": "admin:moderators/content",
+      "title": "moderators/content",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:moderators/super",
+      "addOn": "XF",
+      "nativeId": "admin:moderators/super",
+      "title": "moderators/super",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:navigation",
+      "addOn": "XF",
+      "nativeId": "admin:navigation",
+      "title": "navigation",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:nodes",
+      "addOn": "XF",
+      "nativeId": "admin:nodes",
+      "title": "nodes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:notices",
+      "addOn": "XF",
+      "nativeId": "admin:notices",
+      "title": "notices",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:oauth2/clients",
+      "addOn": "XF",
+      "nativeId": "admin:oauth2/clients",
+      "title": "oauth2/clients",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:options",
+      "addOn": "XF",
+      "nativeId": "admin:options",
+      "title": "options",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:options/groups",
+      "addOn": "XF",
+      "nativeId": "admin:options/groups",
+      "title": "options/groups",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:pages",
+      "addOn": "XF",
+      "nativeId": "admin:pages",
+      "title": "pages",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:payment-profiles",
+      "addOn": "XF",
+      "nativeId": "admin:payment-profiles",
+      "title": "payment-profiles",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:permission-definitions",
+      "addOn": "XF",
+      "nativeId": "admin:permission-definitions",
+      "title": "permission-definitions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:permission-definitions/interface-groups",
+      "addOn": "XF",
+      "nativeId": "admin:permission-definitions/interface-groups",
+      "title": "permission-definitions/interface-groups",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:permission-definitions/permissions",
+      "addOn": "XF",
+      "nativeId": "admin:permission-definitions/permissions",
+      "title": "permission-definitions/permissions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:permissions",
+      "addOn": "XF",
+      "nativeId": "admin:permissions",
+      "title": "permissions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:permissions/nodes",
+      "addOn": "XF",
+      "nativeId": "admin:permissions/nodes",
+      "title": "permissions/nodes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:permissions/user-groups",
+      "addOn": "XF",
+      "nativeId": "admin:permissions/user-groups",
+      "title": "permissions/user-groups",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:permissions/users",
+      "addOn": "XF",
+      "nativeId": "admin:permissions/users",
+      "title": "permissions/users",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:phrases",
+      "addOn": "XF",
+      "nativeId": "admin:phrases",
+      "title": "phrases",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:pwa",
+      "addOn": "XF",
+      "nativeId": "admin:pwa",
+      "title": "pwa",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:reactions",
+      "addOn": "XF",
+      "nativeId": "admin:reactions",
+      "title": "reactions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:route-filters",
+      "addOn": "XF",
+      "nativeId": "admin:route-filters",
+      "title": "route-filters",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:routes",
+      "addOn": "XF",
+      "nativeId": "admin:routes",
+      "title": "routes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:search",
+      "addOn": "XF",
+      "nativeId": "admin:search",
+      "title": "search",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:search-forums",
+      "addOn": "XF",
+      "nativeId": "admin:search-forums",
+      "title": "search-forums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:setup",
+      "addOn": "XF",
+      "nativeId": "admin:setup",
+      "title": "setup",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:smilie-categories",
+      "addOn": "XF",
+      "nativeId": "admin:smilie-categories",
+      "title": "smilie-categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:smilies",
+      "addOn": "XF",
+      "nativeId": "admin:smilies",
+      "title": "smilies",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:stats",
+      "addOn": "XF",
+      "nativeId": "admin:stats",
+      "title": "stats",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:style-properties",
+      "addOn": "XF",
+      "nativeId": "admin:style-properties",
+      "title": "style-properties",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:style-properties/groups",
+      "addOn": "XF",
+      "nativeId": "admin:style-properties/groups",
+      "title": "style-properties/groups",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:styles",
+      "addOn": "XF",
+      "nativeId": "admin:styles",
+      "title": "styles",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:tags",
+      "addOn": "XF",
+      "nativeId": "admin:tags",
+      "title": "tags",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:template-modifications",
+      "addOn": "XF",
+      "nativeId": "admin:template-modifications",
+      "title": "template-modifications",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:templates",
+      "addOn": "XF",
+      "nativeId": "admin:templates",
+      "title": "templates",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:thread-prefixes",
+      "addOn": "XF",
+      "nativeId": "admin:thread-prefixes",
+      "title": "thread-prefixes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:thread-prefixes/group",
+      "addOn": "XF",
+      "nativeId": "admin:thread-prefixes/group",
+      "title": "thread-prefixes/group",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:thread-prompts",
+      "addOn": "XF",
+      "nativeId": "admin:thread-prompts",
+      "title": "thread-prompts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:thread-prompts/group",
+      "addOn": "XF",
+      "nativeId": "admin:thread-prompts/group",
+      "title": "thread-prompts/group",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:threads",
+      "addOn": "XF",
+      "nativeId": "admin:threads",
+      "title": "threads",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:threads/reply-bans",
+      "addOn": "XF",
+      "nativeId": "admin:threads/reply-bans",
+      "title": "threads/reply-bans",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:tools",
+      "addOn": "XF",
+      "nativeId": "admin:tools",
+      "title": "tools",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:tools/file-check",
+      "addOn": "XF",
+      "nativeId": "admin:tools/file-check",
+      "title": "tools/file-check",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:trophies",
+      "addOn": "XF",
+      "nativeId": "admin:trophies",
+      "title": "trophies",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:two-step",
+      "addOn": "XF",
+      "nativeId": "admin:two-step",
+      "title": "two-step",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:user-group-promotions",
+      "addOn": "XF",
+      "nativeId": "admin:user-group-promotions",
+      "title": "user-group-promotions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:user-groups",
+      "addOn": "XF",
+      "nativeId": "admin:user-groups",
+      "title": "user-groups",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:user-title-ladder",
+      "addOn": "XF",
+      "nativeId": "admin:user-title-ladder",
+      "title": "user-title-ladder",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:user-upgrades",
+      "addOn": "XF",
+      "nativeId": "admin:user-upgrades",
+      "title": "user-upgrades",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:users",
+      "addOn": "XF",
+      "nativeId": "admin:users",
+      "title": "users",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:warnings",
+      "addOn": "XF",
+      "nativeId": "admin:warnings",
+      "title": "warnings",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:warnings/actions",
+      "addOn": "XF",
+      "nativeId": "admin:warnings/actions",
+      "title": "warnings/actions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:webhooks",
+      "addOn": "XF",
+      "nativeId": "admin:webhooks",
+      "title": "webhooks",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:widgets",
+      "addOn": "XF",
+      "nativeId": "admin:widgets",
+      "title": "widgets",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:widgets/definitions",
+      "addOn": "XF",
+      "nativeId": "admin:widgets/definitions",
+      "title": "widgets/definitions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:admin:widgets/positions",
+      "addOn": "XF",
+      "nativeId": "admin:widgets/positions",
+      "title": "widgets/positions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:alerts",
+      "addOn": "XF",
+      "nativeId": "api:alerts",
+      "title": "alerts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:alerts/-",
+      "addOn": "XF",
+      "nativeId": "api:alerts/-",
+      "title": "alerts/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:attachments",
+      "addOn": "XF",
+      "nativeId": "api:attachments",
+      "title": "attachments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:attachments/-",
+      "addOn": "XF",
+      "nativeId": "api:attachments/-",
+      "title": "attachments/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:auth",
+      "addOn": "XF",
+      "nativeId": "api:auth",
+      "title": "auth",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:conversation-messages",
+      "addOn": "XF",
+      "nativeId": "api:conversation-messages",
+      "title": "conversation-messages",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:conversation-messages/-",
+      "addOn": "XF",
+      "nativeId": "api:conversation-messages/-",
+      "title": "conversation-messages/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:conversations",
+      "addOn": "XF",
+      "nativeId": "api:conversations",
+      "title": "conversations",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:conversations/-",
+      "addOn": "XF",
+      "nativeId": "api:conversations/-",
+      "title": "conversations/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:forums/-",
+      "addOn": "XF",
+      "nativeId": "api:forums/-",
+      "title": "forums/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:index",
+      "addOn": "XF",
+      "nativeId": "api:index",
+      "title": "index",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:me",
+      "addOn": "XF",
+      "nativeId": "api:me",
+      "title": "me",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:nodes",
+      "addOn": "XF",
+      "nativeId": "api:nodes",
+      "title": "nodes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:nodes/-",
+      "addOn": "XF",
+      "nativeId": "api:nodes/-",
+      "title": "nodes/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:oauth2",
+      "addOn": "XF",
+      "nativeId": "api:oauth2",
+      "title": "oauth2",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:oembed",
+      "addOn": "XF",
+      "nativeId": "api:oembed",
+      "title": "oembed",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:posts",
+      "addOn": "XF",
+      "nativeId": "api:posts",
+      "title": "posts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:posts/-",
+      "addOn": "XF",
+      "nativeId": "api:posts/-",
+      "title": "posts/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:profile-post-comments",
+      "addOn": "XF",
+      "nativeId": "api:profile-post-comments",
+      "title": "profile-post-comments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:profile-post-comments/-",
+      "addOn": "XF",
+      "nativeId": "api:profile-post-comments/-",
+      "title": "profile-post-comments/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:profile-posts",
+      "addOn": "XF",
+      "nativeId": "api:profile-posts",
+      "title": "profile-posts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:profile-posts/-",
+      "addOn": "XF",
+      "nativeId": "api:profile-posts/-",
+      "title": "profile-posts/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:search",
+      "addOn": "XF",
+      "nativeId": "api:search",
+      "title": "search",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:search-forums/-",
+      "addOn": "XF",
+      "nativeId": "api:search-forums/-",
+      "title": "search-forums/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:search/-",
+      "addOn": "XF",
+      "nativeId": "api:search/-",
+      "title": "search/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:stats",
+      "addOn": "XF",
+      "nativeId": "api:stats",
+      "title": "stats",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:threads",
+      "addOn": "XF",
+      "nativeId": "api:threads",
+      "title": "threads",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:threads/-",
+      "addOn": "XF",
+      "nativeId": "api:threads/-",
+      "title": "threads/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:users",
+      "addOn": "XF",
+      "nativeId": "api:users",
+      "title": "users",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:api:users/-",
+      "addOn": "XF",
+      "nativeId": "api:users/-",
+      "title": "users/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:account",
+      "addOn": "XF",
+      "nativeId": "public:account",
+      "title": "account",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:account-confirmation",
+      "addOn": "XF",
+      "nativeId": "public:account-confirmation",
+      "title": "account-confirmation",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:account/applications",
+      "addOn": "XF",
+      "nativeId": "public:account/applications",
+      "title": "account/applications",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:account/connected-accounts",
+      "addOn": "XF",
+      "nativeId": "public:account/connected-accounts",
+      "title": "account/connected-accounts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:account/passkeys",
+      "addOn": "XF",
+      "nativeId": "public:account/passkeys",
+      "title": "account/passkeys",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:account/two-step",
+      "addOn": "XF",
+      "nativeId": "public:account/two-step",
+      "title": "account/two-step",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:approval-queue",
+      "addOn": "XF",
+      "nativeId": "public:approval-queue",
+      "title": "approval-queue",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:attachments",
+      "addOn": "XF",
+      "nativeId": "public:attachments",
+      "title": "attachments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:categories",
+      "addOn": "XF",
+      "nativeId": "public:categories",
+      "title": "categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:conversations",
+      "addOn": "XF",
+      "nativeId": "public:conversations",
+      "title": "conversations",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:conversations/messages",
+      "addOn": "XF",
+      "nativeId": "public:conversations/messages",
+      "title": "conversations/messages",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:direct-messages",
+      "addOn": "XF",
+      "nativeId": "public:direct-messages",
+      "title": "direct-messages",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:direct-messages/replies",
+      "addOn": "XF",
+      "nativeId": "public:direct-messages/replies",
+      "title": "direct-messages/replies",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:edit-history",
+      "addOn": "XF",
+      "nativeId": "public:edit-history",
+      "title": "edit-history",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:editor",
+      "addOn": "XF",
+      "nativeId": "public:editor",
+      "title": "editor",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:email-stop",
+      "addOn": "XF",
+      "nativeId": "public:email-stop",
+      "title": "email-stop",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:featured",
+      "addOn": "XF",
+      "nativeId": "public:featured",
+      "title": "featured",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:find-new",
+      "addOn": "XF",
+      "nativeId": "public:find-new",
+      "title": "find-new",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:find-threads",
+      "addOn": "XF",
+      "nativeId": "public:find-threads",
+      "title": "find-threads",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:forums",
+      "addOn": "XF",
+      "nativeId": "public:forums",
+      "title": "forums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:forums/new-posts",
+      "addOn": "XF",
+      "nativeId": "public:forums/new-posts",
+      "title": "forums/new-posts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:goto",
+      "addOn": "XF",
+      "nativeId": "public:goto",
+      "title": "goto",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:help",
+      "addOn": "XF",
+      "nativeId": "public:help",
+      "title": "help",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:index",
+      "addOn": "XF",
+      "nativeId": "public:index",
+      "title": "index",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:inline-mod",
+      "addOn": "XF",
+      "nativeId": "public:inline-mod",
+      "title": "inline-mod",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:link-forums",
+      "addOn": "XF",
+      "nativeId": "public:link-forums",
+      "title": "link-forums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:login",
+      "addOn": "XF",
+      "nativeId": "public:login",
+      "title": "login",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:logout",
+      "addOn": "XF",
+      "nativeId": "public:logout",
+      "title": "logout",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:lost-password",
+      "addOn": "XF",
+      "nativeId": "public:lost-password",
+      "title": "lost-password",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:members",
+      "addOn": "XF",
+      "nativeId": "public:members",
+      "title": "members",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:members/followers",
+      "addOn": "XF",
+      "nativeId": "public:members/followers",
+      "title": "members/followers",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:members/following",
+      "addOn": "XF",
+      "nativeId": "public:members/following",
+      "title": "members/following",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:members/list",
+      "addOn": "XF",
+      "nativeId": "public:members/list",
+      "title": "members/list",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:misc",
+      "addOn": "XF",
+      "nativeId": "public:misc",
+      "title": "misc",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:oauth2",
+      "addOn": "XF",
+      "nativeId": "public:oauth2",
+      "title": "oauth2",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:online",
+      "addOn": "XF",
+      "nativeId": "public:online",
+      "title": "online",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:pages",
+      "addOn": "XF",
+      "nativeId": "public:pages",
+      "title": "pages",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:posts",
+      "addOn": "XF",
+      "nativeId": "public:posts",
+      "title": "posts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:profile-posts",
+      "addOn": "XF",
+      "nativeId": "public:profile-posts",
+      "title": "profile-posts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:profile-posts/comments",
+      "addOn": "XF",
+      "nativeId": "public:profile-posts/comments",
+      "title": "profile-posts/comments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:purchase",
+      "addOn": "XF",
+      "nativeId": "public:purchase",
+      "title": "purchase",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:recent-activity",
+      "addOn": "XF",
+      "nativeId": "public:recent-activity",
+      "title": "recent-activity",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:register",
+      "addOn": "XF",
+      "nativeId": "public:register",
+      "title": "register",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:register/connected-accounts",
+      "addOn": "XF",
+      "nativeId": "public:register/connected-accounts",
+      "title": "register/connected-accounts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:reports",
+      "addOn": "XF",
+      "nativeId": "public:reports",
+      "title": "reports",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:search",
+      "addOn": "XF",
+      "nativeId": "public:search",
+      "title": "search",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:search-forums",
+      "addOn": "XF",
+      "nativeId": "public:search-forums",
+      "title": "search-forums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:security-lock",
+      "addOn": "XF",
+      "nativeId": "public:security-lock",
+      "title": "security-lock",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:spam-cleaner",
+      "addOn": "XF",
+      "nativeId": "public:spam-cleaner",
+      "title": "spam-cleaner",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:sw",
+      "addOn": "XF",
+      "nativeId": "public:sw",
+      "title": "sw",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:tags",
+      "addOn": "XF",
+      "nativeId": "public:tags",
+      "title": "tags",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:threads",
+      "addOn": "XF",
+      "nativeId": "public:threads",
+      "title": "threads",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:threads/post",
+      "addOn": "XF",
+      "nativeId": "public:threads/post",
+      "title": "threads/post",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:warnings",
+      "addOn": "XF",
+      "nativeId": "public:warnings",
+      "title": "warnings",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:watched",
+      "addOn": "XF",
+      "nativeId": "public:watched",
+      "title": "watched",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:whats-new",
+      "addOn": "XF",
+      "nativeId": "public:whats-new",
+      "title": "whats-new",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:whats-new/posts",
+      "addOn": "XF",
+      "nativeId": "public:whats-new/posts",
+      "title": "whats-new/posts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XF:public:whats-new/profile-posts",
+      "addOn": "XF",
+      "nativeId": "public:whats-new/profile-posts",
+      "title": "whats-new/profile-posts",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFES:admin:enhanced-search",
+      "addOn": "XFES",
+      "nativeId": "admin:enhanced-search",
+      "title": "enhanced-search",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:admin:media-gallery",
+      "addOn": "XFMG",
+      "nativeId": "admin:media-gallery",
+      "title": "media-gallery",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:admin:media-gallery/batch-update",
+      "addOn": "XFMG",
+      "nativeId": "admin:media-gallery/batch-update",
+      "title": "media-gallery/batch-update",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:admin:media-gallery/batch-update/albums",
+      "addOn": "XFMG",
+      "nativeId": "admin:media-gallery/batch-update/albums",
+      "title": "media-gallery/batch-update/albums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:admin:media-gallery/batch-update/media",
+      "addOn": "XFMG",
+      "nativeId": "admin:media-gallery/batch-update/media",
+      "title": "media-gallery/batch-update/media",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:admin:media-gallery/categories",
+      "addOn": "XFMG",
+      "nativeId": "admin:media-gallery/categories",
+      "title": "media-gallery/categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:admin:media-gallery/fields",
+      "addOn": "XFMG",
+      "nativeId": "admin:media-gallery/fields",
+      "title": "media-gallery/fields",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:admin:permissions/media-categories",
+      "addOn": "XFMG",
+      "nativeId": "admin:permissions/media-categories",
+      "title": "permissions/media-categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:api:media",
+      "addOn": "XFMG",
+      "nativeId": "api:media",
+      "title": "media",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:api:media-albums",
+      "addOn": "XFMG",
+      "nativeId": "api:media-albums",
+      "title": "media-albums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:api:media-albums/-",
+      "addOn": "XFMG",
+      "nativeId": "api:media-albums/-",
+      "title": "media-albums/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:api:media-categories",
+      "addOn": "XFMG",
+      "nativeId": "api:media-categories",
+      "title": "media-categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:api:media-categories/-",
+      "addOn": "XFMG",
+      "nativeId": "api:media-categories/-",
+      "title": "media-categories/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:api:media-comments",
+      "addOn": "XFMG",
+      "nativeId": "api:media-comments",
+      "title": "media-comments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:api:media-comments/-",
+      "addOn": "XFMG",
+      "nativeId": "api:media-comments/-",
+      "title": "media-comments/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:api:media/-",
+      "addOn": "XFMG",
+      "nativeId": "api:media/-",
+      "title": "media/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media",
+      "addOn": "XFMG",
+      "nativeId": "public:media",
+      "title": "media",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/album-comments",
+      "addOn": "XFMG",
+      "nativeId": "public:media/album-comments",
+      "title": "media/album-comments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/album-ratings",
+      "addOn": "XFMG",
+      "nativeId": "public:media/album-ratings",
+      "title": "media/album-ratings",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/albums",
+      "addOn": "XFMG",
+      "nativeId": "public:media/albums",
+      "title": "media/albums",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/albums/dialog",
+      "addOn": "XFMG",
+      "nativeId": "public:media/albums/dialog",
+      "title": "media/albums/dialog",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/albums/users",
+      "addOn": "XFMG",
+      "nativeId": "public:media/albums/users",
+      "title": "media/albums/users",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/categories",
+      "addOn": "XFMG",
+      "nativeId": "public:media/categories",
+      "title": "media/categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/comments",
+      "addOn": "XFMG",
+      "nativeId": "public:media/comments",
+      "title": "media/comments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/dialog",
+      "addOn": "XFMG",
+      "nativeId": "public:media/dialog",
+      "title": "media/dialog",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/media-comments",
+      "addOn": "XFMG",
+      "nativeId": "public:media/media-comments",
+      "title": "media/media-comments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/media-ratings",
+      "addOn": "XFMG",
+      "nativeId": "public:media/media-ratings",
+      "title": "media/media-ratings",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:media/users",
+      "addOn": "XFMG",
+      "nativeId": "public:media/users",
+      "title": "media/users",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:whats-new/media",
+      "addOn": "XFMG",
+      "nativeId": "public:whats-new/media",
+      "title": "whats-new/media",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFMG:public:whats-new/media-comments",
+      "addOn": "XFMG",
+      "nativeId": "public:whats-new/media-comments",
+      "title": "whats-new/media-comments",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:admin:permissions/resource-categories",
+      "addOn": "XFRM",
+      "nativeId": "admin:permissions/resource-categories",
+      "title": "permissions/resource-categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:admin:resource-manager",
+      "addOn": "XFRM",
+      "nativeId": "admin:resource-manager",
+      "title": "resource-manager",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:admin:resource-manager/categories",
+      "addOn": "XFRM",
+      "nativeId": "admin:resource-manager/categories",
+      "title": "resource-manager/categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:admin:resource-manager/fields",
+      "addOn": "XFRM",
+      "nativeId": "admin:resource-manager/fields",
+      "title": "resource-manager/fields",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:admin:resource-manager/prefixes",
+      "addOn": "XFRM",
+      "nativeId": "admin:resource-manager/prefixes",
+      "title": "resource-manager/prefixes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:admin:resource-manager/prefixes/group",
+      "addOn": "XFRM",
+      "nativeId": "admin:resource-manager/prefixes/group",
+      "title": "resource-manager/prefixes/group",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:admin:resource-manager/review-fields",
+      "addOn": "XFRM",
+      "nativeId": "admin:resource-manager/review-fields",
+      "title": "resource-manager/review-fields",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resource-categories",
+      "addOn": "XFRM",
+      "nativeId": "api:resource-categories",
+      "title": "resource-categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resource-categories/-",
+      "addOn": "XFRM",
+      "nativeId": "api:resource-categories/-",
+      "title": "resource-categories/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resource-reviews",
+      "addOn": "XFRM",
+      "nativeId": "api:resource-reviews",
+      "title": "resource-reviews",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resource-reviews/-",
+      "addOn": "XFRM",
+      "nativeId": "api:resource-reviews/-",
+      "title": "resource-reviews/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resource-updates",
+      "addOn": "XFRM",
+      "nativeId": "api:resource-updates",
+      "title": "resource-updates",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resource-updates/-",
+      "addOn": "XFRM",
+      "nativeId": "api:resource-updates/-",
+      "title": "resource-updates/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resource-versions",
+      "addOn": "XFRM",
+      "nativeId": "api:resource-versions",
+      "title": "resource-versions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resource-versions/-",
+      "addOn": "XFRM",
+      "nativeId": "api:resource-versions/-",
+      "title": "resource-versions/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resources",
+      "addOn": "XFRM",
+      "nativeId": "api:resources",
+      "title": "resources",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:api:resources/-",
+      "addOn": "XFRM",
+      "nativeId": "api:resources/-",
+      "title": "resources/-",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:public:resources",
+      "addOn": "XFRM",
+      "nativeId": "public:resources",
+      "title": "resources",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:public:resources/authors",
+      "addOn": "XFRM",
+      "nativeId": "public:resources/authors",
+      "title": "resources/authors",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:public:resources/categories",
+      "addOn": "XFRM",
+      "nativeId": "public:resources/categories",
+      "title": "resources/categories",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:public:resources/review",
+      "addOn": "XFRM",
+      "nativeId": "public:resources/review",
+      "title": "resources/review",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:public:resources/update",
+      "addOn": "XFRM",
+      "nativeId": "public:resources/update",
+      "title": "resources/update",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:public:resources/version",
+      "addOn": "XFRM",
+      "nativeId": "public:resources/version",
+      "title": "resources/version",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "route:XFRM:public:whats-new/resources",
+      "addOn": "XFRM",
+      "nativeId": "public:whats-new/resources",
+      "title": "whats-new/resources",
+      "description": null,
+      "newSince2314": false
+    }
+  ],
+  "missingPhrases": []
+}

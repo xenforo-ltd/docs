@@ -1,0 +1,230 @@
+{
+  "kind": "widget",
+  "items": [
+    {
+      "id": "widget:XF:birthdays",
+      "addOn": "XF",
+      "nativeId": "birthdays",
+      "title": "Today's birthdays",
+      "description": "A block containing a heap of avatars of users whose birthday is today.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:featured_content",
+      "addOn": "XF",
+      "nativeId": "featured_content",
+      "title": "Featured content",
+      "description": "Displays featured content.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:find_member",
+      "addOn": "XF",
+      "nativeId": "find_member",
+      "title": "Find member",
+      "description": "Adds an auto complete block to the page which allows you to find a member's profile by their username.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:forum_statistics",
+      "addOn": "XF",
+      "nativeId": "forum_statistics",
+      "title": "Forum statistics",
+      "description": "Displays a block which shows the forum's current statistics on things like total discussions, messages and members.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:html",
+      "addOn": "XF",
+      "nativeId": "html",
+      "title": "HTML",
+      "description": "Widget that lets you add custom HTML. This widget supports XenForo template syntax.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:member_stat",
+      "addOn": "XF",
+      "nativeId": "member_stat",
+      "title": "Member stat",
+      "description": "Displays the list of users from the specified member stat cache.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:members_online",
+      "addOn": "XF",
+      "nativeId": "members_online",
+      "title": "Members online",
+      "description": "Displays a summary of the number of online users, guests and robots, plus a summary of online members and people you follow.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:new_posts",
+      "addOn": "XF",
+      "nativeId": "new_posts",
+      "title": "New posts",
+      "description": "Displays a block containing a list of X threads which have most recently been posted in.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:new_profile_posts",
+      "addOn": "XF",
+      "nativeId": "new_profile_posts",
+      "title": "New profile posts",
+      "description": "Displays a block containing a list of X recent profile posts.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:new_threads",
+      "addOn": "XF",
+      "nativeId": "new_threads",
+      "title": "New threads",
+      "description": "Displays a block containing a list of X threads which have most recently been created.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:newest_members",
+      "addOn": "XF",
+      "nativeId": "newest_members",
+      "title": "Newest members",
+      "description": "A block containing a heap of avatars of users who have recently registered.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:online_statistics",
+      "addOn": "XF",
+      "nativeId": "online_statistics",
+      "title": "Online statistics",
+      "description": "Displays a block of statistics with a break down of the current visitors on the forum and whether they are registered, guests, or robots.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:php_callback",
+      "addOn": "XF",
+      "nativeId": "php_callback",
+      "title": "PHP callback",
+      "description": "Allows you to render the contents of a widget using a PHP callback. The callback should return the \\XF\\Widget\\WidgetRenderer object, set up with the template name and params necessary to render the widget.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:search_forum",
+      "addOn": "XF",
+      "nativeId": "search_forum",
+      "title": "Search forum",
+      "description": "Displays a block containing a list of X threads from a search forum.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:share_page",
+      "addOn": "XF",
+      "nativeId": "share_page",
+      "title": "Share this page",
+      "description": "Adds a set of sharing buttons into a block to allow the current page to be shared across social media.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:thread_poll",
+      "addOn": "XF",
+      "nativeId": "thread_poll",
+      "title": "Thread poll",
+      "description": "Displays the specified poll in a widget.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:thread_statistics",
+      "addOn": "XF",
+      "nativeId": "thread_statistics",
+      "title": "Thread statistics",
+      "description": "Displays a block showing the current statistics for the specified thread including views, attachments, dates etc.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:trending_content",
+      "addOn": "XF",
+      "nativeId": "trending_content",
+      "title": "Trending content",
+      "description": "Displays trending content, calculated from metrics recorded in the content activity log.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XF:visitor_panel",
+      "addOn": "XF",
+      "nativeId": "visitor_panel",
+      "title": "Visitor panel",
+      "description": "Displays the visitor's avatar and basic information to the visitor about themselves.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFES:xfes_similar_threads",
+      "addOn": "XFES",
+      "nativeId": "xfes_similar_threads",
+      "title": "XFES: Similar threads",
+      "description": "Displays a block containing a list of X threads which are similar to the current thread. This widget will only work in \"thread view\" positions.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFMG:xfmg_albums_slider",
+      "addOn": "XFMG",
+      "nativeId": "xfmg_albums_slider",
+      "title": "XFMG: Albums slider",
+      "description": "Displays a slider showing the most recent or a random selection of albums.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFMG:xfmg_gallery_statistics",
+      "addOn": "XFMG",
+      "nativeId": "xfmg_gallery_statistics",
+      "title": "XFMG: Gallery statistics",
+      "description": "Displays the gallery statistics",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFMG:xfmg_latest_comments",
+      "addOn": "XFMG",
+      "nativeId": "xfmg_latest_comments",
+      "title": "XFMG: Latest comments",
+      "description": "Displays the latest gallery comments",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFMG:xfmg_media_slider",
+      "addOn": "XFMG",
+      "nativeId": "xfmg_media_slider",
+      "title": "XFMG: Media slider",
+      "description": "Displays a slider showing the most recent or a random selection of media items.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFRM:xfrm_latest_reviews",
+      "addOn": "XFRM",
+      "nativeId": "xfrm_latest_reviews",
+      "title": "XFRM: Latest reviews",
+      "description": "Displays the latest resource reviews.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFRM:xfrm_new_resources",
+      "addOn": "XFRM",
+      "nativeId": "xfrm_new_resources",
+      "title": "XFRM: New resources",
+      "description": "Displays the most recently updated resources.",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFRM:xfrm_resource_statistics",
+      "addOn": "XFRM",
+      "nativeId": "xfrm_resource_statistics",
+      "title": "XFRM: Resource statistics",
+      "description": "Displays resource manager statistics",
+      "newSince2314": false
+    },
+    {
+      "id": "widget:XFRM:xfrm_top_resources",
+      "addOn": "XFRM",
+      "nativeId": "xfrm_top_resources",
+      "title": "XFRM: Top resources",
+      "description": "Displays the top rated resources.",
+      "newSince2314": false
+    }
+  ],
+  "missingPhrases": []
+}

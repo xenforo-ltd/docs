@@ -1,0 +1,2304 @@
+{
+  "kind": "acp-navigation",
+  "items": [
+    {
+      "id": "acp-navigation:XF:activitySummary",
+      "addOn": "XF",
+      "nativeId": "activitySummary",
+      "title": "Activity summary",
+      "description": null,
+      "newSince2314": false,
+      "parent": "communication",
+      "link": "activity-summary",
+      "path": [
+        "Communication",
+        "Activity summary"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:activitySummaryDefinitions",
+      "addOn": "XF",
+      "nativeId": "activitySummaryDefinitions",
+      "title": "Activity summary definitions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "development",
+      "link": "activity-summary/definitions/",
+      "path": [
+        "Development",
+        "Activity summary definitions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:addOns",
+      "addOn": "XF",
+      "nativeId": "addOns",
+      "title": "Add-ons",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "add-ons",
+      "path": [
+        "Add-ons"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:adminLog",
+      "addOn": "XF",
+      "nativeId": "adminLog",
+      "title": "Admin log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsUser",
+      "link": "logs/admin",
+      "path": [
+        "Logs",
+        "Users",
+        "Admin log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:adminNavigation",
+      "addOn": "XF",
+      "nativeId": "adminNavigation",
+      "title": "Admin navigation",
+      "description": null,
+      "newSince2314": false,
+      "parent": "devNavigation",
+      "link": "admin-navigation",
+      "path": [
+        "Development",
+        "Navigation",
+        "Admin navigation"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:adminPermissions",
+      "addOn": "XF",
+      "nativeId": "adminPermissions",
+      "title": "Administrator permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "devPermissions",
+      "link": "admin-permissions",
+      "path": [
+        "Development",
+        "Permissions",
+        "Administrator permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:admins",
+      "addOn": "XF",
+      "nativeId": "admins",
+      "title": "Administrators",
+      "description": null,
+      "newSince2314": false,
+      "parent": "usersStaff",
+      "link": "admins",
+      "path": [
+        "Groups & permissions",
+        "Staff",
+        "Administrators"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:advertising",
+      "addOn": "XF",
+      "nativeId": "advertising",
+      "title": "Advertising",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setup",
+      "link": "advertising",
+      "path": [
+        "Setup",
+        "Advertising"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:advertisingPositions",
+      "addOn": "XF",
+      "nativeId": "advertisingPositions",
+      "title": "Advertising positions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "development",
+      "link": "advertising/positions/",
+      "path": [
+        "Development",
+        "Advertising positions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:alertUsers",
+      "addOn": "XF",
+      "nativeId": "alertUsers",
+      "title": "Alert users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "contactUsers",
+      "link": "users/alert",
+      "path": [
+        "Communication",
+        "Contact users",
+        "Alert users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:analyzePermissions",
+      "addOn": "XF",
+      "nativeId": "analyzePermissions",
+      "title": "Analyze permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "permissions",
+      "link": "permissions/analyze",
+      "path": [
+        "Groups & permissions",
+        "Permissions",
+        "Analyze permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:apiKeys",
+      "addOn": "XF",
+      "nativeId": "apiKeys",
+      "title": "API keys",
+      "description": null,
+      "newSince2314": false,
+      "parent": "serviceProviders",
+      "link": "api-keys",
+      "path": [
+        "Setup",
+        "Service providers",
+        "API keys"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:apiScopes",
+      "addOn": "XF",
+      "nativeId": "apiScopes",
+      "title": "API scopes",
+      "description": null,
+      "newSince2314": false,
+      "parent": "devPermissions",
+      "link": "api-scopes",
+      "path": [
+        "Development",
+        "Permissions",
+        "API scopes"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:appearance",
+      "addOn": "XF",
+      "nativeId": "appearance",
+      "title": "Appearance",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "appearance",
+      "path": [
+        "Appearance"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:attachments",
+      "addOn": "XF",
+      "nativeId": "attachments",
+      "title": "Attachments",
+      "description": null,
+      "newSince2314": false,
+      "parent": "content",
+      "link": "attachments",
+      "path": [
+        "Content",
+        "Attachments"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:bannedEmails",
+      "addOn": "XF",
+      "nativeId": "bannedEmails",
+      "title": "Banned emails",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userDiscipline",
+      "link": "banning/emails",
+      "path": [
+        "Users",
+        "User discipline",
+        "Banned emails"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:bannedIps",
+      "addOn": "XF",
+      "nativeId": "bannedIps",
+      "title": "Banned IP addresses",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userDiscipline",
+      "link": "banning/ips",
+      "path": [
+        "Users",
+        "User discipline",
+        "Banned IP addresses"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:bannedUsers",
+      "addOn": "XF",
+      "nativeId": "bannedUsers",
+      "title": "Banned users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userDiscipline",
+      "link": "banning/users",
+      "path": [
+        "Users",
+        "User discipline",
+        "Banned users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:batchUpdateThreads",
+      "addOn": "XF",
+      "nativeId": "batchUpdateThreads",
+      "title": "Batch update threads",
+      "description": null,
+      "newSince2314": false,
+      "parent": "threadContent",
+      "link": "threads/batch-update",
+      "path": [
+        "Forums",
+        "Thread content",
+        "Batch update threads"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:batchUpdateUsers",
+      "addOn": "XF",
+      "nativeId": "batchUpdateUsers",
+      "title": "Batch update users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "users",
+      "link": "users/batch-update",
+      "path": [
+        "Users",
+        "Batch update users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:bbCode",
+      "addOn": "XF",
+      "nativeId": "bbCode",
+      "title": "BB code",
+      "description": null,
+      "newSince2314": false,
+      "parent": "content",
+      "link": null,
+      "path": [
+        "Content",
+        "BB code"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:bbCodeButtonManager",
+      "addOn": "XF",
+      "nativeId": "bbCodeButtonManager",
+      "title": "BB code button manager",
+      "description": null,
+      "newSince2314": false,
+      "parent": "bbCode",
+      "link": "button-manager",
+      "path": [
+        "Content",
+        "BB code",
+        "BB code button manager"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:bbCodeMediaSites",
+      "addOn": "XF",
+      "nativeId": "bbCodeMediaSites",
+      "title": "BB code media sites",
+      "description": null,
+      "newSince2314": false,
+      "parent": "bbCode",
+      "link": "bb-code-media-sites",
+      "path": [
+        "Content",
+        "BB code",
+        "BB code media sites"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:checksAndTests",
+      "addOn": "XF",
+      "nativeId": "checksAndTests",
+      "title": "Checks and tests",
+      "description": null,
+      "newSince2314": false,
+      "parent": "tools",
+      "link": null,
+      "path": [
+        "Tools",
+        "Checks and tests"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:classExtensions",
+      "addOn": "XF",
+      "nativeId": "classExtensions",
+      "title": "Class extensions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "executionManipulation",
+      "link": "class-extensions",
+      "path": [
+        "Development",
+        "Execution manipulation",
+        "Class extensions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:codeEventListeners",
+      "addOn": "XF",
+      "nativeId": "codeEventListeners",
+      "title": "Code event listeners",
+      "description": null,
+      "newSince2314": false,
+      "parent": "executionManipulation",
+      "link": "code-events/listeners",
+      "path": [
+        "Development",
+        "Execution manipulation",
+        "Code event listeners"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:codeEvents",
+      "addOn": "XF",
+      "nativeId": "codeEvents",
+      "title": "Code events",
+      "description": null,
+      "newSince2314": false,
+      "parent": "executionManipulation",
+      "link": "code-events",
+      "path": [
+        "Development",
+        "Execution manipulation",
+        "Code events"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:communication",
+      "addOn": "XF",
+      "nativeId": "communication",
+      "title": "Communication",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "communication",
+      "path": [
+        "Communication"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:connectedAccountProviders",
+      "addOn": "XF",
+      "nativeId": "connectedAccountProviders",
+      "title": "Connected accounts",
+      "description": null,
+      "newSince2314": false,
+      "parent": "serviceProviders",
+      "link": "connected-accounts",
+      "path": [
+        "Setup",
+        "Service providers",
+        "Connected accounts"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:contactUsers",
+      "addOn": "XF",
+      "nativeId": "contactUsers",
+      "title": "Contact users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "communication",
+      "link": null,
+      "path": [
+        "Communication",
+        "Contact users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:content",
+      "addOn": "XF",
+      "nativeId": "content",
+      "title": "Content",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "content",
+      "path": [
+        "Content"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:contentTypes",
+      "addOn": "XF",
+      "nativeId": "contentTypes",
+      "title": "Content types",
+      "description": null,
+      "newSince2314": false,
+      "parent": "executionManipulation",
+      "link": "content-types",
+      "path": [
+        "Development",
+        "Execution manipulation",
+        "Content types"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:cookieConsentLog",
+      "addOn": "XF",
+      "nativeId": "cookieConsentLog",
+      "title": "Cookie consent log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsUser",
+      "link": "logs/cookie-consent",
+      "path": [
+        "Logs",
+        "Users",
+        "Cookie consent log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:createNewUser",
+      "addOn": "XF",
+      "nativeId": "createNewUser",
+      "title": "Create new user",
+      "description": null,
+      "newSince2314": false,
+      "parent": "users",
+      "link": "users/add",
+      "path": [
+        "Users",
+        "Create new user"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:cronEntries",
+      "addOn": "XF",
+      "nativeId": "cronEntries",
+      "title": "Cron entries",
+      "description": null,
+      "newSince2314": false,
+      "parent": "tools",
+      "link": "cron",
+      "path": [
+        "Tools",
+        "Cron entries"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:customBbCodes",
+      "addOn": "XF",
+      "nativeId": "customBbCodes",
+      "title": "Custom BB codes",
+      "description": null,
+      "newSince2314": false,
+      "parent": "bbCode",
+      "link": "bb-codes",
+      "path": [
+        "Content",
+        "BB code",
+        "Custom BB codes"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:dataMaintenance",
+      "addOn": "XF",
+      "nativeId": "dataMaintenance",
+      "title": "Data maintenance",
+      "description": null,
+      "newSince2314": false,
+      "parent": "tools",
+      "link": null,
+      "path": [
+        "Tools",
+        "Data maintenance"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:dataPortability",
+      "addOn": "XF",
+      "nativeId": "dataPortability",
+      "title": "Data portability",
+      "description": null,
+      "newSince2314": false,
+      "parent": "users",
+      "link": null,
+      "path": [
+        "Users",
+        "Data portability"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:dataPortabilityExport",
+      "addOn": "XF",
+      "nativeId": "dataPortabilityExport",
+      "title": "Export a user",
+      "description": null,
+      "newSince2314": false,
+      "parent": "dataPortability",
+      "link": "data-portability/export",
+      "path": [
+        "Users",
+        "Data portability",
+        "Export a user"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:dataPortabilityImport",
+      "addOn": "XF",
+      "nativeId": "dataPortabilityImport",
+      "title": "Import a user",
+      "description": null,
+      "newSince2314": false,
+      "parent": "dataPortability",
+      "link": "data-portability/import",
+      "path": [
+        "Users",
+        "Data portability",
+        "Import a user"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:devNavigation",
+      "addOn": "XF",
+      "nativeId": "devNavigation",
+      "title": "Navigation",
+      "description": null,
+      "newSince2314": false,
+      "parent": "development",
+      "link": null,
+      "path": [
+        "Development",
+        "Navigation"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:devPermissions",
+      "addOn": "XF",
+      "nativeId": "devPermissions",
+      "title": "Permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "development",
+      "link": null,
+      "path": [
+        "Development",
+        "Permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:development",
+      "addOn": "XF",
+      "nativeId": "development",
+      "title": "Development",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "development",
+      "path": [
+        "Development"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:discouragedIps",
+      "addOn": "XF",
+      "nativeId": "discouragedIps",
+      "title": "Discouraged IP addresses",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userDiscipline",
+      "link": "banning/discouraged-ips",
+      "path": [
+        "Users",
+        "User discipline",
+        "Discouraged IP addresses"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:emailBounceLog",
+      "addOn": "XF",
+      "nativeId": "emailBounceLog",
+      "title": "Email bounce log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsError",
+      "link": "logs/email-bounces",
+      "path": [
+        "Logs",
+        "Errors",
+        "Email bounce log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:emailUsers",
+      "addOn": "XF",
+      "nativeId": "emailUsers",
+      "title": "Email users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "contactUsers",
+      "link": "users/email",
+      "path": [
+        "Communication",
+        "Contact users",
+        "Email users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:executionManipulation",
+      "addOn": "XF",
+      "nativeId": "executionManipulation",
+      "title": "Execution manipulation",
+      "description": null,
+      "newSince2314": false,
+      "parent": "development",
+      "link": null,
+      "path": [
+        "Development",
+        "Execution manipulation"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:fileCheck",
+      "addOn": "XF",
+      "nativeId": "fileCheck",
+      "title": "File health check",
+      "description": null,
+      "newSince2314": false,
+      "parent": "checksAndTests",
+      "link": "tools/file-check",
+      "path": [
+        "Tools",
+        "Checks and tests",
+        "File health check"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:forceAgreementPrivacy",
+      "addOn": "XF",
+      "nativeId": "forceAgreementPrivacy",
+      "title": "Force privacy policy agreement",
+      "description": null,
+      "newSince2314": false,
+      "parent": "help",
+      "link": "force-agreement/privacy-policy",
+      "path": [
+        "Communication",
+        "Help",
+        "Force privacy policy agreement"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:forceAgreementTerms",
+      "addOn": "XF",
+      "nativeId": "forceAgreementTerms",
+      "title": "Force terms and rules agreement",
+      "description": null,
+      "newSince2314": false,
+      "parent": "help",
+      "link": "force-agreement/terms",
+      "path": [
+        "Communication",
+        "Help",
+        "Force terms and rules agreement"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:forumNodePermissions",
+      "addOn": "XF",
+      "nativeId": "forumNodePermissions",
+      "title": "Node permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "forums",
+      "link": "permissions/nodes",
+      "path": [
+        "Forums",
+        "Node permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:forums",
+      "addOn": "XF",
+      "nativeId": "forums",
+      "title": "Forums",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "forums",
+      "path": [
+        "Forums"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:groupsAndPermissions",
+      "addOn": "XF",
+      "nativeId": "groupsAndPermissions",
+      "title": "Groups & permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "groups-permissions",
+      "path": [
+        "Groups & permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:help",
+      "addOn": "XF",
+      "nativeId": "help",
+      "title": "Help",
+      "description": null,
+      "newSince2314": false,
+      "parent": "communication",
+      "link": null,
+      "path": [
+        "Communication",
+        "Help"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:helpPages",
+      "addOn": "XF",
+      "nativeId": "helpPages",
+      "title": "Help pages",
+      "description": null,
+      "newSince2314": false,
+      "parent": "help",
+      "link": "help-pages",
+      "path": [
+        "Communication",
+        "Help",
+        "Help pages"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:imageProxyLog",
+      "addOn": "XF",
+      "nativeId": "imageProxyLog",
+      "title": "Image proxy log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsContent",
+      "link": "logs/image-proxy",
+      "path": [
+        "Logs",
+        "Content",
+        "Image proxy log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:importData",
+      "addOn": "XF",
+      "nativeId": "importData",
+      "title": "Import data",
+      "description": null,
+      "newSince2314": false,
+      "parent": "dataMaintenance",
+      "link": "import",
+      "path": [
+        "Tools",
+        "Data maintenance",
+        "Import data"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:languages",
+      "addOn": "XF",
+      "nativeId": "languages",
+      "title": "Languages",
+      "description": null,
+      "newSince2314": false,
+      "parent": "languagesAndPhrases",
+      "link": "languages",
+      "path": [
+        "Appearance",
+        "Languages & phrases",
+        "Languages"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:languagesAndPhrases",
+      "addOn": "XF",
+      "nativeId": "languagesAndPhrases",
+      "title": "Languages & phrases",
+      "description": null,
+      "newSince2314": false,
+      "parent": "appearance",
+      "link": null,
+      "path": [
+        "Appearance",
+        "Languages & phrases"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:linkProxyLog",
+      "addOn": "XF",
+      "nativeId": "linkProxyLog",
+      "title": "Link proxy log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsContent",
+      "link": "logs/link-proxy",
+      "path": [
+        "Logs",
+        "Content",
+        "Link proxy log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:listAddOns",
+      "addOn": "XF",
+      "nativeId": "listAddOns",
+      "title": "Add-ons",
+      "description": null,
+      "newSince2314": false,
+      "parent": "addOns",
+      "link": "add-ons",
+      "path": [
+        "Add-ons",
+        "Add-ons"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:listAllUsers",
+      "addOn": "XF",
+      "nativeId": "listAllUsers",
+      "title": "List all users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "users",
+      "link": "users/list",
+      "path": [
+        "Users",
+        "List all users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:listReactions",
+      "addOn": "XF",
+      "nativeId": "listReactions",
+      "title": "Reactions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "reactions",
+      "link": "reactions",
+      "path": [
+        "Content",
+        "Reactions",
+        "Reactions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:logSearch",
+      "addOn": "XF",
+      "nativeId": "logSearch",
+      "title": "Search logs",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logs",
+      "link": "logs/search",
+      "path": [
+        "Logs",
+        "Search logs"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:logs",
+      "addOn": "XF",
+      "nativeId": "logs",
+      "title": "Logs",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "logs",
+      "path": [
+        "Logs"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:logsContent",
+      "addOn": "XF",
+      "nativeId": "logsContent",
+      "title": "Content",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logs",
+      "link": null,
+      "path": [
+        "Logs",
+        "Content"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:logsError",
+      "addOn": "XF",
+      "nativeId": "logsError",
+      "title": "Errors",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logs",
+      "link": null,
+      "path": [
+        "Logs",
+        "Errors"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:logsMisc",
+      "addOn": "XF",
+      "nativeId": "logsMisc",
+      "title": "Miscellaneous",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logs",
+      "link": null,
+      "path": [
+        "Logs",
+        "Miscellaneous"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:logsSpam",
+      "addOn": "XF",
+      "nativeId": "logsSpam",
+      "title": "Spam",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logs",
+      "link": null,
+      "path": [
+        "Logs",
+        "Spam"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:logsUser",
+      "addOn": "XF",
+      "nativeId": "logsUser",
+      "title": "Users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logs",
+      "link": null,
+      "path": [
+        "Logs",
+        "Users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:memberStats",
+      "addOn": "XF",
+      "nativeId": "memberStats",
+      "title": "Member statistics",
+      "description": null,
+      "newSince2314": false,
+      "parent": "users",
+      "link": "member-stats",
+      "path": [
+        "Users",
+        "Member statistics"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:messageUsers",
+      "addOn": "XF",
+      "nativeId": "messageUsers",
+      "title": "Message users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "contactUsers",
+      "link": "users/message",
+      "path": [
+        "Communication",
+        "Contact users",
+        "Message users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:moderatorLog",
+      "addOn": "XF",
+      "nativeId": "moderatorLog",
+      "title": "Moderator log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsUser",
+      "link": "logs/moderator",
+      "path": [
+        "Logs",
+        "Users",
+        "Moderator log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:moderators",
+      "addOn": "XF",
+      "nativeId": "moderators",
+      "title": "Moderators",
+      "description": null,
+      "newSince2314": false,
+      "parent": "usersStaff",
+      "link": "moderators",
+      "path": [
+        "Groups & permissions",
+        "Staff",
+        "Moderators"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:navigation",
+      "addOn": "XF",
+      "nativeId": "navigation",
+      "title": "Public navigation",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setupNavigation",
+      "link": "navigation",
+      "path": [
+        "Setup",
+        "Navigation",
+        "Public navigation"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:nodePermissions",
+      "addOn": "XF",
+      "nativeId": "nodePermissions",
+      "title": "Node permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "permissions",
+      "link": "permissions/nodes",
+      "path": [
+        "Groups & permissions",
+        "Permissions",
+        "Node permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:nodes",
+      "addOn": "XF",
+      "nativeId": "nodes",
+      "title": "Nodes",
+      "description": null,
+      "newSince2314": false,
+      "parent": "forums",
+      "link": "nodes",
+      "path": [
+        "Forums",
+        "Nodes"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:notices",
+      "addOn": "XF",
+      "nativeId": "notices",
+      "title": "Notices",
+      "description": null,
+      "newSince2314": false,
+      "parent": "communication",
+      "link": "notices",
+      "path": [
+        "Communication",
+        "Notices"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:oAuthClients",
+      "addOn": "XF",
+      "nativeId": "oAuthClients",
+      "title": "OAuth2 clients",
+      "description": null,
+      "newSince2314": false,
+      "parent": "serviceProviders",
+      "link": "oauth2/clients",
+      "path": [
+        "Setup",
+        "Service providers",
+        "OAuth2 clients"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:oEmbedLog",
+      "addOn": "XF",
+      "nativeId": "oEmbedLog",
+      "title": "oEmbed log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsContent",
+      "link": "logs/oembed",
+      "path": [
+        "Logs",
+        "Content",
+        "oEmbed log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:options",
+      "addOn": "XF",
+      "nativeId": "options",
+      "title": "Options",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setup",
+      "link": "options",
+      "path": [
+        "Setup",
+        "Options"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:outdatedPhrases",
+      "addOn": "XF",
+      "nativeId": "outdatedPhrases",
+      "title": "Outdated phrases",
+      "description": null,
+      "newSince2314": false,
+      "parent": "languagesAndPhrases",
+      "link": "phrases/outdated",
+      "path": [
+        "Appearance",
+        "Languages & phrases",
+        "Outdated phrases"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:outdatedTemplates",
+      "addOn": "XF",
+      "nativeId": "outdatedTemplates",
+      "title": "Outdated templates",
+      "description": null,
+      "newSince2314": false,
+      "parent": "stylesAndTemplates",
+      "link": "templates/outdated",
+      "path": [
+        "Appearance",
+        "Styles & templates",
+        "Outdated templates"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:paymentProfiles",
+      "addOn": "XF",
+      "nativeId": "paymentProfiles",
+      "title": "Payment profiles",
+      "description": null,
+      "newSince2314": false,
+      "parent": "serviceProviders",
+      "link": "payment-profiles",
+      "path": [
+        "Setup",
+        "Service providers",
+        "Payment profiles"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:paymentProviderLog",
+      "addOn": "XF",
+      "nativeId": "paymentProviderLog",
+      "title": "Payment provider log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsMisc",
+      "link": "logs/payment-provider",
+      "path": [
+        "Logs",
+        "Miscellaneous",
+        "Payment provider log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:permissionDefinitions",
+      "addOn": "XF",
+      "nativeId": "permissionDefinitions",
+      "title": "Permission definitions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "devPermissions",
+      "link": "permission-definitions",
+      "path": [
+        "Development",
+        "Permissions",
+        "Permission definitions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:permissions",
+      "addOn": "XF",
+      "nativeId": "permissions",
+      "title": "Permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "groupsAndPermissions",
+      "link": null,
+      "path": [
+        "Groups & permissions",
+        "Permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:phrases",
+      "addOn": "XF",
+      "nativeId": "phrases",
+      "title": "Phrases",
+      "description": null,
+      "newSince2314": false,
+      "parent": "languagesAndPhrases",
+      "link": "phrases",
+      "path": [
+        "Appearance",
+        "Languages & phrases",
+        "Phrases"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:pwa",
+      "addOn": "XF",
+      "nativeId": "pwa",
+      "title": "PWA setup",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setup",
+      "link": "pwa",
+      "path": [
+        "Setup",
+        "PWA setup"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:qAndACaptcha",
+      "addOn": "XF",
+      "nativeId": "qAndACaptcha",
+      "title": "Q&A CAPTCHA",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setup",
+      "link": "captcha-questions",
+      "path": [
+        "Setup",
+        "Q&A CAPTCHA"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:reactions",
+      "addOn": "XF",
+      "nativeId": "reactions",
+      "title": "Reactions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "content",
+      "link": null,
+      "path": [
+        "Content",
+        "Reactions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:rebuildCaches",
+      "addOn": "XF",
+      "nativeId": "rebuildCaches",
+      "title": "Rebuild caches",
+      "description": null,
+      "newSince2314": false,
+      "parent": "dataMaintenance",
+      "link": "tools/rebuild",
+      "path": [
+        "Tools",
+        "Data maintenance",
+        "Rebuild caches"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:rejectedUserLog",
+      "addOn": "XF",
+      "nativeId": "rejectedUserLog",
+      "title": "Rejected user log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsSpam",
+      "link": "logs/rejected-users",
+      "path": [
+        "Logs",
+        "Spam",
+        "Rejected user log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:routeFilters",
+      "addOn": "XF",
+      "nativeId": "routeFilters",
+      "title": "Route filters",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setupNavigation",
+      "link": "route-filters",
+      "path": [
+        "Setup",
+        "Navigation",
+        "Route filters"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:routes",
+      "addOn": "XF",
+      "nativeId": "routes",
+      "title": "Routes",
+      "description": null,
+      "newSince2314": false,
+      "parent": "devNavigation",
+      "link": "routes",
+      "path": [
+        "Development",
+        "Navigation",
+        "Routes"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:rssFeedImporter",
+      "addOn": "XF",
+      "nativeId": "rssFeedImporter",
+      "title": "RSS feed importer",
+      "description": null,
+      "newSince2314": false,
+      "parent": "threadContent",
+      "link": "feeds",
+      "path": [
+        "Forums",
+        "Thread content",
+        "RSS feed importer"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:searchForUsers",
+      "addOn": "XF",
+      "nativeId": "searchForUsers",
+      "title": "Search for users",
+      "description": null,
+      "newSince2314": false,
+      "parent": "users",
+      "link": "users/search",
+      "path": [
+        "Users",
+        "Search for users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:searchPhrases",
+      "addOn": "XF",
+      "nativeId": "searchPhrases",
+      "title": "Search phrases",
+      "description": null,
+      "newSince2314": false,
+      "parent": "languagesAndPhrases",
+      "link": "phrases/search",
+      "path": [
+        "Appearance",
+        "Languages & phrases",
+        "Search phrases"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:searchTemplates",
+      "addOn": "XF",
+      "nativeId": "searchTemplates",
+      "title": "Search templates",
+      "description": null,
+      "newSince2314": false,
+      "parent": "stylesAndTemplates",
+      "link": "templates/search",
+      "path": [
+        "Appearance",
+        "Styles & templates",
+        "Search templates"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:serverErrorLog",
+      "addOn": "XF",
+      "nativeId": "serverErrorLog",
+      "title": "Server error log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsError",
+      "link": "logs/server-errors",
+      "path": [
+        "Logs",
+        "Errors",
+        "Server error log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:serviceProviders",
+      "addOn": "XF",
+      "nativeId": "serviceProviders",
+      "title": "Service providers",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setup",
+      "link": null,
+      "path": [
+        "Setup",
+        "Service providers"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:setup",
+      "addOn": "XF",
+      "nativeId": "setup",
+      "title": "Setup",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "setup",
+      "path": [
+        "Setup"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:setupNavigation",
+      "addOn": "XF",
+      "nativeId": "setupNavigation",
+      "title": "Navigation",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setup",
+      "link": null,
+      "path": [
+        "Setup",
+        "Navigation"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:sitemapLog",
+      "addOn": "XF",
+      "nativeId": "sitemapLog",
+      "title": "Sitemap log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsMisc",
+      "link": "logs/sitemap",
+      "path": [
+        "Logs",
+        "Miscellaneous",
+        "Sitemap log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:smilies",
+      "addOn": "XF",
+      "nativeId": "smilies",
+      "title": "Smilies",
+      "description": null,
+      "newSince2314": false,
+      "parent": "content",
+      "link": "smilies",
+      "path": [
+        "Content",
+        "Smilies"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:spamCleanerLog",
+      "addOn": "XF",
+      "nativeId": "spamCleanerLog",
+      "title": "Spam cleaner log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsSpam",
+      "link": "logs/spam-cleaner",
+      "path": [
+        "Logs",
+        "Spam",
+        "Spam cleaner log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:spamTriggerLog",
+      "addOn": "XF",
+      "nativeId": "spamTriggerLog",
+      "title": "Spam trigger log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsSpam",
+      "link": "logs/spam-trigger",
+      "path": [
+        "Logs",
+        "Spam",
+        "Spam trigger log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:stats",
+      "addOn": "XF",
+      "nativeId": "stats",
+      "title": "Statistics",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logs",
+      "link": "stats",
+      "path": [
+        "Logs",
+        "Statistics"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:styleProperties",
+      "addOn": "XF",
+      "nativeId": "styleProperties",
+      "title": "Style properties",
+      "description": null,
+      "newSince2314": false,
+      "parent": "stylesAndTemplates",
+      "link": "style-properties",
+      "path": [
+        "Appearance",
+        "Styles & templates",
+        "Style properties"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:styles",
+      "addOn": "XF",
+      "nativeId": "styles",
+      "title": "Styles",
+      "description": null,
+      "newSince2314": false,
+      "parent": "stylesAndTemplates",
+      "link": "styles",
+      "path": [
+        "Appearance",
+        "Styles & templates",
+        "Styles"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:stylesAndTemplates",
+      "addOn": "XF",
+      "nativeId": "stylesAndTemplates",
+      "title": "Styles & templates",
+      "description": null,
+      "newSince2314": false,
+      "parent": "appearance",
+      "link": null,
+      "path": [
+        "Appearance",
+        "Styles & templates"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:tags",
+      "addOn": "XF",
+      "nativeId": "tags",
+      "title": "Tags",
+      "description": null,
+      "newSince2314": false,
+      "parent": "content",
+      "link": "tags",
+      "path": [
+        "Content",
+        "Tags"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:templateModifications",
+      "addOn": "XF",
+      "nativeId": "templateModifications",
+      "title": "Template modifications",
+      "description": null,
+      "newSince2314": false,
+      "parent": "stylesAndTemplates",
+      "link": "template-modifications",
+      "path": [
+        "Appearance",
+        "Styles & templates",
+        "Template modifications"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:templates",
+      "addOn": "XF",
+      "nativeId": "templates",
+      "title": "Templates",
+      "description": null,
+      "newSince2314": false,
+      "parent": "stylesAndTemplates",
+      "link": "templates",
+      "path": [
+        "Appearance",
+        "Styles & templates",
+        "Templates"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:testImageProxy",
+      "addOn": "XF",
+      "nativeId": "testImageProxy",
+      "title": "Test image proxy",
+      "description": null,
+      "newSince2314": false,
+      "parent": "checksAndTests",
+      "link": "tools/test-image-proxy",
+      "path": [
+        "Tools",
+        "Checks and tests",
+        "Test image proxy"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:testOutboundEmail",
+      "addOn": "XF",
+      "nativeId": "testOutboundEmail",
+      "title": "Test outbound email",
+      "description": null,
+      "newSince2314": false,
+      "parent": "checksAndTests",
+      "link": "tools/test-email",
+      "path": [
+        "Tools",
+        "Checks and tests",
+        "Test outbound email"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:testUrlUnfurling",
+      "addOn": "XF",
+      "nativeId": "testUrlUnfurling",
+      "title": "Test URL unfurling",
+      "description": null,
+      "newSince2314": false,
+      "parent": "checksAndTests",
+      "link": "tools/test-url-unfurling",
+      "path": [
+        "Tools",
+        "Checks and tests",
+        "Test URL unfurling"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:threadContent",
+      "addOn": "XF",
+      "nativeId": "threadContent",
+      "title": "Thread content",
+      "description": null,
+      "newSince2314": false,
+      "parent": "forums",
+      "link": null,
+      "path": [
+        "Forums",
+        "Thread content"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:threadFields",
+      "addOn": "XF",
+      "nativeId": "threadFields",
+      "title": "Custom thread fields",
+      "description": null,
+      "newSince2314": false,
+      "parent": "threadProperties",
+      "link": "custom-thread-fields",
+      "path": [
+        "Forums",
+        "Thread properties",
+        "Custom thread fields"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:threadPrefixes",
+      "addOn": "XF",
+      "nativeId": "threadPrefixes",
+      "title": "Thread prefixes",
+      "description": null,
+      "newSince2314": false,
+      "parent": "threadProperties",
+      "link": "thread-prefixes",
+      "path": [
+        "Forums",
+        "Thread properties",
+        "Thread prefixes"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:threadPrompts",
+      "addOn": "XF",
+      "nativeId": "threadPrompts",
+      "title": "Thread prompts",
+      "description": null,
+      "newSince2314": false,
+      "parent": "threadProperties",
+      "link": "thread-prompts",
+      "path": [
+        "Forums",
+        "Thread properties",
+        "Thread prompts"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:threadProperties",
+      "addOn": "XF",
+      "nativeId": "threadProperties",
+      "title": "Thread properties",
+      "description": null,
+      "newSince2314": false,
+      "parent": "forums",
+      "link": null,
+      "path": [
+        "Forums",
+        "Thread properties"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:threadReplyBans",
+      "addOn": "XF",
+      "nativeId": "threadReplyBans",
+      "title": "Thread reply bans",
+      "description": null,
+      "newSince2314": false,
+      "parent": "forums",
+      "link": "threads/reply-bans",
+      "path": [
+        "Forums",
+        "Thread reply bans"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:tools",
+      "addOn": "XF",
+      "nativeId": "tools",
+      "title": "Tools",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "tools",
+      "path": [
+        "Tools"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:trophies",
+      "addOn": "XF",
+      "nativeId": "trophies",
+      "title": "Trophies",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userCustomization",
+      "link": "trophies",
+      "path": [
+        "Users",
+        "User customization",
+        "Trophies"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:twoStepProviders",
+      "addOn": "XF",
+      "nativeId": "twoStepProviders",
+      "title": "Two-step verification",
+      "description": null,
+      "newSince2314": false,
+      "parent": "serviceProviders",
+      "link": "two-step",
+      "path": [
+        "Setup",
+        "Service providers",
+        "Two-step verification"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:upgradeCheck",
+      "addOn": "XF",
+      "nativeId": "upgradeCheck",
+      "title": "Check for upgrades",
+      "description": null,
+      "newSince2314": false,
+      "parent": "checksAndTests",
+      "link": "tools/upgrade-check",
+      "path": [
+        "Tools",
+        "Checks and tests",
+        "Check for upgrades"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userChangeLog",
+      "addOn": "XF",
+      "nativeId": "userChangeLog",
+      "title": "User change log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsUser",
+      "link": "logs/user-change",
+      "path": [
+        "Logs",
+        "Users",
+        "User change log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userCustomization",
+      "addOn": "XF",
+      "nativeId": "userCustomization",
+      "title": "User customization",
+      "description": null,
+      "newSince2314": false,
+      "parent": "users",
+      "link": null,
+      "path": [
+        "Users",
+        "User customization"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userDiscipline",
+      "addOn": "XF",
+      "nativeId": "userDiscipline",
+      "title": "User discipline",
+      "description": null,
+      "newSince2314": false,
+      "parent": "users",
+      "link": null,
+      "path": [
+        "Users",
+        "User discipline"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userFields",
+      "addOn": "XF",
+      "nativeId": "userFields",
+      "title": "Custom user fields",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userCustomization",
+      "link": "custom-user-fields",
+      "path": [
+        "Users",
+        "User customization",
+        "Custom user fields"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userGroupPermissions",
+      "addOn": "XF",
+      "nativeId": "userGroupPermissions",
+      "title": "User group permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "permissions",
+      "link": "permissions/user-groups",
+      "path": [
+        "Groups & permissions",
+        "Permissions",
+        "User group permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userGroupPromotions",
+      "addOn": "XF",
+      "nativeId": "userGroupPromotions",
+      "title": "User group promotions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "groupsAndPermissions",
+      "link": "user-group-promotions",
+      "path": [
+        "Groups & permissions",
+        "User group promotions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userGroups",
+      "addOn": "XF",
+      "nativeId": "userGroups",
+      "title": "User groups",
+      "description": null,
+      "newSince2314": false,
+      "parent": "groupsAndPermissions",
+      "link": "user-groups",
+      "path": [
+        "Groups & permissions",
+        "User groups"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userPermissions",
+      "addOn": "XF",
+      "nativeId": "userPermissions",
+      "title": "User permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "permissions",
+      "link": "permissions/users",
+      "path": [
+        "Groups & permissions",
+        "Permissions",
+        "User permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userTitleLadder",
+      "addOn": "XF",
+      "nativeId": "userTitleLadder",
+      "title": "User title ladder",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userCustomization",
+      "link": "user-title-ladder",
+      "path": [
+        "Users",
+        "User customization",
+        "User title ladder"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userUpgrades",
+      "addOn": "XF",
+      "nativeId": "userUpgrades",
+      "title": "User upgrades",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userCustomization",
+      "link": "user-upgrades",
+      "path": [
+        "Users",
+        "User customization",
+        "User upgrades"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:userWarnings",
+      "addOn": "XF",
+      "nativeId": "userWarnings",
+      "title": "Warnings",
+      "description": null,
+      "newSince2314": false,
+      "parent": "userDiscipline",
+      "link": "warnings",
+      "path": [
+        "Users",
+        "User discipline",
+        "Warnings"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:usernameChangeLog",
+      "addOn": "XF",
+      "nativeId": "usernameChangeLog",
+      "title": "Username change log",
+      "description": null,
+      "newSince2314": false,
+      "parent": "logsUser",
+      "link": "logs/username-change",
+      "path": [
+        "Logs",
+        "Users",
+        "Username change log"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:users",
+      "addOn": "XF",
+      "nativeId": "users",
+      "title": "Users",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "users",
+      "path": [
+        "Users"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:usersStaff",
+      "addOn": "XF",
+      "nativeId": "usersStaff",
+      "title": "Staff",
+      "description": null,
+      "newSince2314": false,
+      "parent": "groupsAndPermissions",
+      "link": null,
+      "path": [
+        "Groups & permissions",
+        "Staff"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:webhooks",
+      "addOn": "XF",
+      "nativeId": "webhooks",
+      "title": "Webhooks",
+      "description": null,
+      "newSince2314": false,
+      "parent": "serviceProviders",
+      "link": "webhooks",
+      "path": [
+        "Setup",
+        "Service providers",
+        "Webhooks"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:widgetDefinitions",
+      "addOn": "XF",
+      "nativeId": "widgetDefinitions",
+      "title": "Widget definitions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "development",
+      "link": "widgets/definitions/",
+      "path": [
+        "Development",
+        "Widget definitions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:widgetPositions",
+      "addOn": "XF",
+      "nativeId": "widgetPositions",
+      "title": "Widget positions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "development",
+      "link": "widgets/positions/",
+      "path": [
+        "Development",
+        "Widget positions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XF:widgets",
+      "addOn": "XF",
+      "nativeId": "widgets",
+      "title": "Widgets",
+      "description": null,
+      "newSince2314": false,
+      "parent": "appearance",
+      "link": "widgets",
+      "path": [
+        "Appearance",
+        "Widgets"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFES:xfes",
+      "addOn": "XFES",
+      "nativeId": "xfes",
+      "title": "Enhanced search",
+      "description": null,
+      "newSince2314": false,
+      "parent": "setup",
+      "link": "enhanced-search",
+      "path": [
+        "Setup",
+        "Enhanced search"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFMG:xfmg",
+      "addOn": "XFMG",
+      "nativeId": "xfmg",
+      "title": "Media",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "media-gallery",
+      "path": [
+        "Media"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFMG:xfmgBatchUpdate",
+      "addOn": "XFMG",
+      "nativeId": "xfmgBatchUpdate",
+      "title": "Batch update",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfmg",
+      "link": null,
+      "path": [
+        "Media",
+        "Batch update"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFMG:xfmgBatchUpdateAlbums",
+      "addOn": "XFMG",
+      "nativeId": "xfmgBatchUpdateAlbums",
+      "title": "Albums",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfmgBatchUpdate",
+      "link": "media-gallery/batch-update/albums",
+      "path": [
+        "Media",
+        "Batch update",
+        "Albums"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFMG:xfmgBatchUpdateMedia",
+      "addOn": "XFMG",
+      "nativeId": "xfmgBatchUpdateMedia",
+      "title": "Media",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfmgBatchUpdate",
+      "link": "media-gallery/batch-update/media",
+      "path": [
+        "Media",
+        "Batch update",
+        "Media"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFMG:xfmgCategories",
+      "addOn": "XFMG",
+      "nativeId": "xfmgCategories",
+      "title": "Media categories",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfmg",
+      "link": "media-gallery/categories",
+      "path": [
+        "Media",
+        "Media categories"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFMG:xfmgCategoryPermissions",
+      "addOn": "XFMG",
+      "nativeId": "xfmgCategoryPermissions",
+      "title": "Media category permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "permissions",
+      "link": "permissions/media-categories",
+      "path": [
+        "Groups & permissions",
+        "Permissions",
+        "Media category permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFMG:xfmgFields",
+      "addOn": "XFMG",
+      "nativeId": "xfmgFields",
+      "title": "Media fields",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfmg",
+      "link": "media-gallery/fields",
+      "path": [
+        "Media",
+        "Media fields"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFRM:xfrm",
+      "addOn": "XFRM",
+      "nativeId": "xfrm",
+      "title": "Resources",
+      "description": null,
+      "newSince2314": false,
+      "parent": null,
+      "link": "resource-manager",
+      "path": [
+        "Resources"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFRM:xfrmCategories",
+      "addOn": "XFRM",
+      "nativeId": "xfrmCategories",
+      "title": "Resource categories",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfrm",
+      "link": "resource-manager/categories",
+      "path": [
+        "Resources",
+        "Resource categories"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFRM:xfrmCategoryPermissions",
+      "addOn": "XFRM",
+      "nativeId": "xfrmCategoryPermissions",
+      "title": "Resource category permissions",
+      "description": null,
+      "newSince2314": false,
+      "parent": "permissions",
+      "link": "permissions/resource-categories",
+      "path": [
+        "Groups & permissions",
+        "Permissions",
+        "Resource category permissions"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFRM:xfrmFields",
+      "addOn": "XFRM",
+      "nativeId": "xfrmFields",
+      "title": "Resource fields",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfrm",
+      "link": "resource-manager/fields",
+      "path": [
+        "Resources",
+        "Resource fields"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFRM:xfrmPrefixes",
+      "addOn": "XFRM",
+      "nativeId": "xfrmPrefixes",
+      "title": "Resource prefixes",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfrm",
+      "link": "resource-manager/prefixes",
+      "path": [
+        "Resources",
+        "Resource prefixes"
+      ]
+    },
+    {
+      "id": "acp-navigation:XFRM:xfrmReviewFields",
+      "addOn": "XFRM",
+      "nativeId": "xfrmReviewFields",
+      "title": "Resource review fields",
+      "description": null,
+      "newSince2314": false,
+      "parent": "xfrm",
+      "link": "resource-manager/review-fields",
+      "path": [
+        "Resources",
+        "Resource review fields"
+      ]
+    }
+  ],
+  "missingPhrases": []
+}

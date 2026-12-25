@@ -1,0 +1,286 @@
+{
+  "kind": "bb-code",
+  "items": [
+    {
+      "id": "bb-code:XF:attach",
+      "addOn": "XF",
+      "nativeId": "attach",
+      "title": "[ATTACH] - Attachment insertion",
+      "description": "Inserts an attachment at the specified point. If the attachment is an image, a thumbnail or full size version will be inserted. This will generally be inserted by clicking the appropriate button.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:b",
+      "addOn": "XF",
+      "nativeId": "b",
+      "title": "b",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:center",
+      "addOn": "XF",
+      "nativeId": "center",
+      "title": "center",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:code",
+      "addOn": "XF",
+      "nativeId": "code",
+      "title": "[CODE] - Programming code display",
+      "description": "Displays text in one of several programming languages, highlighting the syntax where possible.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:color",
+      "addOn": "XF",
+      "nativeId": "color",
+      "title": "color",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:email",
+      "addOn": "XF",
+      "nativeId": "email",
+      "title": "email",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:embed",
+      "addOn": "XF",
+      "nativeId": "embed",
+      "title": "embed",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:font",
+      "addOn": "XF",
+      "nativeId": "font",
+      "title": "font",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:heading",
+      "addOn": "XF",
+      "nativeId": "heading",
+      "title": "[HEADING=level] - Headings levels 1 to 3",
+      "description": "Marks text as a structured heading to facilitate machine readability.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:hr",
+      "addOn": "XF",
+      "nativeId": "hr",
+      "title": "hr",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:html",
+      "addOn": "XF",
+      "nativeId": "html",
+      "title": "html",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:i",
+      "addOn": "XF",
+      "nativeId": "i",
+      "title": "i",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:icode",
+      "addOn": "XF",
+      "nativeId": "icode",
+      "title": "[ICODE] - Inline programming code display",
+      "description": "Allows you to display code inline among normal post content. Syntax will not be highlighted.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:img",
+      "addOn": "XF",
+      "nativeId": "img",
+      "title": "[IMG] - Image",
+      "description": "Display an image, using the wrapped text as the URL.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:indent",
+      "addOn": "XF",
+      "nativeId": "indent",
+      "title": "[INDENT] - Text indent",
+      "description": "Indents the wrapped text. This can be nested for larger indentings.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:ispoiler",
+      "addOn": "XF",
+      "nativeId": "ispoiler",
+      "title": "[ISPOILER] - Inline text containing spoilers",
+      "description": "Allows you to display text inline among normal content which hides text that may contain spoilers and must be clicked by the viewer to be seen.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:justify",
+      "addOn": "XF",
+      "nativeId": "justify",
+      "title": "justify",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:left",
+      "addOn": "XF",
+      "nativeId": "left",
+      "title": "left",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:list",
+      "addOn": "XF",
+      "nativeId": "list",
+      "title": "[LIST] - Lists",
+      "description": "Displays a bulleted or numbered list.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:media",
+      "addOn": "XF",
+      "nativeId": "media",
+      "title": "[MEDIA=site] - Embedded Media",
+      "description": "Embeds media from approved sites into your message. It is recommended that you use the media button in the editor tool bar.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:php",
+      "addOn": "XF",
+      "nativeId": "php",
+      "title": "php",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:plain",
+      "addOn": "XF",
+      "nativeId": "plain",
+      "title": "[PLAIN] - Plain text",
+      "description": "Disables BB code translation on the wrapped text.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:quote",
+      "addOn": "XF",
+      "nativeId": "quote",
+      "title": "[QUOTE] - Quoted text",
+      "description": "Displays text that has been quoted from another source. You may also attribute the name of the source.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:right",
+      "addOn": "XF",
+      "nativeId": "right",
+      "title": "right",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:s",
+      "addOn": "XF",
+      "nativeId": "s",
+      "title": "s",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:size",
+      "addOn": "XF",
+      "nativeId": "size",
+      "title": "size",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:spoiler",
+      "addOn": "XF",
+      "nativeId": "spoiler",
+      "title": "[SPOILER] - Text containing spoilers",
+      "description": "Hides text that may contain spoilers so that it must be clicked by the viewer to be seen.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:table",
+      "addOn": "XF",
+      "nativeId": "table",
+      "title": "[TABLE] - Tables",
+      "description": "Special markup to display tables in your content.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:td",
+      "addOn": "XF",
+      "nativeId": "td",
+      "title": "td",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:th",
+      "addOn": "XF",
+      "nativeId": "th",
+      "title": "th",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:tr",
+      "addOn": "XF",
+      "nativeId": "tr",
+      "title": "tr",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:u",
+      "addOn": "XF",
+      "nativeId": "u",
+      "title": "u",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:url",
+      "addOn": "XF",
+      "nativeId": "url",
+      "title": "url",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XF:user",
+      "addOn": "XF",
+      "nativeId": "user",
+      "title": "[USER=ID] - Profile Linking",
+      "description": "Links to a user's profile. This is generally inserted automatically when mentioning a user.",
+      "newSince2314": false
+    },
+    {
+      "id": "bb-code:XFMG:gallery",
+      "addOn": "XFMG",
+      "nativeId": "gallery",
+      "title": "Gallery embed",
+      "description": "BB code for displaying gallery media items and albums.",
+      "newSince2314": false
+    }
+  ],
+  "missingPhrases": []
+}

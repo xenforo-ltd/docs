@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+  <template type="admin" title="helper_criteria" version_id="2030010"><![CDATA[<xf:option name="user_criteria[is_banned][rule]" value="is_banned" selected="{$criteria.is_banned}"
+	label="{{ phrase('user_is_banned') }}"/>
+<xf:option name="page_criteria[tab][rule]" value="tab" selected="{$criteria.tab}"
+	label="{{ phrase('selected_navigation_tab_id_is:') }}">
+	<xf:textbox name="page_criteria[tab][data][id]" value="{$criteria.tab.id}" />
+</xf:option>]]></template>
+  <template type="admin" title="other" version_id="2030010"><![CDATA[nothing]]></template>
+</templates>

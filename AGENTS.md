@@ -42,8 +42,8 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
   writes it and run it again. It holds:
   - `data/old-urls.txt`: every URL of the site before the rewrite, which the
     redirect check uses.
-  - `data/2.3/` (coming): reference data generated from the pinned XenForo 2.3
-    source, with the pin itself in `data/2.3/source.json`.
+  - `data/2.3/`: reference data generated from the pinned XenForo 2.3 source,
+    with the pin itself in `data/2.3/source.json`.
   - `data/inventory/2.3.json` (coming): every item the docs must cover. It's
     built from `data/2.3/` and `data/inventory/curated.json`, the one file in
     `data/` that is edited by hand.
@@ -66,8 +66,9 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
   cspell, tsc).
 - `pnpm fix`: fix formatting and lint issues where it can.
 - `pnpm test`: tests for `scripts/` (`node --test scripts/`).
-- `pnpm generate:reference` (coming): regenerate `data/2.3/` from a local
-  checkout of the XenForo source.
+- `pnpm generate:reference --source <checkout>`: regenerate `data/2.3/` from a
+  local checkout of the XenForo source. The checkout needs the `2314` tag, which
+  marks the items that are new since then.
 
 ## Rules
 

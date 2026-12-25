@@ -1,0 +1,6096 @@
+{
+  "kind": "cli",
+  "items": [
+    {
+      "id": "cli:XF:xf-addon:build-release",
+      "addOn": "XF",
+      "nativeId": "xf-addon:build-release",
+      "title": "xf-addon:build-release",
+      "description": "Performs an export of the current XML data and saves a ZIP file to _releases",
+      "newSince2314": false,
+      "command": "xf-addon:build-release",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID"
+        },
+        {
+          "name": "--skip-hashes",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Skips generating hashes and including them in the built release."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-addon:bump-version",
+      "addOn": "XF",
+      "nativeId": "xf-addon:bump-version",
+      "title": "xf-addon:bump-version",
+      "description": "Bumps the version of the specified add-on",
+      "newSince2314": false,
+      "command": "xf-addon:bump-version",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-On ID"
+        },
+        {
+          "name": "--version-id",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "If provided, this will be used as the new version ID"
+        },
+        {
+          "name": "--version-string",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "If provided, this will be used as the new version string"
+        },
+        {
+          "name": "--from-json",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Bump the add-on version in the database from the specified addon.json"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Skip validation of version ID (ignores downgrades)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-addon:create",
+      "addOn": "XF",
+      "nativeId": "xf-addon:create",
+      "title": "xf-addon:create",
+      "description": "Creates an XF add-on and writes out the basic addon.json file.",
+      "newSince2314": false,
+      "command": "xf-addon:create",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-addon:export",
+      "addOn": "XF",
+      "nativeId": "xf-addon:export",
+      "title": "xf-addon:export",
+      "description": "Exports the XML files for an add-on",
+      "newSince2314": false,
+      "command": "xf-addon:export",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-On ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-addon:install-step",
+      "addOn": "XF",
+      "nativeId": "xf-addon:install-step",
+      "title": "xf-addon:install-step",
+      "description": "Runs a specific step from the specified add-on Setup class.",
+      "newSince2314": false,
+      "command": "xf-addon:install-step",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID"
+        },
+        {
+          "name": "step",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The step number to run."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-addon:sync-json",
+      "addOn": "XF",
+      "nativeId": "xf-addon:sync-json",
+      "title": "xf-addon:sync-json",
+      "description": "Syncs the contents of the add-on JSON file to the database, updating the title, version and JSON hash as necessary",
+      "newSince2314": false,
+      "command": "xf-addon:sync-json",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Skip validation of version ID (ignores downgrades)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-addon:uninstall-step",
+      "addOn": "XF",
+      "nativeId": "xf-addon:uninstall-step",
+      "title": "xf-addon:uninstall-step",
+      "description": "Runs a specific step from the specified add-on Setup class.",
+      "newSince2314": false,
+      "command": "xf-addon:uninstall-step",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID"
+        },
+        {
+          "name": "step",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The step number to run."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-addon:upgrade-step",
+      "addOn": "XF",
+      "nativeId": "xf-addon:upgrade-step",
+      "title": "xf-addon:upgrade-step",
+      "description": "Runs a specific step from the specified add-on Setup class.",
+      "newSince2314": false,
+      "command": "xf-addon:upgrade-step",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID"
+        },
+        {
+          "name": "version",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The version number to run."
+        },
+        {
+          "name": "step",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The step number to run."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-addon:validate-json",
+      "addOn": "XF",
+      "nativeId": "xf-addon:validate-json",
+      "title": "xf-addon:validate-json",
+      "description": "Validates the contents of the add-on JSON file to ensure all of the required values exist and are of the correct type.",
+      "newSince2314": false,
+      "command": "xf-addon:validate-json",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:archive-export",
+      "addOn": "XF",
+      "nativeId": "xf-designer:archive-export",
+      "title": "xf-designer:archive-export",
+      "description": "Exports specified designer mode style to an archive for easier distribution. Exported to designer mode path in the _archive directory.",
+      "newSince2314": false,
+      "command": "xf-designer:archive-export",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        },
+        {
+          "name": "--addon-id",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "If specified, only templates and properties of the specified style will be exported."
+        },
+        {
+          "name": "--independent",
+          "type": "option",
+          "shortcut": "-i",
+          "value": "required",
+          "description": "If selected, any customizations in parent styles will be included as if they were made in this style."
+        },
+        {
+          "name": "--skip-export",
+          "type": "option",
+          "shortcut": "-s",
+          "value": "none",
+          "description": "If specified, exporting style from the database will be skipped."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:archive-import",
+      "addOn": "XF",
+      "nativeId": "xf-designer:archive-import",
+      "title": "xf-designer:archive-import",
+      "description": "Overwrites specified designer mode style from a specified style archive path.",
+      "newSince2314": false,
+      "command": "xf-designer:archive-import",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        },
+        {
+          "name": "archive",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Path to valid style archive (Zip)."
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Skip import checks."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:disable",
+      "addOn": "XF",
+      "nativeId": "xf-designer:disable",
+      "title": "xf-designer:disable",
+      "description": "Disables designer mode on the specified style",
+      "newSince2314": false,
+      "command": "xf-designer:disable",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        },
+        {
+          "name": "--clear",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If set, existing designer mode directory will be deleted."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:enable",
+      "addOn": "XF",
+      "nativeId": "xf-designer:enable",
+      "title": "xf-designer:enable",
+      "description": "Enables designer mode on the specified style",
+      "newSince2314": false,
+      "command": "xf-designer:enable",
+      "options": [
+        {
+          "name": "style-id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Style ID"
+        },
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:export",
+      "addOn": "XF",
+      "nativeId": "xf-designer:export",
+      "title": "xf-designer:export",
+      "description": "Exports modified templates from the database to the file system for the specified designer mode.",
+      "newSince2314": false,
+      "command": "xf-designer:export",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:export-style-properties",
+      "addOn": "XF",
+      "nativeId": "xf-designer:export-style-properties",
+      "title": "xf-designer:export-style-properties",
+      "description": "Exports style properties for the specified designer mode ID.",
+      "newSince2314": false,
+      "command": "xf-designer:export-style-properties",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:export-templates",
+      "addOn": "XF",
+      "nativeId": "xf-designer:export-templates",
+      "title": "xf-designer:export-templates",
+      "description": "Exports templates for the specified designer mode ID.",
+      "newSince2314": false,
+      "command": "xf-designer:export-templates",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:import",
+      "addOn": "XF",
+      "nativeId": "xf-designer:import",
+      "title": "xf-designer:import",
+      "description": "Imports designer files from the file system for the specified designer mode.",
+      "newSince2314": false,
+      "command": "xf-designer:import",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:import-style-properties",
+      "addOn": "XF",
+      "nativeId": "xf-designer:import-style-properties",
+      "title": "xf-designer:import-style-properties",
+      "description": "Imports style properties from specified designer mode files",
+      "newSince2314": false,
+      "command": "xf-designer:import-style-properties",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:import-templates",
+      "addOn": "XF",
+      "nativeId": "xf-designer:import-templates",
+      "title": "xf-designer:import-templates",
+      "description": "Imports templates from specified designer mode files",
+      "newSince2314": false,
+      "command": "xf-designer:import-templates",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:metadata-migrate",
+      "addOn": "XF",
+      "nativeId": "xf-designer:metadata-migrate",
+      "title": "xf-designer:metadata-migrate",
+      "description": "Converts designer mode metadata between the legacy _metadata.json and NDJSON _metadata.jsonl formats",
+      "newSince2314": false,
+      "command": "xf-designer:metadata-migrate",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        },
+        {
+          "name": "--to-legacy",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Convert back to the legacy _metadata.json format, for styles still developed on older XenForo versions"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:rebuild-metadata",
+      "addOn": "XF",
+      "nativeId": "xf-designer:rebuild-metadata",
+      "title": "xf-designer:rebuild-metadata",
+      "description": "Rebuilds metadata hashes based on file system content",
+      "newSince2314": false,
+      "command": "xf-designer:rebuild-metadata",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:revert-template",
+      "addOn": "XF",
+      "nativeId": "xf-designer:revert-template",
+      "title": "xf-designer:revert-template",
+      "description": "Reverts the specified template.",
+      "newSince2314": false,
+      "command": "xf-designer:revert-template",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        },
+        {
+          "name": "template",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Template to mark as modified. Must include the type prefix, e.g. 'public:template_name'"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "If specified, no confirmation is required."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:sync-templates",
+      "addOn": "XF",
+      "nativeId": "xf-designer:sync-templates",
+      "title": "xf-designer:sync-templates",
+      "description": "Syncs the contents of the template files to the DB for the specified designer mode, applying version number updates",
+      "newSince2314": false,
+      "command": "xf-designer:sync-templates",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-designer:touch-template",
+      "addOn": "XF",
+      "nativeId": "xf-designer:touch-template",
+      "title": "xf-designer:touch-template",
+      "description": "Marks the specified template as modified in the specified style and exports it.",
+      "newSince2314": false,
+      "command": "xf-designer:touch-template",
+      "options": [
+        {
+          "name": "designer-mode",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Designer mode ID"
+        },
+        {
+          "name": "template",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Template to mark as modified. Must include the type prefix, e.g. 'public:template_name'"
+        },
+        {
+          "name": "--custom",
+          "type": "option",
+          "shortcut": "-c",
+          "value": "none",
+          "description": "If specified, allows the creation of a custom template."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:analyze-icons",
+      "addOn": "XF",
+      "nativeId": "xf-dev:analyze-icons",
+      "title": "xf-dev:analyze-icons",
+      "description": "Analyzes icon usage and rebuilds sprites.",
+      "newSince2314": false,
+      "command": "xf-dev:analyze-icons",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:class-lint",
+      "addOn": "XF",
+      "nativeId": "xf-dev:class-lint",
+      "title": "xf-dev:class-lint",
+      "description": "Checks that all classes can be loaded without conflicts",
+      "newSince2314": false,
+      "command": "xf-dev:class-lint",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:class-use-function",
+      "addOn": "XF",
+      "nativeId": "xf-dev:class-use-function",
+      "title": "xf-dev:class-use-function",
+      "description": "Parses functions used within each class and adds them to a use function declaration.",
+      "newSince2314": false,
+      "command": "xf-dev:class-use-function",
+      "options": [
+        {
+          "name": "addon",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID to generate use function statements for. Note: Existing use function statements will be overwritten."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:compare-schema",
+      "addOn": "XF",
+      "nativeId": "xf-dev:compare-schema",
+      "title": "xf-dev:compare-schema",
+      "description": "Compares database schemas for consequential differences",
+      "newSince2314": false,
+      "command": "xf-dev:compare-schema",
+      "options": [
+        {
+          "name": "db",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Database to compare against"
+        },
+        {
+          "name": "db2",
+          "type": "argument",
+          "shortcut": null,
+          "value": "optional",
+          "description": "Second database to compare against (defaults to database in config.php if not specified)"
+        },
+        {
+          "name": "--ignore-collation",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If specified, column collations will not be compared"
+        },
+        {
+          "name": "--ignore-default",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If specified, column defaults will not be compared"
+        },
+        {
+          "name": "--table-prefix",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "If specified, only tables matching this prefix will be compared."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:entity-class-properties",
+      "addOn": "XF",
+      "nativeId": "xf-dev:entity-class-properties",
+      "title": "xf-dev:entity-class-properties",
+      "description": "Applies class properties to type hint columns, getters and relations",
+      "newSince2314": false,
+      "command": "xf-dev:entity-class-properties",
+      "options": [
+        {
+          "name": "addon-or-entity",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID or specific Entity short name to generate Entity class properties for. Note: Existing class properties will be overwritten."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export",
+      "title": "xf-dev:export",
+      "description": "Exports all data to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-activity-summary-definitions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-activity-summary-definitions",
+      "title": "xf-dev:export-activity-summary-definitions",
+      "description": "Exports activity summary definitions to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-activity-summary-definitions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-admin-navigation",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-admin-navigation",
+      "title": "xf-dev:export-admin-navigation",
+      "description": "Exports Admin navigation to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-admin-navigation",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-admin-permissions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-admin-permissions",
+      "title": "xf-dev:export-admin-permissions",
+      "description": "Exports Admin permissions to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-admin-permissions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-advertising-positions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-advertising-positions",
+      "title": "xf-dev:export-advertising-positions",
+      "description": "Exports advertising positions to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-advertising-positions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-api-scopes",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-api-scopes",
+      "title": "xf-dev:export-api-scopes",
+      "description": "Exports API scopes to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-api-scopes",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-bb-code-media-sites",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-bb-code-media-sites",
+      "title": "xf-dev:export-bb-code-media-sites",
+      "description": "Exports bb code media sites to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-bb-code-media-sites",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-bb-codes",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-bb-codes",
+      "title": "xf-dev:export-bb-codes",
+      "description": "Exports bb codes to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-bb-codes",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-class-extensions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-class-extensions",
+      "title": "xf-dev:export-class-extensions",
+      "description": "Exports class extensions to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-class-extensions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-code-event-listeners",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-code-event-listeners",
+      "title": "xf-dev:export-code-event-listeners",
+      "description": "Exports code event listeners to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-code-event-listeners",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-code-events",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-code-events",
+      "title": "xf-dev:export-code-events",
+      "description": "Exports code events to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-code-events",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-content-types",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-content-types",
+      "title": "xf-dev:export-content-types",
+      "description": "Exports content types to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-content-types",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-cron-entries",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-cron-entries",
+      "title": "xf-dev:export-cron-entries",
+      "description": "Exports cron entries to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-cron-entries",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-help-pages",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-help-pages",
+      "title": "xf-dev:export-help-pages",
+      "description": "Exports help pages to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-help-pages",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-member-stats",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-member-stats",
+      "title": "xf-dev:export-member-stats",
+      "description": "Exports member stats to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-member-stats",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-navigation",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-navigation",
+      "title": "xf-dev:export-navigation",
+      "description": "Exports Navigation to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-navigation",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-options",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-options",
+      "title": "xf-dev:export-options",
+      "description": "Exports options to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-options",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-permissions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-permissions",
+      "title": "xf-dev:export-permissions",
+      "description": "Exports Permissions to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-permissions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-phrases",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-phrases",
+      "title": "xf-dev:export-phrases",
+      "description": "Exports phrases to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-phrases",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-routes",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-routes",
+      "title": "xf-dev:export-routes",
+      "description": "Exports Routes to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-routes",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-style-properties",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-style-properties",
+      "title": "xf-dev:export-style-properties",
+      "description": "Exports style properties to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-style-properties",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-template-modifications",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-template-modifications",
+      "title": "xf-dev:export-template-modifications",
+      "description": "Exports template modifications to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-template-modifications",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-templates",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-templates",
+      "title": "xf-dev:export-templates",
+      "description": "Exports templates to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-templates",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-widget-definitions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-widget-definitions",
+      "title": "xf-dev:export-widget-definitions",
+      "description": "Exports widget definitions to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-widget-definitions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:export-widget-positions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:export-widget-positions",
+      "title": "xf-dev:export-widget-positions",
+      "description": "Exports widget positions to development files",
+      "newSince2314": false,
+      "command": "xf-dev:export-widget-positions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to exporting (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:file-phraser",
+      "addOn": "XF",
+      "nativeId": "xf-dev:file-phraser",
+      "title": "xf-dev:file-phraser",
+      "description": "Analyzes and applies phrase replacements in add-on PHP files",
+      "newSince2314": false,
+      "command": "xf-dev:file-phraser",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID to process"
+        },
+        {
+          "name": "--file",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Single file path relative to the add-on root"
+        },
+        {
+          "name": "--all",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Process all phrasable files for the add-on (default when --file is omitted)"
+        },
+        {
+          "name": "--phrase-prefix",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Prefix for generated phrase names"
+        },
+        {
+          "name": "--dry-run",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Analyze and preview only; do not apply changes"
+        },
+        {
+          "name": "--yes",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Skip confirmation prompts"
+        },
+        {
+          "name": "--json",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Output as JSON"
+        },
+        {
+          "name": "--preview-lines",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Context lines around each change"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:generate-api-docs",
+      "addOn": "XF",
+      "nativeId": "xf-dev:generate-api-docs",
+      "title": "xf-dev:generate-api-docs",
+      "description": "Generates the REST API documentation",
+      "newSince2314": false,
+      "command": "xf-dev:generate-api-docs",
+      "options": [
+        {
+          "name": "--renderer",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "The type of renderer to use"
+        },
+        {
+          "name": "--target",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Target location to write the output to"
+        },
+        {
+          "name": "--generic",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Describe a generic XenForo installation rather than this board, as on docs.xenforo.com (openApi renderer only)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Force writing to the target"
+        },
+        {
+          "name": "--filters",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "List of routes to include e.g. --filters 'GET threads/' --filters 'GET threads/{id}/'"
+        },
+        {
+          "name": "ids",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "List of add-on IDs to include (space separated)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:generate-entity-dw",
+      "addOn": "XF",
+      "nativeId": "xf-dev:generate-entity-dw",
+      "title": "xf-dev:generate-entity-dw",
+      "description": "Generates an entity from a legacy DataWriter",
+      "newSince2314": false,
+      "command": "xf-dev:generate-entity-dw",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Identifier for the DataWriter and Entity (Prefix:Type format)"
+        },
+        {
+          "name": "--write",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If enabled, writes to the appropriate file"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:generate-finders",
+      "addOn": "XF",
+      "nativeId": "xf-dev:generate-finders",
+      "title": "xf-dev:generate-finders",
+      "description": "Generates skeleton finders from entities",
+      "newSince2314": false,
+      "command": "xf-dev:generate-finders",
+      "options": [
+        {
+          "name": "addon",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID to generate Finder classes for."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:generate-options-stub",
+      "addOn": "XF",
+      "nativeId": "xf-dev:generate-options-stub",
+      "title": "xf-dev:generate-options-stub",
+      "description": "Generates an option stub file for static analysis",
+      "newSince2314": false,
+      "command": "xf-dev:generate-options-stub",
+      "options": [
+        {
+          "name": "path",
+          "type": "argument",
+          "shortcut": null,
+          "value": "optional",
+          "description": "Path to save the generated stub file"
+        },
+        {
+          "name": "--print",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If enabled, the stub is printed instead of written to a file"
+        },
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Limit the stub to options owned by the given add-on(s). Defaults to core only."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:generate-phpstorm-meta",
+      "addOn": "XF",
+      "nativeId": "xf-dev:generate-phpstorm-meta",
+      "title": "xf-dev:generate-phpstorm-meta",
+      "description": "Generates a .phpstorm.meta.php file for dynamic return type hinting",
+      "newSince2314": false,
+      "command": "xf-dev:generate-phpstorm-meta",
+      "options": [
+        {
+          "name": "path",
+          "type": "argument",
+          "shortcut": null,
+          "value": "optional",
+          "description": "Path to save the generated .phpstorm.meta.php file."
+        },
+        {
+          "name": "--print",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If enabled, prints instead of writing"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:generate-schema-entity",
+      "addOn": "XF",
+      "nativeId": "xf-dev:generate-schema-entity",
+      "title": "xf-dev:generate-schema-entity",
+      "description": "Generates schema code from an entity",
+      "newSince2314": false,
+      "command": "xf-dev:generate-schema-entity",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Identifier for the Entity (Prefix:Type format)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import",
+      "title": "xf-dev:import",
+      "description": "Imports all data from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-activity-summary-definitions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-activity-summary-definitions",
+      "title": "xf-dev:import-activity-summary-definitions",
+      "description": "Imports activity summary definitions from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-activity-summary-definitions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-admin-navigation",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-admin-navigation",
+      "title": "xf-dev:import-admin-navigation",
+      "description": "Imports admin navigation from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-admin-navigation",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-admin-permissions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-admin-permissions",
+      "title": "xf-dev:import-admin-permissions",
+      "description": "Imports admin permissions from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-admin-permissions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-advertising-positions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-advertising-positions",
+      "title": "xf-dev:import-advertising-positions",
+      "description": "Imports advertising positions from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-advertising-positions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-api-scopes",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-api-scopes",
+      "title": "xf-dev:import-api-scopes",
+      "description": "Imports API scopes from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-api-scopes",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-bb-code-media-sites",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-bb-code-media-sites",
+      "title": "xf-dev:import-bb-code-media-sites",
+      "description": "Imports bb code media sites from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-bb-code-media-sites",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-bb-codes",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-bb-codes",
+      "title": "xf-dev:import-bb-codes",
+      "description": "Imports bb codes from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-bb-codes",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-class-extensions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-class-extensions",
+      "title": "xf-dev:import-class-extensions",
+      "description": "Imports class extensions from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-class-extensions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-code-event-listeners",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-code-event-listeners",
+      "title": "xf-dev:import-code-event-listeners",
+      "description": "Imports code event listeners from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-code-event-listeners",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-code-events",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-code-events",
+      "title": "xf-dev:import-code-events",
+      "description": "Imports code events from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-code-events",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-content-types",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-content-types",
+      "title": "xf-dev:import-content-types",
+      "description": "Imports content types from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-content-types",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-cron-entries",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-cron-entries",
+      "title": "xf-dev:import-cron-entries",
+      "description": "Imports cron entries from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-cron-entries",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-help-pages",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-help-pages",
+      "title": "xf-dev:import-help-pages",
+      "description": "Imports help pages from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-help-pages",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-member-stats",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-member-stats",
+      "title": "xf-dev:import-member-stats",
+      "description": "Imports member stats from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-member-stats",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-navigation",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-navigation",
+      "title": "xf-dev:import-navigation",
+      "description": "Imports navigation from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-navigation",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-options",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-options",
+      "title": "xf-dev:import-options",
+      "description": "Imports options from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-options",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-permissions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-permissions",
+      "title": "xf-dev:import-permissions",
+      "description": "Imports permissions from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-permissions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-phrases",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-phrases",
+      "title": "xf-dev:import-phrases",
+      "description": "Imports phrases from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-phrases",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-routes",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-routes",
+      "title": "xf-dev:import-routes",
+      "description": "Imports routes from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-routes",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-style-properties",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-style-properties",
+      "title": "xf-dev:import-style-properties",
+      "description": "Imports style properties from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-style-properties",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-template-modifications",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-template-modifications",
+      "title": "xf-dev:import-template-modifications",
+      "description": "Imports template modifications from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-template-modifications",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-templates",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-templates",
+      "title": "xf-dev:import-templates",
+      "description": "Imports templates from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-templates",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-widget-definitions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-widget-definitions",
+      "title": "xf-dev:import-widget-definitions",
+      "description": "Imports widget definitions from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-widget-definitions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:import-widget-positions",
+      "addOn": "XF",
+      "nativeId": "xf-dev:import-widget-positions",
+      "title": "xf-dev:import-widget-positions",
+      "description": "Imports widget positions from development files",
+      "newSince2314": false,
+      "command": "xf-dev:import-widget-positions",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:info",
+      "addOn": "XF",
+      "nativeId": "xf-dev:info",
+      "title": "xf-dev:info",
+      "description": "Get useful info about this XenForo installation.",
+      "newSince2314": false,
+      "command": "xf-dev:info",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:install-ai-agents",
+      "addOn": "XF",
+      "nativeId": "xf-dev:install-ai-agents",
+      "title": "xf-dev:install-ai-agents",
+      "description": "Install AI agent convention files",
+      "newSince2314": false,
+      "command": "xf-dev:install-ai-agents",
+      "options": [
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Also replace files that were edited and links that point elsewhere"
+        },
+        {
+          "name": "--no-symlinks",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Copy skills into .claude/skills instead of symlinking them"
+        },
+        {
+          "name": "--dry-run",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Show what would be written without making changes"
+        },
+        {
+          "name": "--check",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Make no changes, and fail if the installed files are out of date"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:lint-templates",
+      "addOn": "XF",
+      "nativeId": "xf-dev:lint-templates",
+      "title": "xf-dev:lint-templates",
+      "description": "Validates that all template files compile without errors",
+      "newSince2314": false,
+      "command": "xf-dev:lint-templates",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID to process"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:metadata-clean",
+      "addOn": "XF",
+      "nativeId": "xf-dev:metadata-clean",
+      "title": "xf-dev:metadata-clean",
+      "description": "Cleans up the metadata JSON files and removes missing entries",
+      "newSince2314": false,
+      "command": "xf-dev:metadata-clean",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:metadata-fix",
+      "addOn": "XF",
+      "nativeId": "xf-dev:metadata-fix",
+      "title": "xf-dev:metadata-fix",
+      "description": "Internal use only: Compare metadata files across branches in order to automatically fix conflicts.",
+      "newSince2314": false,
+      "command": "xf-dev:metadata-fix",
+      "options": [
+        {
+          "name": "root",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Path to XF root to compare against."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:metadata-migrate",
+      "addOn": "XF",
+      "nativeId": "xf-dev:metadata-migrate",
+      "title": "xf-dev:metadata-migrate",
+      "description": "Converts development output metadata between the legacy _metadata.json and NDJSON _metadata.jsonl formats",
+      "newSince2314": false,
+      "command": "xf-dev:metadata-migrate",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit conversion to"
+        },
+        {
+          "name": "--to-legacy",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Convert back to the legacy _metadata.json format, for add-ons still developed on older XenForo versions"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:rebuild-caches",
+      "addOn": "XF",
+      "nativeId": "xf-dev:rebuild-caches",
+      "title": "xf-dev:rebuild-caches",
+      "description": "Rebuilds various caches",
+      "newSince2314": false,
+      "command": "xf-dev:rebuild-caches",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:rebuild-metadata",
+      "addOn": "XF",
+      "nativeId": "xf-dev:rebuild-metadata",
+      "title": "xf-dev:rebuild-metadata",
+      "description": "Rebuilds metadata hashes based on file system content",
+      "newSince2314": false,
+      "command": "xf-dev:rebuild-metadata",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:recompile",
+      "addOn": "XF",
+      "nativeId": "xf-dev:recompile",
+      "title": "xf-dev:recompile",
+      "description": "Recompiles all template/phrase data",
+      "newSince2314": false,
+      "command": "xf-dev:recompile",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:recompile-phrases",
+      "addOn": "XF",
+      "nativeId": "xf-dev:recompile-phrases",
+      "title": "xf-dev:recompile-phrases",
+      "description": "Recompiles phrases",
+      "newSince2314": false,
+      "command": "xf-dev:recompile-phrases",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:recompile-style-properties",
+      "addOn": "XF",
+      "nativeId": "xf-dev:recompile-style-properties",
+      "title": "xf-dev:recompile-style-properties",
+      "description": "Recompiles style properties",
+      "newSince2314": false,
+      "command": "xf-dev:recompile-style-properties",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:recompile-templates",
+      "addOn": "XF",
+      "nativeId": "xf-dev:recompile-templates",
+      "title": "xf-dev:recompile-templates",
+      "description": "Recompiles parsed templates",
+      "newSince2314": false,
+      "command": "xf-dev:recompile-templates",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:sync-templates",
+      "addOn": "XF",
+      "nativeId": "xf-dev:sync-templates",
+      "title": "xf-dev:sync-templates",
+      "description": "Syncs the contents of the template files to the DB, applying version number updates",
+      "newSince2314": false,
+      "command": "xf-dev:sync-templates",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on to limit to importing (default: all)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:template-modification-phraser",
+      "addOn": "XF",
+      "nativeId": "xf-dev:template-modification-phraser",
+      "title": "xf-dev:template-modification-phraser",
+      "description": "Analyzes and applies phrase replacements in template modifications",
+      "newSince2314": false,
+      "command": "xf-dev:template-modification-phraser",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID to process"
+        },
+        {
+          "name": "--modification",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Modification id or type:key"
+        },
+        {
+          "name": "--all",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Process all phrasable template modifications for the add-on (default when --modification is omitted)"
+        },
+        {
+          "name": "--phrase-prefix",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Prefix for generated phrase names"
+        },
+        {
+          "name": "--dry-run",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Analyze and preview only; do not apply changes"
+        },
+        {
+          "name": "--yes",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Skip confirmation prompts"
+        },
+        {
+          "name": "--json",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Output as JSON"
+        },
+        {
+          "name": "--preview-lines",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Context lines around each change"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:template-phraser",
+      "addOn": "XF",
+      "nativeId": "xf-dev:template-phraser",
+      "title": "xf-dev:template-phraser",
+      "description": "Analyzes and applies phrase replacements in templates",
+      "newSince2314": false,
+      "command": "xf-dev:template-phraser",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID to process"
+        },
+        {
+          "name": "--template",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Template in type:title format"
+        },
+        {
+          "name": "--all",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Process all phrasable templates for the add-on (default when --template is omitted)"
+        },
+        {
+          "name": "--phrase-prefix",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Prefix for generated phrase names"
+        },
+        {
+          "name": "--dry-run",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Analyze and preview only; do not apply changes"
+        },
+        {
+          "name": "--yes",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Skip confirmation prompts"
+        },
+        {
+          "name": "--json",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Output as JSON"
+        },
+        {
+          "name": "--preview-lines",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Context lines around each change"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:touch-template",
+      "addOn": "XF",
+      "nativeId": "xf-dev:touch-template",
+      "title": "xf-dev:touch-template",
+      "description": "Updates the version number of the specified template",
+      "newSince2314": false,
+      "command": "xf-dev:touch-template",
+      "options": [
+        {
+          "name": "template",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Template name (in type:name format)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:unused-phrase-finder",
+      "addOn": "XF",
+      "nativeId": "xf-dev:unused-phrase-finder",
+      "title": "xf-dev:unused-phrase-finder",
+      "description": "Finds and optionally deletes unused master phrases for an add-on",
+      "newSince2314": false,
+      "command": "xf-dev:unused-phrase-finder",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID to process"
+        },
+        {
+          "name": "--json",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Output as JSON"
+        },
+        {
+          "name": "--show-unknown",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Show unknown used phrase titles in text mode"
+        },
+        {
+          "name": "--delete",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Comma-separated phrase IDs or titles to delete (unused only)"
+        },
+        {
+          "name": "--delete-all",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Delete all currently unused phrases"
+        },
+        {
+          "name": "--yes",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Skip confirmation prompts"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-dev:update-version",
+      "addOn": "XF",
+      "nativeId": "xf-dev:update-version",
+      "title": "xf-dev:update-version",
+      "description": "Updates the XF version to the same version as in the XF files.",
+      "newSince2314": false,
+      "command": "xf-dev:update-version",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf-dev:upgrade-step",
+      "addOn": "XF",
+      "nativeId": "xf-dev:upgrade-step",
+      "title": "xf-dev:upgrade-step",
+      "description": "Runs a specific upgrade step from a specified upgrade class.",
+      "newSince2314": false,
+      "command": "xf-dev:upgrade-step",
+      "options": [
+        {
+          "name": "version",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The upgrade version to execute, e.g. 2000010"
+        },
+        {
+          "name": "step",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The step number to run"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-embed-metadata:conversation-messages",
+      "addOn": "XF",
+      "nativeId": "xf-embed-metadata:conversation-messages",
+      "title": "xf-embed-metadata:conversation-messages",
+      "description": "Rebuilds embed metadata for direct message conversations.",
+      "newSince2314": false,
+      "command": "xf-embed-metadata:conversation-messages",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 1000."
+        },
+        {
+          "name": "--types",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-embed-metadata:posts",
+      "addOn": "XF",
+      "nativeId": "xf-embed-metadata:posts",
+      "title": "xf-embed-metadata:posts",
+      "description": "Rebuilds embed metadata for posts.",
+      "newSince2314": false,
+      "command": "xf-embed-metadata:posts",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 1000."
+        },
+        {
+          "name": "--types",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-embed-metadata:profile-post-comments",
+      "addOn": "XF",
+      "nativeId": "xf-embed-metadata:profile-post-comments",
+      "title": "xf-embed-metadata:profile-post-comments",
+      "description": "Rebuilds embed metadata for profile post comments.",
+      "newSince2314": false,
+      "command": "xf-embed-metadata:profile-post-comments",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 1000."
+        },
+        {
+          "name": "--types",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-embed-metadata:profile-posts",
+      "addOn": "XF",
+      "nativeId": "xf-embed-metadata:profile-posts",
+      "title": "xf-embed-metadata:profile-posts",
+      "description": "Rebuilds embed metadata for profile posts.",
+      "newSince2314": false,
+      "command": "xf-embed-metadata:profile-posts",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 1000."
+        },
+        {
+          "name": "--types",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:activity-summary-definition",
+      "addOn": "XF",
+      "nativeId": "xf-make:activity-summary-definition",
+      "title": "xf-make:activity-summary-definition",
+      "description": "Create an activity summary definition",
+      "newSince2314": false,
+      "command": "xf-make:activity-summary-definition",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Definition ID"
+        },
+        {
+          "name": "--class",
+          "type": "option",
+          "shortcut": "-c",
+          "value": "required",
+          "description": "Definition class"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Definition title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Definition description"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:admin-navigation",
+      "addOn": "XF",
+      "nativeId": "xf-make:admin-navigation",
+      "title": "xf-make:admin-navigation",
+      "description": "Create an admin navigation entry",
+      "newSince2314": false,
+      "command": "xf-make:admin-navigation",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The navigation ID (e.g. \"myNavEntry\" or \"Vendor/Addon:myNavEntry\")"
+        },
+        {
+          "name": "--parent",
+          "type": "option",
+          "shortcut": "-p",
+          "value": "required",
+          "description": "Parent navigation ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Navigation title phrase text"
+        },
+        {
+          "name": "--link",
+          "type": "option",
+          "shortcut": "-l",
+          "value": "required",
+          "description": "Route link"
+        },
+        {
+          "name": "--icon",
+          "type": "option",
+          "shortcut": "-i",
+          "value": "required",
+          "description": "FontAwesome icon class (e.g. \"fa-cloud\")"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        },
+        {
+          "name": "--permission",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Admin permission ID"
+        },
+        {
+          "name": "--hide-no-children",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Hide this entry if it has no visible children"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:admin-permission",
+      "addOn": "XF",
+      "nativeId": "xf-make:admin-permission",
+      "title": "xf-make:admin-permission",
+      "description": "Create an admin permission",
+      "newSince2314": false,
+      "command": "xf-make:admin-permission",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Admin permission ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Permission title"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:advertising-position",
+      "addOn": "XF",
+      "nativeId": "xf-make:advertising-position",
+      "title": "xf-make:advertising-position",
+      "description": "Create an advertising position",
+      "newSince2314": false,
+      "command": "xf-make:advertising-position",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Advertising position ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Position title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Position description"
+        },
+        {
+          "name": "--argument",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Repeatable CSV argument definition: name,required"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the position as inactive"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:api-scope",
+      "addOn": "XF",
+      "nativeId": "xf-make:api-scope",
+      "title": "xf-make:api-scope",
+      "description": "Create an API scope",
+      "newSince2314": false,
+      "command": "xf-make:api-scope",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "API scope ID, such as resource:read"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Scope description"
+        },
+        {
+          "name": "--no-oauth",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Disallow use with OAuth clients"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:bb-code",
+      "addOn": "XF",
+      "nativeId": "xf-make:bb-code",
+      "title": "xf-make:bb-code",
+      "description": "Create a custom BB code",
+      "newSince2314": false,
+      "command": "xf-make:bb-code",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "BB code tag"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "BB code title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "BB code description"
+        },
+        {
+          "name": "--example",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Example input"
+        },
+        {
+          "name": "--output",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Example output"
+        },
+        {
+          "name": "--mode",
+          "type": "option",
+          "shortcut": "-m",
+          "value": "required",
+          "description": "Mode: replace or callback"
+        },
+        {
+          "name": "--has-option",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Option mode: yes, no, or optional"
+        },
+        {
+          "name": "--replace-html",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "HTML replacement"
+        },
+        {
+          "name": "--replace-html-file",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Read HTML replacement from a file"
+        },
+        {
+          "name": "--replace-text",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Text replacement"
+        },
+        {
+          "name": "--callback-class",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Callback class"
+        },
+        {
+          "name": "--callback-method",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Callback method"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the BB code as inactive"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:bb-code-media-site",
+      "addOn": "XF",
+      "nativeId": "xf-make:bb-code-media-site",
+      "title": "xf-make:bb-code-media-site",
+      "description": "Create a BB code media site and its embed template",
+      "newSince2314": false,
+      "command": "xf-make:bb-code-media-site",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Media site ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Site title"
+        },
+        {
+          "name": "--site-url",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Site URL"
+        },
+        {
+          "name": "--match-urls",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Line-separated URL match patterns"
+        },
+        {
+          "name": "--match-regex",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Treat match URLs as regular expressions"
+        },
+        {
+          "name": "--embed-html",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Embed template content"
+        },
+        {
+          "name": "--embed-html-file",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Read embed template content from a file"
+        },
+        {
+          "name": "--cookie-third-parties",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Third parties setting cookies"
+        },
+        {
+          "name": "--unsupported",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Mark the site as unsupported"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the site as inactive"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:cli-command",
+      "addOn": "XF",
+      "nativeId": "xf-make:cli-command",
+      "title": "xf-make:cli-command",
+      "description": "Create a CLI command class",
+      "newSince2314": false,
+      "command": "xf-make:cli-command",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "name",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The command class name (e.g. \"MyCommand\" or \"Import/Users\")"
+        },
+        {
+          "name": "--command-name",
+          "type": "option",
+          "shortcut": "-c",
+          "value": "required",
+          "description": "CLI command name (e.g. \"demo:my-task\"). Auto-generated if not specified."
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Command description"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:code-event",
+      "addOn": "XF",
+      "nativeId": "xf-make:code-event",
+      "title": "xf-make:code-event",
+      "description": "Create a code event",
+      "newSince2314": false,
+      "command": "xf-make:code-event",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Code event ID"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Event description"
+        },
+        {
+          "name": "--hint-description",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Listener hint description"
+        },
+        {
+          "name": "--argument",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Repeatable CSV callback argument: name,type,description"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:content-type-field",
+      "addOn": "XF",
+      "nativeId": "xf-make:content-type-field",
+      "title": "xf-make:content-type-field",
+      "description": "Create a content-type field",
+      "newSince2314": false,
+      "command": "xf-make:content-type-field",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "content-type",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Content type ID"
+        },
+        {
+          "name": "field",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Field name"
+        },
+        {
+          "name": "value",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Field value"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:controller",
+      "addOn": "XF",
+      "nativeId": "xf-make:controller",
+      "title": "xf-make:controller",
+      "description": "Create a new controller class",
+      "newSince2314": false,
+      "command": "xf-make:controller",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "name",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "The type of controller: pub, admin, or api"
+        },
+        {
+          "name": "--admin-permission",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Admin permission to assert and create when missing"
+        },
+        {
+          "name": "--admin-permission-title",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Title for a created admin permission"
+        },
+        {
+          "name": "--api-scope",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Base API scope to assert; the read scope is created when missing"
+        },
+        {
+          "name": "--api-scope-description",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Description for the created read API scope"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:cron",
+      "addOn": "XF",
+      "nativeId": "xf-make:cron",
+      "title": "xf-make:cron",
+      "description": "Create a cron class and register a cron entry",
+      "newSince2314": false,
+      "command": "xf-make:cron",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "entry",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The cron entry ID (e.g. \"Demo/Thing:myCleanUp\" or \"myCleanUp\" with --addon)"
+        },
+        {
+          "name": "--class",
+          "type": "option",
+          "shortcut": "-c",
+          "value": "required",
+          "description": "Callback class name relative to add-on namespace"
+        },
+        {
+          "name": "--method",
+          "type": "option",
+          "shortcut": "-m",
+          "value": "required",
+          "description": "Callback method name (default: same as entry_id)"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Title phrase text (default: humanized entry_id)"
+        },
+        {
+          "name": "--schedule",
+          "type": "option",
+          "shortcut": "-s",
+          "value": "required",
+          "description": "Schedule preset: hourly, daily, weekly, monthly"
+        },
+        {
+          "name": "--hours",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Hours to run (comma-separated, 0-23, or -1 for any)"
+        },
+        {
+          "name": "--minutes",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Minutes to run (comma-separated, 0-59, or -1 for any)"
+        },
+        {
+          "name": "--dom",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Days of month to run (comma-separated, 1-31, or -1 for any)"
+        },
+        {
+          "name": "--dow",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Days of week to run (comma-separated, 0-6 where 0=Sunday, or -1 for any)"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the cron entry as inactive"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:entity",
+      "addOn": "XF",
+      "nativeId": "xf-make:entity",
+      "title": "xf-make:entity",
+      "description": "Create a new entity class",
+      "newSince2314": false,
+      "command": "xf-make:entity",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "name",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+        },
+        {
+          "name": "--finder",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Also create a Finder class"
+        },
+        {
+          "name": "--repository",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Also create a Repository class"
+        },
+        {
+          "name": "--all",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create Entity, Finder, and Repository"
+        },
+        {
+          "name": "--table",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "The database table name"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:extension",
+      "addOn": "XF",
+      "nativeId": "xf-make:extension",
+      "title": "xf-make:extension",
+      "description": "Create a new class extension",
+      "newSince2314": false,
+      "command": "xf-make:extension",
+      "options": [
+        {
+          "name": "base-class",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The class to extend (e.g. \"Demo/Thing:XF/Entity/Thread\" or \"XF/Entity/Thread\" with --addon)"
+        },
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "--execute-order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Execution priority order"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the extension as inactive"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:finder",
+      "addOn": "XF",
+      "nativeId": "xf-make:finder",
+      "title": "xf-make:finder",
+      "description": "Create a new finder class",
+      "newSince2314": false,
+      "command": "xf-make:finder",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "name",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+        },
+        {
+          "name": "--entity",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "The entity class name (short name, e.g., \"Thing\")"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:help-page",
+      "addOn": "XF",
+      "nativeId": "xf-make:help-page",
+      "title": "xf-make:help-page",
+      "description": "Create a help page and its phrases and template",
+      "newSince2314": false,
+      "command": "xf-make:help-page",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Help page ID"
+        },
+        {
+          "name": "--page-name",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "URL portion"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Page title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Page description"
+        },
+        {
+          "name": "--content",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Template content"
+        },
+        {
+          "name": "--content-file",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Read template content from a file"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        },
+        {
+          "name": "--advanced",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Enable advanced mode"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the page as inactive"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:job",
+      "addOn": "XF",
+      "nativeId": "xf-make:job",
+      "title": "xf-make:job",
+      "description": "Create a new job class",
+      "newSince2314": false,
+      "command": "xf-make:job",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "name",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:listener",
+      "addOn": "XF",
+      "nativeId": "xf-make:listener",
+      "title": "xf-make:listener",
+      "description": "Create a listener class and register an event listener",
+      "newSince2314": false,
+      "command": "xf-make:listener",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "event",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The event to listen for (e.g. \"Demo/Thing:app_setup\" or \"app_setup\" with --addon)"
+        },
+        {
+          "name": "--class",
+          "type": "option",
+          "shortcut": "-c",
+          "value": "required",
+          "description": "Callback class name relative to add-on namespace"
+        },
+        {
+          "name": "--method",
+          "type": "option",
+          "shortcut": "-m",
+          "value": "required",
+          "description": "Callback method name (default: camelCase of event_id)"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Description of the listener"
+        },
+        {
+          "name": "--hint",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Hint for the listener (e.g. class name for entity_structure event)"
+        },
+        {
+          "name": "--execute-order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Execution priority order"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the listener as inactive"
+        },
+        {
+          "name": "--event-description",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Create a missing code event with this description"
+        },
+        {
+          "name": "--event-argument",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Repeatable CSV argument for a missing event: name,type,description"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:member-stat",
+      "addOn": "XF",
+      "nativeId": "xf-make:member-stat",
+      "title": "xf-make:member-stat",
+      "description": "Create a member statistic",
+      "newSince2314": false,
+      "command": "xf-make:member-stat",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "key",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Member statistic key"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Statistic title"
+        },
+        {
+          "name": "--sort",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Sort field"
+        },
+        {
+          "name": "--direction",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Sort direction: asc or desc"
+        },
+        {
+          "name": "--limit",
+          "type": "option",
+          "shortcut": "-l",
+          "value": "required",
+          "description": "User limit"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        },
+        {
+          "name": "--cache-lifetime",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Cache lifetime in minutes"
+        },
+        {
+          "name": "--hide-value",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Hide the statistic value"
+        },
+        {
+          "name": "--hide-overview",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Hide from the member overview"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the statistic as inactive"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:navigation",
+      "addOn": "XF",
+      "nativeId": "xf-make:navigation",
+      "title": "xf-make:navigation",
+      "description": "Create a public navigation entry",
+      "newSince2314": false,
+      "command": "xf-make:navigation",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Navigation ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Navigation title"
+        },
+        {
+          "name": "--parent",
+          "type": "option",
+          "shortcut": "-p",
+          "value": "required",
+          "description": "Parent navigation ID"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Navigation type: basic, callback, or node"
+        },
+        {
+          "name": "--link",
+          "type": "option",
+          "shortcut": "-l",
+          "value": "required",
+          "description": "Basic navigation link"
+        },
+        {
+          "name": "--display-condition",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Basic navigation display condition"
+        },
+        {
+          "name": "--callback",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Callback navigation Class::method"
+        },
+        {
+          "name": "--context",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Callback navigation context"
+        },
+        {
+          "name": "--node-id",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Node ID for node navigation"
+        },
+        {
+          "name": "--with-children",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Include child nodes"
+        },
+        {
+          "name": "--node-title",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Use the node title"
+        },
+        {
+          "name": "--attribute",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Repeatable CSV HTML attribute: name,value"
+        },
+        {
+          "name": "--disabled",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the entry as disabled"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:option",
+      "addOn": "XF",
+      "nativeId": "xf-make:option",
+      "title": "xf-make:option",
+      "description": "Create an option and register it with an option group",
+      "newSince2314": false,
+      "command": "xf-make:option",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The option ID (e.g. \"myFeatureEnabled\" or \"Demo/Blog:featureEnabled\")"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Option title text (default: humanized from ID)"
+        },
+        {
+          "name": "--explain",
+          "type": "option",
+          "shortcut": "-e",
+          "value": "required",
+          "description": "Option explanation/description text"
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Data type: string, integer, boolean, array, positive_integer, unsigned_integer, numeric, unsigned_numeric"
+        },
+        {
+          "name": "--format",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Edit format: textbox, textarea, spinbox, onoff, radio, select, checkbox, template, callback, username"
+        },
+        {
+          "name": "--format-params",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Edit format parameters (e.g. key=value pairs for select, or template name)"
+        },
+        {
+          "name": "--default",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Default value (type-appropriate)"
+        },
+        {
+          "name": "--group",
+          "type": "option",
+          "shortcut": "-g",
+          "value": "required",
+          "description": "Option group ID to add this option to"
+        },
+        {
+          "name": "--group-order",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Display order within the group"
+        },
+        {
+          "name": "--group-title",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Create a missing option group with this title"
+        },
+        {
+          "name": "--validation",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Validation callback (Class::method format)"
+        },
+        {
+          "name": "--sub-options",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Sub-options for array type (comma-separated, or * for any)"
+        },
+        {
+          "name": "--advanced",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Mark as an advanced option"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:option-group",
+      "addOn": "XF",
+      "nativeId": "xf-make:option-group",
+      "title": "xf-make:option-group",
+      "description": "Create an option group",
+      "newSince2314": false,
+      "command": "xf-make:option-group",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Option group ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Group title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Group description"
+        },
+        {
+          "name": "--icon",
+          "type": "option",
+          "shortcut": "-i",
+          "value": "required",
+          "description": "Font Awesome 5 Pro icon class"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        },
+        {
+          "name": "--advanced",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Mark the group as advanced"
+        },
+        {
+          "name": "--debug-only",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Show the group only in debug mode"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:permission",
+      "addOn": "XF",
+      "nativeId": "xf-make:permission",
+      "title": "xf-make:permission",
+      "description": "Create a user permission",
+      "newSince2314": false,
+      "command": "xf-make:permission",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "group",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Permission group ID"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Permission ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Permission title"
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Permission type: flag or integer"
+        },
+        {
+          "name": "--interface-group",
+          "type": "option",
+          "shortcut": "-i",
+          "value": "required",
+          "description": "Permission interface group ID"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        },
+        {
+          "name": "--depends-on",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Permission ID this permission depends on"
+        },
+        {
+          "name": "--create-interface-group",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the interface group if missing"
+        },
+        {
+          "name": "--interface-group-title",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Title for a created interface group"
+        },
+        {
+          "name": "--interface-group-order",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Order for a created interface group"
+        },
+        {
+          "name": "--interface-group-moderator",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create a moderator interface group"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:permission-interface-group",
+      "addOn": "XF",
+      "nativeId": "xf-make:permission-interface-group",
+      "title": "xf-make:permission-interface-group",
+      "description": "Create a permission interface group",
+      "newSince2314": false,
+      "command": "xf-make:permission-interface-group",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Interface group ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Group title"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        },
+        {
+          "name": "--moderator",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Mark as a moderator permission group"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:phrase",
+      "addOn": "XF",
+      "nativeId": "xf-make:phrase",
+      "title": "xf-make:phrase",
+      "description": "Create a phrase in the master language",
+      "newSince2314": false,
+      "command": "xf-make:phrase",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "title",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The phrase title (e.g. \"my_addon_welcome\" or \"my_group.welcome_message\")"
+        },
+        {
+          "name": "--text",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "The phrase text content"
+        },
+        {
+          "name": "--text-file",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Read phrase text from a file"
+        },
+        {
+          "name": "--global-cache",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Mark the phrase as globally cached"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:repository",
+      "addOn": "XF",
+      "nativeId": "xf-make:repository",
+      "title": "xf-make:repository",
+      "description": "Create a new repository class",
+      "newSince2314": false,
+      "command": "xf-make:repository",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "name",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:route",
+      "addOn": "XF",
+      "nativeId": "xf-make:route",
+      "title": "xf-make:route",
+      "description": "Create a route and optionally its controller",
+      "newSince2314": false,
+      "command": "xf-make:route",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "prefix",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Route prefix (e.g. \"articles\" or \"Demo/Blog:articles\")"
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Route type: public, admin, or api"
+        },
+        {
+          "name": "--sub-name",
+          "type": "option",
+          "shortcut": "-s",
+          "value": "required",
+          "description": "Sub-route name"
+        },
+        {
+          "name": "--format",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "URL format pattern (e.g. \":int<article_id>/\")"
+        },
+        {
+          "name": "--controller",
+          "type": "option",
+          "shortcut": "-c",
+          "value": "required",
+          "description": "Controller class name (relative to type namespace)"
+        },
+        {
+          "name": "--context",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Route context"
+        },
+        {
+          "name": "--action-prefix",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Action prefix"
+        },
+        {
+          "name": "--no-controller",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Skip controller creation"
+        },
+        {
+          "name": "--navigation-title",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Create a public or admin navigation entry with this title"
+        },
+        {
+          "name": "--navigation-id",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "ID for the created navigation entry"
+        },
+        {
+          "name": "--navigation-parent",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Parent ID for the created navigation entry"
+        },
+        {
+          "name": "--admin-permission",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Admin permission asserted by an admin controller"
+        },
+        {
+          "name": "--admin-permission-title",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Title for a created admin permission"
+        },
+        {
+          "name": "--api-scope",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Base scope asserted by an API controller"
+        },
+        {
+          "name": "--api-scope-description",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Description for the created read API scope"
+        },
+        {
+          "name": "--force-related",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Overwrite existing related code and data artifacts"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:service",
+      "addOn": "XF",
+      "nativeId": "xf-make:service",
+      "title": "xf-make:service",
+      "description": "Create a new service class",
+      "newSince2314": false,
+      "command": "xf-make:service",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "name",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:stub-publish",
+      "addOn": "XF",
+      "nativeId": "xf-make:stub-publish",
+      "title": "xf-make:stub-publish",
+      "description": "Publish stub templates to an add-on for customization",
+      "newSince2314": false,
+      "command": "xf-make:stub-publish",
+      "options": [
+        {
+          "name": "stub",
+          "type": "argument",
+          "shortcut": null,
+          "value": "optional",
+          "description": "Specific stub to publish (e.g. \"entity\", \"controller.pub\")"
+        },
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Target add-on ID"
+        },
+        {
+          "name": "--all",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Publish all stubs"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Overwrite existing stubs"
+        },
+        {
+          "name": "--list",
+          "type": "option",
+          "shortcut": "-l",
+          "value": "none",
+          "description": "List available stubs and their placeholders"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:style-property",
+      "addOn": "XF",
+      "nativeId": "xf-make:style-property",
+      "title": "xf-make:style-property",
+      "description": "Create a style property definition",
+      "newSince2314": false,
+      "command": "xf-make:style-property",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "name",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Property name"
+        },
+        {
+          "name": "--group",
+          "type": "option",
+          "shortcut": "-g",
+          "value": "required",
+          "description": "Style property group"
+        },
+        {
+          "name": "--group-title",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Create a missing group with this title"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Property title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Property description"
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Property type: value or css"
+        },
+        {
+          "name": "--value-type",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Value editor type"
+        },
+        {
+          "name": "--value",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Default value"
+        },
+        {
+          "name": "--css-components",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Comma-separated CSS components"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        },
+        {
+          "name": "--variations",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Enable style variations"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:style-property-group",
+      "addOn": "XF",
+      "nativeId": "xf-make:style-property-group",
+      "title": "xf-make:style-property-group",
+      "description": "Create a master style-property group",
+      "newSince2314": false,
+      "command": "xf-make:style-property-group",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Style-property group name"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Group title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Group description"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Display order"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:template",
+      "addOn": "XF",
+      "nativeId": "xf-make:template",
+      "title": "xf-make:template",
+      "description": "Create a template in the master style",
+      "newSince2314": false,
+      "command": "xf-make:template",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "title",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "The template title (e.g. \"my_addon_page\" or \"widget_sidebar\")"
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Template type: public, admin, email"
+        },
+        {
+          "name": "--content",
+          "type": "option",
+          "shortcut": "-c",
+          "value": "required",
+          "description": "Template content (optional)"
+        },
+        {
+          "name": "--content-file",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Read template content from a file"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:template-modification",
+      "addOn": "XF",
+      "nativeId": "xf-make:template-modification",
+      "title": "xf-make:template-modification",
+      "description": "Create a template modification",
+      "newSince2314": false,
+      "command": "xf-make:template-modification",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "key",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Modification key"
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Template type: public, admin, or email"
+        },
+        {
+          "name": "--template",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Target template title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Modification description"
+        },
+        {
+          "name": "--action",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Action: str_replace, preg_replace, or callback"
+        },
+        {
+          "name": "--find",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Find expression"
+        },
+        {
+          "name": "--find-file",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Read the find expression from a file"
+        },
+        {
+          "name": "--replace",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Replacement text or callback"
+        },
+        {
+          "name": "--replace-file",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Read replacement text from a file"
+        },
+        {
+          "name": "--order",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Execution order"
+        },
+        {
+          "name": "--disabled",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the modification as disabled"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:widget-definition",
+      "addOn": "XF",
+      "nativeId": "xf-make:widget-definition",
+      "title": "xf-make:widget-definition",
+      "description": "Create a widget definition",
+      "newSince2314": false,
+      "command": "xf-make:widget-definition",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Definition ID"
+        },
+        {
+          "name": "--class",
+          "type": "option",
+          "shortcut": "-c",
+          "value": "required",
+          "description": "Widget class"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Definition title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Definition description"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-make:widget-position",
+      "addOn": "XF",
+      "nativeId": "xf-make:widget-position",
+      "title": "xf-make:widget-position",
+      "description": "Create a widget position",
+      "newSince2314": false,
+      "command": "xf-make:widget-position",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on ID (not required if using AddOn:Name format)"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Force operation even if target exists"
+        },
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Widget position ID"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Position title"
+        },
+        {
+          "name": "--description",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Position description"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Create the position as inactive"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:attachment-optimization",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:attachment-optimization",
+      "title": "xf-rebuild:attachment-optimization",
+      "description": "Optimizes attachments to WebP format.",
+      "newSince2314": false,
+      "command": "xf-rebuild:attachment-optimization",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:attachment-thumbnails",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:attachment-thumbnails",
+      "title": "xf-rebuild:attachment-thumbnails",
+      "description": "Rebuilds attachment thumbnails",
+      "newSince2314": false,
+      "command": "xf-rebuild:attachment-thumbnails",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:avatar-optimization",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:avatar-optimization",
+      "title": "xf-rebuild:avatar-optimization",
+      "description": "Optimizes avatars to WebP format.",
+      "newSince2314": false,
+      "command": "xf-rebuild:avatar-optimization",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:forums",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:forums",
+      "title": "xf-rebuild:forums",
+      "description": "Rebuilds forum counters.",
+      "newSince2314": false,
+      "command": "xf-rebuild:forums",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:icon-usage",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:icon-usage",
+      "title": "xf-rebuild:icon-usage",
+      "description": "Analyzes icon usage and rebuilds sprites.",
+      "newSince2314": false,
+      "command": "xf-rebuild:icon-usage",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:message-counts",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:message-counts",
+      "title": "xf-rebuild:message-counts",
+      "description": "Rebuilds user message counts.",
+      "newSince2314": false,
+      "command": "xf-rebuild:message-counts",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:profile-banner-optimization",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:profile-banner-optimization",
+      "title": "xf-rebuild:profile-banner-optimization",
+      "description": "Optimizes profile banners to WebP format.",
+      "newSince2314": false,
+      "command": "xf-rebuild:profile-banner-optimization",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:reaction-score",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:reaction-score",
+      "title": "xf-rebuild:reaction-score",
+      "description": "Rebuilds user reaction score.",
+      "newSince2314": false,
+      "command": "xf-rebuild:reaction-score",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:search",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:search",
+      "title": "xf-rebuild:search",
+      "description": "Rebuilds the search index.",
+      "newSince2314": false,
+      "command": "xf-rebuild:search",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        },
+        {
+          "name": "--type",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Content type to rebuild search index for. Default: all"
+        },
+        {
+          "name": "--truncate",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Delete the existing index before rebuilding. Default: false"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:sitemap",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:sitemap",
+      "title": "xf-rebuild:sitemap",
+      "description": "Rebuilds XML sitemap.",
+      "newSince2314": false,
+      "command": "xf-rebuild:sitemap",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:stats",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:stats",
+      "title": "xf-rebuild:stats",
+      "description": "Rebuilds daily statistics.",
+      "newSince2314": false,
+      "command": "xf-rebuild:stats",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        },
+        {
+          "name": "--delete",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Delete existing cached data. Default: false"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:threads",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:threads",
+      "title": "xf-rebuild:threads",
+      "description": "Rebuilds thread counters.",
+      "newSince2314": false,
+      "command": "xf-rebuild:threads",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        },
+        {
+          "name": "--position_rebuild",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Rebuild position and post counters. This will slow the process down and is only needed if posts are shown in an incorrect order or to show users when they have posted in a thread. Default: false"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf-rebuild:users",
+      "addOn": "XF",
+      "nativeId": "xf-rebuild:users",
+      "title": "xf-rebuild:users",
+      "description": "Rebuilds user counters and caches.",
+      "newSince2314": false,
+      "command": "xf-rebuild:users",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:addon-disable",
+      "addOn": "XF",
+      "nativeId": "xf:addon-disable",
+      "title": "xf:addon-disable",
+      "description": "Disables the specified add-on. If no add-on ID is provided, all enabled add-ons will be disabled.",
+      "newSince2314": false,
+      "command": "xf:addon-disable",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "optional",
+          "description": "Add-On ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:addon-enable",
+      "addOn": "XF",
+      "nativeId": "xf:addon-enable",
+      "title": "xf:addon-enable",
+      "description": "Enable the specified add-on. If no add-on ID is provided, all disabled add-ons will be enabled.",
+      "newSince2314": false,
+      "command": "xf:addon-enable",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "optional",
+          "description": "Add-On ID"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:addon-install",
+      "addOn": "XF",
+      "nativeId": "xf:addon-install",
+      "title": "xf:addon-install",
+      "description": "Installs the specified add-on",
+      "newSince2314": false,
+      "command": "xf:addon-install",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-On ID or path to add-on zip file"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Skip verifying that the add-on is installable"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:addon-list",
+      "addOn": "XF",
+      "nativeId": "xf:addon-list",
+      "title": "xf:addon-list",
+      "description": "Lists installed add-ons",
+      "newSince2314": false,
+      "command": "xf:addon-list",
+      "options": [
+        {
+          "name": "--active",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Only show active add-ons"
+        },
+        {
+          "name": "--inactive",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Only show inactive add-ons"
+        },
+        {
+          "name": "--json",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Output as JSON"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:addon-rebuild",
+      "addOn": "XF",
+      "nativeId": "xf:addon-rebuild",
+      "title": "xf:addon-rebuild",
+      "description": "Rebuilds the specified add-on data.",
+      "newSince2314": false,
+      "command": "xf:addon-rebuild",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-On ID"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Skip verifying that the add-on is rebuildable"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:addon-uninstall",
+      "addOn": "XF",
+      "nativeId": "xf:addon-uninstall",
+      "title": "xf:addon-uninstall",
+      "description": "Uninstalls the specified add-on",
+      "newSince2314": false,
+      "command": "xf:addon-uninstall",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-On ID"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Skip verifying that the add-on is uninstallable"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:addon-upgrade",
+      "addOn": "XF",
+      "nativeId": "xf:addon-upgrade",
+      "title": "xf:addon-upgrade",
+      "description": "Upgrades the specified add-on",
+      "newSince2314": false,
+      "command": "xf:addon-upgrade",
+      "options": [
+        {
+          "name": "id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-On ID or path to add-on zip file"
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Skip verifying that the add-on is upgradeable"
+        },
+        {
+          "name": "--skip-unavailable",
+          "type": "option",
+          "shortcut": "-s",
+          "value": "none",
+          "description": "Skip add-on if not installed, cannot be upgraded, or is disabled."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:convert-search-innodb",
+      "addOn": "XF",
+      "nativeId": "xf:convert-search-innodb",
+      "title": "xf:convert-search-innodb",
+      "description": null,
+      "newSince2314": false,
+      "command": "xf:convert-search-innodb",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf:convert-utf8mb4",
+      "addOn": "XF",
+      "nativeId": "xf:convert-utf8mb4",
+      "title": "xf:convert-utf8mb4",
+      "description": "Converts XenForo tables to utf8mb4",
+      "newSince2314": false,
+      "command": "xf:convert-utf8mb4",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf:file-check",
+      "addOn": "XF",
+      "nativeId": "xf:file-check",
+      "title": "xf:file-check",
+      "description": "Performs a file health check",
+      "newSince2314": false,
+      "command": "xf:file-check",
+      "options": [
+        {
+          "name": "--addon",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "Add-on to limit to checking (default: all)"
+        },
+        {
+          "name": "--log-results",
+          "type": "option",
+          "shortcut": "-l",
+          "value": "none",
+          "description": "Log file health check results. This produces no command output and cannot be used with --addon option."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:file-clean-up",
+      "addOn": "XF",
+      "nativeId": "xf:file-clean-up",
+      "title": "xf:file-clean-up",
+      "description": "Cleans up legacy files which are no longer used.",
+      "newSince2314": false,
+      "command": "xf:file-clean-up",
+      "options": [
+        {
+          "name": "addon",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Add-on ID to clean up for"
+        },
+        {
+          "name": "--dry-run",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "List files to be deleted without taking any action."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:import",
+      "addOn": "XF",
+      "nativeId": "xf:import",
+      "title": "xf:import",
+      "description": "Executes an import configured via the control panel",
+      "newSince2314": false,
+      "command": "xf:import",
+      "options": [
+        {
+          "name": "--processes",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "If provided and set to a value more than 1, the importer will execute in parallel with this many processes."
+        },
+        {
+          "name": "--finalize",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If set, the import will be automatically finalized when the data import step completes."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:import-finalize",
+      "addOn": "XF",
+      "nativeId": "xf:import-finalize",
+      "title": "xf:import-finalize",
+      "description": "Finalize an import configured via the control panel",
+      "newSince2314": false,
+      "command": "xf:import-finalize",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf:install",
+      "addOn": "XF",
+      "nativeId": "xf:install",
+      "title": "xf:install",
+      "description": "Installs XenForo",
+      "newSince2314": false,
+      "command": "xf:install",
+      "options": [
+        {
+          "name": "--user",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Name of the administrator user (default: Admin)"
+        },
+        {
+          "name": "--password",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Password of the administrator user"
+        },
+        {
+          "name": "--email",
+          "type": "option",
+          "shortcut": null,
+          "value": "optional",
+          "description": "Primary board email and email for administrator user (default: (empty))"
+        },
+        {
+          "name": "--title",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Board title (default: XenForo)"
+        },
+        {
+          "name": "--url",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Board URL (default: http://localhost)"
+        },
+        {
+          "name": "--skip-statistics",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If set, the question to opt into anonymous server statistics collection will be skipped."
+        },
+        {
+          "name": "--clear",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If set, existing application tables will be cleared before installing. If not set and tables are found, an error will be triggered."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:rebuild-master-data",
+      "addOn": "XF",
+      "nativeId": "xf:rebuild-master-data",
+      "title": "xf:rebuild-master-data",
+      "description": "Rebuilds the core XF master data.",
+      "newSince2314": false,
+      "command": "xf:rebuild-master-data",
+      "options": []
+    },
+    {
+      "id": "cli:XF:xf:repair-db",
+      "addOn": "XF",
+      "nativeId": "xf:repair-db",
+      "title": "xf:repair-db",
+      "description": "Fixes missing database tables",
+      "newSince2314": false,
+      "command": "xf:repair-db",
+      "options": [
+        {
+          "name": "--fix",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If set, any missing tables will be created. Without this, missing tables will just be listed."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:run-jobs",
+      "addOn": "XF",
+      "nativeId": "xf:run-jobs",
+      "title": "xf:run-jobs",
+      "description": "Runs any outstanding jobs.",
+      "newSince2314": false,
+      "command": "xf:run-jobs",
+      "options": [
+        {
+          "name": "--max-execution-time",
+          "type": "option",
+          "shortcut": null,
+          "value": "optional",
+          "description": "Sets a max execution time in seconds. Use 0 to run until all jobs have completed."
+        },
+        {
+          "name": "--wait",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Waits for more jobs until the max execution time has been reached. This option has no effect if the max execution time is 0."
+        },
+        {
+          "name": "--manual-only",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Ensures that only manually triggered jobs are run"
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:style-archive-export",
+      "addOn": "XF",
+      "nativeId": "xf:style-archive-export",
+      "title": "xf:style-archive-export",
+      "description": "Exports the specified style to an archive.",
+      "newSince2314": false,
+      "command": "xf:style-archive-export",
+      "options": [
+        {
+          "name": "style-id",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Style ID"
+        },
+        {
+          "name": "--destination",
+          "type": "option",
+          "shortcut": "-d",
+          "value": "required",
+          "description": "Destination to store the exported archive. Default: current working directory."
+        },
+        {
+          "name": "--addon-id",
+          "type": "option",
+          "shortcut": "-a",
+          "value": "required",
+          "description": "If specified, only templates and properties of the specified style will be exported."
+        },
+        {
+          "name": "--independent",
+          "type": "option",
+          "shortcut": "-i",
+          "value": "required",
+          "description": "If selected, any customizations in parent styles will be included as if they were made in this style."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:style-archive-import",
+      "addOn": "XF",
+      "nativeId": "xf:style-archive-import",
+      "title": "xf:style-archive-import",
+      "description": "Imports a style from a specified style archive path. By default imported as new style with no parent.",
+      "newSince2314": false,
+      "command": "xf:style-archive-import",
+      "options": [
+        {
+          "name": "archive",
+          "type": "argument",
+          "shortcut": null,
+          "value": "required",
+          "description": "Path to valid style archive (Zip)."
+        },
+        {
+          "name": "--target",
+          "type": "option",
+          "shortcut": "-t",
+          "value": "required",
+          "description": "Import the style as a child or overwrite an existing style."
+        },
+        {
+          "name": "--parent-style-id",
+          "type": "option",
+          "shortcut": "-p",
+          "value": "required",
+          "description": "Import as a child of the specified style. Set to 0 for \"No parent\"."
+        },
+        {
+          "name": "--overwrite-style-id",
+          "type": "option",
+          "shortcut": "-o",
+          "value": "required",
+          "description": "Import and overwrite the specified style."
+        },
+        {
+          "name": "--force",
+          "type": "option",
+          "shortcut": "-f",
+          "value": "none",
+          "description": "Skip import checks."
+        }
+      ]
+    },
+    {
+      "id": "cli:XF:xf:upgrade",
+      "addOn": "XF",
+      "nativeId": "xf:upgrade",
+      "title": "xf:upgrade",
+      "description": "Upgrades XenForo",
+      "newSince2314": false,
+      "command": "xf:upgrade",
+      "options": [
+        {
+          "name": "--skip-statistics",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "If set (and not already configured), the question to opt into anonymous server statistics collection will be skipped."
+        }
+      ]
+    },
+    {
+      "id": "cli:XFMG:xf-rebuild:xfmg-album-thumbs",
+      "addOn": "XFMG",
+      "nativeId": "xf-rebuild:xfmg-album-thumbs",
+      "title": "xf-rebuild:xfmg-album-thumbs",
+      "description": "Rebuilds album thumbnails.",
+      "newSince2314": false,
+      "command": "xf-rebuild:xfmg-album-thumbs",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XFMG:xf-rebuild:xfmg-albums",
+      "addOn": "XFMG",
+      "nativeId": "xf-rebuild:xfmg-albums",
+      "title": "xf-rebuild:xfmg-albums",
+      "description": "Rebuilds album counters.",
+      "newSince2314": false,
+      "command": "xf-rebuild:xfmg-albums",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XFMG:xf-rebuild:xfmg-media-items",
+      "addOn": "XFMG",
+      "nativeId": "xf-rebuild:xfmg-media-items",
+      "title": "xf-rebuild:xfmg-media-items",
+      "description": "Rebuilds media item counters.",
+      "newSince2314": false,
+      "command": "xf-rebuild:xfmg-media-items",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XFMG:xf-rebuild:xfmg-media-thumbs",
+      "addOn": "XFMG",
+      "nativeId": "xf-rebuild:xfmg-media-thumbs",
+      "title": "xf-rebuild:xfmg-media-thumbs",
+      "description": "Rebuilds media item thumbnails.",
+      "newSince2314": false,
+      "command": "xf-rebuild:xfmg-media-thumbs",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XFMG:xf-rebuild:xfmg-user-counts",
+      "addOn": "XFMG",
+      "nativeId": "xf-rebuild:xfmg-user-counts",
+      "title": "xf-rebuild:xfmg-user-counts",
+      "description": "Rebuilds media related user counters.",
+      "newSince2314": false,
+      "command": "xf-rebuild:xfmg-user-counts",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XFRM:xf-embed-metadata:xfrm-resource-updates",
+      "addOn": "XFRM",
+      "nativeId": "xf-embed-metadata:xfrm-resource-updates",
+      "title": "xf-embed-metadata:xfrm-resource-updates",
+      "description": "Rebuilds embed metadata for resource updates.",
+      "newSince2314": false,
+      "command": "xf-embed-metadata:xfrm-resource-updates",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 1000."
+        },
+        {
+          "name": "--types",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+        }
+      ]
+    },
+    {
+      "id": "cli:XFRM:xf-rebuild:xfrm-icon-optimization",
+      "addOn": "XFRM",
+      "nativeId": "xf-rebuild:xfrm-icon-optimization",
+      "title": "xf-rebuild:xfrm-icon-optimization",
+      "description": "Optimizes icons to WebP format.",
+      "newSince2314": false,
+      "command": "xf-rebuild:xfrm-icon-optimization",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XFRM:xf-rebuild:xfrm-resource-items",
+      "addOn": "XFRM",
+      "nativeId": "xf-rebuild:xfrm-resource-items",
+      "title": "xf-rebuild:xfrm-resource-items",
+      "description": "Rebuilds resource item counters.",
+      "newSince2314": false,
+      "command": "xf-rebuild:xfrm-resource-items",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    },
+    {
+      "id": "cli:XFRM:xf-rebuild:xfrm-user-resource-counts",
+      "addOn": "XFRM",
+      "nativeId": "xf-rebuild:xfrm-user-resource-counts",
+      "title": "xf-rebuild:xfrm-user-resource-counts",
+      "description": "Rebuilds resource related user counters.",
+      "newSince2314": false,
+      "command": "xf-rebuild:xfrm-user-resource-counts",
+      "options": [
+        {
+          "name": "--log-queries",
+          "type": "option",
+          "shortcut": null,
+          "value": "required",
+          "description": "Enable query logger for this job. true / false Default: false"
+        },
+        {
+          "name": "--batch",
+          "type": "option",
+          "shortcut": "-b",
+          "value": "required",
+          "description": "Batch size for this job. Default: 500."
+        },
+        {
+          "name": "--resume",
+          "type": "option",
+          "shortcut": null,
+          "value": "none",
+          "description": null
+        }
+      ]
+    }
+  ],
+  "missingPhrases": []
+}
