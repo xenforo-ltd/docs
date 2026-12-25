@@ -8,7 +8,7 @@ const STRING = /'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*"/.source;
  * @param {string} code
  * @returns {string}
  */
-function stripComments(code) {
+export function stripComments(code) {
   return code.replace(
     new RegExp(`(${STRING})|//[^\\n]*|#(?!\\[)[^\\n]*|/\\*[\\s\\S]*?\\*/`, "g"),
     (_match, /** @type {unknown} */ string) =>
@@ -128,4 +128,55 @@ export function parseClass(source) {
     isAbstract: Boolean(abstract),
     methods,
   };
+}
+
+/**
+ * @param {string} source The contents of a PHP file.
+ * @param {string} property Such as `defaultFilters`.
+ * @returns {[string, string][]} The `'name' => 'value'` pairs of its array.
+ */
+export function propertyPairs(source, property) {
+  const code = stripComments(source);
+  const start = new RegExp(`\\$${property}\\s*=\\s*\\[`).exec(code);
+  if (!start) {
+    return [];
+  }
+  const open = start.index + start[0].length - 1;
+
+  return [
+    ...code
+      .slice(open, closing(code, open))
+      .matchAll(/'(\w+)'\s*=>\s*'(\w+)'/g),
+  ].map(([, name, value]) => [name, value]);
+}
+
+/**
+ * The prose of a doc comment: its summary and any `@deprecated` note. Type
+ * annotations are left out.
+ *
+ * @param {string} comment Without the comment markers at either end.
+ * @returns {string | null}
+ */
+export function commentText(comment) {
+  const lines = comment
+    .split("\n")
+    .map((line) => line.replace(/^\s*(?:\*|\/\/)?/, "").trim());
+  const tag = lines.findIndex((line) => line.startsWith("@"));
+  const summary = tag === -1 ? lines : lines.slice(0, tag);
+  const deprecated = lines.filter((line) => line.startsWith("@deprecated"));
+
+  return [...summary, ...deprecated].filter(Boolean).join(" ") || null;
+}
+
+/**
+ * @param {string} source The contents of a PHP file.
+ * @param {string} method
+ * @returns {string | null} The text of the method's doc comment.
+ */
+export function methodDescription(source, method) {
+  const found = new RegExp(
+    `/\\*\\*((?:(?!\\*/)[\\s\\S])*)\\*/\\s*(?:(?:public|protected|static)\\s+)*function\\s+${method}\\b`,
+  ).exec(source);
+
+  return found ? commentText(found[1]) : null;
 }

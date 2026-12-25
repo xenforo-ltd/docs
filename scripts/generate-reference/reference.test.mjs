@@ -19,12 +19,16 @@ import * as cli from "./cli.mjs";
 import * as codeEvents from "./code-events.mjs";
 import * as criteria from "./criteria.mjs";
 import * as cron from "./cron.mjs";
+import * as entityColumnTypes from "./entity-column-types.mjs";
 import { ADD_ONS as IN_SCOPE, buildKind, generateReference } from "./index.mjs";
 import * as options from "./options.mjs";
 import * as permissions from "./permissions.mjs";
 import * as routes from "./routes.mjs";
 import { fsSource } from "./source.mjs";
 import * as styleProperties from "./style-properties.mjs";
+import * as templateFilters from "./template-filters.mjs";
+import * as templateFunctions from "./template-functions.mjs";
+import * as templateTags from "./template-tags.mjs";
 import * as widgets from "./widgets.mjs";
 
 const FIXTURES = fileURLToPath(new URL("fixtures/source", import.meta.url));
@@ -250,6 +254,78 @@ describe("other kinds", () => {
   });
 });
 
+describe("template syntax", () => {
+  it("reads templater, compiler and add-on functions", () => {
+    const file = build(templateFunctions);
+    assert.deepEqual(
+      file.items.map((found) => found.id),
+      [
+        "template-function:XF:anon_referer",
+        "template-function:XF:date",
+        "template-function:XF:empty",
+        "template-function:XF:phrase",
+        "template-function:XFMG:xfmg_thumbnail",
+      ],
+    );
+    const date = item(file, "template-function:XF:date");
+    assert.equal(date.method, "XF\\Template\\Templater::fnDate");
+    assert.equal(date.description, "Formats a date.");
+    assert.equal(
+      item(file, "template-function:XF:anon_referer").description,
+      "@deprecated use a rel attribute instead",
+    );
+    assert.equal(item(file, "template-function:XF:empty").description, null);
+    assert.equal(
+      item(file, "template-function:XF:phrase").method,
+      "XF\\Template\\Compiler\\Func\\Phrase::compile",
+    );
+    assert.equal(
+      item(file, "template-function:XFMG:xfmg_thumbnail").method,
+      "XFMG\\Template\\TemplaterSetup::fnThumbnail",
+    );
+  });
+
+  it("reads filters", () => {
+    const file = build(templateFilters);
+    assert.equal(file.items.length, 1);
+    assert.equal(
+      item(file, "template-filter:XF:raw").method,
+      "XF\\Template\\Templater::filterRaw",
+    );
+  });
+
+  it("reads tags and their classes", () => {
+    const file = build(templateTags);
+    assert.deepEqual(
+      file.items.map((found) => found.nativeId),
+      ["checkbox", "checkboxrow", "if"],
+    );
+    const tag = item(file, "template-tag:XF:checkbox");
+    assert.equal(tag.title, "xf:checkbox");
+    assert.equal(tag.class, "XF\\Template\\Compiler\\Tag\\CheckBoxRow");
+  });
+});
+
+describe("entity column types", () => {
+  it("reads the type constants and their comments", () => {
+    const file = build(entityColumnTypes);
+    assert.deepEqual(
+      file.items.map((found) => found.nativeId),
+      ["BOOL", "INT", "LIST_ARRAY", "SERIALIZED_ARRAY"],
+    );
+    assert.equal(item(file, "entity-column-type:XF:BOOL").value, 0x10004);
+    assert.equal(item(file, "entity-column-type:XF:INT").description, null);
+    assert.equal(
+      item(file, "entity-column-type:XF:LIST_ARRAY").description,
+      "A general purpose list. Not for entities.",
+    );
+    assert.equal(
+      item(file, "entity-column-type:XF:SERIALIZED_ARRAY").description,
+      "@deprecated - use JSON_ARRAY instead",
+    );
+  });
+});
+
 describe("cli", () => {
   it("resolves names, descriptions and options through inheritance", () => {
     const file = build(cli);
@@ -365,11 +441,15 @@ describe("generateReference", () => {
       "code-events.json",
       "criteria.json",
       "cron.json",
+      "entity-column-types.json",
       "options.json",
       "permissions.json",
       "routes.json",
       "source.json",
       "style-properties.json",
+      "template-filters.json",
+      "template-functions.json",
+      "template-tags.json",
       "widgets.json",
     ]);
     const source = readJson(files.get("source.json"));

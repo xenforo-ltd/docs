@@ -1,0 +1,123 @@
+{
+  "kind": "entity-column-type",
+  "items": [
+    {
+      "id": "entity-column-type:XF:BINARY",
+      "addOn": "XF",
+      "nativeId": "BINARY",
+      "title": "BINARY",
+      "description": null,
+      "newSince2314": false,
+      "value": 6
+    },
+    {
+      "id": "entity-column-type:XF:BOOL",
+      "addOn": "XF",
+      "nativeId": "BOOL",
+      "title": "BOOL",
+      "description": null,
+      "newSince2314": false,
+      "value": 65540
+    },
+    {
+      "id": "entity-column-type:XF:FLOAT",
+      "addOn": "XF",
+      "nativeId": "FLOAT",
+      "title": "FLOAT",
+      "description": null,
+      "newSince2314": false,
+      "value": 3
+    },
+    {
+      "id": "entity-column-type:XF:INT",
+      "addOn": "XF",
+      "nativeId": "INT",
+      "title": "INT",
+      "description": null,
+      "newSince2314": false,
+      "value": 1
+    },
+    {
+      "id": "entity-column-type:XF:JSON",
+      "addOn": "XF",
+      "nativeId": "JSON",
+      "title": "JSON",
+      "description": null,
+      "newSince2314": false,
+      "value": 65545
+    },
+    {
+      "id": "entity-column-type:XF:JSON_ARRAY",
+      "addOn": "XF",
+      "nativeId": "JSON_ARRAY",
+      "title": "JSON_ARRAY",
+      "description": null,
+      "newSince2314": false,
+      "value": 65552
+    },
+    {
+      "id": "entity-column-type:XF:LIST_ARRAY",
+      "addOn": "XF",
+      "nativeId": "LIST_ARRAY",
+      "title": "LIST_ARRAY",
+      "description": "This is a general purpose list. This isn't directly applicable to entities as it does not define an encoding or decoding process. It can be used by the value formatter/array validator system which uses these types.",
+      "newSince2314": false,
+      "value": 65555
+    },
+    {
+      "id": "entity-column-type:XF:LIST_COMMA",
+      "addOn": "XF",
+      "nativeId": "LIST_COMMA",
+      "title": "LIST_COMMA",
+      "description": null,
+      "newSince2314": false,
+      "value": 65554
+    },
+    {
+      "id": "entity-column-type:XF:LIST_LINES",
+      "addOn": "XF",
+      "nativeId": "LIST_LINES",
+      "title": "LIST_LINES",
+      "description": null,
+      "newSince2314": false,
+      "value": 65553
+    },
+    {
+      "id": "entity-column-type:XF:SERIALIZED",
+      "addOn": "XF",
+      "nativeId": "SERIALIZED",
+      "title": "SERIALIZED",
+      "description": null,
+      "newSince2314": false,
+      "value": 65543
+    },
+    {
+      "id": "entity-column-type:XF:SERIALIZED_ARRAY",
+      "addOn": "XF",
+      "nativeId": "SERIALIZED_ARRAY",
+      "title": "SERIALIZED_ARRAY",
+      "description": "@deprecated - use JSON_ARRAY instead",
+      "newSince2314": false,
+      "value": 65544
+    },
+    {
+      "id": "entity-column-type:XF:STR",
+      "addOn": "XF",
+      "nativeId": "STR",
+      "title": "STR",
+      "description": null,
+      "newSince2314": false,
+      "value": 5
+    },
+    {
+      "id": "entity-column-type:XF:UINT",
+      "addOn": "XF",
+      "nativeId": "UINT",
+      "title": "UINT",
+      "description": null,
+      "newSince2314": false,
+      "value": 2
+    }
+  ],
+  "missingPhrases": []
+}

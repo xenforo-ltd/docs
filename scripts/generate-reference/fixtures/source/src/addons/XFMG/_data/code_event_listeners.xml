@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<code_event_listeners>
+  <listener event_id="templater_setup" callback_class="XFMG\Listener" callback_method="templaterSetup" active="1"/>
+  <listener event_id="app_setup" callback_class="XFMG\Listener" callback_method="appSetup" active="1"/>
+</code_event_listeners>

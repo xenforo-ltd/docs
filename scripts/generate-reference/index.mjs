@@ -11,12 +11,16 @@ import * as cli from "./cli.mjs";
 import * as codeEvents from "./code-events.mjs";
 import * as criteria from "./criteria.mjs";
 import * as cron from "./cron.mjs";
+import * as entityColumnTypes from "./entity-column-types.mjs";
 import * as options from "./options.mjs";
 import * as permissions from "./permissions.mjs";
 import { createLookup, loadPhrases } from "./phrases.mjs";
 import * as routes from "./routes.mjs";
 import { fsSource, git, gitSource } from "./source.mjs";
 import * as styleProperties from "./style-properties.mjs";
+import * as templateFilters from "./template-filters.mjs";
+import * as templateFunctions from "./template-functions.mjs";
+import * as templateTags from "./template-tags.mjs";
 import * as widgets from "./widgets.mjs";
 
 export const ADD_ONS = [
@@ -69,10 +73,14 @@ const KINDS = [
   codeEvents,
   criteria,
   cron,
+  entityColumnTypes,
   options,
   permissions,
   routes,
   styleProperties,
+  templateFilters,
+  templateFunctions,
+  templateTags,
   widgets,
 ];
 
