@@ -168,8 +168,9 @@ reply, never in a pull request or the repository.
 
 - `pnpm lint` and `pnpm build` must pass before you finish.
 - **Coverage check** (`pnpm check:coverage`): fails when an inventory item has
-  no page, when a page's `covers` names an id that isn't in the inventory, or
-  when a page has no `type`. `pnpm lint` runs it as a report
+  no home page or more than one, when a page's `covers` names an id that isn't
+  in the inventory, or when a page has no `type` or one that isn't a page type.
+  Only pages with a page type count as homes. `pnpm lint` runs it as a report
   (`pnpm lint:coverage`) until every page is written.
 - **Redirect check** (coming, part of `pnpm build`): builds `build/_redirects`
   from every page's `replaces`, and fails when an old URL in

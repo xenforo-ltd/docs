@@ -142,13 +142,66 @@ describe("checkCoverage", () => {
     assert.deepEqual(result.duplicated, []);
   });
 
-  it("allows two pages to cover one id and lists it", (t) => {
+  it("reports an id that two pages cover, with the pages", (t) => {
     const result = checkCoverage(
       fixture(t, { "a.md": page("option:XF:a"), "b.md": page("option:XF:a") }),
     );
 
     assert.deepEqual(result.unknown, []);
-    assert.deepEqual(result.duplicated, ["option:XF:a"]);
+    assert.deepEqual(result.duplicated, [
+      { id: "option:XF:a", pages: ["a.md", "b.md"] },
+    ]);
+  });
+
+  it("accepts each of the five page types", (t) => {
+    const types = [
+      "tutorial",
+      "how-to",
+      "troubleshooting",
+      "explanation",
+      "reference",
+    ];
+    const result = checkCoverage(
+      fixture(
+        t,
+        Object.fromEntries(
+          types.map((type) => [`${type}.md`, `---\ntype: ${type}\n---\n`]),
+        ),
+      ),
+    );
+
+    assert.deepEqual(result.badType, []);
+    assert.equal(result.pages, 5);
+  });
+
+  it("reports any other type and doesn't count what the page covers", (t) => {
+    const result = checkCoverage(
+      fixture(t, {
+        "a.md": '---\ntype: guide\ncovers: ["option:XF:a"]\n---\n',
+      }),
+    );
+
+    assert.deepEqual(result.badType, [{ page: "a.md", type: "guide" }]);
+    assert.deepEqual(result.missingType, []);
+    assert.deepEqual(result.uncovered, ["option:XF:a", "option:XF:b"]);
+    assert.equal(result.pages, 0);
+  });
+
+  it("names an unknown id on a page without a usable type", (t) => {
+    const result = checkCoverage(
+      fixture(t, {
+        "a.md": '---\ncovers: ["option:XF:nope"]\n---\n',
+        "b.md": '---\ntype: guide\ncovers: ["option:XF:gone"]\n---\n',
+      }),
+    );
+
+    assert.deepEqual(
+      result.unknown.map(({ page, id }) => ({ page, id })),
+      [
+        { page: "a.md", id: "option:XF:nope" },
+        { page: "b.md", id: "option:XF:gone" },
+      ],
+    );
   });
 
   it("reports front matter that isn't valid YAML", (t) => {
@@ -198,6 +251,14 @@ describe("check-coverage command", () => {
     "an unknown id": {
       "a.md": page("option:XF:a", "option:XF:b", "option:XF:nope"),
     },
+    "an id that two pages cover": {
+      "a.md": page("option:XF:a", "option:XF:b"),
+      "b.md": page("option:XF:a"),
+    },
+    "a page with an unrecognized type": {
+      "a.md": page("option:XF:a", "option:XF:b"),
+      "b.md": "---\ntype: guide\n---\n",
+    },
     "a page without a type": {
       "a.md": page("option:XF:a", "option:XF:b"),
       "old.md": "# Old\n",
@@ -207,6 +268,34 @@ describe("check-coverage command", () => {
       assert.equal(run(fixture(t, pages), "--strict").status, 1);
     });
   }
+
+  it("names the pages that cover one id", (t) => {
+    const paths = fixture(t, {
+      "a.md": page("option:XF:a", "option:XF:b"),
+      "b.md": page("option:XF:a"),
+    });
+
+    for (const flags of [[], ["--strict"]]) {
+      assert.match(
+        run(paths, ...flags).stdout,
+        /option:XF:a: covered by a\.md, b\.md/,
+      );
+    }
+  });
+
+  it("prints only the first few duplicates in report mode", (t) => {
+    const ids = ["1", "2", "3", "4", "5", "6", "7"].map((n) => `x:${n}`);
+    const paths = fixture(
+      t,
+      { "a.md": page(...ids), "b.md": page(...ids) },
+      ids,
+    );
+    const count = (/** @type {string[]} */ ...flags) =>
+      run(paths, ...flags).stdout.match(/: covered by /g)?.length;
+
+    assert.equal(count(), 5);
+    assert.equal(count("--strict"), 7);
+  });
 
   it("exits 0 in strict mode without findings", (t) => {
     const result = run(
