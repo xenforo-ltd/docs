@@ -2422,7 +2422,13 @@
       "description": "<p>Called when the list of Embed Data handlers is loaded.</p>\n\n<p>Callback signature:</p>\n<blockquote><code><em>array</em> &$handlers</code></blockquote>\n\n<p>Arguments:</p>\n<ol>\n\t<li><code><em>array</em> &$handlers</code> - an array of classes keyed by BB Code Media Site ID. Class names can be formatted in both the short name form, e.g. <code>XFMG:YouTube</code> or a full class name, e.g. <code>XFMG\\EmbedData\\YouTube</code></li>\n</ol>",
       "newSince2314": false,
       "hint": null,
-      "arguments": []
+      "arguments": [
+        {
+          "name": "&$handlers",
+          "type": "array",
+          "description": "an array of classes keyed by BB Code Media Site ID. Class names can be formatted in both the short name form, e.g. <code>XFMG:YouTube</code> or a full class name, e.g. <code>XFMG\\EmbedData\\YouTube</code>"
+        }
+      ]
     }
   ],
   "missingPhrases": []

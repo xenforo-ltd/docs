@@ -16,6 +16,7 @@ export const file = "cli";
  * @property {"argument" | "option"} type
  * @property {string | null} shortcut
  * @property {"none" | "optional" | "required"} value
+ * @property {boolean} multiple Takes an array of values.
  * @property {string | null} description
  */
 
@@ -206,6 +207,7 @@ function run(state, name, from) {
         type: "argument",
         shortcut: null,
         value: args[1]?.includes("REQUIRED") ? "required" : "optional",
+        multiple: args[1]?.includes("IS_ARRAY") ?? false,
         description: string(args[2]),
       });
     } else {
@@ -220,6 +222,7 @@ function run(state, name, from) {
           : mode.includes("VALUE_OPTIONAL")
             ? "optional"
             : "none",
+        multiple: mode.includes("VALUE_IS_ARRAY"),
         description: string(args[3]),
       });
     }

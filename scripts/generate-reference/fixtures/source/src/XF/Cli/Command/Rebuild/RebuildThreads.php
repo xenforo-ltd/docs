@@ -17,5 +17,6 @@ class RebuildThreads extends AbstractRebuildCommand
 	protected function configureOptions()
 	{
 		$this->addOption('positions', null, InputOption::VALUE_NONE);
+		$this->addOption('ids', null, InputOption::VALUE_REQUIRED | InputOption::VALUE_IS_ARRAY);
 	}
 }

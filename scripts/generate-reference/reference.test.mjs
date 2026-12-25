@@ -19,7 +19,7 @@ import * as cli from "./cli.mjs";
 import * as codeEvents from "./code-events.mjs";
 import * as criteria from "./criteria.mjs";
 import * as cron from "./cron.mjs";
-import { buildKind, generateReference } from "./index.mjs";
+import { ADD_ONS as IN_SCOPE, buildKind, generateReference } from "./index.mjs";
 import * as options from "./options.mjs";
 import * as permissions from "./permissions.mjs";
 import * as routes from "./routes.mjs";
@@ -51,7 +51,7 @@ function item(file, id) {
  * @typedef {object} Written
  * @property {string} generated
  * @property {{ id: string, newSince2314: boolean }[]} items
- * @property {{ name: string }[]} options
+ * @property {{ name: string, multiple: boolean }[]} options
  */
 
 /** @type {(json: string) => Written} */
@@ -63,6 +63,20 @@ const readJson = (json) => parseJson(json ?? "");
 /** @param {object} command */
 const optionNames = (command) =>
   readJson(JSON.stringify(command)).options.map((option) => option.name);
+
+describe("ADD_ONS", () => {
+  it("is exactly the in-scope add-ons", () => {
+    assert.deepEqual(IN_SCOPE, [
+      "XF",
+      "XFMG",
+      "XFRM",
+      "XFES",
+      "XFI",
+      "XFAws",
+      "XF301VB",
+    ]);
+  });
+});
 
 describe("options", () => {
   it("takes title, description and groups from the data and phrases", () => {
@@ -162,6 +176,30 @@ describe("other kinds", () => {
     ]);
   });
 
+  it("flags development and debug navigation entries", () => {
+    const file = build(acpNavigation);
+    const hidden = item(file, "acp-navigation:XF:adminNavigation");
+    assert.equal(hidden.developmentOnly, true);
+    assert.equal(hidden.debugOnly, true);
+    const shown = item(file, "acp-navigation:XF:options");
+    assert.equal(shown.developmentOnly, false);
+    assert.equal(shown.debugOnly, false);
+  });
+
+  it("reads legacy code event arguments from the description", () => {
+    const event = item(
+      build(codeEvents),
+      "code-event:XFMG:xfmg_embed_data_handler_prepare",
+    );
+    assert.deepEqual(event.arguments, [
+      {
+        name: "&$handlers",
+        type: "array",
+        description: "an array of classes keyed by BB Code Media Site ID.",
+      },
+    ]);
+  });
+
   it("reads cron entries, widgets and style property groups", () => {
     assert.equal(
       item(build(cron), "cron:XF:cleanUpDaily").title,
@@ -235,6 +273,7 @@ describe("cli", () => {
         type: "argument",
         shortcut: null,
         value: "required",
+        multiple: false,
         description: "Add-on ID",
       },
       {
@@ -242,6 +281,7 @@ describe("cli", () => {
         type: "option",
         shortcut: "-f",
         value: "none",
+        multiple: false,
         description: "Skip checks",
       },
     ]);
@@ -252,7 +292,14 @@ describe("cli", () => {
     assert.deepEqual(optionNames(item(file, "cli:XF:xf-rebuild:threads")), [
       "--batch",
       "--positions",
+      "--ids",
     ]);
+    assert.deepEqual(
+      readJson(
+        JSON.stringify(item(file, "cli:XF:xf-rebuild:threads")),
+      ).options.map((option) => option.multiple),
+      [false, false, true],
+    );
     assert.deepEqual(optionNames(item(file, "cli:XF:xf-addon:install-step")), [
       "id",
       "step",

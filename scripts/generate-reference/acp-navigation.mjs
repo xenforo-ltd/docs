@@ -17,6 +17,8 @@ export function extract(source, addOns, lookup) {
           description: null,
           parent: text(row.parent_navigation_id) || null,
           link: text(row.link) || null,
+          developmentOnly: text(row.development_only) === "1",
+          debugOnly: text(row.debug_only) === "1",
         };
       },
     ),
