@@ -371,5 +371,6 @@
       "method": "XF\\Template\\Templater::filterZeroFill"
     }
   ],
-  "missingPhrases": []
+  "missingPhrases": [],
+  "unresolved": []
 }

@@ -17,6 +17,31 @@ function classFile(name) {
 }
 
 /**
+ * Whether the class, or one it extends, has the method. PHP ignores the case of
+ * method names.
+ *
+ * @param {import("./source.mjs").Source} source
+ * @param {string} owner
+ * @param {string} method
+ */
+function hasMethod(source, owner, method) {
+  const wanted = method.toLowerCase();
+
+  for (
+    let parsed = parseClass(source.read(classFile(owner)) ?? "");
+    parsed;
+    parsed = parsed.parent
+      ? parseClass(source.read(classFile(parsed.parent)) ?? "")
+      : null
+  ) {
+    if ([...parsed.methods.keys()].some((m) => m.toLowerCase() === wanted)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+/**
  * @param {import("./source.mjs").Source} source
  * @param {string} addOn
  * @param {string} nativeId
@@ -30,6 +55,7 @@ function handler(source, addOn, nativeId, owner, method) {
     title: nativeId,
     description: methodDescription(source.read(classFile(owner)) ?? "", method),
     method: `${owner}::${method}`,
+    callable: hasMethod(source, owner, method),
   };
 }
 
@@ -91,6 +117,32 @@ function registered(source, addOn, call) {
  * @param {"Function" | "Filter"} type
  */
 export function templaterHandlers(source, addOns, type) {
+  const all = registrations(source, addOns, type);
+
+  return {
+    items: all
+      .filter((item) => item.callable)
+      .map(({ addOn, nativeId, title, description, method }) => ({
+        addOn,
+        nativeId,
+        title,
+        description,
+        method,
+      })),
+    // Registrations XenForo could not call: there is no such method.
+    unresolved: all
+      .filter((item) => !item.callable)
+      .map((item) => item.nativeId)
+      .sort(),
+  };
+}
+
+/**
+ * @param {import("./source.mjs").Source} source
+ * @param {string[]} addOns
+ * @param {"Function" | "Filter"} type
+ */
+function registrations(source, addOns, type) {
   const templater = `${TEMPLATE}\\Templater`;
   const core = addOns.includes("XF")
     ? propertyPairs(

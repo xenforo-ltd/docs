@@ -938,15 +938,6 @@
       "method": "XF\\Template\\Templater::fnReactions"
     },
     {
-      "id": "template-function:XF:reactions_content",
-      "addOn": "XF",
-      "nativeId": "reactions_content",
-      "title": "reactions_content",
-      "description": null,
-      "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnReactionsContent"
-    },
-    {
       "id": "template-function:XF:reactions_summary",
       "addOn": "XF",
       "nativeId": "reactions_summary",
@@ -1208,5 +1199,8 @@
       "method": "XFRM\\Template\\TemplaterSetup::fnResourceIcon"
     }
   ],
-  "missingPhrases": []
+  "missingPhrases": [],
+  "unresolved": [
+    "reactions_content"
+  ]
 }

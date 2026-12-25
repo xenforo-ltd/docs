@@ -58,11 +58,19 @@ export const ADD_ONS = [
  */
 
 /**
+ * @typedef {(
+ *   source: import("./source.mjs").Source,
+ *   addOns: string[],
+ * ) => string[]} Unresolved Names registered for something that doesn't exist.
+ */
+
+/**
  * @typedef {object} KindModule
  * @property {string} kind The prefix of its item ids.
  * @property {string} file
  * @property {Extract} extract
  * @property {GroupTitles} [groupTitles]
+ * @property {Unresolved} [unresolved]
  */
 
 /** @type {KindModule[]} */
@@ -139,6 +147,9 @@ export function buildKind(
     kind: module.kind,
     items,
     missingPhrases: [...lookup.missing].sort(compare),
+    ...(module.unresolved && {
+      unresolved: module.unresolved(source, addOns),
+    }),
     ...(groups && {
       groupTitles: Object.fromEntries(groups.sort(([a], [b]) => compare(a, b))),
     }),

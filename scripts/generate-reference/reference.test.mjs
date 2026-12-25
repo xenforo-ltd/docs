@@ -285,6 +285,13 @@ describe("template syntax", () => {
     );
   });
 
+  it("leaves out and records a function whose method doesn't exist", () => {
+    const file = build(templateFunctions);
+    assert.ok(!file.items.some((i) => i.nativeId === "reactions_content"));
+    assert.deepEqual(file.unresolved, ["reactions_content"]);
+    assert.deepEqual(build(templateFilters).unresolved, []);
+  });
+
   it("reads filters", () => {
     const file = build(templateFilters);
     assert.equal(file.items.length, 1);

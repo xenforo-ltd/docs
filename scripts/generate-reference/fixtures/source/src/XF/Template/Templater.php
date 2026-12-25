@@ -12,6 +12,7 @@ class Templater
 		'anon_referer' => 'fnAnonReferer',
 		'date'         => 'fnDate',
 		'empty'        => 'fnEmpty',
+		'reactions_content' => 'fnReactionsContent',
 	];
 
 	/**
