@@ -28,11 +28,11 @@
     "fix": "pn fix:eslint && pn fix:prettier && pn fix:remark",
     "fix:eslint": "eslint --fix",
     "fix:prettier": "prettier --write .",
-    "fix:remark": "remark docs .github README.md AGENTS.md --ext md --output --quiet && remark docs .github --ext mdx --no-config --rc-path .remarkrc.mdx.mjs --output --quiet",
+    "fix:remark": "remark docs .github .agents README.md AGENTS.md --ext md --output --quiet && remark docs .github --ext mdx --no-config --rc-path .remarkrc.mdx.mjs --output --quiet",
     "lint": "pn run --no-bail \"/^lint:/\"",
     "lint:eslint": "eslint",
     "lint:prettier": "prettier --check .",
-    "lint:remark": "remark docs .github README.md AGENTS.md --ext md --frail --quiet && remark docs .github --ext mdx --no-config --rc-path .remarkrc.mdx.mjs --frail --quiet",
+    "lint:remark": "remark docs .github .agents README.md AGENTS.md --ext md --frail --quiet && remark docs .github --ext mdx --no-config --rc-path .remarkrc.mdx.mjs --frail --quiet",
     "lint:spell": "cspell lint --no-progress",
     "lint:tsc": "pn docusaurus:api-docs:gen && tsc"
   },

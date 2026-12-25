@@ -53,8 +53,8 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
 - `.github/`: the style guide, the page templates, the contributing guide,
   issue templates and CI workflows. Never published.
 - `src/`, `static/`: site components, styles and static assets.
-- `.agents/skills/` (coming): the write, review and verify skills.
-  `.claude/skills` is a symlink to it, so Claude Code sees the same skills.
+- `.agents/skills/`: the write, review and verify skills. `.claude/skills` is
+  a symlink to it, so Claude Code sees the same skills. Never published.
 
 ## Commands
 
@@ -137,16 +137,19 @@ when the reader needs it.
 Reports, questions and bugs go to a private working folder outside this
 repository. It holds:
 
-- `reports/`: one report per agent run;
+- `reports/`: one report per agent run, named
+  `<batch>-<write|review|verify>.md`;
 - `questions.md`: open questions, one bullet each, naming the page it affects;
 - `bugs.md`: XenForo bugs, anything that may be security-relevant first;
 - `decisions.md`: decisions made while building.
 
 ### Paths you're given
 
-The person or orchestrator running you gives you two paths: the checkout of the
-pinned XenForo source, and the private working folder. Never write either path
-into this repository, a commit message or a pull request.
+The person or orchestrator running you gives you three paths: the checkout of
+the pinned XenForo source, the private working folder, and the list of pages
+you're working on (a batch from `data/page-plan.json`). You may also be given a
+local XenForo install. Never write any of these paths into this repository, a
+commit message or a pull request.
 
 If you weren't given a private folder, don't create one. Leave the private
 items out, and raise questions in the pull request in public terms.
@@ -164,16 +167,20 @@ items out, and raise questions in the pull request in public terms.
 
 ## Skills
 
-Skills live in `.agents/skills/` (coming). `.claude/skills` is a symlink to
-that folder, so Claude Code sees the same skills.
+Skills live in `.agents/skills/`. `.claude/skills` is a symlink to that
+folder, so Claude Code sees the same skills. An agent without skill support
+can read `.agents/skills/<skill>/SKILL.md` directly.
 
 - `write-docs`: write or rewrite pages.
-- `review-docs`: review pages another agent or person wrote, with a reader test.
+- `review-docs`: review pages another agent or person wrote, with a reader test
+  by fresh readers who see only the docs.
 - `verify-docs`: check a page's facts against the pinned source and a local
-  install, and set `verified`.
+  install, and set `verified`. Its `references/xenforo-source.md` says where
+  each kind of fact lives in the source, for writers too.
 
 Each page is written, then reviewed, then verified, each in a fresh session.
-The writer never reviews or verifies its own page.
+The writer never reviews or verifies its own page. In a batch run, these agents
+don't commit: the orchestrator commits each batch.
 
 ## Maintaining this file
 
