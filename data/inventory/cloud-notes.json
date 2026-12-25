@@ -1,0 +1,18 @@
+{
+  "option:XF:boardUrl": "On XenForo Cloud, your board URL can't be changed here; manage custom domains in the Customer Area at XenForo.com.",
+  "option:XF:boardUrlCanonical": "On XenForo Cloud, this option is managed for you and isn't shown.",
+  "option:XF:bounceEmailAddress": "On XenForo Cloud, while your forum uses the default email transport method, this option is managed for you and isn't shown.",
+  "option:XF:contactEmailSenderHeader": "On XenForo Cloud, while your forum uses the default email transport method, this option is managed for you and isn't shown.",
+  "option:XF:unsubscribeEmailAddress": "On XenForo Cloud, while your forum uses the default email transport method, this option is managed for you and isn't shown.",
+  "option:XF:unsubscribeEmailHandling": "On XenForo Cloud, while your forum uses the default email transport method, this option is managed for you and isn't shown.",
+  "option:XF:enableVerp": "On XenForo Cloud, while your forum uses the default email transport method, this option is managed for you and isn't shown.",
+  "option:XF:emailBounceHandler": "On XenForo Cloud, while your forum uses the default email transport method, this option is managed for you and isn't shown.",
+  "option:XF:emailUnsubscribeHandler": "On XenForo Cloud, while your forum uses the default email transport method, this option is managed for you and isn't shown.",
+  "option:XF:emailDkim": "On XenForo Cloud, DKIM settings aren't shown and DKIM can't be set up while your forum uses the default email transport method.",
+  "option:XF:emailTransport": "On XenForo Cloud, some other email options, including DKIM, are hidden while you use the default email transport method.",
+  "option:XF:jobRunTrigger": "On XenForo Cloud, this option is set up for you when your site is created.",
+  "option:XFMG:xfmgFfmpeg": "On XenForo Cloud, FFmpeg features are set up for you when your site is created.",
+  "acp-navigation:XFES:xfes": "On XenForo Cloud, Enhanced Search is set up for you when your site is created.",
+  "acp-navigation:XF:listAddOns": "On XenForo Cloud, official XenForo software is updated for you, and other add-ons you upload must be compatible with XenForo Cloud and approved.",
+  "cron:XF:activitySummaryEmail": "On XenForo Cloud, the time of day this task runs is set for you, and changing its hours or minutes has no effect."
+}

@@ -17,6 +17,7 @@
     "start": "pn docusaurus:api-docs:clean && pn docusaurus:api-docs:gen && pn docusaurus:start",
     "test": "node --test scripts/",
     "generate:reference": "node scripts/generate-reference/index.mjs",
+    "build:inventory": "node scripts/build-inventory.mjs",
     "docusaurus": "docusaurus",
     "docusaurus:api-docs:clean": "docusaurus clean-api-docs all",
     "docusaurus:api-docs:gen": "docusaurus gen-api-docs all",
