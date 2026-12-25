@@ -1,0 +1,1206 @@
+{
+  "kind": "template-function",
+  "items": [
+    {
+      "id": "template-function:XF:alert_reaction",
+      "addOn": "XF",
+      "nativeId": "alert_reaction",
+      "title": "alert_reaction",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnAlertReaction"
+    },
+    {
+      "id": "template-function:XF:anchor_target",
+      "addOn": "XF",
+      "nativeId": "anchor_target",
+      "title": "anchor_target",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnAnchorTarget"
+    },
+    {
+      "id": "template-function:XF:anon_referer",
+      "addOn": "XF",
+      "nativeId": "anon_referer",
+      "title": "anon_referer",
+      "description": "@deprecated please use rel=\"noreferrer noopener\" on your anchor tags",
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnAnonReferer"
+    },
+    {
+      "id": "template-function:XF:array_diff",
+      "addOn": "XF",
+      "nativeId": "array_diff",
+      "title": "array_diff",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArrayDiff"
+    },
+    {
+      "id": "template-function:XF:array_first",
+      "addOn": "XF",
+      "nativeId": "array_first",
+      "title": "array_first",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArrayFirst"
+    },
+    {
+      "id": "template-function:XF:array_is_list",
+      "addOn": "XF",
+      "nativeId": "array_is_list",
+      "title": "array_is_list",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArrayIsList"
+    },
+    {
+      "id": "template-function:XF:array_keys",
+      "addOn": "XF",
+      "nativeId": "array_keys",
+      "title": "array_keys",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArrayKeys"
+    },
+    {
+      "id": "template-function:XF:array_last",
+      "addOn": "XF",
+      "nativeId": "array_last",
+      "title": "array_last",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArrayLast"
+    },
+    {
+      "id": "template-function:XF:array_merge",
+      "addOn": "XF",
+      "nativeId": "array_merge",
+      "title": "array_merge",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArrayMerge"
+    },
+    {
+      "id": "template-function:XF:array_reverse",
+      "addOn": "XF",
+      "nativeId": "array_reverse",
+      "title": "array_reverse",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArrayReverse"
+    },
+    {
+      "id": "template-function:XF:array_sum",
+      "addOn": "XF",
+      "nativeId": "array_sum",
+      "title": "array_sum",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArraySum"
+    },
+    {
+      "id": "template-function:XF:array_values",
+      "addOn": "XF",
+      "nativeId": "array_values",
+      "title": "array_values",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnArrayValues"
+    },
+    {
+      "id": "template-function:XF:asset",
+      "addOn": "XF",
+      "nativeId": "asset",
+      "title": "asset",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnAsset"
+    },
+    {
+      "id": "template-function:XF:asset_display",
+      "addOn": "XF",
+      "nativeId": "asset_display",
+      "title": "asset_display",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnAssetDisplay"
+    },
+    {
+      "id": "template-function:XF:attributes",
+      "addOn": "XF",
+      "nativeId": "attributes",
+      "title": "attributes",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnAttributes"
+    },
+    {
+      "id": "template-function:XF:avatar",
+      "addOn": "XF",
+      "nativeId": "avatar",
+      "title": "avatar",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnAvatar"
+    },
+    {
+      "id": "template-function:XF:base_url",
+      "addOn": "XF",
+      "nativeId": "base_url",
+      "title": "base_url",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnBaseUrl"
+    },
+    {
+      "id": "template-function:XF:bb_code",
+      "addOn": "XF",
+      "nativeId": "bb_code",
+      "title": "bb_code",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnBbCode"
+    },
+    {
+      "id": "template-function:XF:bb_code_snippet",
+      "addOn": "XF",
+      "nativeId": "bb_code_snippet",
+      "title": "bb_code_snippet",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnBbCodeSnippet"
+    },
+    {
+      "id": "template-function:XF:bb_code_type",
+      "addOn": "XF",
+      "nativeId": "bb_code_type",
+      "title": "bb_code_type",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnBbCodeType"
+    },
+    {
+      "id": "template-function:XF:bb_code_type_snippet",
+      "addOn": "XF",
+      "nativeId": "bb_code_type_snippet",
+      "title": "bb_code_type_snippet",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnBbCodeTypeSnippet"
+    },
+    {
+      "id": "template-function:XF:button_icon",
+      "addOn": "XF",
+      "nativeId": "button_icon",
+      "title": "button_icon",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnButtonIcon"
+    },
+    {
+      "id": "template-function:XF:cache_key",
+      "addOn": "XF",
+      "nativeId": "cache_key",
+      "title": "cache_key",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCacheKey"
+    },
+    {
+      "id": "template-function:XF:call_macro",
+      "addOn": "XF",
+      "nativeId": "call_macro",
+      "title": "call_macro",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCallMacro"
+    },
+    {
+      "id": "template-function:XF:callable",
+      "addOn": "XF",
+      "nativeId": "callable",
+      "title": "callable",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCallable"
+    },
+    {
+      "id": "template-function:XF:captcha",
+      "addOn": "XF",
+      "nativeId": "captcha",
+      "title": "captcha",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCaptcha"
+    },
+    {
+      "id": "template-function:XF:captcha_options",
+      "addOn": "XF",
+      "nativeId": "captcha_options",
+      "title": "captcha_options",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCaptchaOptions"
+    },
+    {
+      "id": "template-function:XF:ceil",
+      "addOn": "XF",
+      "nativeId": "ceil",
+      "title": "ceil",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCeil"
+    },
+    {
+      "id": "template-function:XF:contains",
+      "addOn": "XF",
+      "nativeId": "contains",
+      "title": "contains",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnContains"
+    },
+    {
+      "id": "template-function:XF:copyright",
+      "addOn": "XF",
+      "nativeId": "copyright",
+      "title": "copyright",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCopyright"
+    },
+    {
+      "id": "template-function:XF:core_js",
+      "addOn": "XF",
+      "nativeId": "core_js",
+      "title": "core_js",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCoreJs"
+    },
+    {
+      "id": "template-function:XF:count",
+      "addOn": "XF",
+      "nativeId": "count",
+      "title": "count",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCount"
+    },
+    {
+      "id": "template-function:XF:csrf_input",
+      "addOn": "XF",
+      "nativeId": "csrf_input",
+      "title": "csrf_input",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCsrfInput"
+    },
+    {
+      "id": "template-function:XF:csrf_token",
+      "addOn": "XF",
+      "nativeId": "csrf_token",
+      "title": "csrf_token",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCsrfToken"
+    },
+    {
+      "id": "template-function:XF:css_url",
+      "addOn": "XF",
+      "nativeId": "css_url",
+      "title": "css_url",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnCssUrl"
+    },
+    {
+      "id": "template-function:XF:date",
+      "addOn": "XF",
+      "nativeId": "date",
+      "title": "date",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDate"
+    },
+    {
+      "id": "template-function:XF:date_dynamic",
+      "addOn": "XF",
+      "nativeId": "date_dynamic",
+      "title": "date_dynamic",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDateDynamic"
+    },
+    {
+      "id": "template-function:XF:date_from_format",
+      "addOn": "XF",
+      "nativeId": "date_from_format",
+      "title": "date_from_format",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDateFromFormat"
+    },
+    {
+      "id": "template-function:XF:date_time",
+      "addOn": "XF",
+      "nativeId": "date_time",
+      "title": "date_time",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDateTime"
+    },
+    {
+      "id": "template-function:XF:debug_url",
+      "addOn": "XF",
+      "nativeId": "debug_url",
+      "title": "debug_url",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDebugUrl"
+    },
+    {
+      "id": "template-function:XF:display_totals",
+      "addOn": "XF",
+      "nativeId": "display_totals",
+      "title": "display_totals",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDisplayTotals"
+    },
+    {
+      "id": "template-function:XF:dump",
+      "addOn": "XF",
+      "nativeId": "dump",
+      "title": "dump",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDump"
+    },
+    {
+      "id": "template-function:XF:dump_simple",
+      "addOn": "XF",
+      "nativeId": "dump_simple",
+      "title": "dump_simple",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDumpSimple"
+    },
+    {
+      "id": "template-function:XF:duration",
+      "addOn": "XF",
+      "nativeId": "duration",
+      "title": "duration",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnDuration"
+    },
+    {
+      "id": "template-function:XF:empty",
+      "addOn": "XF",
+      "nativeId": "empty",
+      "title": "empty",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnEmpty"
+    },
+    {
+      "id": "template-function:XF:extension_value",
+      "addOn": "XF",
+      "nativeId": "extension_value",
+      "title": "extension_value",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Compiler\\Func\\ExtensionValue::compile"
+    },
+    {
+      "id": "template-function:XF:fa_weight",
+      "addOn": "XF",
+      "nativeId": "fa_weight",
+      "title": "fa_weight",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnFaWeight"
+    },
+    {
+      "id": "template-function:XF:file_size",
+      "addOn": "XF",
+      "nativeId": "file_size",
+      "title": "file_size",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnFileSize"
+    },
+    {
+      "id": "template-function:XF:floor",
+      "addOn": "XF",
+      "nativeId": "floor",
+      "title": "floor",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnFloor"
+    },
+    {
+      "id": "template-function:XF:gravatar_url",
+      "addOn": "XF",
+      "nativeId": "gravatar_url",
+      "title": "gravatar_url",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnGravatarUrl"
+    },
+    {
+      "id": "template-function:XF:highlight",
+      "addOn": "XF",
+      "nativeId": "highlight",
+      "title": "highlight",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnHighlight"
+    },
+    {
+      "id": "template-function:XF:icon_url",
+      "addOn": "XF",
+      "nativeId": "icon_url",
+      "title": "icon_url",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnIconUrl"
+    },
+    {
+      "id": "template-function:XF:in_array",
+      "addOn": "XF",
+      "nativeId": "in_array",
+      "title": "in_array",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnInArray"
+    },
+    {
+      "id": "template-function:XF:include",
+      "addOn": "XF",
+      "nativeId": "include",
+      "title": "include",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Compiler\\Func\\IncludeFn::compile"
+    },
+    {
+      "id": "template-function:XF:is_addon_active",
+      "addOn": "XF",
+      "nativeId": "is_addon_active",
+      "title": "is_addon_active",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnIsAddonActive"
+    },
+    {
+      "id": "template-function:XF:is_array",
+      "addOn": "XF",
+      "nativeId": "is_array",
+      "title": "is_array",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnIsArray"
+    },
+    {
+      "id": "template-function:XF:is_changed",
+      "addOn": "XF",
+      "nativeId": "is_changed",
+      "title": "is_changed",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnIsChanged"
+    },
+    {
+      "id": "template-function:XF:is_editor_capable",
+      "addOn": "XF",
+      "nativeId": "is_editor_capable",
+      "title": "is_editor_capable",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnIsEditorCapable"
+    },
+    {
+      "id": "template-function:XF:is_phrase",
+      "addOn": "XF",
+      "nativeId": "is_phrase",
+      "title": "is_phrase",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnIsPhrase"
+    },
+    {
+      "id": "template-function:XF:is_scalar",
+      "addOn": "XF",
+      "nativeId": "is_scalar",
+      "title": "is_scalar",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnIsScalar"
+    },
+    {
+      "id": "template-function:XF:is_toggled",
+      "addOn": "XF",
+      "nativeId": "is_toggled",
+      "title": "is_toggled",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnIsToggled"
+    },
+    {
+      "id": "template-function:XF:js_mt",
+      "addOn": "XF",
+      "nativeId": "js_mt",
+      "title": "js_mt",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnJsMtimes"
+    },
+    {
+      "id": "template-function:XF:js_url",
+      "addOn": "XF",
+      "nativeId": "js_url",
+      "title": "js_url",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnJsUrl"
+    },
+    {
+      "id": "template-function:XF:key_exists",
+      "addOn": "XF",
+      "nativeId": "key_exists",
+      "title": "key_exists",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnKeyExists"
+    },
+    {
+      "id": "template-function:XF:last_pages",
+      "addOn": "XF",
+      "nativeId": "last_pages",
+      "title": "last_pages",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnLastPages"
+    },
+    {
+      "id": "template-function:XF:likes",
+      "addOn": "XF",
+      "nativeId": "likes",
+      "title": "likes",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnLikes"
+    },
+    {
+      "id": "template-function:XF:likes_content",
+      "addOn": "XF",
+      "nativeId": "likes_content",
+      "title": "likes_content",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnLikesContent"
+    },
+    {
+      "id": "template-function:XF:link",
+      "addOn": "XF",
+      "nativeId": "link",
+      "title": "link",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnLink"
+    },
+    {
+      "id": "template-function:XF:link_type",
+      "addOn": "XF",
+      "nativeId": "link_type",
+      "title": "link_type",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnLinkType"
+    },
+    {
+      "id": "template-function:XF:max",
+      "addOn": "XF",
+      "nativeId": "max",
+      "title": "max",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnMax"
+    },
+    {
+      "id": "template-function:XF:max_length",
+      "addOn": "XF",
+      "nativeId": "max_length",
+      "title": "max_length",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnMaxLength"
+    },
+    {
+      "id": "template-function:XF:media_sites",
+      "addOn": "XF",
+      "nativeId": "media_sites",
+      "title": "media_sites",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnMediaSites"
+    },
+    {
+      "id": "template-function:XF:method_exists",
+      "addOn": "XF",
+      "nativeId": "method_exists",
+      "title": "method_exists",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnMethodExists"
+    },
+    {
+      "id": "template-function:XF:min",
+      "addOn": "XF",
+      "nativeId": "min",
+      "title": "min",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnMin"
+    },
+    {
+      "id": "template-function:XF:mustache",
+      "addOn": "XF",
+      "nativeId": "mustache",
+      "title": "mustache",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnMustache"
+    },
+    {
+      "id": "template-function:XF:named_colors",
+      "addOn": "XF",
+      "nativeId": "named_colors",
+      "title": "named_colors",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnNamedColors"
+    },
+    {
+      "id": "template-function:XF:number",
+      "addOn": "XF",
+      "nativeId": "number",
+      "title": "number",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnNumber"
+    },
+    {
+      "id": "template-function:XF:number_short",
+      "addOn": "XF",
+      "nativeId": "number_short",
+      "title": "number_short",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnNumberShort"
+    },
+    {
+      "id": "template-function:XF:oembed_hash",
+      "addOn": "XF",
+      "nativeId": "oembed_hash",
+      "title": "oembed_hash",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnOembedHash"
+    },
+    {
+      "id": "template-function:XF:page_description",
+      "addOn": "XF",
+      "nativeId": "page_description",
+      "title": "page_description",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPageDescription"
+    },
+    {
+      "id": "template-function:XF:page_h1",
+      "addOn": "XF",
+      "nativeId": "page_h1",
+      "title": "page_h1",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPageH1"
+    },
+    {
+      "id": "template-function:XF:page_nav",
+      "addOn": "XF",
+      "nativeId": "page_nav",
+      "title": "page_nav",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPageNav"
+    },
+    {
+      "id": "template-function:XF:page_param",
+      "addOn": "XF",
+      "nativeId": "page_param",
+      "title": "page_param",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPageParam"
+    },
+    {
+      "id": "template-function:XF:page_title",
+      "addOn": "XF",
+      "nativeId": "page_title",
+      "title": "page_title",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPageTitle"
+    },
+    {
+      "id": "template-function:XF:parens",
+      "addOn": "XF",
+      "nativeId": "parens",
+      "title": "parens",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnParens"
+    },
+    {
+      "id": "template-function:XF:parse_less_color",
+      "addOn": "XF",
+      "nativeId": "parse_less_color",
+      "title": "parse_less_color",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnParseLessColor"
+    },
+    {
+      "id": "template-function:XF:passkey_icon",
+      "addOn": "XF",
+      "nativeId": "passkey_icon",
+      "title": "passkey_icon",
+      "description": "@deprecated use fab fa-passkey as an icon as usual instead",
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPasskeyIcon"
+    },
+    {
+      "id": "template-function:XF:phrase",
+      "addOn": "XF",
+      "nativeId": "phrase",
+      "title": "phrase",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Compiler\\Func\\Phrase::compile"
+    },
+    {
+      "id": "template-function:XF:phrase_dynamic",
+      "addOn": "XF",
+      "nativeId": "phrase_dynamic",
+      "title": "phrase_dynamic",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPhraseDynamic"
+    },
+    {
+      "id": "template-function:XF:preescaped",
+      "addOn": "XF",
+      "nativeId": "preescaped",
+      "title": "preescaped",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Compiler\\Func\\PreEscaped::compile"
+    },
+    {
+      "id": "template-function:XF:prefix",
+      "addOn": "XF",
+      "nativeId": "prefix",
+      "title": "prefix",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPrefix"
+    },
+    {
+      "id": "template-function:XF:prefix_description",
+      "addOn": "XF",
+      "nativeId": "prefix_description",
+      "title": "prefix_description",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPrefixDescription"
+    },
+    {
+      "id": "template-function:XF:prefix_group",
+      "addOn": "XF",
+      "nativeId": "prefix_group",
+      "title": "prefix_group",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPrefixGroup"
+    },
+    {
+      "id": "template-function:XF:prefix_title",
+      "addOn": "XF",
+      "nativeId": "prefix_title",
+      "title": "prefix_title",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPrefixTitle"
+    },
+    {
+      "id": "template-function:XF:prefix_usage_help",
+      "addOn": "XF",
+      "nativeId": "prefix_usage_help",
+      "title": "prefix_usage_help",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPrefixUsageHelp"
+    },
+    {
+      "id": "template-function:XF:profile_banner",
+      "addOn": "XF",
+      "nativeId": "profile_banner",
+      "title": "profile_banner",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnProfileBanner"
+    },
+    {
+      "id": "template-function:XF:property",
+      "addOn": "XF",
+      "nativeId": "property",
+      "title": "property",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnProperty"
+    },
+    {
+      "id": "template-function:XF:property_variation",
+      "addOn": "XF",
+      "nativeId": "property_variation",
+      "title": "property_variation",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnPropertyVariation"
+    },
+    {
+      "id": "template-function:XF:rand",
+      "addOn": "XF",
+      "nativeId": "rand",
+      "title": "rand",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnRand"
+    },
+    {
+      "id": "template-function:XF:range",
+      "addOn": "XF",
+      "nativeId": "range",
+      "title": "range",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnRange"
+    },
+    {
+      "id": "template-function:XF:react",
+      "addOn": "XF",
+      "nativeId": "react",
+      "title": "react",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnReact"
+    },
+    {
+      "id": "template-function:XF:reaction",
+      "addOn": "XF",
+      "nativeId": "reaction",
+      "title": "reaction",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnReaction"
+    },
+    {
+      "id": "template-function:XF:reaction_title",
+      "addOn": "XF",
+      "nativeId": "reaction_title",
+      "title": "reaction_title",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnReactionTitle"
+    },
+    {
+      "id": "template-function:XF:reactions",
+      "addOn": "XF",
+      "nativeId": "reactions",
+      "title": "reactions",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnReactions"
+    },
+    {
+      "id": "template-function:XF:reactions_summary",
+      "addOn": "XF",
+      "nativeId": "reactions_summary",
+      "title": "reactions_summary",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnReactionsSummary"
+    },
+    {
+      "id": "template-function:XF:redirect_input",
+      "addOn": "XF",
+      "nativeId": "redirect_input",
+      "title": "redirect_input",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnRedirectInput"
+    },
+    {
+      "id": "template-function:XF:repeat",
+      "addOn": "XF",
+      "nativeId": "repeat",
+      "title": "repeat",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnRepeat"
+    },
+    {
+      "id": "template-function:XF:repeat_raw",
+      "addOn": "XF",
+      "nativeId": "repeat_raw",
+      "title": "repeat_raw",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnRepeatRaw"
+    },
+    {
+      "id": "template-function:XF:short_to_emoji",
+      "addOn": "XF",
+      "nativeId": "short_to_emoji",
+      "title": "short_to_emoji",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnShortToEmoji"
+    },
+    {
+      "id": "template-function:XF:show_ignored",
+      "addOn": "XF",
+      "nativeId": "show_ignored",
+      "title": "show_ignored",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnShowIgnored"
+    },
+    {
+      "id": "template-function:XF:smilie",
+      "addOn": "XF",
+      "nativeId": "smilie",
+      "title": "smilie",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnSmilie"
+    },
+    {
+      "id": "template-function:XF:snippet",
+      "addOn": "XF",
+      "nativeId": "snippet",
+      "title": "snippet",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnSnippet"
+    },
+    {
+      "id": "template-function:XF:sprintf",
+      "addOn": "XF",
+      "nativeId": "sprintf",
+      "title": "sprintf",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnSprintf"
+    },
+    {
+      "id": "template-function:XF:strlen",
+      "addOn": "XF",
+      "nativeId": "strlen",
+      "title": "strlen",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnStrlen"
+    },
+    {
+      "id": "template-function:XF:structured_text",
+      "addOn": "XF",
+      "nativeId": "structured_text",
+      "title": "structured_text",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnStructuredText"
+    },
+    {
+      "id": "template-function:XF:templater",
+      "addOn": "XF",
+      "nativeId": "templater",
+      "title": "templater",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnTemplater"
+    },
+    {
+      "id": "template-function:XF:time",
+      "addOn": "XF",
+      "nativeId": "time",
+      "title": "time",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnTime"
+    },
+    {
+      "id": "template-function:XF:transparent_img",
+      "addOn": "XF",
+      "nativeId": "transparent_img",
+      "title": "transparent_img",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnTransparentImg"
+    },
+    {
+      "id": "template-function:XF:trim",
+      "addOn": "XF",
+      "nativeId": "trim",
+      "title": "trim",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnTrim"
+    },
+    {
+      "id": "template-function:XF:unique_id",
+      "addOn": "XF",
+      "nativeId": "unique_id",
+      "title": "unique_id",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnUniqueId"
+    },
+    {
+      "id": "template-function:XF:user_activity",
+      "addOn": "XF",
+      "nativeId": "user_activity",
+      "title": "user_activity",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnUserActivity"
+    },
+    {
+      "id": "template-function:XF:user_banners",
+      "addOn": "XF",
+      "nativeId": "user_banners",
+      "title": "user_banners",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnUserBanners"
+    },
+    {
+      "id": "template-function:XF:user_blurb",
+      "addOn": "XF",
+      "nativeId": "user_blurb",
+      "title": "user_blurb",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnUserBlurb"
+    },
+    {
+      "id": "template-function:XF:user_title",
+      "addOn": "XF",
+      "nativeId": "user_title",
+      "title": "user_title",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnUserTitle"
+    },
+    {
+      "id": "template-function:XF:username_link",
+      "addOn": "XF",
+      "nativeId": "username_link",
+      "title": "username_link",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnUsernameLink"
+    },
+    {
+      "id": "template-function:XF:username_link_email",
+      "addOn": "XF",
+      "nativeId": "username_link_email",
+      "title": "username_link_email",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnUsernameLinkEmail"
+    },
+    {
+      "id": "template-function:XF:vars",
+      "addOn": "XF",
+      "nativeId": "vars",
+      "title": "vars",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Compiler\\Func\\Vars::compile"
+    },
+    {
+      "id": "template-function:XF:widget_data",
+      "addOn": "XF",
+      "nativeId": "widget_data",
+      "title": "widget_data",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnWidgetData"
+    },
+    {
+      "id": "template-function:XF:x_logo",
+      "addOn": "XF",
+      "nativeId": "x_logo",
+      "title": "x_logo",
+      "description": "@deprecated use fab fa-x as an icon as usual instead",
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::fnXLogo"
+    },
+    {
+      "id": "template-function:XFMG:xfmg_allowed_media",
+      "addOn": "XFMG",
+      "nativeId": "xfmg_allowed_media",
+      "title": "xfmg_allowed_media",
+      "description": null,
+      "newSince2314": false,
+      "method": "XFMG\\Template\\TemplaterSetup::fnAllowedMedia"
+    },
+    {
+      "id": "template-function:XFMG:xfmg_thumbnail",
+      "addOn": "XFMG",
+      "nativeId": "xfmg_thumbnail",
+      "title": "xfmg_thumbnail",
+      "description": null,
+      "newSince2314": false,
+      "method": "XFMG\\Template\\TemplaterSetup::fnThumbnail"
+    },
+    {
+      "id": "template-function:XFMG:xfmg_watermark",
+      "addOn": "XFMG",
+      "nativeId": "xfmg_watermark",
+      "title": "xfmg_watermark",
+      "description": null,
+      "newSince2314": false,
+      "method": "XFMG\\Template\\TemplaterSetup::fnWatermark"
+    },
+    {
+      "id": "template-function:XFRM:resource_icon",
+      "addOn": "XFRM",
+      "nativeId": "resource_icon",
+      "title": "resource_icon",
+      "description": null,
+      "newSince2314": false,
+      "method": "XFRM\\Template\\TemplaterSetup::fnResourceIcon"
+    }
+  ],
+  "missingPhrases": [],
+  "unresolved": [
+    "reactions_content"
+  ]
+}

@@ -100,7 +100,7 @@ export function createInfoPageMD({
       API keys are created via the admin control panel. For detailed information about
       creating and managing API keys, including the different key types (Guest, User,
       and Super user keys) and scopes, see the
-      [REST API manual](/manual/reference/rest-api).
+      [Create an API key](/manual/running/communication-and-seo/integrations/create-an-api-key).
     `,
     securitySchemes
       ? createAuthentication(securitySchemes as unknown as SecuritySchemeObject)

@@ -1,9 +1,17 @@
 {
   "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
   "version": "0.2",
-  "language": "en",
+  "language": "en-US",
   "name": "XenForo Docs",
-  "files": ["docs/**/*.mdx", "README.md", ".github/CONTRIBUTING.md"],
+  "files": [
+    "docs/**/*.{md,mdx}",
+    "README.md",
+    "AGENTS.md",
+    ".github/CONTRIBUTING.md",
+    ".github/STYLE_GUIDE.md",
+    ".github/templates/*.md",
+    ".agents/**/*.md"
+  ],
   "ignorePaths": [
     "node_modules",
     "build",
@@ -22,6 +30,7 @@
     "addon",
     "addons",
     "docusaurus",
+    "Diátaxis",
     "frontmatter",
     "mdx",
     "prism",
@@ -346,12 +355,22 @@
     "strtoupper",
     "apcu",
     "enabletfa",
-    "enableaddonarchiveinstaller"
+    "enableaddonarchiveinstaller",
+    "featurable",
+    "invision",
+    "purchasables",
+    "undeleting",
+    "unposted",
+    "unreviewed",
+    "unviewed",
+    "unwritable",
+    "upgrader",
+    "upvote"
   ],
+  "ignoreRegExpList": ["/^\\s+- [a-z][a-z-]*:[A-Za-z0-9]+:\\S+$/gm"],
   "flagWords": [],
   "dictionaries": [
     "en_US",
-    "en-gb",
     "softwareTerms",
     "typescript",
     "node",

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<options>
+  <option option_id="activitySummaryEmail" edit_format="template" data_type="array" advanced="0">
+    <default_value>{"enabled":true,"last_activity_min_days":14}</default_value>
+    <relation group_id="emailOptions" display_order="1"/>
+  </option>
+  <option option_id="boardTitle" edit_format="textbox" data_type="string" advanced="0">
+    <default_value>XenForo</default_value>
+    <relation group_id="basicBoard" display_order="10"/>
+    <relation group_id="pwa" display_order="10"/>
+  </option>
+  <option option_id="boardUrlCanonical" edit_format="onoff" data_type="boolean" advanced="1">
+    <default_value>0</default_value>
+    <relation group_id="basicBoard" display_order="40"/>
+  </option>
+  <option option_id="legacyArray" edit_format="callback" data_type="array" advanced="1">
+    <default_value>a:1:{i:0;s:1:"x";}</default_value>
+    <relation group_id="basicBoard" display_order="50"/>
+  </option>
+  <option option_id="pageLimit" edit_format="spinbox" data_type="unsigned_integer" advanced="1">
+    <default_value>20</default_value>
+    <relation group_id="basicBoard" display_order="60"/>
+  </option>
+</options>

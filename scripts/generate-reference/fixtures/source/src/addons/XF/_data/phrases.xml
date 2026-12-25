@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<phrases>
+  <phrase title="option.boardTitle" version_id="2000010"><![CDATA[Board title]]></phrase>
+  <phrase title="option_explain.boardTitle" version_id="2000010"><![CDATA[The title of your board. This will be displayed at the top of pages and used in emails.]]></phrase>
+  <phrase title="option.activitySummaryEmail" version_id="2020010"><![CDATA[Enable activity summary email]]></phrase>
+  <phrase title="option_group.basicBoard" version_id="2020010"><![CDATA[Basic options]]></phrase>
+  <phrase title="permission.forum_viewContent" version_id="2000010"><![CDATA[View thread content]]></phrase>
+  <phrase title="permission_interface.forumPermissions" version_id="2000010"><![CDATA[Forum &amp; thread permissions]]></phrase>
+  <phrase title="admin_navigation.setup" version_id="2000010"><![CDATA[Setup]]></phrase>
+  <phrase title="admin_navigation.options" version_id="2000010"><![CDATA[Options]]></phrase>
+  <phrase title="cron_entry.cleanUpDaily" version_id="2000010"><![CDATA[Daily clean up]]></phrase>
+  <phrase title="widget_def.birthdays" version_id="2000010"><![CDATA[Today's birthdays]]></phrase>
+  <phrase title="widget_def_desc.birthdays" version_id="2000010"><![CDATA[A block of avatars of users whose birthday is today.]]></phrase>
+  <phrase title="style_prop_group.avatar" version_id="2000010"><![CDATA[Avatars]]></phrase>
+  <phrase title="bb_code_help_quote_title" version_id="2000010"><![CDATA[[QUOTE=<span class="x">name</span>]]]></phrase>
+  <phrase title="user_is_banned" version_id="2000010"><![CDATA[User is banned]]></phrase>
+  <phrase title="selected_navigation_tab_id_is" version_id="2000010"><![CDATA[Selected navigation tab ID is]]></phrase>
+</phrases>

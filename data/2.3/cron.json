@@ -1,0 +1,238 @@
+{
+  "kind": "cron",
+  "items": [
+    {
+      "id": "cron:XF:activitySummaryEmail",
+      "addOn": "XF",
+      "nativeId": "activitySummaryEmail",
+      "title": "Send activity summary email",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:cleanUpDaily",
+      "addOn": "XF",
+      "nativeId": "cleanUpDaily",
+      "title": "Daily clean up",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:cleanUpHourly",
+      "addOn": "XF",
+      "nativeId": "cleanUpHourly",
+      "title": "Hourly clean up",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:dailyStats",
+      "addOn": "XF",
+      "nativeId": "dailyStats",
+      "title": "Record daily statistics",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:deleteExpiredBans",
+      "addOn": "XF",
+      "nativeId": "deleteExpiredBans",
+      "title": "Delete expired bans",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:downgradeExpired",
+      "addOn": "XF",
+      "nativeId": "downgradeExpired",
+      "title": "Downgrade expired user upgrades",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:emailBounce",
+      "addOn": "XF",
+      "nativeId": "emailBounce",
+      "title": "Process email bounces",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:emailUnsubscribe",
+      "addOn": "XF",
+      "nativeId": "emailUnsubscribe",
+      "title": "Process email unsubscribe requests",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:expireTempUserChanges",
+      "addOn": "XF",
+      "nativeId": "expireTempUserChanges",
+      "title": "Expire temporary user changes",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:feeder",
+      "addOn": "XF",
+      "nativeId": "feeder",
+      "title": "Feeder",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:fileCheck",
+      "addOn": "XF",
+      "nativeId": "fileCheck",
+      "title": "Perform file health check",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:forumStatistics",
+      "addOn": "XF",
+      "nativeId": "forumStatistics",
+      "title": "Rebuild forum statistics",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:memberStatsCache",
+      "addOn": "XF",
+      "nativeId": "memberStatsCache",
+      "title": "Rebuild member stats cache",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:rebuildSearchForumCache",
+      "addOn": "XF",
+      "nativeId": "rebuildSearchForumCache",
+      "title": "Rebuild expired search forum caches",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:sitemap",
+      "addOn": "XF",
+      "nativeId": "sitemap",
+      "title": "Rebuild sitemap",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:trophy",
+      "addOn": "XF",
+      "nativeId": "trophy",
+      "title": "Update user trophies",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:userGroupPromotions",
+      "addOn": "XF",
+      "nativeId": "userGroupPromotions",
+      "title": "User group promotions",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:views",
+      "addOn": "XF",
+      "nativeId": "views",
+      "title": "Update view counters",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XF:warningExpiry",
+      "addOn": "XF",
+      "nativeId": "warningExpiry",
+      "title": "Handle expired warnings",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFES:xfesReindex",
+      "addOn": "XFES",
+      "nativeId": "xfesReindex",
+      "title": "XFES: Reindex",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFES:xfesSimilarThreads",
+      "addOn": "XFES",
+      "nativeId": "xfesSimilarThreads",
+      "title": "XFES: Update similar threads caches",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFMG:xfmgCacheStats",
+      "addOn": "XFMG",
+      "nativeId": "xfmgCacheStats",
+      "title": "XFMG: Cache gallery statistics",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFMG:xfmgCleanUpDaily",
+      "addOn": "XFMG",
+      "nativeId": "xfmgCleanUpDaily",
+      "title": "XFMG: Daily clean up",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFMG:xfmgCleanUpHourly",
+      "addOn": "XFMG",
+      "nativeId": "xfmgCleanUpHourly",
+      "title": "XFMG: Hourly clean up",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFMG:xfmgGenerateRandomAlbum",
+      "addOn": "XFMG",
+      "nativeId": "xfmgGenerateRandomAlbum",
+      "title": "XFMG: Generate random album cache",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFMG:xfmgGenerateRandomMedia",
+      "addOn": "XFMG",
+      "nativeId": "xfmgGenerateRandomMedia",
+      "title": "XFMG: Generate random media cache",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFMG:xfmgViews",
+      "addOn": "XFMG",
+      "nativeId": "xfmgViews",
+      "title": "XFMG: Update view counters",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFRM:xfrmCacheStats",
+      "addOn": "XFRM",
+      "nativeId": "xfrmCacheStats",
+      "title": "XFRM: Cache resource manager statistics",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "cron:XFRM:xfrmViews",
+      "addOn": "XFRM",
+      "nativeId": "xfrmViews",
+      "title": "XFRM: Update view counters",
+      "description": null,
+      "newSince2314": false
+    }
+  ],
+  "missingPhrases": []
+}

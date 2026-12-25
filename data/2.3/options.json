@@ -1,0 +1,4589 @@
+{
+  "kind": "option",
+  "items": [
+    {
+      "id": "option:XF301VB:import_vb_table",
+      "addOn": "XF301VB",
+      "nativeId": "import_vb_table",
+      "title": "vBulletin import log table",
+      "description": "Select the database table which holds information about your vBulletin import. It will be used to aid with URL redirections.",
+      "newSince2314": false,
+      "groups": [
+        "xf301vb"
+      ],
+      "editFormat": "callback",
+      "dataType": "string",
+      "default": "import_table_name",
+      "defaultRaw": "import_table_name"
+    },
+    {
+      "id": "option:XF:acpSearchExclude",
+      "addOn": "XF",
+      "nativeId": "acpSearchExclude",
+      "title": "Quick search content types",
+      "description": "When using the quick search facility in the control panel, content from the following types will be searched. Disabling content types here may speed-up searching slightly.",
+      "newSince2314": false,
+      "groups": [
+        "acp"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": [],
+      "defaultRaw": "[]"
+    },
+    {
+      "id": "option:XF:activityLogLength",
+      "addOn": "XF",
+      "nativeId": "activityLogLength",
+      "title": "Activity log length",
+      "description": "The number of days that content activity log records will be kept. The content activity log records various activities (views, etc.) that have taken place for a piece of content on a given day. Use 0 to disable recording content activity.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "integer",
+      "default": 30,
+      "defaultRaw": "30"
+    },
+    {
+      "id": "option:XF:activitySummaryEmail",
+      "addOn": "XF",
+      "nativeId": "activitySummaryEmail",
+      "title": "Enable activity summary email",
+      "description": "If enabled, users who have not visited for a while will receive an email to keep them updated about recent content. The content of the email can be configured <a href=\"admin.php?activity-summary/\">here</a>.<br />\n<br />\nNote: Users can decide to opt-in/opt-out of receiving the activity summary email in their account preferences.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": true,
+        "last_activity_min_days": 14,
+        "email_frequency_days": 14,
+        "last_activity_max_days": 180
+      },
+      "defaultRaw": "{\"enabled\":true,\"last_activity_min_days\":14,\"email_frequency_days\":14,\"last_activity_max_days\":180}"
+    },
+    {
+      "id": "option:XF:activitySummaryEmailBatchLimit",
+      "addOn": "XF",
+      "nativeId": "activitySummaryEmailBatchLimit",
+      "title": "Activity summary email batch limit",
+      "description": "The activity summary emails are sent daily by default and this value controls how many emails are sent  at a time.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 100,
+      "defaultRaw": "100"
+    },
+    {
+      "id": "option:XF:addBanUserGroup",
+      "addOn": "XF",
+      "nativeId": "addBanUserGroup",
+      "title": "Add user group on ban",
+      "description": "When a user is banned, they can be added to a specific user group while the ban is active. This allows overrides to their user group styling, for example.",
+      "newSince2314": false,
+      "groups": [
+        "discourager"
+      ],
+      "editFormat": "callback",
+      "dataType": "integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:adminRequireTfa",
+      "addOn": "XF",
+      "nativeId": "adminRequireTfa",
+      "title": "Require two-step verification to access the admin control panel",
+      "description": "If enabled, admins will not be able to access the control panel until they have activated two-step verification. This will not affect users currently logged into the control panel until their next login.",
+      "newSince2314": false,
+      "groups": [
+        "acp"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:adsDisallowedTemplates",
+      "addOn": "XF",
+      "nativeId": "adsDisallowedTemplates",
+      "title": "Prevent ads showing in these templates",
+      "description": "You may want to prevent all ads from showing within certain templates, such as errors or other pages that may be against your ad provider's ToS. List them above.",
+      "newSince2314": false,
+      "groups": [
+        "appearance"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "error\nlogin\nlogin_password_confirm\nlogin_two_step\nmessage_page\nregister_complete\nregister_connected_account\nregister_confirm\nregister_form",
+      "defaultRaw": "error\nlogin\nlogin_password_confirm\nlogin_two_step\nmessage_page\nregister_complete\nregister_connected_account\nregister_confirm\nregister_form"
+    },
+    {
+      "id": "option:XF:akismetKey",
+      "addOn": "XF",
+      "nativeId": "akismetKey",
+      "title": "Akismet API key",
+      "description": "<a href=\"https://akismet.com/signup/\" target=\"_blank\">Akismet</a> is a service that scans comments and determines if they are spam. If you enter an Akismet API key here, user messages will be checked for spam. You can sign up for an API key via their site. If Akismet determines a message is spam, it will have to be manually approved before being displayed.",
+      "newSince2314": false,
+      "groups": [
+        "spam"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:alertExpiryDays",
+      "addOn": "XF",
+      "nativeId": "alertExpiryDays",
+      "title": "Days to retain viewed alerts",
+      "description": "User alerts will disappear from the alerts list this many days after being viewed. Unviewed alerts will automatically expire after 30 days.",
+      "newSince2314": false,
+      "groups": [
+        "alerts"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 4,
+      "defaultRaw": "4"
+    },
+    {
+      "id": "option:XF:alertsPerPage",
+      "addOn": "XF",
+      "nativeId": "alertsPerPage",
+      "title": "Alerts per-page",
+      "description": "Controls how many alerts are shown on each page of users' full alert list.",
+      "newSince2314": false,
+      "groups": [
+        "alerts"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 30,
+      "defaultRaw": "30"
+    },
+    {
+      "id": "option:XF:alertsPopupExpiryDays",
+      "addOn": "XF",
+      "nativeId": "alertsPopupExpiryDays",
+      "title": "Days to retain viewed alerts in popup",
+      "description": "The alert popup will show all unviewed alerts, plus any viewed alerts that were viewed within the time frame (in days) before now. Note that the total amount shown in this popup is limited to no more than 25.",
+      "newSince2314": false,
+      "groups": [
+        "alerts"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 7,
+      "defaultRaw": "7"
+    },
+    {
+      "id": "option:XF:allowExternalEmbed",
+      "addOn": "XF",
+      "nativeId": "allowExternalEmbed",
+      "title": "Allow external embedding of content",
+      "description": "Content can be embedded via <code>embed.php</code> which allows guest-viewable content to be viewed externally. Uncheck this option to turn this off. This will also disable embed code in sharing options and the oEmbed endpoint.",
+      "newSince2314": false,
+      "groups": [
+        "mediaEmbedding",
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:allowGuestRte",
+      "addOn": "XF",
+      "nativeId": "allowGuestRte",
+      "title": "Allow guests to use the rich text editor",
+      "description": "If a text editor is shown to guests, this controls whether they will be given the option to use the formatting controls provided by the rich text editor. Disabling this can increase performance for guests if you allow guest posting or use the \"write before registering\" feature.",
+      "newSince2314": false,
+      "groups": [
+        "performance",
+        "users"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:allowVideoUploads",
+      "addOn": "XF",
+      "nativeId": "allowVideoUploads",
+      "title": "Allow video/audio uploads with maximum file size",
+      "description": "Use this option to globally enable or disable video/audio uploads. If enabled, you must give specific users/groups the relevant permissions to upload video/audio.<br />\n<br />\nThe following additional extensions will be available for upload: {allowedVideoExtensions}.<br />\n<br />\nYou should also provide the maximum video/audio file size in kilobytes (KB). Video/audio over this size will be rejected. The configuration of this server limits this value to <b>{serverMaxFileSize}</b> KB.",
+      "newSince2314": false,
+      "groups": [
+        "attachments"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": {
+        "enabled": "0",
+        "size": "1024"
+      },
+      "defaultRaw": "{\"enabled\":\"0\",\"size\":\"1024\"}"
+    },
+    {
+      "id": "option:XF:allowedCodeLanguages",
+      "addOn": "XF",
+      "nativeId": "allowedCodeLanguages",
+      "title": "Allowed code BB code block languages",
+      "description": "The languages defined here will be available to use inside code BB code with the format of [CODE=xxxx].",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "apacheconf\napplescript\naspnet\nbash\nc\nclike\ncoffeescript\ncpp\ncsharp\ncss\ndiff\ngit\nhtml\nhttp\nini\njava\njavascript\njson\njsx\nless\nmakefile\nmarkdown\nnginx\nobjectivec\nperl\nphp\npython\nruby\nsass\nscss\nsql\nsvg\nswift\nwiki\nxml\nyaml",
+      "defaultRaw": "apacheconf\napplescript\naspnet\nbash\nc\nclike\ncoffeescript\ncpp\ncsharp\ncss\ndiff\ngit\nhtml\nhttp\nini\njava\njavascript\njson\njsx\nless\nmakefile\nmarkdown\nnginx\nobjectivec\nperl\nphp\npython\nruby\nsass\nscss\nsql\nsvg\nswift\nwiki\nxml\nyaml"
+    },
+    {
+      "id": "option:XF:approveSharedBannedRejectedIp",
+      "addOn": "XF",
+      "nativeId": "approveSharedBannedRejectedIp",
+      "title": "Manually approve registration if user shares IP used by a banned or rejected user in last:",
+      "description": "This option allows the IP address of a new registration to be checked against IPs recently used by banned or rejected users. If one or more matches is found, the registration will need to be manually approved by an administrator.",
+      "newSince2314": false,
+      "groups": [
+        "spam",
+        "usersAndRegistration"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "days": "7"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"days\":\"7\"}"
+    },
+    {
+      "id": "option:XF:attachmentExtensions",
+      "addOn": "XF",
+      "nativeId": "attachmentExtensions",
+      "title": "Allowed attachment file extensions",
+      "description": "List the file extensions that are allowed to be uploaded. Use spaces or line break between extensions. If video/audio uploads are enabled, the related extensions will be automatically allowed.",
+      "newSince2314": false,
+      "groups": [
+        "attachments"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "zip\ntxt\npdf\npng\njpg\njpeg\njpe\ngif\nwebp",
+      "defaultRaw": "zip\ntxt\npdf\npng\njpg\njpeg\njpe\ngif\nwebp"
+    },
+    {
+      "id": "option:XF:attachmentMaxDimensions",
+      "addOn": "XF",
+      "nativeId": "attachmentMaxDimensions",
+      "title": "Maximum attachment image dimensions",
+      "description": "The maximum allowed dimensions for attached images (width x height). Use 0 or blank to not restrict dimensions.",
+      "newSince2314": false,
+      "groups": [
+        "attachments"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "width": "",
+        "height": ""
+      },
+      "defaultRaw": "{\"width\":\"\",\"height\":\"\"}"
+    },
+    {
+      "id": "option:XF:attachmentMaxFileSize",
+      "addOn": "XF",
+      "nativeId": "attachmentMaxFileSize",
+      "title": "Maximum attachment file size",
+      "description": "Provide the maximum attachment file size in kilobytes (KB). Attachments over this size will be rejected. The configuration of this server limits this value to <b>{serverMaxFileSize}</b> KB.",
+      "newSince2314": false,
+      "groups": [
+        "attachments"
+      ],
+      "editFormat": "callback",
+      "dataType": "unsigned_integer",
+      "default": 1024,
+      "defaultRaw": "1024"
+    },
+    {
+      "id": "option:XF:attachmentMaxPerMessage",
+      "addOn": "XF",
+      "nativeId": "attachmentMaxPerMessage",
+      "title": "Maximum attachments per message",
+      "description": "Use 0 to allow an unlimited number of attachments per message. To disable message attachments, use the permissions system.",
+      "newSince2314": false,
+      "groups": [
+        "attachments"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 10,
+      "defaultRaw": "10"
+    },
+    {
+      "id": "option:XF:attachmentThumbnailDimensions",
+      "addOn": "XF",
+      "nativeId": "attachmentThumbnailDimensions",
+      "title": "Attachment thumbnail dimensions",
+      "description": "Controls the length of the shortest edge of attachment thumbnail images. The longer edge of the image may be longer than the length entered here. A value of at least 150px is recommended. Note that if this value is changed, you should rebuild attachment thumbnails via the \"Rebuild caches\" system.",
+      "newSince2314": false,
+      "groups": [
+        "attachments"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 150,
+      "defaultRaw": "150"
+    },
+    {
+      "id": "option:XF:attachmentThumbnailRetina",
+      "addOn": "XF",
+      "nativeId": "attachmentThumbnailRetina",
+      "title": "Create retina thumbnails",
+      "description": "When enabled, creates high-resolution (2×) thumbnail images for high-DPI displays.",
+      "newSince2314": false,
+      "groups": [
+        "attachments"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:autoEmbedMedia",
+      "addOn": "XF",
+      "nativeId": "autoEmbedMedia",
+      "title": "Auto-embed media links",
+      "description": "Enable this option to have the system attempt to automatically embed media from URLs posted by visitors that point to registered media sites. If you choose to include a link to the content as well, the media embedding may be duplicated when the message is quoted.",
+      "newSince2314": false,
+      "groups": [
+        "mediaEmbedding",
+        "messageOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "embedType": "1",
+        "linkBbCode": "[i][size=2][url={$url}]View: {$url}[/url][/size][/i]"
+      },
+      "defaultRaw": "{\"embedType\":\"1\",\"linkBbCode\":\"[i][size=2][url={$url}]View: {$url}[\\/url][\\/size][\\/i]\"}"
+    },
+    {
+      "id": "option:XF:blueskyShare",
+      "addOn": "XF",
+      "nativeId": "blueskyShare",
+      "title": "Enable Bluesky share button",
+      "description": "The Bluesky share button lets your users share pages to Bluesky.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:boardActive",
+      "addOn": "XF",
+      "nativeId": "boardActive",
+      "title": "Board is active",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "boardActive"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:boardDescription",
+      "addOn": "XF",
+      "nativeId": "boardDescription",
+      "title": "Board meta description",
+      "description": "Enter a description for your board. This will be placed inside the meta description tag for the \"Forums default page\", so avoid using HTML.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "pwa"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "Community platform by XenForo®",
+      "defaultRaw": "Community platform by XenForo®"
+    },
+    {
+      "id": "option:XF:boardInactiveMessage",
+      "addOn": "XF",
+      "nativeId": "boardInactiveMessage",
+      "title": "Inactive board message",
+      "description": "When the board is inactive / closed, this message will be shown to site visitors. You may use HTML.",
+      "newSince2314": false,
+      "groups": [
+        "boardActive"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "Sorry, we're currently unavailable. Please check back later.",
+      "defaultRaw": "Sorry, we're currently unavailable. Please check back later."
+    },
+    {
+      "id": "option:XF:boardShortTitle",
+      "addOn": "XF",
+      "nativeId": "boardShortTitle",
+      "title": "Board short title",
+      "description": "The short title of your board. This should ideally be no more than 12 characters. This may be displayed when the full title is too long, such as when a user adds your app to their mobile home screen.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "pwa"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:boardTitle",
+      "addOn": "XF",
+      "nativeId": "boardTitle",
+      "title": "Board title",
+      "description": "The title of your board. This will be displayed at the top of pages and used in emails.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "pwa"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "XenForo",
+      "defaultRaw": "XenForo"
+    },
+    {
+      "id": "option:XF:boardUrl",
+      "addOn": "XF",
+      "nativeId": "boardUrl",
+      "title": "Board URL",
+      "description": "The primary URL to your board should not include a trailing \"/\", a query string, hash fragment or a filename such as \"index.php\". The suggested URL is <b>{suggestedUrl}</b>",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "callback",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:boardUrlCanonical",
+      "addOn": "XF",
+      "nativeId": "boardUrlCanonical",
+      "title": "Enable board URL canonicalization",
+      "description": "If enabled, the board URL setting will be treated as the canonical installation URL. If visitors access your site through a different URL, they will be redirected to the appropriate canonical URL. When enabled, you must ensure that your board URL setting is correct. If it is not correct, areas outside the admin control panel will not be accessible!",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:bounceEmailAddress",
+      "addOn": "XF",
+      "nativeId": "bounceEmailAddress",
+      "title": "Bounced email address",
+      "description": "If an email cannot be delivered, the bounce notification will be returned to this email address. If left blank, bounced messages will be returned to the default email address. A value is required here if automated bounce handling is to be enabled. Note that this option may not work unless the return path parameter is enabled or mail is sent via SMTP using the Email Transport option.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:captcha",
+      "addOn": "XF",
+      "nativeId": "captcha",
+      "title": "Enable CAPTCHA for guests",
+      "description": "CAPTCHAs help prevent spammers from registering or posting.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "spam",
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "string",
+      "default": "HCaptcha",
+      "defaultRaw": "HCaptcha"
+    },
+    {
+      "id": "option:XF:categoryOwnPage",
+      "addOn": "XF",
+      "nativeId": "categoryOwnPage",
+      "title": "Create pages for categories",
+      "description": "When enabled, clicking on a link to a category will take you to a dedicated page that only shows the children of that category. When disabled, users will be redirected to the full forum list and scrolled to the correct category.",
+      "newSince2314": false,
+      "groups": [
+        "nodeList"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:censorCharacter",
+      "addOn": "XF",
+      "nativeId": "censorCharacter",
+      "title": "Censor character",
+      "description": "This character will be repeated for each character in a censored word that does not otherwise have a replacement specified. For example, if \"dog\" is censored, it may be replaced with \"***\".",
+      "newSince2314": false,
+      "groups": [
+        "censoringOptions"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "*",
+      "defaultRaw": "*"
+    },
+    {
+      "id": "option:XF:censorWords",
+      "addOn": "XF",
+      "nativeId": "censorWords",
+      "title": "Words to censor",
+      "description": "This is a list of words or phrases that are to be censored.  If a replacement word or phrase is entered, the censored text will be rewritten to this (for example, replacing \"dog\" with \"cat\"). If no replacement is entered, the censored text will be replaced with censor characters (for example, \"***\").<br />\n<br />\nIf you wish to match a wildcard at the beginning or end of the matched word, add a \"*\" in the correct position. For example, \"dog\" will not censor \"dogs\" but \"dog*\" will.",
+      "newSince2314": false,
+      "groups": [
+        "censoringOptions"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": [],
+      "defaultRaw": "[]"
+    },
+    {
+      "id": "option:XF:changeLogLength",
+      "addOn": "XF",
+      "nativeId": "changeLogLength",
+      "title": "Change log length",
+      "description": "Content change log data will be kept for this many days. Use 0 to keep change log data indefinitely.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 60,
+      "defaultRaw": "60"
+    },
+    {
+      "id": "option:XF:collectServerStats",
+      "addOn": "XF",
+      "nativeId": "collectServerStats",
+      "title": "Send anonymous usage statistics",
+      "description": "XenForo would like to collect some anonymous statistics including information about PHP, MySQL and your XenForo installation.<br />\n<br />\nIf enabled, any data collected will be stored anonymously and will not include any user data.",
+      "newSince2314": false,
+      "groups": [
+        "stats"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "configured": "0",
+        "enabled": "0",
+        "installation_id": "",
+        "last_sent": "0"
+      },
+      "defaultRaw": "{\"configured\":\"0\",\"enabled\":\"0\",\"installation_id\":\"\",\"last_sent\":\"0\"}"
+    },
+    {
+      "id": "option:XF:contactEmailAddress",
+      "addOn": "XF",
+      "nativeId": "contactEmailAddress",
+      "title": "Contact email address",
+      "description": "Email address where board-related messages will be sent.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "emailOptions"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:contactEmailSenderHeader",
+      "addOn": "XF",
+      "nativeId": "contactEmailSenderHeader",
+      "title": "Sender info in from header on contact emails",
+      "description": "If enabled, emails sent via the \"Contact us\" form will be sent with the sender's info in the \"From\" header rather than the \"Reply-To\" header. Enabling this may help with situations where replying to a contact message does not go to the correct address, but it may not be compatible with all SMTP servers.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:contactUrl",
+      "addOn": "XF",
+      "nativeId": "contactUrl",
+      "title": "Contact URL",
+      "description": "This is the URL to the page where users will be able to contact you. Please note that the overlay option will only work with XenForo URLs, so if you specify an external URL, it most likely will not work with an overlay.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "type": "default",
+        "custom": false,
+        "overlay": false
+      },
+      "defaultRaw": "{\"type\":\"default\",\"custom\":false,\"overlay\":false}"
+    },
+    {
+      "id": "option:XF:conversationPopupExpiryHours",
+      "addOn": "XF",
+      "nativeId": "conversationPopupExpiryHours",
+      "title": "Hours to retain read direct messages in popup",
+      "description": "The direct messages popup will show all messages with unread replies, plus any read messages whose most recent replies fall within the time frame (in hours) before now.",
+      "newSince2314": false,
+      "groups": [
+        "alerts"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 72,
+      "defaultRaw": "72"
+    },
+    {
+      "id": "option:XF:convertMarkdownToBbCode",
+      "addOn": "XF",
+      "nativeId": "convertMarkdownToBbCode",
+      "title": "Convert Markdown-style content to BB code",
+      "description": "If enabled, some Markdown styling will automatically be converted to BB code when saved. Markdown is a simple method for adding formatting by using common patterns such as changing *example* into italics. This can make adding formatting to messages easier, but it can sometimes cause unexpected formatting changes.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:cookieConsent",
+      "addOn": "XF",
+      "nativeId": "cookieConsent",
+      "title": "Cookie consent",
+      "description": "When disabled, no cookie consent panel will be displayed.<br>\n<br>\nWhen simple is selected, guests will see a panel stating that cookies are used by this site and continued use consents to the cookies. This panel will continue to display until it is accepted.<br>\n<br>\nWhen advanced is selected, all visitors will see a panel providing the ability to give or withdraw consent to cookies on a group-by-group basis. This panel will continue to display until choices are saved. Visitors may re-open the panel at any time to modify their choices. Consent to certain cookie groups may be required in order for visitors to use certain functionality, including but not limited to registration, analytics, and media embeds.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "type": "disabled"
+      },
+      "defaultRaw": "{\"type\":\"disabled\"}"
+    },
+    {
+      "id": "option:XF:cookieConsentLogLength",
+      "addOn": "XF",
+      "nativeId": "cookieConsentLogLength",
+      "title": "Cookie consent log length",
+      "description": "The number of days that cookie consent log records will be kept for. Use 0 to keep the records permanently.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "integer",
+      "default": 90,
+      "defaultRaw": "90"
+    },
+    {
+      "id": "option:XF:currentVersionId",
+      "addOn": "XF",
+      "nativeId": "currentVersionId",
+      "title": "Current version ID",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "textbox",
+      "dataType": "positive_integer",
+      "default": 1000011,
+      "defaultRaw": "1000011"
+    },
+    {
+      "id": "option:XF:defaultEmailAddress",
+      "addOn": "XF",
+      "nativeId": "defaultEmailAddress",
+      "title": "Default email address",
+      "description": "This is the default email address that emails will be sent from.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "emailOptions"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:defaultEmailStyleId",
+      "addOn": "XF",
+      "nativeId": "defaultEmailStyleId",
+      "title": "Default email style",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "appearance",
+        "emailOptions"
+      ],
+      "editFormat": "callback",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:defaultLanguageId",
+      "addOn": "XF",
+      "nativeId": "defaultLanguageId",
+      "title": "Default language",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "appearance"
+      ],
+      "editFormat": "callback",
+      "dataType": "positive_integer",
+      "default": 1,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:defaultStyleId",
+      "addOn": "XF",
+      "nativeId": "defaultStyleId",
+      "title": "Default style",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "appearance"
+      ],
+      "editFormat": "callback",
+      "dataType": "positive_integer",
+      "default": 1,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:disallowedCustomTitles",
+      "addOn": "XF",
+      "nativeId": "disallowedCustomTitles",
+      "title": "Disallowed custom titles",
+      "description": "Enter the words or phrases that are disallowed in custom user titles. All censored words are automatically disallowed. Place each word or phrase on separate lines.",
+      "newSince2314": false,
+      "groups": [
+        "users",
+        "usersAndRegistration"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "admin\nmoderator",
+      "defaultRaw": "admin\nmoderator"
+    },
+    {
+      "id": "option:XF:discourageBlankChance",
+      "addOn": "XF",
+      "nativeId": "discourageBlankChance",
+      "title": "Blank page chance",
+      "description": "You may present discouraged users with a blank page from time to time. Enter the percentage chance of this happening.",
+      "newSince2314": false,
+      "groups": [
+        "discourager"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "string",
+      "default": "15",
+      "defaultRaw": "15"
+    },
+    {
+      "id": "option:XF:discourageDelay",
+      "addOn": "XF",
+      "nativeId": "discourageDelay",
+      "title": "Loading delay",
+      "description": "Discouraged users will be subjected to a page loading delay of a random period between the two values provided here.",
+      "newSince2314": false,
+      "groups": [
+        "discourager"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "min": "5",
+        "max": "20"
+      },
+      "defaultRaw": "{\"min\":\"5\",\"max\":\"20\"}"
+    },
+    {
+      "id": "option:XF:discourageFloodMultiplier",
+      "addOn": "XF",
+      "nativeId": "discourageFloodMultiplier",
+      "title": "Flood time multiplier",
+      "description": "The standard minimum time between messages can be multiplied to make discouraged users wait longer between posting. Enter a multiplier here.",
+      "newSince2314": false,
+      "groups": [
+        "discourager"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 10,
+      "defaultRaw": "10"
+    },
+    {
+      "id": "option:XF:discourageRedirectChance",
+      "addOn": "XF",
+      "nativeId": "discourageRedirectChance",
+      "title": "Redirection chance",
+      "description": "Enter the percentage chance that a discouraged user will be redirected to the redirection page.",
+      "newSince2314": false,
+      "groups": [
+        "discourager"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 15,
+      "defaultRaw": "15"
+    },
+    {
+      "id": "option:XF:discourageRedirectUrl",
+      "addOn": "XF",
+      "nativeId": "discourageRedirectUrl",
+      "title": "Redirection page URL",
+      "description": "You may randomly redirect discouraged users to a different page. Leave this blank to redirect to the forum home page.",
+      "newSince2314": false,
+      "groups": [
+        "discourager"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:discourageSearchChance",
+      "addOn": "XF",
+      "nativeId": "discourageSearchChance",
+      "title": "Search disabled chance",
+      "description": "When discouraged users attempt to search, this option defines the percentage chance that they will find it disabled. (0 = never, 100 = always)",
+      "newSince2314": false,
+      "groups": [
+        "discourager"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 40,
+      "defaultRaw": "40"
+    },
+    {
+      "id": "option:XF:discussionPreview",
+      "addOn": "XF",
+      "nativeId": "discussionPreview",
+      "title": "Enable discussion preview",
+      "description": "If enabled, a discussion/thread preview will appear when hovering over the title.",
+      "newSince2314": false,
+      "groups": [
+        "discussionOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:discussionRssContentLength",
+      "addOn": "XF",
+      "nativeId": "discussionRssContentLength",
+      "title": "Discussion content RSS snippet length",
+      "description": "The maximum number of characters of content to include in RSS feeds. Note that this includes any BB code mark up used in the message. 0 will disable content from being included in RSS feeds.",
+      "newSince2314": false,
+      "groups": [
+        "discussionOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 500,
+      "defaultRaw": "500"
+    },
+    {
+      "id": "option:XF:discussionsPerPage",
+      "addOn": "XF",
+      "nativeId": "discussionsPerPage",
+      "title": "Discussions per page",
+      "description": "This controls the maximum number of discussions (such as threads) that will be shown on one page.",
+      "newSince2314": false,
+      "groups": [
+        "discussionOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 20,
+      "defaultRaw": "20"
+    },
+    {
+      "id": "option:XF:displayVisitorCount",
+      "addOn": "XF",
+      "nativeId": "displayVisitorCount",
+      "title": "Display visitor count",
+      "description": "When a logged in user has unread direct messages or unviewed alerts, the total count can be displayed in the user's browser tab before the title, or an indicator displayed on the favicon, or both.",
+      "newSince2314": false,
+      "groups": [
+        "alerts"
+      ],
+      "editFormat": "radio",
+      "dataType": "string",
+      "default": "title_and_icon",
+      "defaultRaw": "title_and_icon"
+    },
+    {
+      "id": "option:XF:dynamicAvatarEnable",
+      "addOn": "XF",
+      "nativeId": "dynamicAvatarEnable",
+      "title": "Enable dynamic default avatars",
+      "description": "If enabled, an avatar will be dynamically created for users without a custom avatar. This will include a letter and a color based on their username. If disabled, all users without an avatar will receive a default placeholder.",
+      "newSince2314": false,
+      "groups": [
+        "users",
+        "usersAndRegistration"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:editHistory",
+      "addOn": "XF",
+      "nativeId": "editHistory",
+      "title": "Enable edit history tracking and prune after:",
+      "description": "If enabled, moderators will be able to see historical versions of messages and compare changes between them. Historical data will be pruned after the specified number of days. Use 0 to keep the history forever.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "length": "60"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"length\":\"60\"}"
+    },
+    {
+      "id": "option:XF:editLogDisplay",
+      "addOn": "XF",
+      "nativeId": "editLogDisplay",
+      "title": "Enable edit log display after:",
+      "description": "If enabled, any edit after the delay will cause a \"last edited\" message to be displayed at the end of the message.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "delay": "5"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"delay\":\"5\"}"
+    },
+    {
+      "id": "option:XF:editorDropdownConfig",
+      "addOn": "XF",
+      "nativeId": "editorDropdownConfig",
+      "title": "Editor dropdown config",
+      "description": "This option can't be edited manually. It is edited only via the \"BB code button manager\" page.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "xfList": {
+          "cmd": "xfList",
+          "icon": "fa-list",
+          "buttons": [
+            "formatOL",
+            "formatUL",
+            "indent",
+            "outdent"
+          ]
+        }
+      },
+      "defaultRaw": "{\"xfList\":{\"cmd\":\"xfList\",\"icon\":\"fa-list\",\"buttons\":[\"formatOL\",\"formatUL\",\"indent\",\"outdent\"]}}"
+    },
+    {
+      "id": "option:XF:editorToolbarConfig",
+      "addOn": "XF",
+      "nativeId": "editorToolbarConfig",
+      "title": "Editor toolbar config",
+      "description": "This option can't be edited manually. It is edited only via the \"BB code button manager\" page.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "toolbarButtons": {
+          "moreText": {
+            "buttons": [
+              "clearFormatting",
+              "bold",
+              "italic",
+              "fontSize",
+              "textColor",
+              "fontFamily",
+              "strikeThrough",
+              "underline",
+              "xfInlineCode",
+              "xfInlineSpoiler"
+            ],
+            "buttonsVisible": "5",
+            "align": "left"
+          },
+          "moreParagraph": {
+            "buttons": [
+              "xfList",
+              "align",
+              "paragraphFormat"
+            ],
+            "buttonsVisible": "3",
+            "align": "left"
+          },
+          "moreRich": {
+            "buttons": [
+              "insertLink",
+              "insertImage",
+              "xfSmilie",
+              "xfMedia",
+              "xfQuote",
+              "insertTable",
+              "insertHR",
+              "insertVideo",
+              "xfSpoiler",
+              "xfCode"
+            ],
+            "buttonsVisible": "6",
+            "align": "left"
+          },
+          "moreMisc": {
+            "buttons": [
+              "undo",
+              "redo",
+              "xfBbCode",
+              "xfDraft"
+            ],
+            "buttonsVisible": "4",
+            "align": "right"
+          }
+        },
+        "toolbarButtonsMD": {
+          "moreText": {
+            "buttons": [
+              "bold",
+              "italic",
+              "fontSize",
+              "textColor",
+              "fontFamily",
+              "strikeThrough",
+              "underline",
+              "xfInlineCode",
+              "xfInlineSpoiler"
+            ],
+            "buttonsVisible": "3",
+            "align": "left"
+          },
+          "moreParagraph": {
+            "buttons": [
+              "xfList",
+              "align",
+              "paragraphFormat"
+            ],
+            "buttonsVisible": "3",
+            "align": "left"
+          },
+          "moreRich": {
+            "buttons": [
+              "insertLink",
+              "insertImage",
+              "xfSmilie",
+              "insertVideo",
+              "xfMedia",
+              "xfQuote",
+              "insertTable",
+              "insertHR",
+              "xfSpoiler",
+              "xfCode"
+            ],
+            "buttonsVisible": "2",
+            "align": "left"
+          },
+          "moreMisc": {
+            "buttons": [
+              "undo",
+              "redo",
+              "clearFormatting",
+              "xfBbCode",
+              "xfDraft"
+            ],
+            "buttonsVisible": "1",
+            "align": "right"
+          }
+        },
+        "toolbarButtonsSM": {
+          "moreText": {
+            "buttons": [
+              "bold",
+              "italic",
+              "fontSize",
+              "textColor",
+              "fontFamily",
+              "strikeThrough",
+              "underline",
+              "xfInlineCode",
+              "xfInlineSpoiler"
+            ],
+            "buttonsVisible": "2",
+            "align": "left"
+          },
+          "moreParagraph": {
+            "buttons": [
+              "xfList",
+              "align",
+              "paragraphFormat"
+            ],
+            "buttonsVisible": "1",
+            "align": "left"
+          },
+          "moreRich": {
+            "buttons": [
+              "insertLink",
+              "insertImage",
+              "xfSmilie",
+              "xfQuote",
+              "insertVideo",
+              "xfMedia",
+              "insertTable",
+              "insertHR",
+              "xfSpoiler",
+              "xfCode"
+            ],
+            "buttonsVisible": "3",
+            "align": "left"
+          },
+          "moreMisc": {
+            "buttons": [
+              "undo",
+              "redo",
+              "xfBbCode",
+              "clearFormatting",
+              "xfDraft"
+            ],
+            "buttonsVisible": "1",
+            "align": "right"
+          }
+        },
+        "toolbarButtonsXS": {
+          "moreText": {
+            "buttons": [
+              "bold",
+              "italic",
+              "fontSize",
+              "textColor",
+              "fontFamily",
+              "xfList",
+              "align",
+              "paragraphFormat",
+              "strikeThrough",
+              "underline",
+              "xfInlineSpoiler",
+              "xfInlineCode"
+            ],
+            "buttonsVisible": "2",
+            "align": "left"
+          },
+          "moreParagraph": {
+            "buttons": [],
+            "buttonsVisible": "0",
+            "align": "left"
+          },
+          "moreRich": {
+            "buttons": [
+              "insertLink",
+              "insertImage",
+              "xfSmilie",
+              "xfQuote",
+              "insertVideo",
+              "xfMedia",
+              "insertTable",
+              "insertHR",
+              "xfSpoiler",
+              "xfCode"
+            ],
+            "buttonsVisible": "2",
+            "align": "left"
+          },
+          "moreMisc": {
+            "buttons": [
+              "undo",
+              "redo",
+              "xfBbCode",
+              "clearFormatting",
+              "xfDraft"
+            ],
+            "buttonsVisible": "1",
+            "align": "right"
+          }
+        }
+      },
+      "defaultRaw": "{\"toolbarButtons\":{\"moreText\":{\"buttons\":[\"clearFormatting\",\"bold\",\"italic\",\"fontSize\",\"textColor\",\"fontFamily\",\"strikeThrough\",\"underline\",\"xfInlineCode\",\"xfInlineSpoiler\"],\"buttonsVisible\":\"5\",\"align\":\"left\"},\"moreParagraph\":{\"buttons\":[\"xfList\",\"align\",\"paragraphFormat\"],\"buttonsVisible\":\"3\",\"align\":\"left\"},\"moreRich\":{\"buttons\":[\"insertLink\",\"insertImage\",\"xfSmilie\",\"xfMedia\",\"xfQuote\",\"insertTable\",\"insertHR\",\"insertVideo\",\"xfSpoiler\",\"xfCode\"],\"buttonsVisible\":\"6\",\"align\":\"left\"},\"moreMisc\":{\"buttons\":[\"undo\",\"redo\",\"xfBbCode\",\"xfDraft\"],\"buttonsVisible\":\"4\",\"align\":\"right\"}},\"toolbarButtonsMD\":{\"moreText\":{\"buttons\":[\"bold\",\"italic\",\"fontSize\",\"textColor\",\"fontFamily\",\"strikeThrough\",\"underline\",\"xfInlineCode\",\"xfInlineSpoiler\"],\"buttonsVisible\":\"3\",\"align\":\"left\"},\"moreParagraph\":{\"buttons\":[\"xfList\",\"align\",\"paragraphFormat\"],\"buttonsVisible\":\"3\",\"align\":\"left\"},\"moreRich\":{\"buttons\":[\"insertLink\",\"insertImage\",\"xfSmilie\",\"insertVideo\",\"xfMedia\",\"xfQuote\",\"insertTable\",\"insertHR\",\"xfSpoiler\",\"xfCode\"],\"buttonsVisible\":\"2\",\"align\":\"left\"},\"moreMisc\":{\"buttons\":[\"undo\",\"redo\",\"clearFormatting\",\"xfBbCode\",\"xfDraft\"],\"buttonsVisible\":\"1\",\"align\":\"right\"}},\"toolbarButtonsSM\":{\"moreText\":{\"buttons\":[\"bold\",\"italic\",\"fontSize\",\"textColor\",\"fontFamily\",\"strikeThrough\",\"underline\",\"xfInlineCode\",\"xfInlineSpoiler\"],\"buttonsVisible\":\"2\",\"align\":\"left\"},\"moreParagraph\":{\"buttons\":[\"xfList\",\"align\",\"paragraphFormat\"],\"buttonsVisible\":\"1\",\"align\":\"left\"},\"moreRich\":{\"buttons\":[\"insertLink\",\"insertImage\",\"xfSmilie\",\"xfQuote\",\"insertVideo\",\"xfMedia\",\"insertTable\",\"insertHR\",\"xfSpoiler\",\"xfCode\"],\"buttonsVisible\":\"3\",\"align\":\"left\"},\"moreMisc\":{\"buttons\":[\"undo\",\"redo\",\"xfBbCode\",\"clearFormatting\",\"xfDraft\"],\"buttonsVisible\":\"1\",\"align\":\"right\"}},\"toolbarButtonsXS\":{\"moreText\":{\"buttons\":[\"bold\",\"italic\",\"fontSize\",\"textColor\",\"fontFamily\",\"xfList\",\"align\",\"paragraphFormat\",\"strikeThrough\",\"underline\",\"xfInlineSpoiler\",\"xfInlineCode\"],\"buttonsVisible\":\"2\",\"align\":\"left\"},\"moreParagraph\":{\"buttons\":[],\"buttonsVisible\":\"0\",\"align\":\"left\"},\"moreRich\":{\"buttons\":[\"insertLink\",\"insertImage\",\"xfSmilie\",\"xfQuote\",\"insertVideo\",\"xfMedia\",\"insertTable\",\"insertHR\",\"xfSpoiler\",\"xfCode\"],\"buttonsVisible\":\"2\",\"align\":\"left\"},\"moreMisc\":{\"buttons\":[\"undo\",\"redo\",\"xfBbCode\",\"clearFormatting\",\"xfDraft\"],\"buttonsVisible\":\"1\",\"align\":\"right\"}}}"
+    },
+    {
+      "id": "option:XF:emailBounceHandler",
+      "addOn": "XF",
+      "nativeId": "emailBounceHandler",
+      "title": "Automated bounced email handler",
+      "description": "This option allows the \"Bounced email address\" account to be automatically read and processed for bounced email reports. This will detect if emails sent to a user bounce, forcing the user to update their email address and preventing the system from emailing them until this happens. This can help reduce the chance of email sent from your board from being considered spam.<br />\n<br />\nThis option will read and remove emails from the specified account when processing. It MUST be directed to an account whose sole purpose is collecting bounce emails from this XenForo installation. A value must be entered for the \"Bounced email address\" option.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": false,
+        "type": false,
+        "host": false,
+        "port": false,
+        "username": false,
+        "password": false,
+        "encryption": false,
+        "oauth": false
+      },
+      "defaultRaw": "{\"enabled\":false,\"type\":false,\"host\":false,\"port\":false,\"username\":false,\"password\":false,\"encryption\":false,\"oauth\":false}"
+    },
+    {
+      "id": "option:XF:emailConversationIncludeMessage",
+      "addOn": "XF",
+      "nativeId": "emailConversationIncludeMessage",
+      "title": "Include full message text in direct message notification emails.",
+      "description": "With this option enabled, notification emails sent to direct message recipients will contain the full text of the message about which they are being notified. With this option disabled, they will need to visit the forum to read the message.",
+      "newSince2314": false,
+      "groups": [
+        "discussionOptions",
+        "emailOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:emailDkim",
+      "addOn": "XF",
+      "nativeId": "emailDkim",
+      "title": "DKIM email authentication",
+      "description": "DomainKeys Identified Mail (DKIM) is a method of email authentication to detect forged sender addresses which are often used in phishing and email spam. DKIM allows the receiver to verify that an email claimed to have originated from a particular domain was authorised by the owner of that domain.<br />\n<br />\n<strong>Note:</strong> You can only enable this option if you have the <a href=\"https://secure.php.net/manual/en/book.openssl.php\" target=\"_blank\"><code>openssl</code></a> extension installed and enabled.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": {
+        "enabled": false,
+        "verified": false,
+        "failed": false,
+        "domain": false,
+        "privateKey": false,
+        "selector": false
+      },
+      "defaultRaw": "{\"enabled\":false,\"verified\":false,\"failed\":false,\"domain\":false,\"privateKey\":false,\"selector\":false}"
+    },
+    {
+      "id": "option:XF:emailFileCheckWarning",
+      "addOn": "XF",
+      "nativeId": "emailFileCheckWarning",
+      "title": "Send file health check warning emails:",
+      "description": "If enabled, and no email address is provided, the warning emails will be sent to the <a href=\"admin.php?options/contactEmailAddress/view\">contact email address</a>.",
+      "newSince2314": false,
+      "groups": [
+        "acp"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "email": ""
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"email\":\"\"}"
+    },
+    {
+      "id": "option:XF:emailSenderName",
+      "addOn": "XF",
+      "nativeId": "emailSenderName",
+      "title": "Default email sender name",
+      "description": "If specified, emails sent by XenForo will default to being from this name. If no value is entered, the board name will be used.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:emailShare",
+      "addOn": "XF",
+      "nativeId": "emailShare",
+      "title": "Enable email share button",
+      "description": "If a user clicks this button the user will be prompted to create a new email using their default email client.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:emailSoftBounceThreshold",
+      "addOn": "XF",
+      "nativeId": "emailSoftBounceThreshold",
+      "title": "Soft bounce trigger threshold",
+      "description": "If automated bounce processing is enabled, this criteria will be used to determine when multiple soft bounce failures will be considered permanent and emails will no longer be sent to the user.<br />\n<br />\nAll threshold values are limited to bounces generated in the last 30 days.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "bounce_total": "3",
+        "unique_days": "3",
+        "days_between": "5"
+      },
+      "defaultRaw": "{\"bounce_total\":\"3\",\"unique_days\":\"3\",\"days_between\":\"5\"}"
+    },
+    {
+      "id": "option:XF:emailTransport",
+      "addOn": "XF",
+      "nativeId": "emailTransport",
+      "title": "Email transport method",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "emailTransport": "sendmail"
+      },
+      "defaultRaw": "{\"emailTransport\":\"sendmail\"}"
+    },
+    {
+      "id": "option:XF:emailUnsubscribeHandler",
+      "addOn": "XF",
+      "nativeId": "emailUnsubscribeHandler",
+      "title": "Automated unsubscribe email handler",
+      "description": "If set to \"Email\" this allows the \"Unsubscribe email handling\" email account to be automatically read and processed for unsubscribe email requests. Requests to this address will disable all optional outgoing emails for that user.<br />\n<br />\nThis option will read and remove emails from the specified account when processing. It MUST be directed to an account whose sole purpose is collecting unsubscribe request emails from this XenForo installation. A value must be entered for the email address in the \"Unsubscribe email handling\" option.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": false,
+        "type": false,
+        "host": false,
+        "port": false,
+        "username": false,
+        "password": false,
+        "encryption": false,
+        "oauth": false
+      },
+      "defaultRaw": "{\"enabled\":false,\"type\":false,\"host\":false,\"port\":false,\"username\":false,\"password\":false,\"encryption\":false,\"oauth\":false}"
+    },
+    {
+      "id": "option:XF:emailWatchedThreadIncludeMessage",
+      "addOn": "XF",
+      "nativeId": "emailWatchedThreadIncludeMessage",
+      "title": "Include full message text in watched thread/forum notification emails.",
+      "description": "With this option enabled, notification emails sent to users watching threads/forums will contain the full text of the message about which they are being notified. With this option disabled, they will need to visit the forum to read the message.",
+      "newSince2314": false,
+      "groups": [
+        "discussionOptions",
+        "emailOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:embedCodeShare",
+      "addOn": "XF",
+      "nativeId": "embedCodeShare",
+      "title": "Enable embed code sharing",
+      "description": "If enabled, the share tooltip for each content will display the HTML code that can be used to embed that content on external sites, where supported.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:embedTemplateNames",
+      "addOn": "XF",
+      "nativeId": "embedTemplateNames",
+      "title": "Embed template names in HTML",
+      "description": "If enabled, authenticated administrators will be able to inspect the final rendered HTML and identify the name of the template that controls the output of each page element using <code>data-template-name</code> attributes.",
+      "newSince2314": false,
+      "groups": [
+        "appearance"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:emojiSource",
+      "addOn": "XF",
+      "nativeId": "emojiSource",
+      "title": "Emoji source",
+      "description": "If you have chosen a value above other than \"native\" (which will always be served from the device, if available) then you may choose from which source to serve the emoji artwork from.<br />\n<br />\nBy default, we will always serve the graphics from the preferred CDN, though if you wanted to download the artwork and host it yourself, or use a different CDN, you can specify the path here.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "source": "cdn",
+        "path": ""
+      },
+      "defaultRaw": "{\"source\":\"cdn\",\"path\":\"\"}"
+    },
+    {
+      "id": "option:XF:emojiStyle",
+      "addOn": "XF",
+      "nativeId": "emojiStyle",
+      "title": "Emoji style",
+      "description": "Emojis can look vastly different depending on which device you are using. Older devices may not support emoji at all. We can replace native device emoji (or missing emoji) with the artwork sets above.<br />\n<br />\n<b>Note:</b> Image emojis will only be displayed in areas which support rich text input.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "string",
+      "default": "emojione",
+      "defaultRaw": "emojione"
+    },
+    {
+      "id": "option:XF:enableMemberList",
+      "addOn": "XF",
+      "nativeId": "enableMemberList",
+      "title": "Enable 'Registered members' list",
+      "description": "If enabled, people will be able to browse an alphabetical list of users. This can have performance implications with a large number of users.",
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:enableNewsFeed",
+      "addOn": "XF",
+      "nativeId": "enableNewsFeed",
+      "title": "Enable news feed",
+      "description": "With this option disabled, viewing the news feed will be completely disabled.",
+      "newSince2314": false,
+      "groups": [
+        "newsfeed",
+        "performance"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:enableNotices",
+      "addOn": "XF",
+      "nativeId": "enableNotices",
+      "title": "Enable notices system",
+      "description": "If you don't use the notices system, you can completely disable it and save a query on session creation.",
+      "newSince2314": false,
+      "groups": [
+        "performance"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:enablePush",
+      "addOn": "XF",
+      "nativeId": "enablePush",
+      "title": "Enable push notifications",
+      "description": "If enabled, a user will be able to subscribe to receive their alerts via devices which are compatible with the Push API. Users will only be able to enable push notifications if they are using a compatible device. This is supported by most modern browsers.<br />\n<br />\n<strong>Note:</strong> You can only enable this option if you have the <a href=\"https://secure.php.net/manual/en/book.gmp.php\" target=\"_blank\"><code>gmp</code></a>, <a href=\"https://secure.php.net/manual/en/book.mbstring.php\" target=\"_blank\"><code>mbstring</code></a> and <a href=\"https://secure.php.net/manual/en/book.openssl.php\" target=\"_blank\"><code>openssl</code></a> extensions enabled and have HTTPS enabled.",
+      "newSince2314": false,
+      "groups": [
+        "alerts",
+        "pwa"
+      ],
+      "editFormat": "callback",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:enableSearch",
+      "addOn": "XF",
+      "nativeId": "enableSearch",
+      "title": "Enable search engine",
+      "description": "With this option disabled, the search engine will not function.",
+      "newSince2314": false,
+      "groups": [
+        "performance",
+        "searchOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:enableTagging",
+      "addOn": "XF",
+      "nativeId": "enableTagging",
+      "title": "Enable content tagging",
+      "description": "Tagging is a system that allows keywords to be applied to content to aid searching and content browsing.",
+      "newSince2314": false,
+      "groups": [
+        "tagging"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:enableTrophies",
+      "addOn": "XF",
+      "nativeId": "enableTrophies",
+      "title": "Enable trophies",
+      "description": "If enabled, your users can be awarded <a href=\"admin.php?trophies/\">trophies</a> for completing certain actions or reaching certain milestones. If disabled, the <a href=\"admin.php?user-title-ladder/\">user title ladder</a> will no longer be able to use trophy points.",
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "template",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:enableVerp",
+      "addOn": "XF",
+      "nativeId": "enableVerp",
+      "title": "Enable variable email address values for automated email handling",
+      "description": "If enabled, sent emails will include the recipient email address in the bounce/unsubscribe address field. This enables more accurate and more secure automated email handling. If using automated bounce/unsubscribe processing, enabling this option is strongly recommended.<br />\n<br />\nThis option requires that the specified account is a catch-all account or supports a \"+\" as a wildcard separator (such as in Gmail). For example, if this option is enabled with a bounce address of bounce@example.com, the email might be returned to bounce+123abc+user=domain.com@example.com.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:errorLogLength",
+      "addOn": "XF",
+      "nativeId": "errorLogLength",
+      "title": "Error log length",
+      "description": "The number of days that server error log records will be kept for. Use 0 to keep the records permanently.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 30,
+      "defaultRaw": "30"
+    },
+    {
+      "id": "option:XF:extraCaptchaKeys",
+      "addOn": "XF",
+      "nativeId": "extraCaptchaKeys",
+      "title": "Extra CAPTCHA keys",
+      "description": "This option can't be edited manually. It is edited only via the \"captcha\" option.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": [],
+      "defaultRaw": "[]"
+    },
+    {
+      "id": "option:XF:extraFaIcons",
+      "addOn": "XF",
+      "nativeId": "extraFaIcons",
+      "title": "Additional icons to include in sprites",
+      "description": "Icons are grouped into sprites to improve performance. Icons in use are typically inferred automatically, but you may include additional icons by entering them here. Enter one icon class per line. For example, enter \"fa-acorn\" to include the Acorn icon in the default variant(s), or enter \"fas fa-acorn\" to include the Acorn icon in the solid variant.",
+      "newSince2314": false,
+      "groups": [
+        "appearance"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:facebookLike",
+      "addOn": "XF",
+      "nativeId": "facebookLike",
+      "title": "Enable Facebook share button",
+      "description": "If this feature is enabled, a Facebook button will be displayed on various pages including the thread view page, allowing Facebook users to share it with their Facebook friends.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:floodCheckLength",
+      "addOn": "XF",
+      "nativeId": "floodCheckLength",
+      "title": "Minimum time between messages",
+      "description": "Users will have to wait this many seconds between posting messages. Users with the permission \"Can bypass flood check\" will be exempt from this option.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions",
+        "performance"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 30,
+      "defaultRaw": "30"
+    },
+    {
+      "id": "option:XF:floodCheckLengthDiscussion",
+      "addOn": "XF",
+      "nativeId": "floodCheckLengthDiscussion",
+      "title": "Minimum time between discussions",
+      "description": "Users will have to wait this many seconds between posting new discussions (threads, direct messages etc.). If this option is set to 0, the value for 'minimum time between messages' will be used.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions",
+        "performance"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 180,
+      "defaultRaw": "180"
+    },
+    {
+      "id": "option:XF:forumsDefaultPage",
+      "addOn": "XF",
+      "nativeId": "forumsDefaultPage",
+      "title": "Forums default page",
+      "description": "When entering the forums section, this will be the default page users will be taken to. They will be able to access the alternative page via sub-navigation options.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "nodeList"
+      ],
+      "editFormat": "template",
+      "dataType": "string",
+      "default": "forums",
+      "defaultRaw": "forums"
+    },
+    {
+      "id": "option:XF:geoLocationUrl",
+      "addOn": "XF",
+      "nativeId": "geoLocationUrl",
+      "title": "Location information URL",
+      "description": "The URL specified here will be used to give information (such as a map) about a physical location. The URL must include a <strong>{location}</strong> token.",
+      "newSince2314": false,
+      "groups": [
+        "serviceProviders"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "https://maps.google.com/maps?q={location}",
+      "defaultRaw": "https://maps.google.com/maps?q={location}"
+    },
+    {
+      "id": "option:XF:giphy",
+      "addOn": "XF",
+      "nativeId": "giphy",
+      "title": "Enable GIPHY support",
+      "description": "If enabled, users will be able to search for GIFs while composing messages using the rich-text editor. Powered by <a href=\"https://giphy.com/\" target=\"_blank\">GIPHY</a>.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": false,
+        "api_key": false,
+        "rating": false
+      },
+      "defaultRaw": "{\"enabled\":false,\"api_key\":false,\"rating\":false}"
+    },
+    {
+      "id": "option:XF:googleAnalyticsAnonymize",
+      "addOn": "XF",
+      "nativeId": "googleAnalyticsAnonymize",
+      "title": "Anonymize IP addresses for Google Analytics",
+      "description": "If Google Analytics is enabled above and you wish to anonymize IP addresses, you can enable this option.",
+      "newSince2314": false,
+      "groups": [
+        "seo",
+        "stats"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:googleAnalyticsWebPropertyId",
+      "addOn": "XF",
+      "nativeId": "googleAnalyticsWebPropertyId",
+      "title": "Google Analytics web property ID",
+      "description": "You may enter your <a href=\"https://www.google.com/analytics/\" target=\"_blank\">Google Analytics</a> web property ID here to have the Analytics HTML automatically added to your public-facing pages.",
+      "newSince2314": false,
+      "groups": [
+        "seo",
+        "stats"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:gravatarEnable",
+      "addOn": "XF",
+      "nativeId": "gravatarEnable",
+      "title": "Enable Gravatar support",
+      "description": "If enabled, your users may source their avatars from <a href=\"https://www.gravatar.com\" target=\"_blank\">Gravatar</a>. When a new user registers, XenForo will automatically search for a Gravatar associated with their email address. If disabled, this will not remove Gravatars from users that already have them.",
+      "newSince2314": false,
+      "groups": [
+        "users",
+        "usersAndRegistration"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:guestShowSignatures",
+      "addOn": "XF",
+      "nativeId": "guestShowSignatures",
+      "title": "Show signatures to guests",
+      "description": "In order to maximise your 'signal to noise' ratio when displaying threads to guests, you may hide your members' signatures.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions",
+        "seo"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:guestTimeZone",
+      "addOn": "XF",
+      "nativeId": "guestTimeZone",
+      "title": "Guests' time zone",
+      "description": "All dates and times will be displayed to guests in this time zone.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "usersAndRegistration"
+      ],
+      "editFormat": "callback",
+      "dataType": "string",
+      "default": "Europe/London",
+      "defaultRaw": "Europe/London"
+    },
+    {
+      "id": "option:XF:homePageUrl",
+      "addOn": "XF",
+      "nativeId": "homePageUrl",
+      "title": "Home page URL",
+      "description": "This is the URL to your home page, outside of the board. If this is left blank, 'Home' will not appear in the navigation.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:iconSpriteLastUpdate",
+      "addOn": "XF",
+      "nativeId": "iconSpriteLastUpdate",
+      "title": "Icon sprite last update",
+      "description": "The Unix time stamp of the last icon sprite update.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "textbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:imageCacheRefresh",
+      "addOn": "XF",
+      "nativeId": "imageCacheRefresh",
+      "title": "Image cache refresh",
+      "description": "If a value greater than 0 is entered, images cached by the image proxy will be refreshed after this many days have passed. This can be used in conjunction with a long cache lifetime to allow images to be updated periodically while retaining resilience against the image being removed. If a value of 0 is entered, images will only be updated when the cache entry expires.",
+      "newSince2314": false,
+      "groups": [
+        "imageLinkProxy"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:imageCacheTTL",
+      "addOn": "XF",
+      "nativeId": "imageCacheTTL",
+      "title": "Image cache lifetime",
+      "description": "Enter the number of days that proxied images should be retained for, before they are removed from your system. If the image is re-requested after this time, it will automatically be fetched again. Use 0 to retain the images indefinitely.",
+      "newSince2314": false,
+      "groups": [
+        "imageLinkProxy"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 7,
+      "defaultRaw": "7"
+    },
+    {
+      "id": "option:XF:imageLibrary",
+      "addOn": "XF",
+      "nativeId": "imageLibrary",
+      "title": "Default image processor",
+      "description": "XenForo can make use of various different image processing libraries to produce image thumbnails etc. Select your preferred library from the list above.",
+      "newSince2314": false,
+      "groups": [
+        "attachments"
+      ],
+      "editFormat": "callback",
+      "dataType": "string",
+      "default": "gd",
+      "defaultRaw": "gd"
+    },
+    {
+      "id": "option:XF:imageLinkProxy",
+      "addOn": "XF",
+      "nativeId": "imageLinkProxy",
+      "title": "Image and link proxy",
+      "description": "By enabling these options, you may proxy and cache images and links posted in messages through your own server, allowing tracking of clicks etc. Proxying of images is especially important if you are running your site through SSL (HTTPS).",
+      "newSince2314": false,
+      "groups": [
+        "imageLinkProxy",
+        "messageOptions"
+      ],
+      "editFormat": "checkbox",
+      "dataType": "array",
+      "default": {
+        "images": false,
+        "links": false
+      },
+      "defaultRaw": "{\"images\":false,\"links\":false}"
+    },
+    {
+      "id": "option:XF:imageLinkProxyKey",
+      "addOn": "XF",
+      "nativeId": "imageLinkProxyKey",
+      "title": "Image and link proxy secret key",
+      "description": "If you have enabled the image or link proxy, this secret key will ensure that images and links are only proxied if the requests originated at your forum. If you find that links are being accessed via third-party sites, you can change this secret key to expire these links. All links stored on the forum will be automatically updated to use the new secret key.",
+      "newSince2314": false,
+      "groups": [
+        "imageLinkProxy"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:imageLinkProxyLogLength",
+      "addOn": "XF",
+      "nativeId": "imageLinkProxyLogLength",
+      "title": "Image and link proxy log length",
+      "description": "This option controls the length of time for which the proxy logs will be maintained after the last request made to an image or a link. If an entry is not requested for this amount of time, its data (including first request time and total accesses) will be removed. Image proxy logs will never be removed unless the image data has been removed (Image cache lifetime). Use 0 to disable pruning of the logs.",
+      "newSince2314": false,
+      "groups": [
+        "imageLinkProxy",
+        "logging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 90,
+      "defaultRaw": "90"
+    },
+    {
+      "id": "option:XF:imageLinkProxyReferrer",
+      "addOn": "XF",
+      "nativeId": "imageLinkProxyReferrer",
+      "title": "Log image and link proxy referrers for x days:",
+      "description": "If enabled, whenever a proxied image or link is accessed, referrer information will be maintained. This can be viewed in the logs to determine where the image or link has been mentioned. Use 0 to keep the referrer data forever.",
+      "newSince2314": false,
+      "groups": [
+        "imageLinkProxy",
+        "logging"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "length": "60"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"length\":\"60\"}"
+    },
+    {
+      "id": "option:XF:imageOptimization",
+      "addOn": "XF",
+      "nativeId": "imageOptimization",
+      "title": "Image optimization",
+      "description": "XenForo is able to optimize images (including, but not limited to, attachments and avatars) by converting them to WebP format on upload. You can choose to store either the original file, or the optimized (WebP) file.<br />\n<br />\nIf you wish to optimize existing images, you can do this from within the <a href=\"admin.php?tools/rebuild/\">Rebuild caches</a> page after you have enabled this option.<br />\n<br />\n<strong>Note:</strong> Optimized images will not load on certain <a href=\"https://caniuse.com/webp\" target=\"_blank\">older browsers</a> such as some Apple systems released prior to September 2020.",
+      "newSince2314": false,
+      "groups": [
+        "attachments",
+        "users"
+      ],
+      "editFormat": "radio",
+      "dataType": "string",
+      "default": "0",
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:imageProxyBypass",
+      "addOn": "XF",
+      "nativeId": "imageProxyBypass",
+      "title": "Image proxy bypass",
+      "description": "By default, all images are proxied. Alternatively, you can choose to bypass it for all HTTPS requests or allow specific domains to bypass the image proxy.<br />\n<br />\n<b>Note:</b> Images not requested with HTTPS will always be proxied.",
+      "newSince2314": false,
+      "groups": [
+        "imageLinkProxy"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "bypassType": "",
+        "bypassDomains": ""
+      },
+      "defaultRaw": "{\"bypassType\":\"\",\"bypassDomains\":\"\"}"
+    },
+    {
+      "id": "option:XF:imageProxyMaxSize",
+      "addOn": "XF",
+      "nativeId": "imageProxyMaxSize",
+      "title": "Image cache max size",
+      "description": "This is the maximum file size for images that are displayed through the image proxy system. An image larger than this will return a placeholder image instead. You may use 0 to disable the limit.",
+      "newSince2314": false,
+      "groups": [
+        "imageLinkProxy"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "integer",
+      "default": 5120,
+      "defaultRaw": "5120"
+    },
+    {
+      "id": "option:XF:includeCaptchaPrivacyPolicy",
+      "addOn": "XF",
+      "nativeId": "includeCaptchaPrivacyPolicy",
+      "title": "Include CAPTCHA privacy policy",
+      "description": "Some CAPTCHA providers may provide their own privacy policy that will be appended to the end of your site's privacy policy. You may wish to disable this if your privacy policy already covers the use of CAPTCHA.",
+      "newSince2314": false,
+      "groups": [
+        "spam"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:includeEmojiInTitles",
+      "addOn": "XF",
+      "nativeId": "includeEmojiInTitles",
+      "title": "Include emoji in content title in URLs",
+      "description": "If 'Romanize titles in URLs' and 'Include content title in URLs' options are both enabled, you can control the behaviour of emoji used in titles with this option.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "seo"
+      ],
+      "editFormat": "template",
+      "dataType": "string",
+      "default": "convert",
+      "defaultRaw": "convert"
+    },
+    {
+      "id": "option:XF:includeTitleInUrls",
+      "addOn": "XF",
+      "nativeId": "includeTitleInUrls",
+      "title": "Include content title in URLs",
+      "description": "With this disabled, a URL such as <code>/threads/my-thread.128/</code> would exclude the title and be output as <code>/threads/128/</code>",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "seo"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:indexNow",
+      "addOn": "XF",
+      "nativeId": "indexNow",
+      "title": "Enable support for IndexNow",
+      "description": "IndexNow offers a way to inform supported search engines about new and updated content on your site allowing them to prioritise crawling the right content. You may learn more about IndexNow and supported search engines <a href=\"https://www.indexnow.org\" target=\"_blank\">here</a>.",
+      "newSince2314": false,
+      "groups": [
+        "seo"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": {
+        "enabled": false,
+        "key": false
+      },
+      "defaultRaw": "{\"enabled\":false,\"key\":false}"
+    },
+    {
+      "id": "option:XF:indexRoute",
+      "addOn": "XF",
+      "nativeId": "indexRoute",
+      "title": "Index page route",
+      "description": "If you wish to change the default index page of the forums, you may enter the route path here. The route path is the section of the URL to a page after your main forum directory URL, such as forums/ or pages/page-name/. Do not reference a route filter here.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "forums/",
+      "defaultRaw": "forums/"
+    },
+    {
+      "id": "option:XF:ipInfoUrl",
+      "addOn": "XF",
+      "nativeId": "ipInfoUrl",
+      "title": "IP information URL",
+      "description": "Specify a URL to be used for requesting more information about an IP address. The URL must include <strong>{ip}</strong>, which will be replaced with the actual IP address.",
+      "newSince2314": false,
+      "groups": [
+        "serviceProviders",
+        "spam"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "https://whatismyipaddress.com/ip/{ip}",
+      "defaultRaw": "https://whatismyipaddress.com/ip/{ip}"
+    },
+    {
+      "id": "option:XF:ipLogCleanUp",
+      "addOn": "XF",
+      "nativeId": "ipLogCleanUp",
+      "title": "Delete IP usage data after:",
+      "description": "Old IP logs are rarely useful and simply take up space. They can be pruned after a specified amount of time if desired.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "delay": "365"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"delay\":\"365\"}"
+    },
+    {
+      "id": "option:XF:jobRunTrigger",
+      "addOn": "XF",
+      "nativeId": "jobRunTrigger",
+      "title": "Job run trigger",
+      "description": "Long-running and scheduled tasks are deferred to the job system. By default, activity on the forum triggers these jobs to run. This can be changed to trigger independently of forum activity but additional setup is required.<br />\n<br />\n<strong>Note:</strong> If you select \"Server based trigger\" you are required to configure your server (such as with <code>crontab</code> or <code>cron.d</code>) manually to execute the following command once per minute: <code>php /path/to/xf/cmd.php xf:run-jobs</code>",
+      "newSince2314": false,
+      "groups": [
+        "performance"
+      ],
+      "editFormat": "radio",
+      "dataType": "string",
+      "default": "activity",
+      "defaultRaw": "activity"
+    },
+    {
+      "id": "option:XF:jsLastUpdate",
+      "addOn": "XF",
+      "nativeId": "jsLastUpdate",
+      "title": "JavaScript last update",
+      "description": "The Unix time stamp of the last JS update. This can be changed to force a JS recache even if the XF version doesn't change.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "textbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:lastPageLinks",
+      "addOn": "XF",
+      "nativeId": "lastPageLinks",
+      "title": "Maximum last page links",
+      "description": "If a discussion spans multiple pages, the last few pages are displayed on the discussion list. Set the maximum number of pages to show here. Set the number to 0 to disable this feature.",
+      "newSince2314": false,
+      "groups": [
+        "discussionOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 3,
+      "defaultRaw": "3"
+    },
+    {
+      "id": "option:XF:lightBoxUniversal",
+      "addOn": "XF",
+      "nativeId": "lightBoxUniversal",
+      "title": "Lightbox displays all attached thumbnails on page",
+      "description": "If enabled, the lightbox overlay will show images from all messages on the current page, rather than only the current message. Note that the lightbox will only include images that do not appear in full size in the message body.",
+      "newSince2314": false,
+      "groups": [
+        "attachments",
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:linkShare",
+      "addOn": "XF",
+      "nativeId": "linkShare",
+      "title": "Enable link share button",
+      "description": "When clicked, the current page link will be copied to the clipboard.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:linkedinShare",
+      "addOn": "XF",
+      "nativeId": "linkedinShare",
+      "title": "Enable LinkedIn share button",
+      "description": "The LinkedIn share button lets your users share pages to their LinkedIn connections.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:loginLimit",
+      "addOn": "XF",
+      "nativeId": "loginLimit",
+      "title": "Login limit method",
+      "description": "If a user fails to log in 4 or more times in a 15 minute period, this method will be used to prevent brute force attacks.",
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "radio",
+      "dataType": "string",
+      "default": "block",
+      "defaultRaw": "block"
+    },
+    {
+      "id": "option:XF:logoLink",
+      "addOn": "XF",
+      "nativeId": "logoLink",
+      "title": "Link logo to home page URL",
+      "description": "If a home URL is provided, select this option to link the main page logo to that URL. If this option is not selected, the logo will always link to the Index page route.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:lostPasswordCaptcha",
+      "addOn": "XF",
+      "nativeId": "lostPasswordCaptcha",
+      "title": "Use CAPTCHA for lost password form",
+      "description": "To prevent robots flooding your lost password form, you may add CAPTCHA protection to it.",
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:lostPasswordTimeLimit",
+      "addOn": "XF",
+      "nativeId": "lostPasswordTimeLimit",
+      "title": "Minimum time between lost password requests",
+      "description": "To prevent flooding, you may require a delay between lost password requests. Enter a length of time in seconds that users must wait.",
+      "newSince2314": false,
+      "groups": [
+        "performance",
+        "users"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 180,
+      "defaultRaw": "180"
+    },
+    {
+      "id": "option:XF:maxContentSpamMessages",
+      "addOn": "XF",
+      "nativeId": "maxContentSpamMessages",
+      "title": "Maximum messages to check for spam",
+      "description": "Users will only have their messages checked as spam until they have successfully posted this many messages. Use 0 to disable all spam checks.",
+      "newSince2314": false,
+      "groups": [
+        "spam"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 5,
+      "defaultRaw": "5"
+    },
+    {
+      "id": "option:XF:maxContentTags",
+      "addOn": "XF",
+      "nativeId": "maxContentTags",
+      "title": "Max content tags",
+      "description": "This controls the maximum number of tags that can be applied to a piece of content. Use 0 to disable this limit.",
+      "newSince2314": false,
+      "groups": [
+        "tagging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 20,
+      "defaultRaw": "20"
+    },
+    {
+      "id": "option:XF:maxContentTagsPerUser",
+      "addOn": "XF",
+      "nativeId": "maxContentTagsPerUser",
+      "title": "Max content tags per user",
+      "description": "Beyond controlling the maximum number of tags on a piece of content, you can limit the number of tags each user may apply to prevent a single user from abusing the system. Use 0 to disable this limit.",
+      "newSince2314": false,
+      "groups": [
+        "tagging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 10,
+      "defaultRaw": "10"
+    },
+    {
+      "id": "option:XF:maximumSearchResults",
+      "addOn": "XF",
+      "nativeId": "maximumSearchResults",
+      "title": "Maximum number of search/find new results",
+      "description": "This number reflects the maximum number of search or find new results that will be found, before permissions are taken into account. Setting this too high may cause performance problems.",
+      "newSince2314": false,
+      "groups": [
+        "searchOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 200,
+      "defaultRaw": "200"
+    },
+    {
+      "id": "option:XF:membersPerPage",
+      "addOn": "XF",
+      "nativeId": "membersPerPage",
+      "title": "Members to list per-page",
+      "description": "Limit the number of members to show on each page of the registered member list, and online members list.",
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 20,
+      "defaultRaw": "20"
+    },
+    {
+      "id": "option:XF:messageMaxImages",
+      "addOn": "XF",
+      "nativeId": "messageMaxImages",
+      "title": "Maximum images per message",
+      "description": "Use 0 to allow an unlimited amount of images per message.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 20,
+      "defaultRaw": "20"
+    },
+    {
+      "id": "option:XF:messageMaxLength",
+      "addOn": "XF",
+      "nativeId": "messageMaxLength",
+      "title": "Maximum message length",
+      "description": "The maximum number of characters that can be in a message. This includes BB code. Setting this value too large or disabling it entirely may cause performance issues and is not recommended.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 10000,
+      "defaultRaw": "10000"
+    },
+    {
+      "id": "option:XF:messageMaxMedia",
+      "addOn": "XF",
+      "nativeId": "messageMaxMedia",
+      "title": "Maximum media embeds per message",
+      "description": "Use 0 to disable this limit. Disabling the limit or setting it too high is not recommended, as numerous media embeds can cause browser performance problems.",
+      "newSince2314": false,
+      "groups": [
+        "mediaEmbedding",
+        "messageOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 5,
+      "defaultRaw": "5"
+    },
+    {
+      "id": "option:XF:messagesPerPage",
+      "addOn": "XF",
+      "nativeId": "messagesPerPage",
+      "title": "Messages per page",
+      "description": "When there are more messages to display than this number, they will be separated into page 2, page 3 etc.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 20,
+      "defaultRaw": "20"
+    },
+    {
+      "id": "option:XF:moderatorLogLength",
+      "addOn": "XF",
+      "nativeId": "moderatorLogLength",
+      "title": "Moderator log length",
+      "description": "The number of days that moderator log records will be kept for. Use 0 to keep the records permanently.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:multiQuote",
+      "addOn": "XF",
+      "nativeId": "multiQuote",
+      "title": "Enable multi-quote",
+      "description": "Enabling this system allows multiple messages across multiple pages to be selected and quoted in a single reply.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:newsFeedMaxItems",
+      "addOn": "XF",
+      "nativeId": "newsFeedMaxItems",
+      "title": "News feed items to fetch with each request",
+      "description": "The maximum number of news feed items to fetch when a user views their news feed. Also controls how many will be cached. Higher numbers require more resources both in terms of storage and processing time.",
+      "newSince2314": false,
+      "groups": [
+        "newsfeed"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 15,
+      "defaultRaw": "15"
+    },
+    {
+      "id": "option:XF:newsFeedMessageSnippetLength",
+      "addOn": "XF",
+      "nativeId": "newsFeedMessageSnippetLength",
+      "title": "News feed message snippet maximum length",
+      "description": "When the text of messages is displayed in news feed items, it will be trimmed to the length specified here.",
+      "newSince2314": false,
+      "groups": [
+        "newsfeed"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 140,
+      "defaultRaw": "140"
+    },
+    {
+      "id": "option:XF:oEmbedCacheRefresh",
+      "addOn": "XF",
+      "nativeId": "oEmbedCacheRefresh",
+      "title": "oEmbed media cache refresh",
+      "description": "If a value greater than 0 is entered, oEmbed data cached by the system will be refreshed after this many days have passed. If a value of 0 is entered, oEmbed data will only be updated when the cache entry expires.",
+      "newSince2314": false,
+      "groups": [
+        "mediaEmbedding"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:oEmbedCacheTTL",
+      "addOn": "XF",
+      "nativeId": "oEmbedCacheTTL",
+      "title": "oEmbed media cache lifetime",
+      "description": "Enter the number of days for which fetched oEmbed data should be retained, before they are removed from your system. If the oEmbed data is re-requested after this time, it will automatically be fetched again. Use 0 to retain oEmbed data indefinitely.",
+      "newSince2314": false,
+      "groups": [
+        "mediaEmbedding"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 7,
+      "defaultRaw": "7"
+    },
+    {
+      "id": "option:XF:oEmbedLogLength",
+      "addOn": "XF",
+      "nativeId": "oEmbedLogLength",
+      "title": "oEmbed media log length",
+      "description": "Controls how long oEmbed logs are retained after the most recent request for the referenced oEmbed data. Logs are only removed if the oEmbed data has expired and been pruned. Set this to 0 to disable log pruning.",
+      "newSince2314": false,
+      "groups": [
+        "logging",
+        "mediaEmbedding"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 90,
+      "defaultRaw": "90"
+    },
+    {
+      "id": "option:XF:oEmbedRequestReferrer",
+      "addOn": "XF",
+      "nativeId": "oEmbedRequestReferrer",
+      "title": "Log oEmbed request referrers for x days:",
+      "description": "If enabled, whenever oEmbed data is accessed, referrer information will be maintained. This can be viewed in the logs to determine where the embedded media has been mentioned. Use 0 to keep the referrer data forever.",
+      "newSince2314": false,
+      "groups": [
+        "logging",
+        "mediaEmbedding"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "length": "60"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"length\":\"60\"}"
+    },
+    {
+      "id": "option:XF:onlineStatusTimeout",
+      "addOn": "XF",
+      "nativeId": "onlineStatusTimeout",
+      "title": "Online status timeout",
+      "description": "After a user interacts with the system (by clicking a link etc.) they will be considered 'online'. They will be considered to be offline if they do not interact with the system again within the time specified here.",
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 15,
+      "defaultRaw": "15"
+    },
+    {
+      "id": "option:XF:pinterestShare",
+      "addOn": "XF",
+      "nativeId": "pinterestShare",
+      "title": "Enable Pinterest share button",
+      "description": "This button will let your users pin your content to any Pinterest board.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:pollMaximumResponses",
+      "addOn": "XF",
+      "nativeId": "pollMaximumResponses",
+      "title": "Maximum number of poll choices",
+      "description": "This will limit the number of choices that can be given as responses to a poll.",
+      "newSince2314": false,
+      "groups": [
+        "discussionOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 10,
+      "defaultRaw": "10"
+    },
+    {
+      "id": "option:XF:preRegAction",
+      "addOn": "XF",
+      "nativeId": "preRegAction",
+      "title": "Writing before registering setup",
+      "description": "If enabled, guests will be able to write supported content but asked to register before it is submitted and publicly viewable. In most circumstances, the permissions should be inherited from the group or groups that a newly registered user would be placed into. By default, this is the \"Registered\" group.",
+      "newSince2314": false,
+      "groups": [
+        "usersAndRegistration"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": {
+        "enabled": false,
+        "userGroups": [
+          2
+        ],
+        "permissionCombinationId": false
+      },
+      "defaultRaw": "{\"enabled\":false,\"userGroups\":[2],\"permissionCombinationId\":false}"
+    },
+    {
+      "id": "option:XF:preventDiscouragedRegistration",
+      "addOn": "XF",
+      "nativeId": "preventDiscouragedRegistration",
+      "title": "Prevent discouraged IP addresses from registering",
+      "description": "You may prevent any visitors browsing from <a href=\"{link}\">discouraged IP addresses</a> from registering new accounts. They will be informed that registration is currently disabled.",
+      "newSince2314": false,
+      "groups": [
+        "discourager",
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:privacyPolicyForceWhitelist",
+      "addOn": "XF",
+      "nativeId": "privacyPolicyForceWhitelist",
+      "title": "Force privacy policy agreement route whitelist",
+      "description": "If you decide to <a href=\"admin.php?force-agreement/privacy-policy\" target=\"_blank\">Force privacy policy agreement</a> then the routes listed here will bypass being redirected to the force agreement page. The route path is the section of the URL to a page after your main forum directory URL, such as forums/ or pages/page-name/. Do not reference a route filter here.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:privacyPolicyLastUpdate",
+      "addOn": "XF",
+      "nativeId": "privacyPolicyLastUpdate",
+      "title": "Privacy policy last update",
+      "description": "The Unix time stamp of the last privacy policy update.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "textbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:privacyPolicyUrl",
+      "addOn": "XF",
+      "nativeId": "privacyPolicyUrl",
+      "title": "Privacy policy URL",
+      "description": "This link will be shown in the footer and users will have to agree to the policy during registration.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "type": "default",
+        "custom": false
+      },
+      "defaultRaw": "{\"type\":\"default\",\"custom\":false}"
+    },
+    {
+      "id": "option:XF:profilePostMaxLength",
+      "addOn": "XF",
+      "nativeId": "profilePostMaxLength",
+      "title": "Maximum profile message length",
+      "description": "The maximum number of characters that can be in a profile post or comment. Setting this value too large or disabling it entirely may cause performance issues and is not recommended.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 420,
+      "defaultRaw": "420"
+    },
+    {
+      "id": "option:XF:pushKeysVAPID",
+      "addOn": "XF",
+      "nativeId": "pushKeysVAPID",
+      "title": "Push VAPID keys",
+      "description": "This option can't be edited manually. It is edited only via the \"enablePush\" option.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "publicKey": "",
+        "privateKey": ""
+      },
+      "defaultRaw": "{\"publicKey\":\"\",\"privateKey\":\"\"}"
+    },
+    {
+      "id": "option:XF:readMarkingDataLifetime",
+      "addOn": "XF",
+      "nativeId": "readMarkingDataLifetime",
+      "title": "Read marking data lifetime",
+      "description": "This is the number of days to maintain read marking data (such as for threads and forums). Data older than this will always be seen as read.",
+      "newSince2314": false,
+      "groups": [
+        "discussionOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 30,
+      "defaultRaw": "30"
+    },
+    {
+      "id": "option:XF:redditShare",
+      "addOn": "XF",
+      "nativeId": "redditShare",
+      "title": "Enable Reddit share button",
+      "description": "The Reddit share button allows your users to share your content quickly and easily directly to Reddit.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:registrationCheckDnsBl",
+      "addOn": "XF",
+      "nativeId": "registrationCheckDnsBl",
+      "title": "DNS Blacklist & Project Honey Pot",
+      "description": "Check IP addresses in DNS block lists when a new user registers to help prevent spam. If the StopForumSpam integration is not enabled, the Tornevall DNSBL will be checked.",
+      "newSince2314": false,
+      "groups": [
+        "spam",
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "check": "1",
+        "action": "moderate",
+        "projectHoneyPotKey": ""
+      },
+      "defaultRaw": "{\"check\":\"1\",\"action\":\"moderate\",\"projectHoneyPotKey\":\"\"}"
+    },
+    {
+      "id": "option:XF:registrationDefaults",
+      "addOn": "XF",
+      "nativeId": "registrationDefaults",
+      "title": "Default registration values",
+      "description": "In order to keep the registration form short, many preferences are not shown. This option allows you to set the default values for newly registered users.",
+      "newSince2314": false,
+      "groups": [
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "visible": "1",
+        "activity_visible": "1",
+        "content_show_signature": "1",
+        "show_dob_date": "1",
+        "show_dob_year": "0",
+        "receive_admin_email": "0",
+        "email_on_conversation": "1",
+        "push_on_conversation": "1",
+        "creation_watch_state": "watch_email",
+        "interaction_watch_state": "watch_email",
+        "allow_view_profile": "everyone",
+        "allow_post_profile": "members",
+        "allow_receive_news_feed": "everyone",
+        "allow_send_personal_conversation": "members",
+        "allow_view_identities": "everyone"
+      },
+      "defaultRaw": "{\"visible\":\"1\",\"activity_visible\":\"1\",\"content_show_signature\":\"1\",\"show_dob_date\":\"1\",\"show_dob_year\":\"0\",\"receive_admin_email\":\"0\",\"email_on_conversation\":\"1\",\"push_on_conversation\":\"1\",\"creation_watch_state\":\"watch_email\",\"interaction_watch_state\":\"watch_email\",\"allow_view_profile\":\"everyone\",\"allow_post_profile\":\"members\",\"allow_receive_news_feed\":\"everyone\",\"allow_send_personal_conversation\":\"members\",\"allow_view_identities\":\"everyone\"}"
+    },
+    {
+      "id": "option:XF:registrationSetup",
+      "addOn": "XF",
+      "nativeId": "registrationSetup",
+      "title": "Registration setup",
+      "description": "These basic options set the foundation for new registrations to your forum.",
+      "newSince2314": false,
+      "groups": [
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "emailConfirmation": "1",
+        "moderation": false,
+        "requireDob": "0",
+        "minimumAge": "13",
+        "requireLocation": false,
+        "requireEmailChoice": false
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"emailConfirmation\":\"1\",\"moderation\":false,\"requireDob\":\"0\",\"minimumAge\":\"13\",\"requireLocation\":false,\"requireEmailChoice\":false}"
+    },
+    {
+      "id": "option:XF:registrationTimer",
+      "addOn": "XF",
+      "nativeId": "registrationTimer",
+      "title": "Registration timer",
+      "description": "Use this option to set a minimum number of seconds that a registration must take before being submitted. This can help prevent spam registrations. Use 0 to disable this option.",
+      "newSince2314": false,
+      "groups": [
+        "spam",
+        "usersAndRegistration"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 10,
+      "defaultRaw": "10"
+    },
+    {
+      "id": "option:XF:registrationWelcome",
+      "addOn": "XF",
+      "nativeId": "registrationWelcome",
+      "title": "New user welcome",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "messageEnabled": false,
+        "messageParticipants": false,
+        "messageTitle": false,
+        "messageBody": false,
+        "messageOpenInvite": false,
+        "messageLocked": false,
+        "messageDelete": false,
+        "emailEnabled": false,
+        "emailFromName": false,
+        "emailFromEmail": false,
+        "emailTitle": false,
+        "emailFormat": false,
+        "emailBody": false
+      },
+      "defaultRaw": "{\"messageEnabled\":false,\"messageParticipants\":false,\"messageTitle\":false,\"messageBody\":false,\"messageOpenInvite\":false,\"messageLocked\":false,\"messageDelete\":false,\"emailEnabled\":false,\"emailFromName\":false,\"emailFromEmail\":false,\"emailTitle\":false,\"emailFormat\":false,\"emailBody\":false}"
+    },
+    {
+      "id": "option:XF:reportIntoForumId",
+      "addOn": "XF",
+      "nativeId": "reportIntoForumId",
+      "title": "Send reports into forum",
+      "description": "If a forum is selected here, the report center will be disabled and a thread will be posted whenever content is reported.",
+      "newSince2314": false,
+      "groups": [
+        "discourager"
+      ],
+      "editFormat": "callback",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:romanizeUrls",
+      "addOn": "XF",
+      "nativeId": "romanizeUrls",
+      "title": "Romanize titles in URLs",
+      "description": "If selected, accented and non-Latin characters in a URL will be converted to Latin equivalents if possible.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:rootBreadcrumb",
+      "addOn": "XF",
+      "nativeId": "rootBreadcrumb",
+      "title": "Root breadcrumb",
+      "description": "Specify the navigation item that will serve as the 'root' of your breadcrumb list.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "callback",
+      "dataType": "string",
+      "default": "home",
+      "defaultRaw": "home"
+    },
+    {
+      "id": "option:XF:saveDrafts",
+      "addOn": "XF",
+      "nativeId": "saveDrafts",
+      "title": "Save drafts as messages are being composed",
+      "description": "If enabled, drafts will be periodically sent to the server and stored to allow users to resume working on their messages later. Disabling this will also disable the automatic checking for new messages when composing a reply.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "lifetime": "24",
+        "saveFrequency": "60"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"lifetime\":\"24\",\"saveFrequency\":\"60\"}"
+    },
+    {
+      "id": "option:XF:searchMinWordLength",
+      "addOn": "XF",
+      "nativeId": "searchMinWordLength",
+      "title": "Search minimum word length",
+      "description": "This is the minimum length of a word that can be searched by the index. With the default search system, this should correspond with the MySQL full-text minimum word length (normally 3).",
+      "newSince2314": false,
+      "groups": [
+        "searchOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 3,
+      "defaultRaw": "3"
+    },
+    {
+      "id": "option:XF:searchResultsPerPage",
+      "addOn": "XF",
+      "nativeId": "searchResultsPerPage",
+      "title": "Search results per page",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "searchOptions"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 20,
+      "defaultRaw": "20"
+    },
+    {
+      "id": "option:XF:searchSuggestions",
+      "addOn": "XF",
+      "nativeId": "searchSuggestions",
+      "title": "Enable search suggestions",
+      "description": "If enabled, search suggestions will appear as users type. After enabling this option, you should <a href=\"admin.php?tools/rebuild/#job-xf-searchrebuild\">rebuild the search index</a>.<br />\n<br />\n<strong>Note:</strong> Enabling this feature requires a search source configured which supports search suggestions, such as <a href=\"https://xenforo.com/solutions/#xfes\" target=\"_blank\">Enhanced search</a>.",
+      "newSince2314": false,
+      "groups": [
+        "searchOptions"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": {
+        "enabled": false
+      },
+      "defaultRaw": "{\"enabled\":false}"
+    },
+    {
+      "id": "option:XF:selectQuotable",
+      "addOn": "XF",
+      "nativeId": "selectQuotable",
+      "title": "Enable select-to-quote",
+      "description": "This feature enables users to quote snippets of messages by using their browser's text-selection tools.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:sendUnsubscribeConfirmation",
+      "addOn": "XF",
+      "nativeId": "sendUnsubscribeConfirmation",
+      "title": "Send email unsubscribe confirmation",
+      "description": "If selected, a user unsubscribing from emails using the \"one-click\" functionality provided by their email client will receive an email once the request has been processed.<br />\n<br />\n<strong>Note:</strong> This email will only be sent if the unsubscribe request is processed automatically via the HTTP endpoint or the automated unsubscribe handling.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:sharedIpsCheckLimit",
+      "addOn": "XF",
+      "nativeId": "sharedIpsCheckLimit",
+      "title": "Shared IPs check limit",
+      "description": "When checking for other users having used the same IP addresses, this control limits the search to the last X days.",
+      "newSince2314": false,
+      "groups": [
+        "spam",
+        "users"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 28,
+      "defaultRaw": "28"
+    },
+    {
+      "id": "option:XF:shortcodeToEmoji",
+      "addOn": "XF",
+      "nativeId": "shortcodeToEmoji",
+      "title": "Convert short code to emoji / smilies",
+      "description": "If enabled, common <code>:short_code:</code> will be converted to emoji and, where supported, we will display suggestions as you type. If an emoji and smilie share the same short code, the smilie will be used.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:showEmojiInSmilieMenu",
+      "addOn": "XF",
+      "nativeId": "showEmojiInSmilieMenu",
+      "title": "Show emoji in smilie menu",
+      "description": "If enabled, the smilie menu will display a categorised list of all emoji in addition to your custom smilies.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:showMessageOnlineStatus",
+      "addOn": "XF",
+      "nativeId": "showMessageOnlineStatus",
+      "title": "Show online status indicator",
+      "description": "If enabled, messages will display an icon if the author is currently online.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:sitemapAutoRebuild",
+      "addOn": "XF",
+      "nativeId": "sitemapAutoRebuild",
+      "title": "Automatically build sitemap",
+      "description": "If this option is enabled, the sitemap will be rebuilt automatically periodically. If this option is disabled, the sitemap will only be updated when it is rebuilt manually through <i>Tools &gt; Rebuild caches</i>. The current sitemap can be accessed via <a href=\"sitemap.php\">sitemap.php</a>.",
+      "newSince2314": false,
+      "groups": [
+        "sitemap"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:sitemapAutoSubmit",
+      "addOn": "XF",
+      "nativeId": "sitemapAutoSubmit",
+      "title": "Automatically submit sitemap to search engines",
+      "description": "Once a sitemap is built, if this option is enabled, the updated version will be automatically submitted to the search engines specified. {$url} is replaced with your sitemap URL automatically. If this option is not enabled, search engines will only know about the sitemap if it is listed in robots.txt or if you manually submit it to them.<br />\n<br />\n<strong>Note:</strong> Most search engines no longer support sitemap pings and this option should be considered to be deprecated.",
+      "newSince2314": false,
+      "groups": [
+        "sitemap"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "0",
+        "urls": ""
+      },
+      "defaultRaw": "{\"enabled\":\"0\",\"urls\":\"\"}"
+    },
+    {
+      "id": "option:XF:sitemapExclude",
+      "addOn": "XF",
+      "nativeId": "sitemapExclude",
+      "title": "Included sitemap content",
+      "description": "If you wish to exclude certain content types from the sitemap, that can be done here. Note that content must be guest accessible to be included in the sitemap, regardless of this setting.",
+      "newSince2314": false,
+      "groups": [
+        "sitemap"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": [],
+      "defaultRaw": "[]"
+    },
+    {
+      "id": "option:XF:sitemapExtraUrls",
+      "addOn": "XF",
+      "nativeId": "sitemapExtraUrls",
+      "title": "Extra sitemap URLs",
+      "description": "If desired, you may include additional URLs that would not otherwise be included in the sitemap. Place each URL on separate lines. Note that these URLs must match your board URL or they will not be included. Partial URLs will be converted to absolute URLs automatically.",
+      "newSince2314": false,
+      "groups": [
+        "sitemap"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:spamDefaultOptions",
+      "addOn": "XF",
+      "nativeId": "spamDefaultOptions",
+      "title": "Spam cleaner default options",
+      "description": "These are the default options that will be checked when running the spam cleaner. The individual who actually runs the spam cleaner will have the opportunity to alter these options.",
+      "newSince2314": false,
+      "groups": [
+        "spam"
+      ],
+      "editFormat": "checkbox",
+      "dataType": "array",
+      "default": {
+        "ban_user": "1",
+        "delete_messages": "1",
+        "delete_conversations": "1",
+        "action_threads": "1",
+        "check_ips": "1"
+      },
+      "defaultRaw": "{\"ban_user\":\"1\",\"delete_messages\":\"1\",\"delete_conversations\":\"1\",\"action_threads\":\"1\",\"check_ips\":\"1\"}"
+    },
+    {
+      "id": "option:XF:spamMessageAction",
+      "addOn": "XF",
+      "nativeId": "spamMessageAction",
+      "title": "Spam cleaner message action",
+      "description": "This controls what happens to messages made by spammers when the spam cleaner is applied against them. Note that if content does not support removal from view, it will be permanently deleted regardless of this setting.",
+      "newSince2314": false,
+      "groups": [
+        "spam"
+      ],
+      "editFormat": "radio",
+      "dataType": "string",
+      "default": "soft-delete",
+      "defaultRaw": "soft-delete"
+    },
+    {
+      "id": "option:XF:spamPhrases",
+      "addOn": "XF",
+      "nativeId": "spamPhrases",
+      "title": "Spam phrases",
+      "description": "When any of these phrases are entered in a message, the action below will be taken. Enter one phrase per line. You may use a * as a wild card to match any words. If you start the line with /, the line will be treated as a regular expression (example: /test/i).",
+      "newSince2314": false,
+      "groups": [
+        "spam"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "phrases": "",
+        "action": "moderate"
+      },
+      "defaultRaw": "{\"phrases\":\"\",\"action\":\"moderate\"}"
+    },
+    {
+      "id": "option:XF:spamThreadAction",
+      "addOn": "XF",
+      "nativeId": "spamThreadAction",
+      "title": "Spam cleaner thread action",
+      "description": "This controls what happens to threads started by spammers when the spam cleaner is applied against them.",
+      "newSince2314": false,
+      "groups": [
+        "spam"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": {
+        "action": "soft-delete",
+        "node_id": "0"
+      },
+      "defaultRaw": "{\"action\":\"soft-delete\",\"node_id\":\"0\"}"
+    },
+    {
+      "id": "option:XF:spamUserCriteria",
+      "addOn": "XF",
+      "nativeId": "spamUserCriteria",
+      "title": "Spam cleaner user criteria",
+      "description": "The spam cleaner will only be available to act against users who meet these criteria. If any of these criteria are set to 0 (zero) they will be ignored.",
+      "newSince2314": false,
+      "groups": [
+        "spam"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "message_count": "30",
+        "register_date": "30",
+        "reaction_score": "5"
+      },
+      "defaultRaw": "{\"message_count\":\"30\",\"register_date\":\"30\",\"reaction_score\":\"5\"}"
+    },
+    {
+      "id": "option:XF:stopForumSpam",
+      "addOn": "XF",
+      "nativeId": "stopForumSpam",
+      "title": "Stop Forum Spam",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "spam",
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "denyThreshold": "3",
+        "moderateThreshold": "1",
+        "frequencyCutOff": "5",
+        "lastSeenCutOff": "7",
+        "hashEmail": false,
+        "submitRejections": false,
+        "apiKey": false
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"denyThreshold\":\"3\",\"moderateThreshold\":\"1\",\"frequencyCutOff\":\"5\",\"lastSeenCutOff\":\"7\",\"hashEmail\":false,\"submitRejections\":false,\"apiKey\":false}"
+    },
+    {
+      "id": "option:XF:tagCloud",
+      "addOn": "XF",
+      "nativeId": "tagCloud",
+      "title": "Enable tag cloud with up to X tags:",
+      "description": "If enabled, a tag cloud showing the most popular tags will be shown on the tag search page.",
+      "newSince2314": false,
+      "groups": [
+        "tagging"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "count": "100"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"count\":\"100\"}"
+    },
+    {
+      "id": "option:XF:tagCloudMinUses",
+      "addOn": "XF",
+      "nativeId": "tagCloudMinUses",
+      "title": "Minimum tag cloud uses",
+      "description": "Tags will not be shown in the tag cloud unless they have been used at least this many times.",
+      "newSince2314": false,
+      "groups": [
+        "tagging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 1,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:tagLength",
+      "addOn": "XF",
+      "nativeId": "tagLength",
+      "title": "Tag length limit",
+      "description": "This controls the minimum and maximum length of tags. Use 0 to disable a limit. Tags may never be longer than 100 characters. These limits only apply when a tag is created. Existing tags may always be used.",
+      "newSince2314": false,
+      "groups": [
+        "tagging"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "min": "3",
+        "max": "50"
+      },
+      "defaultRaw": "{\"min\":\"3\",\"max\":\"50\"}"
+    },
+    {
+      "id": "option:XF:tagValidation",
+      "addOn": "XF",
+      "nativeId": "tagValidation",
+      "title": "Tag validation",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "tagging"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "disallowedWords": "",
+        "matchRegex": ""
+      },
+      "defaultRaw": "{\"disallowedWords\":\"\",\"matchRegex\":\"\"}"
+    },
+    {
+      "id": "option:XF:templateHistoryLength",
+      "addOn": "XF",
+      "nativeId": "templateHistoryLength",
+      "title": "Template history length",
+      "description": "The number of days to maintain template edit history records. Use 0 to never remove history.",
+      "newSince2314": false,
+      "groups": [
+        "acp"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 30,
+      "defaultRaw": "30"
+    },
+    {
+      "id": "option:XF:termsLastUpdate",
+      "addOn": "XF",
+      "nativeId": "termsLastUpdate",
+      "title": "Terms and rules last update",
+      "description": "The Unix time stamp of the last terms and rules update.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "textbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:tosForceWhitelist",
+      "addOn": "XF",
+      "nativeId": "tosForceWhitelist",
+      "title": "Force terms and rules agreement route whitelist",
+      "description": "If you decide to <a href=\"admin.php?force-agreement/terms\" target=\"_blank\">Force terms and rules agreement</a> then the routes listed here will bypass being redirected to the force agreement page. The route path is the section of the URL to a page after your main forum directory URL, such as forums/ or pages/page-name/. Do not reference a route filter here.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:tosUrl",
+      "addOn": "XF",
+      "nativeId": "tosUrl",
+      "title": "Terms and rules URL",
+      "description": "This link will be shown in the footer and users will have to agree to the terms and rules during registration.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "type": "default",
+        "custom": false
+      },
+      "defaultRaw": "{\"type\":\"default\",\"custom\":false}"
+    },
+    {
+      "id": "option:XF:trendingContentHalfLife",
+      "addOn": "XF",
+      "nativeId": "trendingContentHalfLife",
+      "title": "Trending content half life",
+      "description": "The trending content half-life determines the point at which logged activity counts for half as much as it would today.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "integer",
+      "default": 14,
+      "defaultRaw": "14"
+    },
+    {
+      "id": "option:XF:trendingContentWeights",
+      "addOn": "XF",
+      "nativeId": "trendingContentWeights",
+      "title": "Trending content weights",
+      "description": "The trending content weights determine how much each metric counts towards the total score.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "callback",
+      "dataType": "array",
+      "default": {
+        "view_count": 1,
+        "reply_count": 50,
+        "reaction_count": 0,
+        "reaction_score": 20,
+        "vote_count": 0,
+        "vote_score": 0
+      },
+      "defaultRaw": "{\"view_count\":1,\"reply_count\":50,\"reaction_count\":0,\"reaction_score\":20,\"vote_count\":0,\"vote_score\":0}"
+    },
+    {
+      "id": "option:XF:tumblrShare",
+      "addOn": "XF",
+      "nativeId": "tumblrShare",
+      "title": "Enable Tumblr share button",
+      "description": "The Tumblr share button lets your users share pages to Tumblr.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:tweet",
+      "addOn": "XF",
+      "nativeId": "tweet",
+      "title": "Enable X share button",
+      "description": "Enabling this button will allow your visitors to share pages easily using their X account.<br />\n<br />\nYou may also specify up to two X accounts to recommend to visitors after they use the post button. <a href=\"https://developer.x.com/en/docs/twitter-for-websites/web-intents/overview\" target=\"_blank\">More info...</a>",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "via": "",
+        "related": ""
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"via\":\"\",\"related\":\"\"}"
+    },
+    {
+      "id": "option:XF:unsubscribeEmailAddress",
+      "addOn": "XF",
+      "nativeId": "unsubscribeEmailAddress",
+      "title": "Unsubscribe email address",
+      "description": "If you choose to receive unsubscribe requests via email, the email address defined here will receive those email requests.<br />\n<br />\n<b>Note:</b> Unless you enable \"Automated unsubscribe email handler\" below, it will be entirely your responsibility to manually check and process such emails, unless you are using a third party service that will do it for you. A value is required here if you enable the automated option.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "",
+      "defaultRaw": ""
+    },
+    {
+      "id": "option:XF:unsubscribeEmailHandling",
+      "addOn": "XF",
+      "nativeId": "unsubscribeEmailHandling",
+      "title": "Unsubscribe email handling",
+      "description": "Controls whether a <code>List-Unsubscribe</code> header is included in outgoing email which enables supporting clients to display a prominent option to allow a user to unsubscribe from emails. By default we recommend the HTTP option. If you select the email checkbox here, an email address must be provided in the \"Unsubscribe email address\" option below which will receive unsubscribe requests to be processed.<br />\n<br />\n<strong>Note:</strong> If you choose the email option, it will be your responsibility to monitor the mailbox and manually process unsubscribe requests unless you enable the \"Automated unsubscribe email handler\" option below.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "checkbox",
+      "dataType": "array",
+      "default": {
+        "http": true,
+        "email": false
+      },
+      "defaultRaw": "{\"http\":true,\"email\":false}"
+    },
+    {
+      "id": "option:XF:upgradeCheckStableOnly",
+      "addOn": "XF",
+      "nativeId": "upgradeCheckStableOnly",
+      "title": "Only check for stable upgrades",
+      "description": "When checking for upgrades, by default, we will only look for stable upgrades. Uncheck this box to include \"Unsupported\" upgrades too.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "performance"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:urlToEmbedResolver",
+      "addOn": "XF",
+      "nativeId": "urlToEmbedResolver",
+      "title": "Convert internal URL to embed",
+      "description": "If an internal URL is inserted into a post it can be automatically converted to an embedded rich preview.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:urlToPageTitle",
+      "addOn": "XF",
+      "nativeId": "urlToPageTitle",
+      "title": "Convert URLs to page titles",
+      "description": "With this enabled, if a URL is used inside a message and is not given a title by the author, where possible the linked page's title will be fetched and used instead.<br />\n<br />\nUse the textbox above to specify a format. <b>{title}</b> will be replaced with the fetched page title and <b>{url}</b> will be replaced with the original URL. If no format is entered, the title itself will be displayed.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions",
+        "seo"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "0",
+        "format": "{title}"
+      },
+      "defaultRaw": "{\"enabled\":\"0\",\"format\":\"{title}\"}"
+    },
+    {
+      "id": "option:XF:urlToRichPreview",
+      "addOn": "XF",
+      "nativeId": "urlToRichPreview",
+      "title": "Unfurl URL to a rich preview automatically",
+      "description": "If a URL is inserted into a post it can automatically be \"unfurled\" to display a rich preview of the link contents, such as title, description and image.",
+      "newSince2314": false,
+      "groups": [
+        "messageOptions"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:useFriendlyUrls",
+      "addOn": "XF",
+      "nativeId": "useFriendlyUrls",
+      "title": "Use full friendly URLs",
+      "description": "If you enable this option, the links generated by the system will not include \"index.php?\". However, to enable this, mod_rewrite must be available and an appropriate .htaccess file (or the equivalent for your web server) must be in place.",
+      "newSince2314": false,
+      "groups": [
+        "basicBoard",
+        "seo"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:userBanners",
+      "addOn": "XF",
+      "nativeId": "userBanners",
+      "title": "User banners",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "showStaff": "1",
+        "displayMultiple": "1",
+        "hideUserTitle": false,
+        "showStaffAndOther": false
+      },
+      "defaultRaw": "{\"showStaff\":\"1\",\"displayMultiple\":\"1\",\"hideUserTitle\":false,\"showStaffAndOther\":false}"
+    },
+    {
+      "id": "option:XF:userMentionKeepAt",
+      "addOn": "XF",
+      "nativeId": "userMentionKeepAt",
+      "title": "Keep @ character with user mentions",
+      "description": "The @ character is used to initiate user mentions. If this option is disabled, successful user mentions will remove this character.",
+      "newSince2314": false,
+      "groups": [
+        "alerts"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:userTitleLadderField",
+      "addOn": "XF",
+      "nativeId": "userTitleLadderField",
+      "title": "User title ladder field",
+      "description": "The <a href=\"admin.php?user-title-ladder/\">user title ladder</a> will use this field to determine how people move up the ladder.",
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "template",
+      "dataType": "string",
+      "default": "trophy_points",
+      "defaultRaw": "trophy_points"
+    },
+    {
+      "id": "option:XF:usernameChangeRecentLimit",
+      "addOn": "XF",
+      "nativeId": "usernameChangeRecentLimit",
+      "title": "Username change recent limit",
+      "description": "When a username is changed, the change will be indicated on the user's profile and the previous username will be visible until the change is no longer \"recent\" based on this option. Note that moderators will be able to see full username change histories. Users will be able to see their own full username change history. Set this to 0 to disable displaying username changes publicly.",
+      "newSince2314": false,
+      "groups": [
+        "logging",
+        "users"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 30,
+      "defaultRaw": "30"
+    },
+    {
+      "id": "option:XF:usernameChangeRequireReason",
+      "addOn": "XF",
+      "nativeId": "usernameChangeRequireReason",
+      "title": "Require reason for username changes",
+      "description": "If enabled, the user will be required to provide a reason when requesting a username change.",
+      "newSince2314": false,
+      "groups": [
+        "users"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:usernameChangeTimeLimit",
+      "addOn": "XF",
+      "nativeId": "usernameChangeTimeLimit",
+      "title": "Minimum time between username changes",
+      "description": "Users will need to wait this number of days between username changes. If this is set to 0 users can change their username as frequently as they like.",
+      "newSince2314": false,
+      "groups": [
+        "users",
+        "usersAndRegistration"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 30,
+      "defaultRaw": "30"
+    },
+    {
+      "id": "option:XF:usernameLength",
+      "addOn": "XF",
+      "nativeId": "usernameLength",
+      "title": "Username length limit",
+      "description": "This controls the minimum and maximum length of usernames. Use 0 to disable a limit. Usernames may never be longer than 50 characters.",
+      "newSince2314": false,
+      "groups": [
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "min": "3",
+        "max": "25"
+      },
+      "defaultRaw": "{\"min\":\"3\",\"max\":\"25\"}"
+    },
+    {
+      "id": "option:XF:usernameReuseTimeLimit",
+      "addOn": "XF",
+      "nativeId": "usernameReuseTimeLimit",
+      "title": "Username reuse time limit",
+      "description": "This controls how long a user must wait before they are able to pick a username that was recently used by another user. Set this to 0 to disable this feature.",
+      "newSince2314": false,
+      "groups": [
+        "users",
+        "usersAndRegistration"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XF:usernameValidation",
+      "addOn": "XF",
+      "nativeId": "usernameValidation",
+      "title": "Username validation",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "usersAndRegistration"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "disallowedNames": "",
+        "matchRegex": ""
+      },
+      "defaultRaw": "{\"disallowedNames\":\"\",\"matchRegex\":\"\"}"
+    },
+    {
+      "id": "option:XF:viewCounts",
+      "addOn": "XF",
+      "nativeId": "viewCounts",
+      "title": "Content view counts",
+      "description": "These options affect how views are counted for content, such as threads. They do not affect how views are counted for page nodes, attachments, or proxied images.",
+      "newSince2314": false,
+      "groups": [
+        "logging"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "guest": "1",
+        "robot": false
+      },
+      "defaultRaw": "{\"guest\":\"1\",\"robot\":false}"
+    },
+    {
+      "id": "option:XF:watchAlertActiveOnly",
+      "addOn": "XF",
+      "nativeId": "watchAlertActiveOnly",
+      "title": "Only send watched content alerts/emails to users active in last:",
+      "description": "If enabled, watched content alerts and emails will only be sent to users that have visited within the specified number of days. This can improve performance on large or very active installations.",
+      "newSince2314": false,
+      "groups": [
+        "emailOptions"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "enabled": "1",
+        "days": "180"
+      },
+      "defaultRaw": "{\"enabled\":\"1\",\"days\":\"180\"}"
+    },
+    {
+      "id": "option:XF:webShare",
+      "addOn": "XF",
+      "nativeId": "webShare",
+      "title": "Enable web share button",
+      "description": "On supported devices, this button will open the browser's web share prompt, allowing users to share the current page to other applications.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XF:whatsAppShare",
+      "addOn": "XF",
+      "nativeId": "whatsAppShare",
+      "title": "Enable WhatsApp share button",
+      "description": "If a user clicks this button WhatsApp will open a list of users with whom to share the current page URL and title.",
+      "newSince2314": false,
+      "groups": [
+        "sharing"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XFES:xfesConfig",
+      "addOn": "XFES",
+      "nativeId": "xfesConfig",
+      "title": "Enhanced search config",
+      "description": "Please edit this via the \"Enhanced search\" section.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "host": "",
+        "port": "",
+        "https": false,
+        "username": "",
+        "password": "",
+        "index": "",
+        "singleType": true,
+        "maxClauseCount": 1024,
+        "maxClauseCountChecked": 0
+      },
+      "defaultRaw": "{\"host\":\"\",\"port\":\"\",\"https\":false,\"username\":\"\",\"password\":\"\",\"index\":\"\",\"singleType\":true,\"maxClauseCount\":1024,\"maxClauseCountChecked\":0}"
+    },
+    {
+      "id": "option:XFES:xfesEnabled",
+      "addOn": "XFES",
+      "nativeId": "xfesEnabled",
+      "title": "Enhanced search enabled",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFES:xfesRecencyRelevance",
+      "addOn": "XFES",
+      "nativeId": "xfesRecencyRelevance",
+      "title": "Enhanced search recency relevance",
+      "description": "Please edit this via the \"Enhanced search\" section.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": true,
+        "halfLife": "365"
+      },
+      "defaultRaw": "{\"enabled\":true,\"halfLife\":\"365\"}"
+    },
+    {
+      "id": "option:XFES:xfesSimilarThreads",
+      "addOn": "XFES",
+      "nativeId": "xfesSimilarThreads",
+      "title": "Enhanced search similar threads",
+      "description": "Please edit this via the \"Enhanced search\" section.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "suggestionsEnabled": true,
+        "widgetEnabled": true,
+        "maxResults": 5,
+        "forumBoost": 1.5
+      },
+      "defaultRaw": "{\"suggestionsEnabled\":true,\"widgetEnabled\":true,\"maxResults\":5,\"forumBoost\":1.5}"
+    },
+    {
+      "id": "option:XFES:xfesSimilarThreadsExcludedForums",
+      "addOn": "XFES",
+      "nativeId": "xfesSimilarThreadsExcludedForums",
+      "title": "Enhanced search similar threads excluded forums",
+      "description": "Please edit this via the \"Enhanced search\" section.",
+      "newSince2314": false,
+      "groups": [
+        "debug"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": [],
+      "defaultRaw": "[]"
+    },
+    {
+      "id": "option:XFMG:xfmgAlbumsPerPage",
+      "addOn": "XFMG",
+      "nativeId": "xfmgAlbumsPerPage",
+      "title": "Albums per page",
+      "description": "The maximum number of albums to show per page.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 12,
+      "defaultRaw": "12"
+    },
+    {
+      "id": "option:XFMG:xfmgAllowPersonalAlbums",
+      "addOn": "XFMG",
+      "nativeId": "xfmgAllowPersonalAlbums",
+      "title": "Allow personal albums",
+      "description": "If personal albums are disabled, albums can still be created inside album categories (if you create some). Personal albums allow the album owner to have granular control over privacy settings.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XFMG:xfmgAudioExtensions",
+      "addOn": "XFMG",
+      "nativeId": "xfmgAudioExtensions",
+      "title": "Allowed audio extensions",
+      "description": "List the file extensions that are allowed to be uploaded for audio. Use spaces or line breaks between extensions.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "wav\nmp3\nflac",
+      "defaultRaw": "wav\nmp3\nflac"
+    },
+    {
+      "id": "option:XFMG:xfmgCommentsPerPage",
+      "addOn": "XFMG",
+      "nativeId": "xfmgCommentsPerPage",
+      "title": "Comments per page",
+      "description": "The maximum number of media or album comments to show per page.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 10,
+      "defaultRaw": "10"
+    },
+    {
+      "id": "option:XFMG:xfmgDefaultViewPrivacy",
+      "addOn": "XFMG",
+      "nativeId": "xfmgDefaultViewPrivacy",
+      "title": "Default personal album view privacy",
+      "description": "This value will be used as the default view privacy value for any new personal albums being created.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "radio",
+      "dataType": "string",
+      "default": "public",
+      "defaultRaw": "public"
+    },
+    {
+      "id": "option:XFMG:xfmgFfmpeg",
+      "addOn": "XFMG",
+      "nativeId": "xfmgFfmpeg",
+      "title": "Enable FFmpeg features",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": false,
+        "ffmpegPath": false,
+        "thumbnail": false,
+        "poster": false,
+        "transcode": false,
+        "phpPath": false,
+        "limit": false,
+        "forceTranscode": false
+      },
+      "defaultRaw": "{\"enabled\":false,\"ffmpegPath\":false,\"thumbnail\":false,\"poster\":false,\"transcode\":false,\"phpPath\":false,\"limit\":false,\"forceTranscode\":false}"
+    },
+    {
+      "id": "option:XFMG:xfmgImageExtensions",
+      "addOn": "XFMG",
+      "nativeId": "xfmgImageExtensions",
+      "title": "Allowed image extensions",
+      "description": "List the file extensions that are allowed to be uploaded for images. Use spaces or line breaks between extensions.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "png\njpg\njpeg\njpe\ngif\nwebp",
+      "defaultRaw": "png\njpg\njpeg\njpe\ngif\nwebp"
+    },
+    {
+      "id": "option:XFMG:xfmgLightboxNavigation",
+      "addOn": "XFMG",
+      "nativeId": "xfmgLightboxNavigation",
+      "title": "Enable media list lightbox navigation",
+      "description": "If enabled, clicking on a media item in a list of media will open it in the lightbox where you can navigate through the list quickly and view information about and comment on the media.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XFMG:xfmgMaxDescriptionLength",
+      "addOn": "XFMG",
+      "nativeId": "xfmgMaxDescriptionLength",
+      "title": "Maximum media/album description length",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 300,
+      "defaultRaw": "300"
+    },
+    {
+      "id": "option:XFMG:xfmgMaxTitleLength",
+      "addOn": "XFMG",
+      "nativeId": "xfmgMaxTitleLength",
+      "title": "Maximum media/album title length",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 150,
+      "defaultRaw": "150"
+    },
+    {
+      "id": "option:XFMG:xfmgMediaIndexLimit",
+      "addOn": "XFMG",
+      "nativeId": "xfmgMediaIndexLimit",
+      "title": "Only show media added within the last X days",
+      "description": "If you have a large gallery, your media index or category view pages may load slowly. This option will mitigate that to only show media from the last X days. Set to 0 for unlimited. You can also control this on a per-category basis.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFMG:xfmgMediaPerPage",
+      "addOn": "XFMG",
+      "nativeId": "xfmgMediaPerPage",
+      "title": "Media items per page",
+      "description": "The maximum number of media items to show per page.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 24,
+      "defaultRaw": "24"
+    },
+    {
+      "id": "option:XFMG:xfmgMinTagsPersonalAlbums",
+      "addOn": "XFMG",
+      "nativeId": "xfmgMinTagsPersonalAlbums",
+      "title": "Minimum tags in personal albums",
+      "description": "If you'd like for media items in personal albums to have a minimum number of tags, set that here. Set to 0 for no minimum.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFMG:xfmgOverrideStyle",
+      "addOn": "XFMG",
+      "nativeId": "xfmgOverrideStyle",
+      "title": "Override default style",
+      "description": "The style selected here will be displayed on all Gallery pages instead of the default style.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "callback",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFMG:xfmgRequireComment",
+      "addOn": "XFMG",
+      "nativeId": "xfmgRequireComment",
+      "title": "Require comment when rating albums or media items",
+      "description": "If checked all users who wish to rate an album or media item will be required to also write a comment.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFMG:xfmgThumbnailDimensions",
+      "addOn": "XFMG",
+      "nativeId": "xfmgThumbnailDimensions",
+      "title": "Maximum thumbnail dimensions",
+      "description": "When adding media to the gallery, a thumbnail is created based on these dimensions. Album thumbnails are built to the same dimensions. If you change this value, you will need to <a href=\"admin.php?tools/rebuild\">rebuild the thumbnails</a>.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "width": 300,
+        "height": 300
+      },
+      "defaultRaw": "{\"width\":300,\"height\":300}"
+    },
+    {
+      "id": "option:XFMG:xfmgUnviewedCounter",
+      "addOn": "XFMG",
+      "nativeId": "xfmgUnviewedCounter",
+      "title": "Display unviewed media counter",
+      "description": "If enabled, the count of unviewed media will display above the \"Media\" navigation tab.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFMG:xfmgVideoExtensions",
+      "addOn": "XFMG",
+      "nativeId": "xfmgVideoExtensions",
+      "title": "Allowed video extensions",
+      "description": "List the file extensions that are allowed to be uploaded for videos. Use spaces or line breaks between extensions.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "avi\nm4v\nmov\nmp4\nogg\nwebm\nwmv",
+      "defaultRaw": "avi\nm4v\nmov\nmp4\nogg\nwebm\nwmv"
+    },
+    {
+      "id": "option:XFMG:xfmgWatermarking",
+      "addOn": "XFMG",
+      "nativeId": "xfmgWatermarking",
+      "title": "Enable image watermarks",
+      "description": "To automatically watermark all uploaded images, enable watermarks and upload an appropriate image with a transparent background. Results will vary depending on the image chosen.",
+      "newSince2314": false,
+      "groups": [
+        "xfmg"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "enabled": false,
+        "watermark_hash": ""
+      },
+      "defaultRaw": "{\"enabled\":false,\"watermark_hash\":\"\"}"
+    },
+    {
+      "id": "option:XFRM:xfrmAllowAnonReview",
+      "addOn": "XFRM",
+      "nativeId": "xfrmAllowAnonReview",
+      "title": "Allow anonymous resource reviews",
+      "description": "If enabled, users can choose to make their reviews anonymous. Staff will still be able to see who made the review, but end users will not.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFRM:xfrmAllowIcons",
+      "addOn": "XFRM",
+      "nativeId": "xfrmAllowIcons",
+      "title": "Allow resource icons",
+      "description": "If enabled, resource authors will have the option of specifying a small (96x96) icon. This icon will be displayed in resource lists and when viewing a resource.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XFRM:xfrmAuthorOtherResourcesCount",
+      "addOn": "XFRM",
+      "nativeId": "xfrmAuthorOtherResourcesCount",
+      "title": "Author's other resources count",
+      "description": "The maximum number of other resources to display from a resource's author. Use 0 to disable this block.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 5,
+      "defaultRaw": "5"
+    },
+    {
+      "id": "option:XFRM:xfrmEnableTeams",
+      "addOn": "XFRM",
+      "nativeId": "xfrmEnableTeams",
+      "title": "Enable resource teams",
+      "description": "If enabled, resource owners will be able to add up to 10 other users as team members for each resource. Team members will be able to take actions against a resource as if it were their own, with the exception of deletions which may only be performed by the owner.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": false,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFRM:xfrmFilelessViewFull",
+      "addOn": "XFRM",
+      "nativeId": "xfrmFilelessViewFull",
+      "title": "Limit viewing of fileless resources without download permissions",
+      "description": "If selected, users that cannot download resources will only see this number of characters from the descriptions of resources without a file.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "onofftextbox",
+      "dataType": "array",
+      "default": {
+        "limit": "1",
+        "length": "250"
+      },
+      "defaultRaw": "{\"limit\":\"1\",\"length\":\"250\"}"
+    },
+    {
+      "id": "option:XFRM:xfrmListDefaultOrder",
+      "addOn": "XFRM",
+      "nativeId": "xfrmListDefaultOrder",
+      "title": "Default resource list order",
+      "description": "When viewing the resource index or category overview pages, this will be the default order for resources.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "select",
+      "dataType": "string",
+      "default": "last_update",
+      "defaultRaw": "last_update"
+    },
+    {
+      "id": "option:XFRM:xfrmMinimumReviewLength",
+      "addOn": "XFRM",
+      "nativeId": "xfrmMinimumReviewLength",
+      "title": "Minimum resource review length",
+      "description": "If a review is entered, it will not be accepted unless it is at least this long. If a review is not required, this setting will be ignored if no review is entered.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 0,
+      "defaultRaw": "0"
+    },
+    {
+      "id": "option:XFRM:xfrmPaidResourceThreadTitleTemplate",
+      "addOn": "XFRM",
+      "nativeId": "xfrmPaidResourceThreadTitleTemplate",
+      "title": "Paid resource thread title template",
+      "description": "Normally, when threads are automatically created for resources, the thread title is just the resource's name. This option lets you specify a format for paid Resources. Use {title} where the resource title should appear.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "{title} [Paid]",
+      "defaultRaw": "{title} [Paid]"
+    },
+    {
+      "id": "option:XFRM:xfrmRecentReviewsCount",
+      "addOn": "XFRM",
+      "nativeId": "xfrmRecentReviewsCount",
+      "title": "Recent resource reviews count",
+      "description": "The maximum number of recent reviews to display on the main resource view page. Use 0 to disable this block.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 10,
+      "defaultRaw": "10"
+    },
+    {
+      "id": "option:XFRM:xfrmRecentUpdatesCount",
+      "addOn": "XFRM",
+      "nativeId": "xfrmRecentUpdatesCount",
+      "title": "Recent resource updates count",
+      "description": "The maximum number of recent updates to display on the main resource view page. Use 0 to disable this block.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 3,
+      "defaultRaw": "3"
+    },
+    {
+      "id": "option:XFRM:xfrmRequireDownloadToRate",
+      "addOn": "XFRM",
+      "nativeId": "xfrmRequireDownloadToRate",
+      "title": "Require download to rate resources",
+      "description": "If selected, users may only rate a resource once they have downloaded it.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XFRM:xfrmResourceCurrencies",
+      "addOn": "XFRM",
+      "nativeId": "xfrmResourceCurrencies",
+      "title": "Available resource currencies",
+      "description": "Controls the currencies that users can select to apply to their resources. Add one currency per line. Each currency can only be 3 characters (USD, GBP, etc). A symbol will be used to display the currency if possible.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "usd\ncad\naud\ngbp\neur",
+      "defaultRaw": "usd\ncad\naud\ngbp\neur"
+    },
+    {
+      "id": "option:XFRM:xfrmResourceDeleteThreadAction",
+      "addOn": "XFRM",
+      "nativeId": "xfrmResourceDeleteThreadAction",
+      "title": "Resource deletion thread action",
+      "description": "When a resource is deleted, take this action with any automatically created thread.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "template",
+      "dataType": "array",
+      "default": {
+        "action": "close",
+        "update_title": "1",
+        "title_template": "{title} [Deleted]",
+        "add_post": "1"
+      },
+      "defaultRaw": "{\"action\":\"close\",\"update_title\":\"1\",\"title_template\":\"{title} [Deleted]\",\"add_post\":\"1\"}"
+    },
+    {
+      "id": "option:XFRM:xfrmResourceExtensions",
+      "addOn": "XFRM",
+      "nativeId": "xfrmResourceExtensions",
+      "title": "Allowed resource file extensions",
+      "description": "List the file extensions that are allowed to be uploaded. Use spaces or line break between extensions.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "textbox",
+      "dataType": "string",
+      "default": "zip\ntxt\npdf\npng\njpg\njpeg\njpe\ngif\npsd\ntif\nwebp",
+      "defaultRaw": "zip\ntxt\npdf\npng\njpg\njpeg\njpe\ngif\npsd\ntif\nwebp"
+    },
+    {
+      "id": "option:XFRM:xfrmResourceMaxFileSize",
+      "addOn": "XFRM",
+      "nativeId": "xfrmResourceMaxFileSize",
+      "title": "Maximum resource file size (KB)",
+      "description": "Provide the maximum resource file size in kilobytes (KB). Resources over this size will be rejected.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 2048,
+      "defaultRaw": "2048"
+    },
+    {
+      "id": "option:XFRM:xfrmResourceMaxFiles",
+      "addOn": "XFRM",
+      "nativeId": "xfrmResourceMaxFiles",
+      "title": "Maximum number of resource files",
+      "description": "This is the maximum number of files that can be attached per resource version.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 5,
+      "defaultRaw": "5"
+    },
+    {
+      "id": "option:XFRM:xfrmResourcesPerPage",
+      "addOn": "XFRM",
+      "nativeId": "xfrmResourcesPerPage",
+      "title": "Resources per page",
+      "description": "The number of resources that will be listed per page, including on the resource and category overview pages.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 20,
+      "defaultRaw": "20"
+    },
+    {
+      "id": "option:XFRM:xfrmReviewRequired",
+      "addOn": "XFRM",
+      "nativeId": "xfrmReviewRequired",
+      "title": "Require a review when rating resources",
+      "description": "If enabled, users must submit a review when rating a resource.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "onoff",
+      "dataType": "boolean",
+      "default": true,
+      "defaultRaw": "1"
+    },
+    {
+      "id": "option:XFRM:xfrmReviewVoting",
+      "addOn": "XFRM",
+      "nativeId": "xfrmReviewVoting",
+      "title": "Allow review voting",
+      "description": "This controls whether visitors can vote on whether a resource review is helpful. This can allow more helpful reviews to become more visible. If enabled, you may choose to limit voting to positive responses only (upvotes). Resource authors will not be able to vote on reviews for their own resources.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "radio",
+      "dataType": "string",
+      "default": "yes",
+      "defaultRaw": "yes"
+    },
+    {
+      "id": "option:XFRM:xfrmReviewsPerPage",
+      "addOn": "XFRM",
+      "nativeId": "xfrmReviewsPerPage",
+      "title": "Reviews per page",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 20,
+      "defaultRaw": "20"
+    },
+    {
+      "id": "option:XFRM:xfrmUpdateMaxLength",
+      "addOn": "XFRM",
+      "nativeId": "xfrmUpdateMaxLength",
+      "title": "Maximum resource update/description length",
+      "description": "The maximum number of characters that can be in a resource update or description. This includes BB code. Setting this value too large or disabling it entirely may cause performance issues and is not recommended.",
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "unsigned_integer",
+      "default": 50000,
+      "defaultRaw": "50000"
+    },
+    {
+      "id": "option:XFRM:xfrmUpdatesPerPage",
+      "addOn": "XFRM",
+      "nativeId": "xfrmUpdatesPerPage",
+      "title": "Resource updates per page",
+      "description": null,
+      "newSince2314": false,
+      "groups": [
+        "xfrm"
+      ],
+      "editFormat": "spinbox",
+      "dataType": "positive_integer",
+      "default": 10,
+      "defaultRaw": "10"
+    }
+  ],
+  "missingPhrases": [],
+  "groupTitles": {
+    "acp": "Admin control panel",
+    "alerts": "User alerts and notifications",
+    "appearance": "Appearance",
+    "attachments": "Attachments",
+    "basicBoard": "Basic options",
+    "boardActive": "Board active",
+    "censoringOptions": "Censoring",
+    "debug": "Debug options",
+    "discourager": "User discouragement and discipline",
+    "discussionOptions": "Threads, discussions and direct messages",
+    "emailOptions": "Email options",
+    "imageLinkProxy": "Image and link proxy",
+    "logging": "Logging options",
+    "mediaEmbedding": "Media embedding",
+    "messageOptions": "Messages",
+    "newsfeed": "News feed",
+    "nodeList": "Node & forum list",
+    "performance": "System and performance",
+    "pwa": "PWA options",
+    "searchOptions": "Search options",
+    "seo": "Search engine optimization (SEO)",
+    "serviceProviders": "External service providers",
+    "sharing": "Sharing",
+    "sitemap": "XML sitemap generation",
+    "spam": "Spam management",
+    "stats": "Statistics and metrics",
+    "tagging": "Content tagging",
+    "users": "User options",
+    "usersAndRegistration": "User registration",
+    "xf301vb": "vBulletin import",
+    "xfmg": "XenForo Media Gallery",
+    "xfrm": "XenForo Resource Manager"
+  }
+}

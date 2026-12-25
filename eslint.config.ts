@@ -24,10 +24,26 @@ export default defineConfig(
     languageOptions: {
       globals: globals.nodeBuiltin,
       parserOptions: {
-        projectService: {
-          allowDefaultProject: ["*.mjs"],
-        },
+        projectService: true,
       },
+    },
+  },
+  {
+    name: "xenforo/node-test",
+    files: ["**/*.test.mjs"],
+    rules: {
+      "@typescript-eslint/no-floating-promises": [
+        "error",
+        {
+          allowForKnownSafeCalls: [
+            {
+              from: "package",
+              name: ["describe", "it", "test"],
+              package: "node:test",
+            },
+          ],
+        },
+      ],
     },
   },
   {

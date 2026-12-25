@@ -1,0 +1,825 @@
+{
+  "kind": "template-tag",
+  "items": [
+    {
+      "id": "template-tag:XF:ad",
+      "addOn": "XF",
+      "nativeId": "ad",
+      "title": "xf:ad",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Ad"
+    },
+    {
+      "id": "template-tag:XF:assetupload",
+      "addOn": "XF",
+      "nativeId": "assetupload",
+      "title": "xf:assetupload",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\AssetUploadRow"
+    },
+    {
+      "id": "template-tag:XF:assetuploadrow",
+      "addOn": "XF",
+      "nativeId": "assetuploadrow",
+      "title": "xf:assetuploadrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\AssetUploadRow"
+    },
+    {
+      "id": "template-tag:XF:avatar",
+      "addOn": "XF",
+      "nativeId": "avatar",
+      "title": "xf:avatar",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Avatar"
+    },
+    {
+      "id": "template-tag:XF:breadcrumb",
+      "addOn": "XF",
+      "nativeId": "breadcrumb",
+      "title": "xf:breadcrumb",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Breadcrumb"
+    },
+    {
+      "id": "template-tag:XF:button",
+      "addOn": "XF",
+      "nativeId": "button",
+      "title": "xf:button",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Button"
+    },
+    {
+      "id": "template-tag:XF:callback",
+      "addOn": "XF",
+      "nativeId": "callback",
+      "title": "xf:callback",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Callback"
+    },
+    {
+      "id": "template-tag:XF:captcha",
+      "addOn": "XF",
+      "nativeId": "captcha",
+      "title": "xf:captcha",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Captcha"
+    },
+    {
+      "id": "template-tag:XF:captcharow",
+      "addOn": "XF",
+      "nativeId": "captcharow",
+      "title": "xf:captcharow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\CaptchaRow"
+    },
+    {
+      "id": "template-tag:XF:checkbox",
+      "addOn": "XF",
+      "nativeId": "checkbox",
+      "title": "xf:checkbox",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\CheckBoxRow"
+    },
+    {
+      "id": "template-tag:XF:checkboxrow",
+      "addOn": "XF",
+      "nativeId": "checkboxrow",
+      "title": "xf:checkboxrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\CheckBoxRow"
+    },
+    {
+      "id": "template-tag:XF:codeeditor",
+      "addOn": "XF",
+      "nativeId": "codeeditor",
+      "title": "xf:codeeditor",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\CodeEditorRow"
+    },
+    {
+      "id": "template-tag:XF:codeeditorrow",
+      "addOn": "XF",
+      "nativeId": "codeeditorrow",
+      "title": "xf:codeeditorrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\CodeEditorRow"
+    },
+    {
+      "id": "template-tag:XF:copyright",
+      "addOn": "XF",
+      "nativeId": "copyright",
+      "title": "xf:copyright",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Copyright"
+    },
+    {
+      "id": "template-tag:XF:corejs",
+      "addOn": "XF",
+      "nativeId": "corejs",
+      "title": "xf:corejs",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\CoreJs"
+    },
+    {
+      "id": "template-tag:XF:csrf",
+      "addOn": "XF",
+      "nativeId": "csrf",
+      "title": "xf:csrf",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Csrf"
+    },
+    {
+      "id": "template-tag:XF:css",
+      "addOn": "XF",
+      "nativeId": "css",
+      "title": "xf:css",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Css"
+    },
+    {
+      "id": "template-tag:XF:datalist",
+      "addOn": "XF",
+      "nativeId": "datalist",
+      "title": "xf:datalist",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\DataList"
+    },
+    {
+      "id": "template-tag:XF:datarow",
+      "addOn": "XF",
+      "nativeId": "datarow",
+      "title": "xf:datarow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\DataRow"
+    },
+    {
+      "id": "template-tag:XF:date",
+      "addOn": "XF",
+      "nativeId": "date",
+      "title": "xf:date",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Date"
+    },
+    {
+      "id": "template-tag:XF:dateinput",
+      "addOn": "XF",
+      "nativeId": "dateinput",
+      "title": "xf:dateinput",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\DateInputRow"
+    },
+    {
+      "id": "template-tag:XF:dateinputrow",
+      "addOn": "XF",
+      "nativeId": "dateinputrow",
+      "title": "xf:dateinputrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\DateInputRow"
+    },
+    {
+      "id": "template-tag:XF:datetimeinput",
+      "addOn": "XF",
+      "nativeId": "datetimeinput",
+      "title": "xf:datetimeinput",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\DateTimeInputRow"
+    },
+    {
+      "id": "template-tag:XF:datetimeinputrow",
+      "addOn": "XF",
+      "nativeId": "datetimeinputrow",
+      "title": "xf:datetimeinputrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\DateTimeInputRow"
+    },
+    {
+      "id": "template-tag:XF:description",
+      "addOn": "XF",
+      "nativeId": "description",
+      "title": "xf:description",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Description"
+    },
+    {
+      "id": "template-tag:XF:editor",
+      "addOn": "XF",
+      "nativeId": "editor",
+      "title": "xf:editor",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\EditorRow"
+    },
+    {
+      "id": "template-tag:XF:editorrow",
+      "addOn": "XF",
+      "nativeId": "editorrow",
+      "title": "xf:editorrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\EditorRow"
+    },
+    {
+      "id": "template-tag:XF:extends",
+      "addOn": "XF",
+      "nativeId": "extends",
+      "title": "xf:extends",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\ExtendsTag"
+    },
+    {
+      "id": "template-tag:XF:extension",
+      "addOn": "XF",
+      "nativeId": "extension",
+      "title": "xf:extension",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Extension"
+    },
+    {
+      "id": "template-tag:XF:extensionparent",
+      "addOn": "XF",
+      "nativeId": "extensionparent",
+      "title": "xf:extensionparent",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\ExtensionParent"
+    },
+    {
+      "id": "template-tag:XF:extensionvalue",
+      "addOn": "XF",
+      "nativeId": "extensionvalue",
+      "title": "xf:extensionvalue",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\ExtensionValue"
+    },
+    {
+      "id": "template-tag:XF:fa",
+      "addOn": "XF",
+      "nativeId": "fa",
+      "title": "xf:fa",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\FontAwesome"
+    },
+    {
+      "id": "template-tag:XF:foreach",
+      "addOn": "XF",
+      "nativeId": "foreach",
+      "title": "xf:foreach",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\ForeachTag"
+    },
+    {
+      "id": "template-tag:XF:form",
+      "addOn": "XF",
+      "nativeId": "form",
+      "title": "xf:form",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Form"
+    },
+    {
+      "id": "template-tag:XF:formrow",
+      "addOn": "XF",
+      "nativeId": "formrow",
+      "title": "xf:formrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\FormRow"
+    },
+    {
+      "id": "template-tag:XF:h1",
+      "addOn": "XF",
+      "nativeId": "h1",
+      "title": "xf:h1",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\H1"
+    },
+    {
+      "id": "template-tag:XF:head",
+      "addOn": "XF",
+      "nativeId": "head",
+      "title": "xf:head",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Head"
+    },
+    {
+      "id": "template-tag:XF:hiddenval",
+      "addOn": "XF",
+      "nativeId": "hiddenval",
+      "title": "xf:hiddenval",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\HiddenVal"
+    },
+    {
+      "id": "template-tag:XF:if",
+      "addOn": "XF",
+      "nativeId": "if",
+      "title": "xf:if",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\IfTag"
+    },
+    {
+      "id": "template-tag:XF:include",
+      "addOn": "XF",
+      "nativeId": "include",
+      "title": "xf:include",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\IncludeTag"
+    },
+    {
+      "id": "template-tag:XF:inforow",
+      "addOn": "XF",
+      "nativeId": "inforow",
+      "title": "xf:inforow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\InfoRow"
+    },
+    {
+      "id": "template-tag:XF:js",
+      "addOn": "XF",
+      "nativeId": "js",
+      "title": "xf:js",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Js"
+    },
+    {
+      "id": "template-tag:XF:likes",
+      "addOn": "XF",
+      "nativeId": "likes",
+      "title": "xf:likes",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Likes"
+    },
+    {
+      "id": "template-tag:XF:macro",
+      "addOn": "XF",
+      "nativeId": "macro",
+      "title": "xf:macro",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Macro"
+    },
+    {
+      "id": "template-tag:XF:mustache",
+      "addOn": "XF",
+      "nativeId": "mustache",
+      "title": "xf:mustache",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Mustache"
+    },
+    {
+      "id": "template-tag:XF:numberbox",
+      "addOn": "XF",
+      "nativeId": "numberbox",
+      "title": "xf:numberbox",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\NumberBoxRow"
+    },
+    {
+      "id": "template-tag:XF:numberboxrow",
+      "addOn": "XF",
+      "nativeId": "numberboxrow",
+      "title": "xf:numberboxrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\NumberBoxRow"
+    },
+    {
+      "id": "template-tag:XF:page",
+      "addOn": "XF",
+      "nativeId": "page",
+      "title": "xf:page",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Page"
+    },
+    {
+      "id": "template-tag:XF:pageaction",
+      "addOn": "XF",
+      "nativeId": "pageaction",
+      "title": "xf:pageaction",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\PageAction"
+    },
+    {
+      "id": "template-tag:XF:pagenav",
+      "addOn": "XF",
+      "nativeId": "pagenav",
+      "title": "xf:pagenav",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\PageNav"
+    },
+    {
+      "id": "template-tag:XF:passwordbox",
+      "addOn": "XF",
+      "nativeId": "passwordbox",
+      "title": "xf:passwordbox",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\PasswordBoxRow"
+    },
+    {
+      "id": "template-tag:XF:passwordboxrow",
+      "addOn": "XF",
+      "nativeId": "passwordboxrow",
+      "title": "xf:passwordboxrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\PasswordBoxRow"
+    },
+    {
+      "id": "template-tag:XF:prefixinput",
+      "addOn": "XF",
+      "nativeId": "prefixinput",
+      "title": "xf:prefixinput",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\PrefixInputRow"
+    },
+    {
+      "id": "template-tag:XF:prefixinputrow",
+      "addOn": "XF",
+      "nativeId": "prefixinputrow",
+      "title": "xf:prefixinputrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\PrefixInputRow"
+    },
+    {
+      "id": "template-tag:XF:profilebanner",
+      "addOn": "XF",
+      "nativeId": "profilebanner",
+      "title": "xf:profilebanner",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\ProfileBanner"
+    },
+    {
+      "id": "template-tag:XF:radio",
+      "addOn": "XF",
+      "nativeId": "radio",
+      "title": "xf:radio",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\RadioRow"
+    },
+    {
+      "id": "template-tag:XF:radiorow",
+      "addOn": "XF",
+      "nativeId": "radiorow",
+      "title": "xf:radiorow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\RadioRow"
+    },
+    {
+      "id": "template-tag:XF:radiotabs",
+      "addOn": "XF",
+      "nativeId": "radiotabs",
+      "title": "xf:radiotabs",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\RadioTabs"
+    },
+    {
+      "id": "template-tag:XF:react",
+      "addOn": "XF",
+      "nativeId": "react",
+      "title": "xf:react",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\React"
+    },
+    {
+      "id": "template-tag:XF:reaction",
+      "addOn": "XF",
+      "nativeId": "reaction",
+      "title": "xf:reaction",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Reaction"
+    },
+    {
+      "id": "template-tag:XF:reactions",
+      "addOn": "XF",
+      "nativeId": "reactions",
+      "title": "xf:reactions",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Reactions"
+    },
+    {
+      "id": "template-tag:XF:redirect",
+      "addOn": "XF",
+      "nativeId": "redirect",
+      "title": "xf:redirect",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\RedirectInput"
+    },
+    {
+      "id": "template-tag:XF:select",
+      "addOn": "XF",
+      "nativeId": "select",
+      "title": "xf:select",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\SelectRow"
+    },
+    {
+      "id": "template-tag:XF:selectrow",
+      "addOn": "XF",
+      "nativeId": "selectrow",
+      "title": "xf:selectrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\SelectRow"
+    },
+    {
+      "id": "template-tag:XF:set",
+      "addOn": "XF",
+      "nativeId": "set",
+      "title": "xf:set",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Set"
+    },
+    {
+      "id": "template-tag:XF:showignored",
+      "addOn": "XF",
+      "nativeId": "showignored",
+      "title": "xf:showignored",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\ShowIgnored"
+    },
+    {
+      "id": "template-tag:XF:sidebar",
+      "addOn": "XF",
+      "nativeId": "sidebar",
+      "title": "xf:sidebar",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Sidebar"
+    },
+    {
+      "id": "template-tag:XF:sidenav",
+      "addOn": "XF",
+      "nativeId": "sidenav",
+      "title": "xf:sidenav",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\SideNav"
+    },
+    {
+      "id": "template-tag:XF:submitrow",
+      "addOn": "XF",
+      "nativeId": "submitrow",
+      "title": "xf:submitrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\SubmitRow"
+    },
+    {
+      "id": "template-tag:XF:telbox",
+      "addOn": "XF",
+      "nativeId": "telbox",
+      "title": "xf:telbox",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TelBoxRow"
+    },
+    {
+      "id": "template-tag:XF:telboxrow",
+      "addOn": "XF",
+      "nativeId": "telboxrow",
+      "title": "xf:telboxrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TelBoxRow"
+    },
+    {
+      "id": "template-tag:XF:textarea",
+      "addOn": "XF",
+      "nativeId": "textarea",
+      "title": "xf:textarea",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TextAreaRow"
+    },
+    {
+      "id": "template-tag:XF:textarearow",
+      "addOn": "XF",
+      "nativeId": "textarearow",
+      "title": "xf:textarearow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TextAreaRow"
+    },
+    {
+      "id": "template-tag:XF:textbox",
+      "addOn": "XF",
+      "nativeId": "textbox",
+      "title": "xf:textbox",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TextBoxRow"
+    },
+    {
+      "id": "template-tag:XF:textboxrow",
+      "addOn": "XF",
+      "nativeId": "textboxrow",
+      "title": "xf:textboxrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TextBoxRow"
+    },
+    {
+      "id": "template-tag:XF:timeinput",
+      "addOn": "XF",
+      "nativeId": "timeinput",
+      "title": "xf:timeinput",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TimeInputRow"
+    },
+    {
+      "id": "template-tag:XF:timeinputrow",
+      "addOn": "XF",
+      "nativeId": "timeinputrow",
+      "title": "xf:timeinputrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TimeInputRow"
+    },
+    {
+      "id": "template-tag:XF:title",
+      "addOn": "XF",
+      "nativeId": "title",
+      "title": "xf:title",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Title"
+    },
+    {
+      "id": "template-tag:XF:tokeninput",
+      "addOn": "XF",
+      "nativeId": "tokeninput",
+      "title": "xf:tokeninput",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TokenInputRow"
+    },
+    {
+      "id": "template-tag:XF:tokeninputrow",
+      "addOn": "XF",
+      "nativeId": "tokeninputrow",
+      "title": "xf:tokeninputrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\TokenInputRow"
+    },
+    {
+      "id": "template-tag:XF:trim",
+      "addOn": "XF",
+      "nativeId": "trim",
+      "title": "xf:trim",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Trim"
+    },
+    {
+      "id": "template-tag:XF:upload",
+      "addOn": "XF",
+      "nativeId": "upload",
+      "title": "xf:upload",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\UploadRow"
+    },
+    {
+      "id": "template-tag:XF:uploadrow",
+      "addOn": "XF",
+      "nativeId": "uploadrow",
+      "title": "xf:uploadrow",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\UploadRow"
+    },
+    {
+      "id": "template-tag:XF:useractivity",
+      "addOn": "XF",
+      "nativeId": "useractivity",
+      "title": "xf:useractivity",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\UserActivity"
+    },
+    {
+      "id": "template-tag:XF:userbanners",
+      "addOn": "XF",
+      "nativeId": "userbanners",
+      "title": "xf:userbanners",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\UserBanners"
+    },
+    {
+      "id": "template-tag:XF:userblurb",
+      "addOn": "XF",
+      "nativeId": "userblurb",
+      "title": "xf:userblurb",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\UserBlurb"
+    },
+    {
+      "id": "template-tag:XF:username",
+      "addOn": "XF",
+      "nativeId": "username",
+      "title": "xf:username",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Username"
+    },
+    {
+      "id": "template-tag:XF:usertitle",
+      "addOn": "XF",
+      "nativeId": "usertitle",
+      "title": "xf:usertitle",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\UserTitle"
+    },
+    {
+      "id": "template-tag:XF:widget",
+      "addOn": "XF",
+      "nativeId": "widget",
+      "title": "xf:widget",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Widget"
+    },
+    {
+      "id": "template-tag:XF:widgetpos",
+      "addOn": "XF",
+      "nativeId": "widgetpos",
+      "title": "xf:widgetpos",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\WidgetPos"
+    },
+    {
+      "id": "template-tag:XF:wrap",
+      "addOn": "XF",
+      "nativeId": "wrap",
+      "title": "xf:wrap",
+      "description": null,
+      "newSince2314": false,
+      "class": "XF\\Template\\Compiler\\Tag\\Wrap"
+    }
+  ],
+  "missingPhrases": []
+}

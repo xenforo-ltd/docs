@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<template_modifications>
+  <modification type="admin" template="helper_criteria" modification_key="xfmg_helper_criteria_user" action="str_replace">
+    <find><![CDATA[<!--[XF:user:content_after_messages]-->]]></find>
+    <replace><![CDATA[$0
+<xf:option name="user_criteria[xfmg_media_count][rule]" value="xfmg_media_count"
+	label="{{ phrase('xfmg_user_has_added_at_least_x_media_items:') }}">
+</xf:option>]]></replace>
+  </modification>
+</template_modifications>

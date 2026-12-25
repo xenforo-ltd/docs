@@ -1,0 +1,2435 @@
+{
+  "kind": "code-event",
+  "items": [
+    {
+      "id": "code-event:XF:activity_summary_global_display_values",
+      "addOn": "XF",
+      "nativeId": "activity_summary_global_display_values",
+      "title": "activity_summary_global_display_values",
+      "description": "<p>Called before a set of activity summary emails are sent.</p>\n\n<p>This can be used to set global display values to be displayed at the top of the activity summary email.</p>\n\n<p>Global display values are useful for displaying stats that are relevant to all users, such as the number of users who have registered recently.</p>\n\n<p>Example:</p>\n<pre>public static function activitySummaryGlobalDisplayValues(array &$globalDisplayValues): void\n{\n\t$globalDisplayValues[] = [\n\t\t'label' => 'some_phrase_title', // can be phrase title or phrase object\n\t\t'value' => 1000 // value to display\n\t];\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$globalDisplayValues",
+          "type": "array",
+          "description": "an array containing global display values"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:activity_summary_instance_display_values",
+      "addOn": "XF",
+      "nativeId": "activity_summary_instance_display_values",
+      "title": "activity_summary_instance_display_values",
+      "description": "<p>Called before a specific activity summary email is sent to a user.</p>\n\n<p>This can be used to set per-instance (per-user) display values to be set at the top of the activity summary email.</p>\n\n<p>Instance specific display values are useful for displaying stats that are relevant to a specific user, such as their reaction score or alerts count.</p>\n\n<p>Example:</p>\n<pre>public static function activitySummaryInstanceDisplayValues(\\XF\\ActivitySummary\\Instance &$instance): void\n{\n\t$instance->addDisplayValue(\n\t\t'some_phrase_title', // can be phrase title or phrase object\n\t\t1000 // value to display\n\t);\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$instance",
+          "type": "\\XF\\ActivitySummary\\Instance",
+          "description": "the Instance object for the activity summary email we are about to send"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_get_install_data",
+      "addOn": "XF",
+      "nativeId": "addon_get_install_data",
+      "title": "addon_get_install_data",
+      "description": "<p>Called by the <code><em>xf:repair-db</em></code> CLI command.</p>\n\n<p>Expects a <code><em>\\XF\\Install\\Data\\AbstractMySQL</em></code> object, \n\timplementing <code><em>getTables()</em></code> and <code><em>getData()</em></code> \n\tto be added to the incoming array, keyed by the addon_id,\n\tto facilitate (re)creation of any missing database tables.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$tableData",
+          "type": "array",
+          "description": "Array containing \\XF\\Install\\Data\\AbstractMySQL objects, keyed by addon_id"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_post_install",
+      "addOn": "XF",
+      "nativeId": "addon_post_install",
+      "title": "addon_post_install",
+      "description": "<p>Called when the post-install code for an add-on has been run.</p>",
+      "newSince2314": false,
+      "hint": "The add-on ID for the add-on being installed.",
+      "arguments": [
+        {
+          "name": "$addOn",
+          "type": "\\XF\\AddOn\\AddOn",
+          "description": "The AddOn object for the add-on being installed"
+        },
+        {
+          "name": "$installedAddOn",
+          "type": "\\XF\\Entity\\AddOn",
+          "description": "The newly created add-on entity"
+        },
+        {
+          "name": "$json",
+          "type": "array",
+          "description": "An array decoded from the add-on's addon.json file"
+        },
+        {
+          "name": "&$stateChanges",
+          "type": "array",
+          "description": "An array for storing state changes such as post-install controller redirects"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_post_rebuild",
+      "addOn": "XF",
+      "nativeId": "addon_post_rebuild",
+      "title": "addon_post_rebuild",
+      "description": "<p>Called when the post-rebuild code for an add-on has been run.</p>",
+      "newSince2314": false,
+      "hint": "The add-on ID for the add-on being rebuilt.",
+      "arguments": [
+        {
+          "name": "$addOn",
+          "type": "\\XF\\AddOn\\AddOn",
+          "description": "The AddOn object for the add-on being rebuilt"
+        },
+        {
+          "name": "$installedAddOn",
+          "type": "\\XF\\Entity\\AddOn",
+          "description": "The add-on entity"
+        },
+        {
+          "name": "$json",
+          "type": "array",
+          "description": "An array decoded from the add-on's addon.json file"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_post_uninstall",
+      "addOn": "XF",
+      "nativeId": "addon_post_uninstall",
+      "title": "addon_post_uninstall",
+      "description": "<p>Called after an add-on has been uninstalled. Although the add-on's record has been removed from the database, the <code>$addOn</code> parameter still provides an in-memory AddOn object containing the pre-uninstall data. The <code>$addOnId</code> parameter contains the ID of the now-uninstalled add-on.</p>",
+      "newSince2314": false,
+      "hint": "The add-on ID for the add-on being uninstalled.",
+      "arguments": [
+        {
+          "name": "$addOn",
+          "type": "\\XF\\AddOn\\AddOn",
+          "description": "The AddOn object for the add-on being uninstalled"
+        },
+        {
+          "name": "$addOnId",
+          "type": "string",
+          "description": "ID of the now uninstalled add-on"
+        },
+        {
+          "name": "$json",
+          "type": "array",
+          "description": "An array decoded from the add-on's addon.json file"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_post_upgrade",
+      "addOn": "XF",
+      "nativeId": "addon_post_upgrade",
+      "title": "addon_post_upgrade",
+      "description": "<p>Called when the post-upgrade code for an add-on has been run.</p>",
+      "newSince2314": false,
+      "hint": "The add-on ID for the add-on being upgraded.",
+      "arguments": [
+        {
+          "name": "$addOn",
+          "type": "\\XF\\AddOn\\AddOn",
+          "description": "The AddOn object for the add-on being upgraded"
+        },
+        {
+          "name": "$installedAddOn",
+          "type": "\\XF\\Entity\\AddOn",
+          "description": "The existing add-on entity"
+        },
+        {
+          "name": "$json",
+          "type": "array",
+          "description": "An array decoded from the add-on's addon.json file"
+        },
+        {
+          "name": "&$stateChanges",
+          "type": "array",
+          "description": "An array for storing state changes such as post-upgrade controller redirects"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_pre_install",
+      "addOn": "XF",
+      "nativeId": "addon_pre_install",
+      "title": "addon_pre_install",
+      "description": "<p>Called when the pre-install code for an add-on has been run.</p>",
+      "newSince2314": false,
+      "hint": "The add-on ID for the add-on being installed.",
+      "arguments": [
+        {
+          "name": "$addOn",
+          "type": "\\XF\\AddOn\\AddOn",
+          "description": "The AddOn object for the add-on being installed"
+        },
+        {
+          "name": "$installedAddOn",
+          "type": "\\XF\\Entity\\AddOn",
+          "description": "The newly created add-on entity"
+        },
+        {
+          "name": "$json",
+          "type": "array",
+          "description": "An array decoded from the add-on's addon.json file"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_pre_rebuild",
+      "addOn": "XF",
+      "nativeId": "addon_pre_rebuild",
+      "title": "addon_pre_rebuild",
+      "description": "<p>Called when the pre-rebuild code for an add-on has been run.</p>",
+      "newSince2314": false,
+      "hint": "The add-on ID for the add-on being rebuilt.",
+      "arguments": [
+        {
+          "name": "$addOn",
+          "type": "\\XF\\AddOn\\AddOn",
+          "description": "The AddOn object for the add-on being rebuilt"
+        },
+        {
+          "name": "$installedAddOn",
+          "type": "\\XF\\Entity\\AddOn",
+          "description": "The add-on entity"
+        },
+        {
+          "name": "$json",
+          "type": "array",
+          "description": "An array decoded from the add-on's addon.json file"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_pre_uninstall",
+      "addOn": "XF",
+      "nativeId": "addon_pre_uninstall",
+      "title": "addon_pre_uninstall",
+      "description": "<p>Called when the pre-uninstall code for an add-on has been run.</p>",
+      "newSince2314": false,
+      "hint": "The add-on ID for the add-on being uninstalled.",
+      "arguments": [
+        {
+          "name": "$addOn",
+          "type": "\\XF\\AddOn\\AddOn",
+          "description": "The AddOn object for the add-on being uninstalled"
+        },
+        {
+          "name": "$installedAddOn",
+          "type": "\\XF\\Entity\\AddOn",
+          "description": "The add-on entity"
+        },
+        {
+          "name": "$json",
+          "type": "array",
+          "description": "An array decoded from the add-on's addon.json file"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:addon_pre_upgrade",
+      "addOn": "XF",
+      "nativeId": "addon_pre_upgrade",
+      "title": "addon_pre_upgrade",
+      "description": "<p>Called when the pre-upgrade code for an add-on has been run.</p>",
+      "newSince2314": false,
+      "hint": "The add-on ID for the add-on being upgraded.",
+      "arguments": [
+        {
+          "name": "$addOn",
+          "type": "\\XF\\AddOn\\AddOn",
+          "description": "The AddOn object for the add-on being upgraded"
+        },
+        {
+          "name": "$installedAddOn",
+          "type": "\\XF\\Entity\\AddOn",
+          "description": "The existing add-on entity"
+        },
+        {
+          "name": "$json",
+          "type": "array",
+          "description": "An array decoded from the add-on's addon.json file"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_admin_complete",
+      "addOn": "XF",
+      "nativeId": "app_admin_complete",
+      "title": "app_admin_complete",
+      "description": "<p>Called after the admin <code>\\XF\\Admin\\App</code> object has finished running, but before the response is filtered and returned.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Admin\\App",
+          "description": "Admin App object"
+        },
+        {
+          "name": "&$response",
+          "type": "\\XF\\Http\\Response",
+          "description": "HTTP Response object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_admin_registry_preload",
+      "addOn": "XF",
+      "nativeId": "app_admin_registry_preload",
+      "title": "app_admin_registry_preload",
+      "description": "<p>Called during the admin <code>\\XF\\Admin\\App</code> object setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Admin\\App",
+          "description": "The admin app object"
+        },
+        {
+          "name": "&$keys",
+          "type": "array",
+          "description": "An array of keys to preload from the registry"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_admin_render_page",
+      "addOn": "XF",
+      "nativeId": "app_admin_render_page",
+      "title": "app_admin_render_page",
+      "description": "<p>Called just before the admin page HTML is rendered.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Admin\\App",
+          "description": "Admin App object"
+        },
+        {
+          "name": "&$params",
+          "type": "array",
+          "description": "Array of params being passed into the (container) template"
+        },
+        {
+          "name": "&$reply",
+          "type": "\\XF\\Mvc\\Reply\\AbstractReply",
+          "description": "Reply object"
+        },
+        {
+          "name": "&$renderer",
+          "type": "\\XF\\Mvc\\Renderer\\AbstractRenderer",
+          "description": "Renderer object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_admin_setup",
+      "addOn": "XF",
+      "nativeId": "app_admin_setup",
+      "title": "app_admin_setup",
+      "description": "<p>Called after the admin <code>\\XF\\Admin\\App</code> object has been setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Admin\\App",
+          "description": "Admin App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_admin_start_begin",
+      "addOn": "XF",
+      "nativeId": "app_admin_start_begin",
+      "title": "app_admin_start_begin",
+      "description": "<p>Called at the beginning of the Admin <code>\\XF\\Admin\\App</code> object startup process.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Admin\\App",
+          "description": "Admin App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_admin_start_end",
+      "addOn": "XF",
+      "nativeId": "app_admin_start_end",
+      "title": "app_admin_start_end",
+      "description": "<p>Called at the end of the Admin <code>\\XF\\Admin\\App</code> object startup process.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Admin\\App",
+          "description": "Admin App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_api_complete",
+      "addOn": "XF",
+      "nativeId": "app_api_complete",
+      "title": "app_api_complete",
+      "description": "<p>Called after the API <code>\\XF\\Api\\App</code> object has finished running, but before the response is filtered and returned.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Api\\App",
+          "description": "API App object"
+        },
+        {
+          "name": "&$response",
+          "type": "\\XF\\Http\\Response",
+          "description": "HTTP Response object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_api_registry_preload",
+      "addOn": "XF",
+      "nativeId": "app_api_registry_preload",
+      "title": "app_api_registry_preload",
+      "description": "<p>Called during the API <code>\\XF\\Api\\App</code> object setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Api\\App",
+          "description": "The API app object"
+        },
+        {
+          "name": "&$keys",
+          "type": "array",
+          "description": "An array of keys to preload from the registry"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_api_setup",
+      "addOn": "XF",
+      "nativeId": "app_api_setup",
+      "title": "app_api_setup",
+      "description": "<p>Called after the API <code>\\XF\\Api\\App</code> object has been setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Api\\App",
+          "description": "API App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_api_start_begin",
+      "addOn": "XF",
+      "nativeId": "app_api_start_begin",
+      "title": "app_api_start_begin",
+      "description": "<p>Called at the beginning of the API <code>\\XF\\Api\\App</code> object startup process.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Api\\App",
+          "description": "API App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_api_start_end",
+      "addOn": "XF",
+      "nativeId": "app_api_start_end",
+      "title": "app_api_start_end",
+      "description": "<p>Called at the end of the API <code>\\XF\\Api\\App</code> object startup process.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Api\\App",
+          "description": "API App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_api_validate_request",
+      "addOn": "XF",
+      "nativeId": "app_api_validate_request",
+      "title": "app_api_validate_request",
+      "description": "<p>Called in the process of starting the <code>\\XF\\Api\\App</code> object, when validating the API request credentials.</p>\n\n<p>To override the default behavior, set <code>$result</code> to a user entity or, if triggering an error, false. If an error is triggered, set <code>$error</code> and <code>$code</code> as appropriate.</p>\n\n<p>\n\tAlternatively, a <code><em>\\XF\\Http\\Response</em></code> object may be returned to directly output a completely custom response. This can be used for more advanced error handling, for example.\n</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$request",
+          "type": "\\XF\\Http\\Request",
+          "description": "HTTP request object"
+        },
+        {
+          "name": "$result",
+          "type": "\\XF\\Entity\\User|false|null",
+          "description": "if overriding the behavior, set this to a user entity or false"
+        },
+        {
+          "name": "$error",
+          "type": "string",
+          "description": "if setting the result to false, the phrase key of the error to return"
+        },
+        {
+          "name": "$code",
+          "type": "int",
+          "description": "if setting the result to false, the HTTP response code to use"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_cli_registry_preload",
+      "addOn": "XF",
+      "nativeId": "app_cli_registry_preload",
+      "title": "app_cli_registry_preload",
+      "description": "<p>Called during the CLI <code>\\XF\\Cli\\App</code> object setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Cli\\App",
+          "description": "The CLI app object"
+        },
+        {
+          "name": "&$keys",
+          "type": "array",
+          "description": "An array of keys to preload from the registry"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_cli_setup",
+      "addOn": "XF",
+      "nativeId": "app_cli_setup",
+      "title": "app_cli_setup",
+      "description": "Called after the CLI \\XF\\Cli\\App object has been set up.",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Cli\\App",
+          "description": "CLI App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_cli_start_begin",
+      "addOn": "XF",
+      "nativeId": "app_cli_start_begin",
+      "title": "app_cli_start_begin",
+      "description": "<p>Called at the beginning of the CLI <code>\\XF\\Cli\\App</code> object startup process.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Cli\\App",
+          "description": "CLI App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_cli_start_end",
+      "addOn": "XF",
+      "nativeId": "app_cli_start_end",
+      "title": "app_cli_start_end",
+      "description": "<p>Called at the end of the CLI <code>\\XF\\Cli\\App</code> object startup process.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Cli\\App",
+          "description": "CLI App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_complete",
+      "addOn": "XF",
+      "nativeId": "app_complete",
+      "title": "app_complete",
+      "description": "<p>Called after the global <code>\\XF\\App</code> object has finished running, but before the response is filtered and returned.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\App",
+          "description": "Global App object"
+        },
+        {
+          "name": "&$response",
+          "type": "\\XF\\Http\\Response",
+          "description": "HTTP Response object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_final_output",
+      "addOn": "XF",
+      "nativeId": "app_final_output",
+      "title": "app_final_output",
+      "description": "<p>Called just before the HTTP response returned.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\App",
+          "description": "Global App object"
+        },
+        {
+          "name": "&$response",
+          "type": "\\XF\\Http\\Response",
+          "description": "HTTP Response object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_pub_complete",
+      "addOn": "XF",
+      "nativeId": "app_pub_complete",
+      "title": "app_pub_complete",
+      "description": "<p>Called after the public <code>\\XF\\Pub\\App</code> object has finished running, but before the response is filtered and returned.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Pub\\App",
+          "description": "Public App object"
+        },
+        {
+          "name": "&$response",
+          "type": "\\XF\\Http\\Response",
+          "description": "HTTP Response object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_pub_registry_preload",
+      "addOn": "XF",
+      "nativeId": "app_pub_registry_preload",
+      "title": "app_pub_registry_preload",
+      "description": "<p>Called during the public <code>\\XF\\Pub\\App</code> object setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Pub\\App",
+          "description": "The public app object"
+        },
+        {
+          "name": "&$keys",
+          "type": "array",
+          "description": "An array of keys to preload from the registry"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_pub_render_page",
+      "addOn": "XF",
+      "nativeId": "app_pub_render_page",
+      "title": "app_pub_render_page",
+      "description": "<p>Called just before the public page HTML is rendered.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Pub\\App",
+          "description": "Public App object"
+        },
+        {
+          "name": "&$params",
+          "type": "array",
+          "description": "Array of params being passed into the (container) template"
+        },
+        {
+          "name": "$reply",
+          "type": "\\XF\\Mvc\\Reply\\AbstractReply",
+          "description": "Reply object"
+        },
+        {
+          "name": "$renderer",
+          "type": "\\XF\\Mvc\\Renderer\\AbstractRenderer",
+          "description": "Renderer object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_pub_setup",
+      "addOn": "XF",
+      "nativeId": "app_pub_setup",
+      "title": "app_pub_setup",
+      "description": "<p>Called after the public <code>\\XF\\Pub\\App</code> object has been setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Pub\\App",
+          "description": "Public App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_pub_start_begin",
+      "addOn": "XF",
+      "nativeId": "app_pub_start_begin",
+      "title": "app_pub_start_begin",
+      "description": "<p>Called at the beginning of the Public <code>\\XF\\Pub\\App</code> object startup process.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Pub\\App",
+          "description": "Public App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_pub_start_end",
+      "addOn": "XF",
+      "nativeId": "app_pub_start_end",
+      "title": "app_pub_start_end",
+      "description": "<p>Called at the end of the Public <code>\\XF\\Pub\\App</code> object startup process.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Pub\\App",
+          "description": "Public App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_registry_preload",
+      "addOn": "XF",
+      "nativeId": "app_registry_preload",
+      "title": "app_registry_preload",
+      "description": "<p>Called during the global <code>\\XF\\App</code> object setup. This will fire regardless of the application type.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\App",
+          "description": "The global app object"
+        },
+        {
+          "name": "&$keys",
+          "type": "array",
+          "description": "An array of keys to preload from the registry"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:app_setup",
+      "addOn": "XF",
+      "nativeId": "app_setup",
+      "title": "app_setup",
+      "description": "<p>Called after the global <code>\\XF\\App</code> object has been setup. This will fire regardless of the application type.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\App",
+          "description": "Global App object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:bb_code_processor_action_map",
+      "addOn": "XF",
+      "nativeId": "bb_code_processor_action_map",
+      "title": "bb_code_processor_action_map",
+      "description": "<p>Called when the BB code processor action map is accessed.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$processorActionMap",
+          "type": "array",
+          "description": "The current processor action map"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:bb_code_renderer",
+      "addOn": "XF",
+      "nativeId": "bb_code_renderer",
+      "title": "bb_code_renderer",
+      "description": "<p>Called when a BB code renderer object is created.</p>",
+      "newSince2314": false,
+      "hint": "The type of renderer being created.",
+      "arguments": [
+        {
+          "name": "$renderer",
+          "type": "\\XF\\BbCode\\Renderer\\AbstractRenderer",
+          "description": "The renderer object being created"
+        },
+        {
+          "name": "$type",
+          "type": "string",
+          "description": "A string representing the type of renderer that is being created (such as \"html\" or \"editorHtml\")"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:bb_code_renderer_map",
+      "addOn": "XF",
+      "nativeId": "bb_code_renderer_map",
+      "title": "bb_code_renderer_map",
+      "description": "<p>Called when the BB code renderer map is accessed.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$rendererMap",
+          "type": "array",
+          "description": "The current renderer map"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:bb_code_rules",
+      "addOn": "XF",
+      "nativeId": "bb_code_rules",
+      "title": "bb_code_rules",
+      "description": "<p>Called when a BB code rule set object is created.</p>",
+      "newSince2314": false,
+      "hint": "The context for the rule set (not including the sub-context).",
+      "arguments": [
+        {
+          "name": "$ruleSet",
+          "type": "\\XF\\BbCode\\RuleSet",
+          "description": "The ruleset object being created"
+        },
+        {
+          "name": "$context",
+          "type": "string",
+          "description": "A string representing the context of the rule set, usually representing the content type"
+        },
+        {
+          "name": "$subContext",
+          "type": "string|null",
+          "description": "A string representing the sub-context of the rule set. This may not always be provided, but can represent a specific situation (such as \"rss\")"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:code_languages",
+      "addOn": "XF",
+      "nativeId": "code_languages",
+      "title": "code_languages",
+      "description": "<p>Allows the modification of the list of supported code languages as defined in <code>XF\\Data\\CodeLanguage</code>. This allows you to modify the CodeMirror \"mode\" which is enabled when that language is selected in the code editor, whether it is \"common\" (so it appears at the top of the list) and which CodeMirror add-ons are enabled when that mode is selected.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$languages",
+          "type": "array",
+          "description": "Array of languages which can be modified"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:controller_post_dispatch",
+      "addOn": "XF",
+      "nativeId": "controller_post_dispatch",
+      "title": "controller_post_dispatch",
+      "description": "<p>Called at the end of the <code>postDispatch()</code> method of the main <code>Controller</code> object.</p>",
+      "newSince2314": false,
+      "hint": "Fully qualified name of the root class that was called.",
+      "arguments": [
+        {
+          "name": "$controller",
+          "type": "\\XF\\Mvc\\Controller",
+          "description": "Main controller object"
+        },
+        {
+          "name": "$action",
+          "type": "string",
+          "description": "Current controller action"
+        },
+        {
+          "name": "$params",
+          "type": "\\XF\\Mvc\\ParameterBag",
+          "description": "ParameterBag object containing router related params"
+        },
+        {
+          "name": "&$reply",
+          "type": "\\XF\\Mvc\\Reply\\AbstractReply",
+          "description": "Reply object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:controller_pre_dispatch",
+      "addOn": "XF",
+      "nativeId": "controller_pre_dispatch",
+      "title": "controller_pre_dispatch",
+      "description": "<p>Called at the end of the <code>preDispatch()</code> method of the main <code>Controller</code> object.</p>",
+      "newSince2314": false,
+      "hint": "Fully qualified name of the root class that was called.",
+      "arguments": [
+        {
+          "name": "$controller",
+          "type": "\\XF\\Mvc\\Controller",
+          "description": "Main controller object"
+        },
+        {
+          "name": "$action",
+          "type": "string",
+          "description": "Current controller action"
+        },
+        {
+          "name": "$params",
+          "type": "\\XF\\Mvc\\ParameterBag",
+          "description": "ParameterBag object containing router related params"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:cookie_consent_setup",
+      "addOn": "XF",
+      "nativeId": "cookie_consent_setup",
+      "title": "cookie_consent_setup",
+      "description": "<p>Called after the <code>\\XF\\CookieConsent</code> object has been setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$cookieConsent",
+          "type": "\\XF\\CookieConsent",
+          "description": "Cookie consent object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:criteria_page",
+      "addOn": "XF",
+      "nativeId": "criteria_page",
+      "title": "criteria_page",
+      "description": "<p>Called while testing a page against various criteria in \\XF\\Criteria\\Page::isMatch() for notices etc.</p>\n\n<p>Example:</p>\n<pre>public static function criteriaPage($rule, array $data, \\XF\\Entity\\User $user, array $params, &amp;$returnValue)\n{\n\tswitch ($rule)\n\t{\n\t\tcase 'p_field':\n\t\tif ($params['p'] == $data['p_value'])\n\t\t{\n\t\t\t$returnValue = true;\n\t\t}\n\t\tbreak;\n\t\t\n\t\tcase 'c_check':\n\t\tif ($params['c'] == $data['c'])\n\t\t{\n\t\t\t$returnValue = true;\n\t\t}\n\t\tbreak;\n\t}\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$rule",
+          "type": "string",
+          "description": "text identifying the criteria that should be checked"
+        },
+        {
+          "name": "$data",
+          "type": "array",
+          "description": "data defining the conditions of the criteria"
+        },
+        {
+          "name": "$user",
+          "type": "\\XF\\Entity\\User",
+          "description": "user entity object to be used in the criteria checks"
+        },
+        {
+          "name": "$params",
+          "type": "array",
+          "description": "container and template parameters to use in the criteria checks"
+        },
+        {
+          "name": "&$returnValue",
+          "type": "bool",
+          "description": "the event code should set this to true if a criteria check succeeds"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:criteria_template_data",
+      "addOn": "XF",
+      "nativeId": "criteria_template_data",
+      "title": "criteria_template_data",
+      "description": "<p>Called before rendering the helper_criteria template to allow adding additional view params to the criteria form.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$templateData",
+          "type": "array",
+          "description": "the array of data passed to the helper_criteria_template"
+        },
+        {
+          "name": "$criteria",
+          "type": "\\XF\\Criteria\\AbstractCriteria",
+          "description": "the criteria object rendering the helper_criteria_template"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:criteria_user",
+      "addOn": "XF",
+      "nativeId": "criteria_user",
+      "title": "criteria_user",
+      "description": "<p>Called while testing a user against user criteria in \\XF\\Criteria\\User::isMatch() for trophies, notices etc.</p>\n\n<p>Example:</p>\n<pre>public static function criteriaUser($rule, array $data, \\XF\\Entity\\User $user, &amp;$returnValue)\n{\n\tswitch ($rule)\n\t{\n\t\tcase 'foo_field':\n\t\tif ($user['foo_field'] == $data['foo'])\n\t\t{\n\t\t\t$returnValue = true;\n\t\t}\n\t\tbreak;\n\t\t\n\t\tcase 'bar_field':\n\t\tif ($user['bar_field'] == $data['bar_value'])\n\t\t{\n\t\t\t$returnValue = true;\n\t\t}\n\t\tbreak;\n\t}\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$rule",
+          "type": "string",
+          "description": "text identifying the criteria that should be checked"
+        },
+        {
+          "name": "$data",
+          "type": "array",
+          "description": "data defining the conditions of the criteria"
+        },
+        {
+          "name": "$user",
+          "type": "\\XF\\Entity\\User",
+          "description": "user entity object to be used in the criteria checks"
+        },
+        {
+          "name": "&$returnValue",
+          "type": "bool",
+          "description": "the event code should set this to true if a criteria check matches"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:criteria_webhook",
+      "addOn": "XF",
+      "nativeId": "criteria_webhook",
+      "title": "criteria_webhook",
+      "description": "<p>Called while testing a webhook against additional criteria to see if it should be sent in extensions of \\XF\\Webhook\\Criteria\\AbstractCriteria::isUnknownMatched().</p>\n\n<p>Example:</p>\n<pre>public static function criteriaWebhook(string $rule, array $criteria, array $data, string $contentType, &amp;$returnValue)\n{\n\tswitch ($rule)\n\t{\n\t\tcase 'foo_field':\n\t\tif ($data['foo_field'] == $criteria['foo'])\n\t\t{\n\t\t\t$returnValue = true;\n\t\t}\n\t\tbreak;\n\t\t\n\t\tcase 'bar_field':\n\t\tif ($data['bar_field'] == $criteria['bar_value'])\n\t\t{\n\t\t\t$returnValue = true;\n\t\t}\n\t\tbreak;\n\t}\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$rule",
+          "type": "string",
+          "description": "text identifying the criteria that should be checked"
+        },
+        {
+          "name": "$criteria",
+          "type": "array",
+          "description": "data defining the conditions of the criteria"
+        },
+        {
+          "name": "$data",
+          "type": "array",
+          "description": "the payload data being sent and which criteria should be checked against"
+        },
+        {
+          "name": "$contentType",
+          "type": "string",
+          "description": "text identifying the content type of the payload data"
+        },
+        {
+          "name": "&$returnValue",
+          "type": "bool",
+          "description": "the event code should set this to true if a criteria check matches"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:dispatcher_match",
+      "addOn": "XF",
+      "nativeId": "dispatcher_match",
+      "title": "dispatcher_match",
+      "description": "<p>Called before the dispatch loop, allows you to modify the \\XF\\Mvc\\RouteMatch object before it is modified.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$dispatcher",
+          "type": "\\XF\\Mvc\\Dispatcher",
+          "description": "Dispatcher object"
+        },
+        {
+          "name": "&$match",
+          "type": "\\XF\\Mvc\\RouteMatch",
+          "description": "Route match object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:dispatcher_post_dispatch",
+      "addOn": "XF",
+      "nativeId": "dispatcher_post_dispatch",
+      "title": "dispatcher_post_dispatch",
+      "description": "<p>Called after the app post dispatch method is called and after the Reply and RouteMatch objects have been modified. Also gives access to the original RouteMatch object.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$dispatcher",
+          "type": "\\XF\\Mvc\\Dispatcher",
+          "description": "Dispatcher object"
+        },
+        {
+          "name": "&$reply",
+          "type": "\\XF\\Mvc\\Reply\\AbstractReply",
+          "description": "Reply object"
+        },
+        {
+          "name": "$routeMatch",
+          "type": "\\XF\\Mvc\\RouteMatch",
+          "description": "Route match object"
+        },
+        {
+          "name": "$originalMatch",
+          "type": "\\XF\\Mvc\\RouteMatch",
+          "description": "Original route match object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:dispatcher_post_render",
+      "addOn": "XF",
+      "nativeId": "dispatcher_post_render",
+      "title": "dispatcher_post_render",
+      "description": "<p>Called after the content has been rendered, and before the content is passed to the response body.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$dispatcher",
+          "type": "\\XF\\Mvc\\Dispatcher",
+          "description": "Dispatcher object"
+        },
+        {
+          "name": "&$content",
+          "type": "string",
+          "description": "The rendered content"
+        },
+        {
+          "name": "$reply",
+          "type": "\\XF\\Mvc\\Reply\\AbstractReply",
+          "description": "Reply object"
+        },
+        {
+          "name": "$renderer",
+          "type": "\\XF\\Mvc\\Renderer\\AbstractRenderer",
+          "description": "Renderer object"
+        },
+        {
+          "name": "$response",
+          "type": "\\XF\\Http\\Response",
+          "description": "HTTP Response object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:dispatcher_pre_dispatch",
+      "addOn": "XF",
+      "nativeId": "dispatcher_pre_dispatch",
+      "title": "dispatcher_pre_dispatch",
+      "description": "<p>Called before the app pre dispatch method is called and before the dispatch loop, allows you to modify the original RouteMatch object before it is modified.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$dispatcher",
+          "type": "\\XF\\Mvc\\Dispatcher",
+          "description": "Dispatcher object"
+        },
+        {
+          "name": "$routeMatch",
+          "type": "\\XF\\Mvc\\RouteMatch",
+          "description": "Route match object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:dispatcher_pre_render",
+      "addOn": "XF",
+      "nativeId": "dispatcher_pre_render",
+      "title": "dispatcher_pre_render",
+      "description": "<p>Called before the app pre render method is called.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$dispatcher",
+          "type": "\\XF\\Mvc\\Dispatcher",
+          "description": "Dispatcher object"
+        },
+        {
+          "name": "$reply",
+          "type": "\\XF\\Mvc\\Reply\\AbstractReply",
+          "description": "Reply object"
+        },
+        {
+          "name": "$responseType",
+          "type": "string",
+          "description": "Response type as a string, e.g. 'html', 'json' etc"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:editor_button_data",
+      "addOn": "XF",
+      "nativeId": "editor_button_data",
+      "title": "editor_button_data",
+      "description": "<p>Fired when loading editor button data for customization in the control panel. This is called before separators or custom dropdowns are added.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$buttons",
+          "type": "array",
+          "description": "List of buttons that people can customize their editor toolbar with"
+        },
+        {
+          "name": "$editorData",
+          "type": "\\XF\\Data\\Editor",
+          "description": "The editor data object triggering the event"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:editor_dialog",
+      "addOn": "XF",
+      "nativeId": "editor_dialog",
+      "title": "editor_dialog",
+      "description": "<p>Fired when loading a dialog for the rich text editor.</p>",
+      "newSince2314": false,
+      "hint": "The name of the dialog as passed into the XF\\Pub\\Controller\\Editor::loadDialog method. Note the event hint will be an alphanumeric version of the dialog name.",
+      "arguments": [
+        {
+          "name": "&$data",
+          "type": "array",
+          "description": "The data for the dialog view. Contains 3 keys: view (view class to be loaded), template (name of template to be displayed), and params (array of data to be passed to the view/template)"
+        },
+        {
+          "name": "$controller",
+          "type": "\\XF\\Mvc\\Controller",
+          "description": "The controller triggering this event"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:entity_defaults",
+      "addOn": "XF",
+      "nativeId": "entity_defaults",
+      "title": "entity_defaults",
+      "description": "<p>Event fires after the default Entity values have been applied. You can set your own defaults directly using <code>$entity->field = 'value';</code>.</p>",
+      "newSince2314": false,
+      "hint": "Fully qualified name of the root class that was called.",
+      "arguments": [
+        {
+          "name": "$entity",
+          "type": "\\XF\\Mvc\\Entity\\Entity",
+          "description": "Entity object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:entity_post_delete",
+      "addOn": "XF",
+      "nativeId": "entity_post_delete",
+      "title": "entity_post_delete",
+      "description": "<p>Event fires after the Entity specific <code>_postDelete()</code> method is called and after the post delete of any behaviors.</p>",
+      "newSince2314": false,
+      "hint": "Fully qualified name of the root class that was called.",
+      "arguments": [
+        {
+          "name": "$entity",
+          "type": "\\XF\\Mvc\\Entity\\Entity",
+          "description": "Entity object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:entity_post_save",
+      "addOn": "XF",
+      "nativeId": "entity_post_save",
+      "title": "entity_post_save",
+      "description": "<p>Event fires after the Entity specific <code>_postSave()</code> method is called and after the post save of any behaviors.</p>",
+      "newSince2314": false,
+      "hint": "Fully qualified name of the root class that was called.",
+      "arguments": [
+        {
+          "name": "$entity",
+          "type": "\\XF\\Mvc\\Entity\\Entity",
+          "description": "Entity object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:entity_pre_delete",
+      "addOn": "XF",
+      "nativeId": "entity_pre_delete",
+      "title": "entity_pre_delete",
+      "description": "<p>Event fires after the Entity specific <code>_preDelete()</code> method is called and after the pre delete of any behaviors.</p>",
+      "newSince2314": false,
+      "hint": "Fully qualified name of the root class that was called.",
+      "arguments": [
+        {
+          "name": "$entity",
+          "type": "\\XF\\Mvc\\Entity\\Entity",
+          "description": "Entity object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:entity_pre_save",
+      "addOn": "XF",
+      "nativeId": "entity_pre_save",
+      "title": "entity_pre_save",
+      "description": "<p>Event fires after the Entity specific <code>_preSave()</code> method is called and after the pre save of any behaviors.</p>",
+      "newSince2314": false,
+      "hint": "Fully qualified name of the root class that was called.",
+      "arguments": [
+        {
+          "name": "$entity",
+          "type": "\\XF\\Mvc\\Entity\\Entity",
+          "description": "Entity object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:entity_structure",
+      "addOn": "XF",
+      "nativeId": "entity_structure",
+      "title": "entity_structure",
+      "description": "<p>Allows direct modification of the Entity structure.</p>",
+      "newSince2314": false,
+      "hint": "Fully qualified name of the entity class whose structure is being modified.",
+      "arguments": [
+        {
+          "name": "$em",
+          "type": "\\XF\\Mvc\\Entity\\Manager",
+          "description": "Entity Manager object"
+        },
+        {
+          "name": "&$structure",
+          "type": "\\XF\\Mvc\\Entity\\Structure",
+          "description": "Entity Structure object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:home_page_url",
+      "addOn": "XF",
+      "nativeId": "home_page_url",
+      "title": "home_page_url",
+      "description": "<p>Allows the overriding of the <code>{$xf.options.homePageUrl}</code> option to a different URL.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$homePageUrl",
+          "type": "string",
+          "description": "The current home page URL"
+        },
+        {
+          "name": "$router",
+          "type": "\\XF\\Mvc\\Router",
+          "description": "XF router object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:http_client_config",
+      "addOn": "XF",
+      "nativeId": "http_client_config",
+      "title": "http_client_config",
+      "description": "<p>Fired after the default options for the default HTTP client have been applied.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$client",
+          "type": "\\GuzzleHttp\\Client",
+          "description": "Guzzle HTTP client object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:http_client_config_untrusted",
+      "addOn": "XF",
+      "nativeId": "http_client_config_untrusted",
+      "title": "http_client_config_untrusted",
+      "description": "<p>Fired after the untrusted HTTP client has been setup with its default options.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$client",
+          "type": "\\GuzzleHttp\\Client",
+          "description": "Guzzle HTTP client object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:http_client_options",
+      "addOn": "XF",
+      "nativeId": "http_client_options",
+      "title": "http_client_options",
+      "description": "<p>Fired before the default HTTP client has been setup so its default options can be modified.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$options",
+          "type": "array",
+          "description": "Array of options to be passed into the Guzzle HTTP client object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:http_client_options_untrusted",
+      "addOn": "XF",
+      "nativeId": "http_client_options_untrusted",
+      "title": "http_client_options_untrusted",
+      "description": "<p>Fired before the untrusted HTTP client has been setup so its default options can be modified.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$options",
+          "type": "array",
+          "description": "Array of options to be passed into the Guzzle HTTP client object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:icon_usage_analyzer_extra",
+      "addOn": "XF",
+      "nativeId": "icon_usage_analyzer_extra",
+      "title": "icon_usage_analyzer_extra",
+      "description": "<p>Called when determining which extra icons are currently in use. These icons will be included in the generated sprites.</p>\n\n<p><strong>This is a simple event for adding a static set of icons. For more advanced cases, extend <code>\\XF\\Service\\Icon\\UsageAnalyzerService</code> instead.</strong></p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$icons",
+          "type": "array",
+          "description": "An array of strings containing icon classes, for example 'fas fa-acorn'"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:icon_usage_analyzer_steps",
+      "addOn": "XF",
+      "nativeId": "icon_usage_analyzer_steps",
+      "title": "icon_usage_analyzer_steps",
+      "description": "<p>Called when determining the icon usage analyzer steps.</p>\n\n<p>Example:</p>\n<pre>public static function iconUsageAnalyzerSteps(\n\tarray &$steps,\n\t\\XF\\Service\\Icon\\UsageAnalyzerService $usageAnalyzer\n): void\n{\n\t$steps['my_content_type'][] = function (?int $lastOffset, float $maxRunTime) use ($usageAnalyzer): ?int\n\t{\n\t\t// your icon usage analyzer logic\n\t\treturn null;\n\t};\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$steps",
+          "type": "array",
+          "description": "Array of content types to a list of step callables or method names"
+        },
+        {
+          "name": "$usageAnalyzer",
+          "type": "\\XF\\Service\\Icon\\UsageAnalyzerService",
+          "description": "Icon usage analyzer service"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:import_importer_classes",
+      "addOn": "XF",
+      "nativeId": "import_importer_classes",
+      "title": "import_importer_classes",
+      "description": "<p>Fired inside the <code>importers</code> container in the Import sub-container. Add-ons can use this to add additional importer classes to the importer list. The class names can be fully qualified or the short class version e.g. <code>AddOn:ClassName</code>.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\SubContainer\\Import",
+          "description": "Import sub-container object"
+        },
+        {
+          "name": "$parentContainer",
+          "type": "\\XF\\Container",
+          "description": "Global container object"
+        },
+        {
+          "name": "&$importers",
+          "type": "array",
+          "description": "Array of importers"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:inline_mod_actions",
+      "addOn": "XF",
+      "nativeId": "inline_mod_actions",
+      "title": "inline_mod_actions",
+      "description": "<p>Fires when an inline moderation handler is being instantiated. Allows direct modification of the possible actions, allowing additional simple actions and action handlers to be defined for an existing content type.</p>",
+      "newSince2314": false,
+      "hint": "The content type for the desired handler.",
+      "arguments": [
+        {
+          "name": "$handler",
+          "type": "\\XF\\InlineMod\\AbstractHandler",
+          "description": "Inline moderation handler"
+        },
+        {
+          "name": "$app",
+          "type": "\\XF\\App",
+          "description": "Global App object"
+        },
+        {
+          "name": "&$actions",
+          "type": "array",
+          "description": "Array of actions already defined for this handler"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:mailer_setup",
+      "addOn": "XF",
+      "nativeId": "mailer_setup",
+      "title": "mailer_setup",
+      "description": "<p>Fires after the initial setup of the Mailer object inside the global App's \"mailer\" container.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\Container",
+          "description": "Dependency injection container object"
+        },
+        {
+          "name": "&$mailer",
+          "type": "\\XF\\Mail\\Mailer",
+          "description": "Mailer object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:mailer_transport_setup",
+      "addOn": "XF",
+      "nativeId": "mailer_transport_setup",
+      "title": "mailer_transport_setup",
+      "description": "<p>This allows you to override the mail transport object with your own approach.</p>\n\n<p>Fires only if the config flag <code>enableMail</code> is true.</p>\n\n<p>See <code>\\XF\\Mail\\Mailer::getTransportFromOption()</code> for more info on transport objects.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\Container",
+          "description": "Dependency injection container object"
+        },
+        {
+          "name": "&$transport",
+          "type": "\\Symfony\\Component\\Mailer\\Transport\\TransportInterface|null",
+          "description": "This argument allows you to return the mail transport object override"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:member_stat_result_prepare",
+      "addOn": "XF",
+      "nativeId": "member_stat_result_prepare",
+      "title": "member_stat_result_prepare",
+      "description": "<p>This event makes it possible to format member statistic result values.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$order",
+          "type": "string",
+          "description": "The member statistic sort order"
+        },
+        {
+          "name": "&$cacheResults",
+          "type": "array",
+          "description": "An array of member statistic result values"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:mounted_file_write",
+      "addOn": "XF",
+      "nativeId": "mounted_file_write",
+      "title": "mounted_file_write",
+      "description": "<p>Called when a mounted filesystem file is written to. By default, this includes data, internal data, and code cache files.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$type",
+          "type": "string",
+          "description": "the type of file written to (data, internal-data, code-cache, etc)"
+        },
+        {
+          "name": "$filename",
+          "type": "string",
+          "description": "the name of the file that has changed"
+        },
+        {
+          "name": "$event",
+          "type": "\\League\\Flysystem\\EventableFilesystem\\Event\\After",
+          "description": "the Flysystem event that triggered this. This provides access to more specific information about the change (such as the specific method called and the arguments provided)"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:navigation_setup",
+      "addOn": "XF",
+      "nativeId": "navigation_setup",
+      "title": "navigation_setup",
+      "description": "<p>Allows direct modification of the flat and tree versions of the navigation array after it has been rendered from the navigation cache.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Pub\\App",
+          "description": "Public App object"
+        },
+        {
+          "name": "&$navigationFlat",
+          "type": "array",
+          "description": "Flat array of navigation entries"
+        },
+        {
+          "name": "&$navigationTree",
+          "type": "array",
+          "description": "Nested tree of navigation entries, grouped by their applicable parents"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:notices_setup",
+      "addOn": "XF",
+      "nativeId": "notices_setup",
+      "title": "notices_setup",
+      "description": "<p>Allows modification of the <code>\\XF\\NoticeList</code> object after the default and admin defined (if enabled) notices have been added.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\Pub\\App",
+          "description": "Public App object"
+        },
+        {
+          "name": "$noticeList",
+          "type": "\\XF\\NoticeList",
+          "description": "NoticeList object"
+        },
+        {
+          "name": "$pageParams",
+          "type": "array",
+          "description": "Array of page params"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:page_cache_id",
+      "addOn": "XF",
+      "nativeId": "page_cache_id",
+      "title": "page_cache_id",
+      "description": "<p>Allows manipulation of the page cache ID for the current request.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$pageCacheId",
+          "type": "string",
+          "description": "The current page cache ID"
+        },
+        {
+          "name": "$request",
+          "type": "\\XF\\Http\\Request",
+          "description": "XF request object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:router_public_setup",
+      "addOn": "XF",
+      "nativeId": "router_public_setup",
+      "title": "router_public_setup",
+      "description": "<p>Fires after the initial setup of the public router inside the global App's \"router.public\" container.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\Container",
+          "description": "Dependency injection container object"
+        },
+        {
+          "name": "&$router",
+          "type": "\\XF\\Mvc\\Router",
+          "description": "Router object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:search_source_setup_22",
+      "addOn": "XF",
+      "nativeId": "search_source_setup_22",
+      "title": "search_source_setup_22",
+      "description": "<p>This allows you to override the search source object.</p>\n\n<p>Fires when the <code>search.source</code> container is called.</p>\n\n<p>\n\t<em>Note:</em> This event has been renamed in XenForo 2.2 due to backwards compatibility breaks with the search source system.\n</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\Container",
+          "description": "Dependency injection container object"
+        },
+        {
+          "name": "&$source",
+          "type": "\\XF\\Search\\Source\\AbstractSource|null",
+          "description": "This argument allows you to return the search source object override. If set, this must be an instance of \\XF\\Search\\Source\\AbstractSource"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:session_public_storage_setup",
+      "addOn": "XF",
+      "nativeId": "session_public_storage_setup",
+      "title": "session_public_storage_setup",
+      "description": "<p>This allows you to override the public session storage object.</p>\n\n<p>Fires when the <code>session.public.storage</code> container is called.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\Container",
+          "description": "Dependency injection container object"
+        },
+        {
+          "name": "$cache",
+          "type": "\\Doctrine\\Common\\Cache\\CacheProvider|null",
+          "description": "Cache provider object (if configured)"
+        },
+        {
+          "name": "&$storage",
+          "type": "\\XF\\Session\\StorageInterface|null",
+          "description": "This argument allows you to return the session storage object override. If set, this must be an instance of \\XF\\Session\\StorageInterface"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:spam_content_providers",
+      "addOn": "XF",
+      "nativeId": "spam_content_providers",
+      "title": "spam_content_providers",
+      "description": "<p>Fired inside the <code>contentProviders</code> container in the Spam sub-container.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\SubContainer\\Spam",
+          "description": "Spam sub-container object"
+        },
+        {
+          "name": "$parentContainer",
+          "type": "\\XF\\Container",
+          "description": "Parent container"
+        },
+        {
+          "name": "&$providers",
+          "type": "array",
+          "description": "Array of content checker providers"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:spam_content_submitter",
+      "addOn": "XF",
+      "nativeId": "spam_content_submitter",
+      "title": "spam_content_submitter",
+      "description": "<p>Fired inside the <code>contentSubmitter</code> container in the Spam sub-container. The <code>$checker</code> object allows you to add additional providers which will be used to submit details of users and their content when spam is cleaned.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\SubContainer\\Spam",
+          "description": "Spam sub-container object"
+        },
+        {
+          "name": "$parentContainer",
+          "type": "\\XF\\Container",
+          "description": "Parent container"
+        },
+        {
+          "name": "&$checker",
+          "type": "\\XF\\Spam\\ContentChecker",
+          "description": "Spam checker object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:spam_content_submitter_ham",
+      "addOn": "XF",
+      "nativeId": "spam_content_submitter_ham",
+      "title": "spam_content_submitter_ham",
+      "description": "<p>Fired inside the <code>contentHamSubmitter</code> container in the Spam sub-container. The <code>$checker</code> object allows you to add additional providers which will be used to re-submit details of users and their content when previously detected spam content is approved.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\SubContainer\\Spam",
+          "description": "Spam sub-container object"
+        },
+        {
+          "name": "$parentContainer",
+          "type": "\\XF\\Container",
+          "description": "Parent container"
+        },
+        {
+          "name": "&$checker",
+          "type": "\\XF\\Spam\\ContentChecker",
+          "description": "Spam checker object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:spam_user_providers",
+      "addOn": "XF",
+      "nativeId": "spam_user_providers",
+      "title": "spam_user_providers",
+      "description": "<p>Fired inside the <code>userProviders</code> container in the Spam sub-container.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\SubContainer\\Spam",
+          "description": "Spam sub-container object"
+        },
+        {
+          "name": "$parentContainer",
+          "type": "\\XF\\Container",
+          "description": "Parent container"
+        },
+        {
+          "name": "&$providers",
+          "type": "array",
+          "description": "Array of user checker providers"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:spam_user_submitter",
+      "addOn": "XF",
+      "nativeId": "spam_user_submitter",
+      "title": "spam_user_submitter",
+      "description": "<p>Fired inside the <code>userSubmitter</code> container in the Spam sub-container. The <code>$checker</code> object allows you to add additional providers which will be used to submit details of spam users.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\SubContainer\\Spam",
+          "description": "Spam sub-container object"
+        },
+        {
+          "name": "$parentContainer",
+          "type": "\\XF\\Container",
+          "description": "Parent container"
+        },
+        {
+          "name": "&$checker",
+          "type": "\\XF\\Spam\\UserChecker",
+          "description": "Spam checker object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:string_data_lower_accents",
+      "addOn": "XF",
+      "nativeId": "string_data_lower_accents",
+      "title": "string_data_lower_accents",
+      "description": "<p>Allows the modification of the map of lower cased accent conversions as defined in <code>XF\\Data\\Str</code>. This allows you to map any accented lower case character to any ASCII character.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$lowerAccents",
+          "type": "array",
+          "description": "Map of lower case accented characters to their lower case ASCII replacement"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:string_data_romanization",
+      "addOn": "XF",
+      "nativeId": "string_data_romanization",
+      "title": "string_data_romanization",
+      "description": "<p>Allows the modification of the map of romanization conversions as defined in <code>XF\\Data\\Str</code>. This allows you to map any character to any ASCII character.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$romanization",
+          "type": "array",
+          "description": "Map of characters to their ASCII replacement"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:string_data_upper_accents",
+      "addOn": "XF",
+      "nativeId": "string_data_upper_accents",
+      "title": "string_data_upper_accents",
+      "description": "<p>Allows the modification of the map of upper cased accent conversions as defined in <code>XF\\Data\\Str</code>. This allows you to map any accented upper case character to any ASCII character.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$upperAccents",
+          "type": "array",
+          "description": "Map of upper case accented characters to their upper case ASCII replacement"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:string_formatter_setup",
+      "addOn": "XF",
+      "nativeId": "string_formatter_setup",
+      "title": "string_formatter_setup",
+      "description": "<p>Fired when the String formatter object has been setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\Container",
+          "description": "Dependency injection container object"
+        },
+        {
+          "name": "&$formatter",
+          "type": "\\XF\\Str\\Formatter",
+          "description": "The String formatter object"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:templater_extension_post_render",
+      "addOn": "XF",
+      "nativeId": "templater_extension_post_render",
+      "title": "templater_extension_post_render",
+      "description": "<p>Allows the modification of the rendered extension output.</p>",
+      "newSince2314": false,
+      "hint": "A string representing the template type, template name and extension name, e.g. public:template_name:name. Note that the name value takes the same format as the name argument.",
+      "arguments": [
+        {
+          "name": "$templater",
+          "type": "\\XF\\Template\\Templater",
+          "description": "Templater object"
+        },
+        {
+          "name": "$type",
+          "type": "string",
+          "description": "Template type"
+        },
+        {
+          "name": "$template",
+          "type": "string",
+          "description": "Template name"
+        },
+        {
+          "name": "$name",
+          "type": "string",
+          "description": "Extension name. Note that if the extension is within a macro, this name will be macro_id:extension_id"
+        },
+        {
+          "name": "&$output",
+          "type": "string",
+          "description": "Rendered output"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:templater_extension_pre_render",
+      "addOn": "XF",
+      "nativeId": "templater_extension_pre_render",
+      "title": "templater_extension_pre_render",
+      "description": "<p>Allows the modification of various properties for template extensions before they are rendered.</p>",
+      "newSince2314": false,
+      "hint": "A string representing the template type, template name and extension name, e.g. public:template_name:name. Note that the name value takes the same format as the name argument.",
+      "arguments": [
+        {
+          "name": "$templater",
+          "type": "\\XF\\Template\\Templater",
+          "description": "Templater object"
+        },
+        {
+          "name": "$type",
+          "type": "string",
+          "description": "Template type"
+        },
+        {
+          "name": "$template",
+          "type": "string",
+          "description": "Template name"
+        },
+        {
+          "name": "$name",
+          "type": "string",
+          "description": "Extension name. Note that if the extension is within a macro, this name will be macro_id:extension_id"
+        },
+        {
+          "name": "&$params",
+          "type": "array",
+          "description": "Array of parameters available to this extension"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:templater_global_data",
+      "addOn": "XF",
+      "nativeId": "templater_global_data",
+      "title": "templater_global_data",
+      "description": "<p>Allows the global template data to be manipulated. This is the data available to templates under the <code>{$xf}</code> param.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$app",
+          "type": "\\XF\\App",
+          "description": "Global App object"
+        },
+        {
+          "name": "&$data",
+          "type": "array",
+          "description": "Global template data"
+        },
+        {
+          "name": "$reply",
+          "type": "\\XF\\Mvc\\Reply\\AbstractReply|null",
+          "description": "This may contain the \\XF\\Mvc\\Reply\\AbstractReply object from the controller. It may not be available; null will be provided instead"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:templater_macro_post_render",
+      "addOn": "XF",
+      "nativeId": "templater_macro_post_render",
+      "title": "templater_macro_post_render",
+      "description": "<p>Allows the modification of the rendered macro output.</p>",
+      "newSince2314": false,
+      "hint": "A string representing the template type, template name and macro ID, e.g. public:template_name:macro_id.",
+      "arguments": [
+        {
+          "name": "$templater",
+          "type": "\\XF\\Template\\Templater",
+          "description": "Templater object"
+        },
+        {
+          "name": "$type",
+          "type": "string",
+          "description": "Template type"
+        },
+        {
+          "name": "$template",
+          "type": "string",
+          "description": "Template name"
+        },
+        {
+          "name": "$name",
+          "type": "string",
+          "description": "Macro ID"
+        },
+        {
+          "name": "&$output",
+          "type": "string",
+          "description": "Rendered output"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:templater_macro_pre_render",
+      "addOn": "XF",
+      "nativeId": "templater_macro_pre_render",
+      "title": "templater_macro_pre_render",
+      "description": "<p>Allows the modification of various properties for template macros before they are rendered.</p>",
+      "newSince2314": false,
+      "hint": "A string representing the template type, template name and macro ID, e.g. public:template_name:macro_id.",
+      "arguments": [
+        {
+          "name": "$templater",
+          "type": "\\XF\\Template\\Templater",
+          "description": "Templater object"
+        },
+        {
+          "name": "&$type",
+          "type": "string",
+          "description": "Template type"
+        },
+        {
+          "name": "&$template",
+          "type": "string",
+          "description": "Template name"
+        },
+        {
+          "name": "&$name",
+          "type": "string",
+          "description": "Macro ID"
+        },
+        {
+          "name": "&$arguments",
+          "type": "array",
+          "description": "Array of arguments passed to this macro"
+        },
+        {
+          "name": "&$globalVars",
+          "type": "array",
+          "description": "Array of global vars available to this macro"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:templater_setup",
+      "addOn": "XF",
+      "nativeId": "templater_setup",
+      "title": "templater_setup",
+      "description": "<p>Fired when the Templater object has been setup.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$container",
+          "type": "\\XF\\Container",
+          "description": "Dependency injection container object"
+        },
+        {
+          "name": "&$templater",
+          "type": "\\XF\\Template\\Templater",
+          "description": "The Templater object. Note: This could also be the Mailer templater"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:templater_template_post_render",
+      "addOn": "XF",
+      "nativeId": "templater_template_post_render",
+      "title": "templater_template_post_render",
+      "description": "<p>Allows the modification of the rendered template output.</p>",
+      "newSince2314": false,
+      "hint": "A string representing the template type and name, e.g. public:template_name.",
+      "arguments": [
+        {
+          "name": "$templater",
+          "type": "\\XF\\Template\\Templater",
+          "description": "Templater object"
+        },
+        {
+          "name": "$type",
+          "type": "string",
+          "description": "Template type"
+        },
+        {
+          "name": "$template",
+          "type": "string",
+          "description": "Template name"
+        },
+        {
+          "name": "&$output",
+          "type": "string",
+          "description": "Rendered output"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:templater_template_pre_render",
+      "addOn": "XF",
+      "nativeId": "templater_template_pre_render",
+      "title": "templater_template_pre_render",
+      "description": "<p>Allows the modification of various properties for templates before they are rendered.</p>",
+      "newSince2314": false,
+      "hint": "A string representing the template type and name, e.g. public:template_name.",
+      "arguments": [
+        {
+          "name": "$templater",
+          "type": "\\XF\\Template\\Templater",
+          "description": "Templater object"
+        },
+        {
+          "name": "&$type",
+          "type": "string",
+          "description": "Template type"
+        },
+        {
+          "name": "&$template",
+          "type": "string",
+          "description": "Template name"
+        },
+        {
+          "name": "&$params",
+          "type": "array",
+          "description": "Array of parameters passed into this template"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:user_content_change_init",
+      "addOn": "XF",
+      "nativeId": "user_content_change_init",
+      "title": "user_content_change_init",
+      "description": "<p>Fired inside the constructor for the <code>\\XF\\Service\\User\\ContentChangeService</code> class.</p>\n\n<p>This allows you to add extra tables and columns that should be updated when a user is renamed, deleted or merged. Note that adding steps requires a class extension.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$changeService",
+          "type": "\\XF\\Service\\User\\ContentChangeService",
+          "description": "The service being initialized"
+        },
+        {
+          "name": "&$updates",
+          "type": "array",
+          "description": "A list of tables and columns within that need to be updated when this service runs"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:user_content_change_steps",
+      "addOn": "XF",
+      "nativeId": "user_content_change_steps",
+      "title": "user_content_change_steps",
+      "description": "<p>Called when determining the user content change steps.</p>\n\n<p>Example:</p>\n<pre>public static function userContentChangeSteps(\n\tarray &$steps,\n\t\\XF\\Service\\User\\ContentChangeService $contentChange\n): void\n{\n\t$steps[] = function (?int $lastOffset, float $maxRunTime) use ($contentChange): ?int\n\t{\n\t\t// your user content change logic\n\t\treturn null;\n\t};\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$steps",
+          "type": "array",
+          "description": "List of step callables or method names"
+        },
+        {
+          "name": "$contentChange",
+          "type": "\\XF\\Service\\User\\ContentChangeService",
+          "description": "User content change service"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:user_delete_clean_init",
+      "addOn": "XF",
+      "nativeId": "user_delete_clean_init",
+      "title": "user_delete_clean_init",
+      "description": "<p>Fired inside the constructor of the <code>\\XF\\Service\\User\\DeleteCleanUpService</code> class.</p>\n\n<p>This allows you to add extra queries to clean up content from a user deletion. Note that adding steps requires a class extension.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$deleteService",
+          "type": "\\XF\\Service\\User\\DeleteCleanUpService",
+          "description": "The service being initialized"
+        },
+        {
+          "name": "&$deletes",
+          "type": "array",
+          "description": "A list of tables and where clauses representing content to be removed when a user is deleted"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:user_delete_clean_steps",
+      "addOn": "XF",
+      "nativeId": "user_delete_clean_steps",
+      "title": "user_delete_clean_steps",
+      "description": "<p>Called when determining the user delete clean-up steps.</p>\n\n<p>Example:</p>\n<pre>public static function userDeleteCleanSteps(\n\tarray &$steps,\n\t\\XF\\Service\\User\\DeleteCleanUpService $deleteCleanUp\n): void\n{\n\t$steps[] = function (?int $lastOffset, float $maxRunTime) use ($deleteCleanUp): ?int\n\t{\n\t\t// your user delete clean-up logic\n\t\treturn null;\n\t};\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$steps",
+          "type": "array",
+          "description": "List of step callables or method names"
+        },
+        {
+          "name": "$deleteCleanUp",
+          "type": "\\XF\\Service\\User\\DeleteCleanUpService",
+          "description": "User delete clean-up service"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:user_merge_combine",
+      "addOn": "XF",
+      "nativeId": "user_merge_combine",
+      "title": "user_merge_combine",
+      "description": "<p>Fired inside the <code>\\XF\\Service\\User\\MergeService</code> class in the <code>combineData()</code> method.</p>\n\n<p>This allows you to add extra fields whose values should be combined while doing a user merge.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$target",
+          "type": "\\XF\\Entity\\User",
+          "description": "The target user (the user being merged into)"
+        },
+        {
+          "name": "$source",
+          "type": "\\XF\\Entity\\User",
+          "description": "The source user (the user being merged from). This user will be deleted at the end of the process"
+        },
+        {
+          "name": "$mergeService",
+          "type": "\\XF\\Service\\User\\MergeService",
+          "description": "The service being used to do the merge"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:user_merge_steps",
+      "addOn": "XF",
+      "nativeId": "user_merge_steps",
+      "title": "user_merge_steps",
+      "description": "<p>Called when determining the user merge steps.</p>\n\n<p>Example:</p>\n<pre>public static function userMerge(\n\tarray &$steps,\n\t\\XF\\Service\\User\\MergeService $merge\n): void\n{\n\t$steps[] = function (?int $lastOffset, float $maxRunTime) use ($merge): ?int\n\t{\n\t\t// your user merge logic\n\t\treturn null;\n\t};\n}</pre>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$steps",
+          "type": "array",
+          "description": "List of step callables or method names"
+        },
+        {
+          "name": "$merge",
+          "type": "\\XF\\Service\\User\\MergeService",
+          "description": "User merge service"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:user_searcher_orders",
+      "addOn": "XF",
+      "nativeId": "user_searcher_orders",
+      "title": "user_searcher_orders",
+      "description": "<p>Fired inside the <code>XF\\Searcher\\User</code> class in the <code>getDefaultOrderOptions()</code> method.</p>\n\n<p>This allows you to add additional fields that users can be ordered by. This affects user searches in the control panel and member stats. If you are adding a string based sort order which may be used in member stats, it should be marked as string-based in the <code>$stringSortOrders</code> array.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "$userSearcher",
+          "type": "\\XF\\Searcher\\User",
+          "description": "User searcher object"
+        },
+        {
+          "name": "&$sortOrders",
+          "type": "array",
+          "description": "Array of existing sort order fields"
+        },
+        {
+          "name": "&$stringSortOrders",
+          "type": "array",
+          "description": "Array of existing string sort order fields"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:visitor_extra_with",
+      "addOn": "XF",
+      "nativeId": "visitor_extra_with",
+      "title": "visitor_extra_with",
+      "description": "<p>Called when determining what extra relations to include when fetching the visitor User entity.</p>\n\n<p>This will only be called for registered members.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$with",
+          "type": "array",
+          "description": "array of relations to be fetched from the User entity"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:visitor_guest_setup",
+      "addOn": "XF",
+      "nativeId": "visitor_guest_setup",
+      "title": "visitor_guest_setup",
+      "description": "<p>Called when the default data for the guest User entity object is being prepared.</p>\n\n<p>\n\t<b>Note:</b> Any values added to the default data should be encoded as if they have been stored in the database. For example, if the column is JSON encoded, you should provide the JSON string rather than a PHP array.\n</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$defaultData",
+          "type": "array",
+          "description": "The default data to be added to the guest User entity and its relations. Add new values to the User entity: $defaultData['keyName'] = 'value'; Add new values to the entity's relations: $defaultData['_relations']['relationName']['keyName'] = 'value';"
+        }
+      ]
+    },
+    {
+      "id": "code-event:XF:visitor_setup",
+      "addOn": "XF",
+      "nativeId": "visitor_setup",
+      "title": "visitor_setup",
+      "description": "<p>Called when the visitor's User entity has been prepared.</p>\n\n<p>This will be called for registered members and guests.</p>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$visitor",
+          "type": "\\XF\\Entity\\User",
+          "description": "The visitor's User entity. From this, you can inspect the user, their permissions, profile fields, and all User entity relations."
+        }
+      ]
+    },
+    {
+      "id": "code-event:XFMG:xfmg_embed_data_handler_prepare",
+      "addOn": "XFMG",
+      "nativeId": "xfmg_embed_data_handler_prepare",
+      "title": "xfmg_embed_data_handler_prepare",
+      "description": "<p>Called when the list of Embed Data handlers is loaded.</p>\n\n<p>Callback signature:</p>\n<blockquote><code><em>array</em> &$handlers</code></blockquote>\n\n<p>Arguments:</p>\n<ol>\n\t<li><code><em>array</em> &$handlers</code> - an array of classes keyed by BB Code Media Site ID. Class names can be formatted in both the short name form, e.g. <code>XFMG:YouTube</code> or a full class name, e.g. <code>XFMG\\EmbedData\\YouTube</code></li>\n</ol>",
+      "newSince2314": false,
+      "hint": null,
+      "arguments": [
+        {
+          "name": "&$handlers",
+          "type": "array",
+          "description": "an array of classes keyed by BB Code Media Site ID. Class names can be formatted in both the short name form, e.g. <code>XFMG:YouTube</code> or a full class name, e.g. <code>XFMG\\EmbedData\\YouTube</code>"
+        }
+      ]
+    }
+  ],
+  "missingPhrases": []
+}
