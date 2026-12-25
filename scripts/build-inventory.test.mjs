@@ -21,6 +21,19 @@ const generated = (kind, nativeId, extra = {}) => ({
   ...extra,
 });
 
+/**
+ * @param {string} nativeId
+ * @param {string} link
+ * @param {object} [flags]
+ */
+const nav = (nativeId, link, flags = {}) =>
+  generated("acp-navigation", nativeId, {
+    link,
+    developmentOnly: false,
+    debugOnly: false,
+    ...flags,
+  });
+
 /** @param {Record<string, unknown>} [overrides] */
 const curatedItem = (overrides = {}) => ({
   id: "feature:XF:thread-tags",
@@ -45,17 +58,13 @@ const FIXTURE = {
   "acp-navigation": [
     "acp-navigation",
     [
-      generated("acp-navigation", "users", {
-        developmentOnly: false,
-        debugOnly: false,
-      }),
-      generated("acp-navigation", "routes", {
+      nav("users", "users"),
+      nav("routes", "routes", { developmentOnly: true }),
+      nav("debug", "debug", { debugOnly: true }),
+      nav("advertising", "advertising"),
+      nav("positions", "advertising/positions/", { developmentOnly: true }),
+      nav("permissionDefinitions", "permission-definitions", {
         developmentOnly: true,
-        debugOnly: false,
-      }),
-      generated("acp-navigation", "debug", {
-        developmentOnly: false,
-        debugOnly: true,
       }),
     ],
   ],
@@ -73,6 +82,17 @@ const FIXTURE = {
       generated("route", "public:account"),
       generated("route", "admin:users"),
       generated("route", "api:users"),
+      ...[
+        "admin:routes",
+        "admin:routes-other",
+        "admin:advertising",
+        "admin:advertising/positions",
+        "admin:permission-definitions/permissions",
+        "admin:api-scopes",
+        "admin:widgets",
+        "admin:widgets/positions",
+        "public:routes",
+      ].map((id) => generated("route", id)),
     ],
   ],
   "code-events": ["code-event", [generated("code-event", "app_setup")]],
@@ -182,6 +202,31 @@ describe("buildInventory", () => {
     }
   });
 
+  it("puts the admin routes of developer-only pages in the devs docs", async () => {
+    const inventory = await build();
+    const audiences = Object.fromEntries(
+      inventory.items
+        .filter((i) => i.kind === "route")
+        .map((i) => [i.title, i.audience]),
+    );
+    assert.deepEqual(audiences, {
+      "admin:advertising": "manual",
+      // Longer navigation links win over shorter ones.
+      "admin:advertising/positions": "devs",
+      // No navigation entry: from the fixed list.
+      "admin:api-scopes": "devs",
+      "admin:permission-definitions/permissions": "devs",
+      "admin:routes": "devs",
+      // Links match whole path segments only.
+      "admin:routes-other": "manual",
+      "admin:users": "manual",
+      "admin:widgets": "manual",
+      "admin:widgets/positions": "devs",
+      "public:account": "manual",
+      "public:routes": "manual",
+    });
+  });
+
   it("splits CLI commands by prefix", async () => {
     const inventory = await build();
     const audiences = Object.fromEntries(
@@ -241,7 +286,31 @@ describe("buildInventory", () => {
   it("lets curated items relate to each other", async () => {
     const other = curatedItem({ id: "concept:XF:nodes", kind: "concept" });
     const item = curatedItem({ related: [other.id] });
-    assert.equal((await build([item, other])).items.length > 2, true);
+    const inventory = await build([item, other]);
+    assert.deepEqual(find(inventory, item.id)?.related, [other.id]);
+    assert.deepEqual(find(inventory, other.id)?.related, []);
+  });
+
+  it("fails on an unknown generated kind", async () => {
+    const unknownDir = await mkdtemp(path.join(dir, "unknown-"));
+    await writeFile(
+      path.join(unknownDir, "gadgets.json"),
+      JSON.stringify({ kind: "gadget", items: [] }),
+    );
+    const curatedPath = path.join(unknownDir, "..", "empty.json");
+    await writeFile(curatedPath, "[]");
+    assert.throws(
+      () => buildInventory(unknownDir, curatedPath),
+      /gadgets\.json: unknown kind gadget/,
+    );
+  });
+
+  it("fails on a Cloud note for a curated item", async () => {
+    const item = curatedItem();
+    await assert.rejects(
+      build([item], { [item.id]: "Note." }),
+      /Cloud note for feature:XF:thread-tags/,
+    );
   });
 
   it("applies Cloud notes to generated items", async () => {

@@ -2228,6 +2228,16 @@
     ]
   },
   {
+    "id": "acp-task:XF:set-the-backup-time",
+    "kind": "acp-task",
+    "addOn": "XF",
+    "title": "Set the time of your daily backups",
+    "description": "Choose the UTC hour of the two daily backups, which run 12 hours apart.",
+    "audience": "manual",
+    "cloud": "Only available on XenForo Cloud.",
+    "related": []
+  },
+  {
     "id": "acp-task:XF:set-the-board-title-and-url",
     "kind": "acp-task",
     "addOn": "XF",
@@ -4023,7 +4033,7 @@
     "id": "concept:XF:background-jobs",
     "kind": "concept",
     "addOn": "XF",
-    "title": "The job queue",
+    "title": "Background jobs and the job queue",
     "description": "How XenForo runs long tasks such as rebuilds and mass emails in the background in small steps, and how jobs are triggered.",
     "audience": "manual",
     "cloud": null,
@@ -4357,6 +4367,20 @@
     "related": ["acp-navigation:XF:serverErrorLog"]
   },
   {
+    "id": "concept:XF:development-environment",
+    "kind": "concept",
+    "addOn": "XF",
+    "title": "A local development environment",
+    "description": "Setting up a local XenForo install to develop add-ons against.",
+    "audience": "devs",
+    "cloud": null,
+    "related": [
+      "cli:XF:xf:install",
+      "config:XF:development",
+      "extension-point:XF:development-mode"
+    ]
+  },
+  {
     "id": "concept:XF:development-mode",
     "kind": "concept",
     "addOn": "XF",
@@ -4631,20 +4655,6 @@
     ]
   },
   {
-    "id": "concept:XF:moderator-scope",
-    "kind": "concept",
-    "addOn": "XF",
-    "title": "Content, forum and super moderators",
-    "description": "How moderator type and permissions decide which tools a moderator sees and where.",
-    "audience": "manual",
-    "cloud": null,
-    "related": [
-      "permission:XF:forum.inlineMod",
-      "permission:XF:general.banUser",
-      "concept:XF:moderators"
-    ]
-  },
-  {
     "id": "concept:XF:moderator-tools-overview",
     "kind": "concept",
     "addOn": "XF",
@@ -4659,10 +4669,14 @@
     "kind": "concept",
     "addOn": "XF",
     "title": "Moderators",
-    "description": "What moderators can do, the difference between super moderators and content moderators, and how moderator permissions combine with group permissions.",
+    "description": "What moderators can do, the difference between super moderators and content moderators, which tools each sees and where, and how moderator permissions combine with group permissions.",
     "audience": "manual",
     "cloud": null,
-    "related": ["acp-navigation:XF:moderators", "concept:XF:moderator-scope"]
+    "related": [
+      "acp-navigation:XF:moderators",
+      "permission:XF:forum.inlineMod",
+      "permission:XF:general.banUser"
+    ]
   },
   {
     "id": "concept:XF:node-permissions",
@@ -5297,16 +5311,6 @@
     ]
   },
   {
-    "id": "concept:XF:warning-points-and-actions",
-    "kind": "concept",
-    "addOn": "XF",
-    "title": "Warning points, expiry and warning actions",
-    "description": "How points add up and trigger automatic actions such as bans or group changes, and what happens as they expire.",
-    "audience": "manual",
-    "cloud": null,
-    "related": ["concept:XF:warnings"]
-  },
-  {
     "id": "concept:XF:warnings",
     "kind": "concept",
     "addOn": "XF",
@@ -5318,8 +5322,7 @@
       "acp-navigation:XF:userWarnings",
       "permission:XF:general.warn",
       "permission:XF:general.viewWarning",
-      "cron:XF:warningExpiry",
-      "concept:XF:warning-points-and-actions"
+      "cron:XF:warningExpiry"
     ]
   },
   {
@@ -5773,7 +5776,7 @@
     "id": "config:XF:admincolorhueshift",
     "kind": "config",
     "addOn": "XF",
-    "title": "adminColorHueShift",
+    "title": "`adminColorHueShift`: recolor the admin control panel",
     "description": "Changes the color of the admin control panel, for example to tell a test board apart.",
     "audience": "manual",
     "cloud": null,
@@ -5783,7 +5786,7 @@
     "id": "config:XF:adminloglength",
     "kind": "config",
     "addOn": "XF",
-    "title": "adminLogLength",
+    "title": "`adminLogLength`: how long admin log entries are kept",
     "description": "The number of days admin log entries are kept.",
     "audience": "manual",
     "cloud": null,
@@ -5793,87 +5796,111 @@
     "id": "config:XF:cache",
     "kind": "config",
     "addOn": "XF",
-    "title": "Cache settings",
+    "title": "`cache`: turn on caching and choose its storage",
     "description": "cache.enabled, cache.provider and cache.config turn on caching and choose how it is stored.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "acp-task:XF:configure-cache",
+      "troubleshooting:XF:cache-misconfigured"
+    ]
   },
   {
     "id": "config:XF:cache-apcu",
     "kind": "config",
     "addOn": "XF",
-    "title": "APCu cache provider",
+    "title": "`cache.provider`: cache in PHP memory with APCu",
     "description": "Stores the cache in PHP memory using APCu.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "acp-task:XF:configure-cache",
+      "troubleshooting:XF:cache-misconfigured"
+    ]
   },
   {
     "id": "config:XF:cache-context",
     "kind": "config",
     "addOn": "XF",
-    "title": "Cache contexts",
+    "title": "`cache.context`: separate caches for kinds of data",
     "description": "cache.context sends particular kinds of cached data, such as CSS, sessions or the registry, to their own cache.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "acp-task:XF:configure-cache",
+      "troubleshooting:XF:cache-misconfigured"
+    ]
   },
   {
     "id": "config:XF:cache-filesystem",
     "kind": "config",
     "addOn": "XF",
-    "title": "Filesystem cache settings",
+    "title": "`cache.provider`: cache in files on disk",
     "description": "Stores the cache as files in a directory you choose.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "acp-task:XF:configure-cache",
+      "troubleshooting:XF:cache-misconfigured"
+    ]
   },
   {
     "id": "config:XF:cache-memcached",
     "kind": "config",
     "addOn": "XF",
-    "title": "Memcached cache settings",
+    "title": "`cache.config`: Memcached server settings",
     "description": "The settings the Memcached provider accepts, such as the list of servers.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "acp-task:XF:configure-cache",
+      "troubleshooting:XF:cache-misconfigured"
+    ]
   },
   {
     "id": "config:XF:cache-namespace",
     "kind": "config",
     "addOn": "XF",
-    "title": "Cache namespace",
+    "title": "`cache.namespace`: keep the cache keys of sites apart",
     "description": "cache.namespace keeps the cache keys of different sites apart.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "acp-task:XF:configure-cache",
+      "troubleshooting:XF:cache-misconfigured"
+    ]
   },
   {
     "id": "config:XF:cache-redis",
     "kind": "config",
     "addOn": "XF",
-    "title": "Redis cache settings",
+    "title": "`cache.config`: Redis server settings",
     "description": "The settings the Redis provider accepts, such as host, port, password and database.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "acp-task:XF:configure-cache",
+      "troubleshooting:XF:cache-misconfigured"
+    ]
   },
   {
     "id": "config:XF:cache-sessions",
     "kind": "config",
     "addOn": "XF",
-    "title": "Session caching",
+    "title": "`cache.sessions`: store sessions in the cache",
     "description": "cache.sessions stores user sessions in the cache instead of the database.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "acp-task:XF:configure-cache",
+      "troubleshooting:XF:cache-misconfigured"
+    ]
   },
   {
     "id": "config:XF:checkversion",
     "kind": "config",
     "addOn": "XF",
-    "title": "checkVersion",
+    "title": "`checkVersion`: close the board on a version mismatch",
     "description": "Controls whether the board is taken offline when the files and database versions differ.",
     "audience": "manual",
     "cloud": null,
@@ -5883,27 +5910,17 @@
     "id": "config:XF:chmodwritablevalue",
     "kind": "config",
     "addOn": "XF",
-    "title": "chmodWritableValue",
+    "title": "`chmodWritableValue`: permissions of written files",
     "description": "The permissions XenForo gives to files and directories it writes.",
     "audience": "manual",
     "cloud": null,
     "related": []
   },
   {
-    "id": "config:XF:cloud-backup-time",
-    "kind": "config",
-    "addOn": "XF",
-    "title": "Backup time of day (hour)",
-    "description": "Choose the UTC hour of the two daily backups, which run 12 hours apart.",
-    "audience": "manual",
-    "cloud": "Only available on XenForo Cloud.",
-    "related": []
-  },
-  {
     "id": "config:XF:codecachepath",
     "kind": "config",
     "addOn": "XF",
-    "title": "codeCachePath",
+    "title": "`codeCachePath`: where the code cache is stored",
     "description": "The directory for the compiled code cache.",
     "audience": "manual",
     "cloud": null,
@@ -5913,107 +5930,126 @@
     "id": "config:XF:container",
     "kind": "config",
     "addOn": "XF",
-    "title": "container",
+    "title": "`container`: override XenForo internals",
     "description": "Overrides parts of XenForo internals directly from config.php.",
-    "audience": "manual",
+    "audience": "devs",
     "cloud": null,
-    "related": []
+    "related": ["concept:XF:app-and-container"]
   },
   {
     "id": "config:XF:cookie",
     "kind": "config",
     "addOn": "XF",
-    "title": "Cookie settings",
+    "title": "`cookie`: cookie prefix, path and domain",
     "description": "cookie.prefix, cookie.path and cookie.domain control the cookies XenForo sets.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["troubleshooting:XF:cannot-stay-logged-in"]
   },
   {
     "id": "config:XF:db",
     "kind": "config",
     "addOn": "XF",
-    "title": "Database connection settings",
+    "title": "`db`: database connection settings",
     "description": "The db host, port, username, password and dbname settings tell XenForo how to connect to the database.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "troubleshooting:XF:database-error",
+      "acp-task:XF:edit-config-php"
+    ]
   },
   {
     "id": "config:XF:db-charset-engine",
     "kind": "config",
     "addOn": "XF",
-    "title": "Database character set, collation and engine",
+    "title": "`db.charset`: character set, collation and engine",
     "description": "db.charset, db.collation and db.engine override how XenForo connects to and creates tables.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "troubleshooting:XF:database-error",
+      "acp-task:XF:edit-config-php"
+    ]
   },
   {
     "id": "config:XF:db-replication",
     "kind": "config",
     "addOn": "XF",
-    "title": "Database read and write servers",
+    "title": "`db.adapterClass`: database read and write servers",
     "description": "db.adapterClass with the replication adapter sends reads and writes to separate database servers.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "troubleshooting:XF:database-error",
+      "acp-task:XF:edit-config-php"
+    ]
   },
   {
     "id": "config:XF:db-socket",
     "kind": "config",
     "addOn": "XF",
-    "title": "Database socket",
+    "title": "`db.socket`: connect through a Unix socket",
     "description": "db.socket connects to the database through a Unix socket.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "troubleshooting:XF:database-error",
+      "acp-task:XF:edit-config-php"
+    ]
   },
   {
     "id": "config:XF:db-ssl",
     "kind": "config",
     "addOn": "XF",
-    "title": "Database SSL connection",
+    "title": "`db.ssl`: encrypt the database connection",
     "description": "db.ssl encrypts the connection to the database using your certificates.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "troubleshooting:XF:database-error",
+      "acp-task:XF:edit-config-php"
+    ]
   },
   {
     "id": "config:XF:debug",
     "kind": "config",
     "addOn": "XF",
-    "title": "debug",
+    "title": "`debug`: show errors and diagnostic information",
     "description": "Debug mode shows errors and diagnostic information.",
-    "audience": "manual",
+    "audience": "devs",
     "cloud": null,
-    "related": []
+    "related": ["concept:XF:debugging"]
   },
   {
     "id": "config:XF:designer",
     "kind": "config",
     "addOn": "XF",
-    "title": "Designer mode settings",
+    "title": "`designer`: edit styles as files on disk",
     "description": "designer.enabled and designer.basePath let styles be edited as files on disk.",
-    "audience": "manual",
+    "audience": "devs",
     "cloud": null,
-    "related": []
+    "related": ["concept:XF:styles", "cli:XF:xf-designer:enable"]
   },
   {
     "id": "config:XF:development",
     "kind": "config",
     "addOn": "XF",
-    "title": "Development mode settings",
+    "title": "`development`: turn on add-on development mode",
     "description": "The development settings turn on add-on development mode and related debugging switches.",
-    "audience": "manual",
+    "audience": "devs",
     "cloud": null,
-    "related": []
+    "related": [
+      "concept:XF:development-mode",
+      "extension-point:XF:development-mode",
+      "concept:XF:development-environment"
+    ]
   },
   {
     "id": "config:XF:disablerocketloader",
     "kind": "config",
     "addOn": "XF",
-    "title": "disableRocketLoader",
+    "title": "`disableRocketLoader`: stop Cloudflare Rocket Loader",
     "description": "Stops Cloudflare's Rocket Loader from interfering with XenForo's scripts.",
     "audience": "manual",
     "cloud": null,
@@ -6023,27 +6059,30 @@
     "id": "config:XF:enableaddonarchiveinstaller",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableAddOnArchiveInstaller",
+    "title": "`enableAddOnArchiveInstaller`: allow add-on uploads",
     "description": "Allows add-ons to be installed by uploading an archive in the control panel.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["acp-task:XF:enable-archive-installs"]
   },
   {
     "id": "config:XF:enableapi",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableApi",
+    "title": "`enableApi`: turn the REST API on or off",
     "description": "Turns the REST API on or off.",
     "audience": "manual",
     "cloud": null,
-    "related": ["acp-navigation:XF:apiKeys"]
+    "related": [
+      "acp-navigation:XF:apiKeys",
+      "concept:XF:api-keys-and-the-rest-api"
+    ]
   },
   {
-    "id": "config:XF:enablecleansitedata",
+    "id": "config:XF:enableclearsitedata",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableClearSiteData",
+    "title": "`enableClearSiteData`: clear browser data on logout",
     "description": "Controls whether logging out asks the browser to clear stored site data.",
     "audience": "manual",
     "cloud": null,
@@ -6053,7 +6092,7 @@
     "id": "config:XF:enableclickjackingprotection",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableClickjackingProtection",
+    "title": "`enableClickjackingProtection`: block framing by other sites",
     "description": "Controls the header that stops other sites framing your board.",
     "audience": "manual",
     "cloud": null,
@@ -6063,7 +6102,7 @@
     "id": "config:XF:enablecontentlength",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableContentLength",
+    "title": "`enableContentLength`: send a Content-Length header",
     "description": "Controls whether responses include a Content-Length header.",
     "audience": "manual",
     "cloud": null,
@@ -6073,7 +6112,7 @@
     "id": "config:XF:enablecsssplitting",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableCssSplitting",
+    "title": "`enableCssSplitting`: load CSS as separate files",
     "description": "Controls whether CSS is loaded as separate files.",
     "audience": "manual",
     "cloud": null,
@@ -6083,7 +6122,7 @@
     "id": "config:XF:enablegzip",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableGzip",
+    "title": "`enableGzip`: compress responses",
     "description": "Controls whether XenForo compresses its responses.",
     "audience": "manual",
     "cloud": null,
@@ -6093,27 +6132,30 @@
     "id": "config:XF:enablelisteners",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableListeners",
+    "title": "`enableListeners`: turn off add-on code",
     "description": "Turns off add-on code so you can get back into the control panel.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["concept:XF:add-ons", "troubleshooting:XF:addon-blocks-access"]
   },
   {
     "id": "config:XF:enablelivepayments",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableLivePayments",
+    "title": "`enableLivePayments`: use sandbox payment endpoints",
     "description": "Set to false to send payments to sandbox or test endpoints.",
     "audience": "manual",
     "cloud": null,
-    "related": ["acp-navigation:XF:paymentProfiles"]
+    "related": [
+      "acp-navigation:XF:paymentProfiles",
+      "concept:XF:user-upgrades-and-payments"
+    ]
   },
   {
     "id": "config:XF:enablelogincsrf",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableLoginCsrf",
+    "title": "`enableLoginCsrf`: protect the login form",
     "description": "Controls request forgery protection on the login form.",
     "audience": "manual",
     "cloud": null,
@@ -6123,37 +6165,37 @@
     "id": "config:XF:enablemail",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableMail",
+    "title": "`enableMail`: turn off all outgoing email",
     "description": "Turns all outgoing email off, for example on a test copy.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["concept:XF:email"]
   },
   {
     "id": "config:XF:enablemailqueue",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableMailQueue",
+    "title": "`enableMailQueue`: send email in the background",
     "description": "Controls whether email is queued and sent in the background.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["concept:XF:email"]
   },
   {
     "id": "config:XF:enableoneclickupgrade",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableOneClickUpgrade",
+    "title": "`enableOneClickUpgrade`: turn one-click upgrades on or off",
     "description": "Turns one-click upgrades on or off.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["acp-task:XF:upgrade-one-click"]
   },
   {
     "id": "config:XF:enablereversetabnabbingprotection",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableReverseTabnabbingProtection",
+    "title": "`enableReverseTabnabbingProtection`: protect against linked pages",
     "description": "Controls protection against linked pages changing the page that opened them.",
     "audience": "manual",
     "cloud": null,
@@ -6163,47 +6205,56 @@
     "id": "config:XF:enabletemplatemodificationcallbacks",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableTemplateModificationCallbacks",
+    "title": "`enableTemplateModificationCallbacks`: let template modifications run code",
     "description": "Controls whether add-on template modifications can run code.",
-    "audience": "manual",
+    "audience": "devs",
     "cloud": null,
-    "related": []
+    "related": ["concept:XF:template-modifications"]
   },
   {
     "id": "config:XF:enabletfa",
     "kind": "config",
     "addOn": "XF",
-    "title": "enableTfa",
+    "title": "`enableTfa`: turn off two-step verification",
     "description": "Turns two-step verification off for the whole board, for example to recover a locked-out administrator.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "concept:XF:two-step-verification",
+      "troubleshooting:XF:admin-locked-out-two-step"
+    ]
   },
   {
     "id": "config:XF:externaldatapath",
     "kind": "config",
     "addOn": "XF",
-    "title": "externalDataPath",
+    "title": "`externalDataPath`: where public data is stored",
     "description": "The directory for public data such as avatars.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "concept:XF:attachments-and-file-storage",
+      "acp-task:XF:move-data-directories"
+    ]
   },
   {
     "id": "config:XF:externaldataurl",
     "kind": "config",
     "addOn": "XF",
-    "title": "externalDataUrl",
+    "title": "`externalDataUrl`: where public data is served from",
     "description": "The URL where public data is served from.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "concept:XF:attachments-and-file-storage",
+      "acp-task:XF:move-data-directories"
+    ]
   },
   {
     "id": "config:XF:forcecliuser",
     "kind": "config",
     "addOn": "XF",
-    "title": "forceCliUser",
+    "title": "`forceCliUser`: the user that command line tools run as",
     "description": "The system user that command line tools switch to before running.",
     "audience": "manual",
     "cloud": null,
@@ -6213,27 +6264,34 @@
     "id": "config:XF:fsadapters",
     "kind": "config",
     "addOn": "XF",
-    "title": "fsAdapters",
+    "title": "`fsAdapters`: move file storage elsewhere",
     "description": "Replaces where the data, internal_data, local data or code cache files are stored, for example with Amazon S3.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "concept:XF:attachments-and-file-storage",
+      "acp-task:XF:move-data-directories",
+      "concept:XFAws:remote-file-storage"
+    ]
   },
   {
     "id": "config:XF:fullunicode",
     "kind": "config",
     "addOn": "XF",
-    "title": "fullUnicode",
+    "title": "`fullUnicode`: store emoji and all other characters",
     "description": "Enables full Unicode support, including emoji, in database content.",
     "audience": "manual",
     "cloud": null,
-    "related": ["cli:XF:xf:convert-utf8mb4"]
+    "related": [
+      "cli:XF:xf:convert-utf8mb4",
+      "troubleshooting:XF:emoji-not-saving"
+    ]
   },
   {
     "id": "config:XF:globalsalt",
     "kind": "config",
     "addOn": "XF",
-    "title": "globalSalt",
+    "title": "`globalSalt`: secret used to sign tokens",
     "description": "A secret value used when XenForo signs tokens and hashes.",
     "audience": "manual",
     "cloud": null,
@@ -6243,17 +6301,17 @@
     "id": "config:XF:http-proxy",
     "kind": "config",
     "addOn": "XF",
-    "title": "http.proxy",
+    "title": "`http.proxy`: send outgoing requests through a proxy",
     "description": "Sends outgoing requests through a proxy server.",
     "audience": "manual",
     "cloud": null,
-    "related": ["option:XF:imageLinkProxy"]
+    "related": ["option:XF:imageLinkProxy", "concept:XF:image-and-link-proxy"]
   },
   {
     "id": "config:XF:http-sslverify",
     "kind": "config",
     "addOn": "XF",
-    "title": "http.sslVerify",
+    "title": "`http.sslVerify`: check SSL certificates on outgoing requests",
     "description": "Controls SSL certificate verification for outgoing requests.",
     "audience": "manual",
     "cloud": null,
@@ -6263,17 +6321,20 @@
     "id": "config:XF:internaldatapath",
     "kind": "config",
     "addOn": "XF",
-    "title": "internalDataPath",
+    "title": "`internalDataPath`: where private data is stored",
     "description": "The directory for private data such as attachment files.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [
+      "concept:XF:attachments-and-file-storage",
+      "acp-task:XF:move-data-directories"
+    ]
   },
   {
     "id": "config:XF:javascripturl",
     "kind": "config",
     "addOn": "XF",
-    "title": "javaScriptUrl",
+    "title": "`javaScriptUrl`: where JavaScript files are served from",
     "description": "The URL where JavaScript files are served from.",
     "audience": "manual",
     "cloud": null,
@@ -6283,7 +6344,7 @@
     "id": "config:XF:jobmaxruntime",
     "kind": "config",
     "addOn": "XF",
-    "title": "jobMaxRunTime",
+    "title": "`jobMaxRunTime`: how long a batch of jobs may run",
     "description": "The number of seconds a batch of jobs may run.",
     "audience": "manual",
     "cloud": null,
@@ -6293,7 +6354,7 @@
     "id": "config:XF:localdata",
     "kind": "config",
     "addOn": "XF",
-    "title": "localDataPath and localDataUrl",
+    "title": "`localDataPath and localDataUrl`: public data kept on the web server",
     "description": "The directory and same-origin URL for public data that must stay on the web server.",
     "audience": "manual",
     "cloud": null,
@@ -6303,7 +6364,7 @@
     "id": "config:XF:maximageanimationpixelcount",
     "kind": "config",
     "addOn": "XF",
-    "title": "maxImageAnimationPixelCount",
+    "title": "`maxImageAnimationPixelCount`: largest animated image processed",
     "description": "The largest animated image, in pixels across all frames, that XenForo will process.",
     "audience": "manual",
     "cloud": null,
@@ -6313,7 +6374,7 @@
     "id": "config:XF:maximageresizepixelcount",
     "kind": "config",
     "addOn": "XF",
-    "title": "maxImageResizePixelCount",
+    "title": "`maxImageResizePixelCount`: largest image resized",
     "description": "The largest image, in pixels, that XenForo will resize.",
     "audience": "manual",
     "cloud": null,
@@ -6323,7 +6384,7 @@
     "id": "config:XF:maximageresizequality",
     "kind": "config",
     "addOn": "XF",
-    "title": "maxImageResizeQuality",
+    "title": "`maxImageResizeQuality`: quality of resized images",
     "description": "The quality used when images are resized.",
     "audience": "manual",
     "cloud": null,
@@ -6333,27 +6394,27 @@
     "id": "config:XF:pagecache",
     "kind": "config",
     "addOn": "XF",
-    "title": "Guest page cache",
+    "title": "`pageCache.enabled`: cache whole pages for guests",
     "description": "pageCache.enabled serves cached copies of whole pages to guests.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["acp-task:XF:configure-page-cache"]
   },
   {
     "id": "config:XF:pagecache-advanced",
     "kind": "config",
     "addOn": "XF",
-    "title": "Guest page cache tuning",
+    "title": "`pageCache`: tune the guest page cache",
     "description": "pageCache.lifetime, routeMatches, recordSessionActivity and onSetup control what is cached and for how long.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["acp-task:XF:configure-page-cache"]
   },
   {
     "id": "config:XF:password-hashing",
     "kind": "config",
     "addOn": "XF",
-    "title": "auth and passwordIterations",
+    "title": "`auth and passwordIterations`: how passwords are hashed",
     "description": "Controls the algorithm and cost used to hash passwords.",
     "audience": "manual",
     "cloud": null,
@@ -6363,17 +6424,17 @@
     "id": "config:XF:proxyurlformat",
     "kind": "config",
     "addOn": "XF",
-    "title": "proxyUrlFormat",
+    "title": "`proxyUrlFormat`: URL of the image and link proxy",
     "description": "The URL pattern for the image and link proxy.",
     "audience": "manual",
     "cloud": null,
-    "related": ["option:XF:imageLinkProxy"]
+    "related": ["option:XF:imageLinkProxy", "concept:XF:image-and-link-proxy"]
   },
   {
     "id": "config:XF:searchinnodb",
     "kind": "config",
     "addOn": "XF",
-    "title": "searchInnoDb",
+    "title": "`searchInnoDb`: create search tables with InnoDB",
     "description": "Creates the search tables with the InnoDB engine.",
     "audience": "manual",
     "cloud": null,
@@ -6383,17 +6444,17 @@
     "id": "config:XF:sendmailpath",
     "kind": "config",
     "addOn": "XF",
-    "title": "sendmailPath",
+    "title": "`sendmailPath`: the sendmail command",
     "description": "The command used to send email with sendmail.",
     "audience": "manual",
     "cloud": null,
-    "related": ["option:XF:emailTransport"]
+    "related": ["option:XF:emailTransport", "concept:XF:email"]
   },
   {
     "id": "config:XF:serviceunavailablecode",
     "kind": "config",
     "addOn": "XF",
-    "title": "serviceUnavailableCode",
+    "title": "`serviceUnavailableCode`: HTTP status while unavailable",
     "description": "The HTTP status sent while the site is being upgraded or is too busy.",
     "audience": "manual",
     "cloud": null,
@@ -6403,7 +6464,7 @@
     "id": "config:XF:serviceworkerpath",
     "kind": "config",
     "addOn": "XF",
-    "title": "serviceWorkerPath",
+    "title": "`serviceWorkerPath`: where the service worker is",
     "description": "The path to the service worker used by the web app and push notifications.",
     "audience": "manual",
     "cloud": null,
@@ -6413,7 +6474,7 @@
     "id": "config:XF:sessionactivityexpiration",
     "kind": "config",
     "addOn": "XF",
-    "title": "sessionActivityExpiration",
+    "title": "`sessionActivityExpiration`: how long activity records are kept",
     "description": "How long, in seconds, session activity records are kept.",
     "audience": "manual",
     "cloud": null,
@@ -6423,7 +6484,7 @@
     "id": "config:XF:sessionactivityoptimized",
     "kind": "config",
     "addOn": "XF",
-    "title": "sessionActivityOptimized",
+    "title": "`sessionActivityOptimized`: workaround for database locking",
     "description": "Controls a workaround for database locking when session activity is saved.",
     "audience": "manual",
     "cloud": null,
@@ -6433,17 +6494,17 @@
     "id": "config:XF:smtpkeepalivepingthreshold",
     "kind": "config",
     "addOn": "XF",
-    "title": "smtpKeepAlivePingThreshold",
+    "title": "`smtpKeepAlivePingThreshold`: when to check an idle SMTP connection",
     "description": "How long an SMTP connection can be idle before XenForo checks it is still open.",
     "audience": "manual",
     "cloud": null,
-    "related": ["option:XF:emailTransport"]
+    "related": ["option:XF:emailTransport", "concept:XF:email"]
   },
   {
     "id": "config:XF:superadmins",
     "kind": "config",
     "addOn": "XF",
-    "title": "superAdmins",
+    "title": "`superAdmins`: legacy list of super administrators",
     "description": "A legacy setting kept for upgrades; super administrators are now set on each administrator account.",
     "audience": "manual",
     "cloud": null,
@@ -6453,7 +6514,7 @@
     "id": "config:XF:tempdatapath",
     "kind": "config",
     "addOn": "XF",
-    "title": "tempDataPath",
+    "title": "`tempDataPath`: where temporary files are stored",
     "description": "The directory for temporary files.",
     "audience": "manual",
     "cloud": null,
@@ -6463,7 +6524,7 @@
     "id": "config:XF:unassociatedattachmentlimit",
     "kind": "config",
     "addOn": "XF",
-    "title": "unassociatedAttachmentLimit",
+    "title": "`unassociatedAttachmentLimit`: limit on unposted attachments",
     "description": "The number of uploaded but not yet posted attachments a user can have.",
     "audience": "manual",
     "cloud": null,
@@ -6473,31 +6534,31 @@
     "id": "config:XFAws:s3-data-storage",
     "kind": "config",
     "addOn": "XFAws",
-    "title": "Store public files in Amazon S3",
+    "title": "`fsAdapters['data']`: store public files in Amazon S3",
     "description": "Point the data directory at an S3 bucket in config.php and set the public URL.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["concept:XFAws:remote-file-storage"]
   },
   {
     "id": "config:XFAws:s3-internal-data-storage",
     "kind": "config",
     "addOn": "XFAws",
-    "title": "Store internal_data files in Amazon S3",
+    "title": "`fsAdapters['internal-data']`: store internal_data files in Amazon S3",
     "description": "Point internal_data, which holds private files such as attachments, at a private bucket.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["concept:XFAws:remote-file-storage"]
   },
   {
     "id": "config:XFAws:spaces-and-compatible",
     "kind": "config",
     "addOn": "XFAws",
-    "title": "Use DigitalOcean Spaces or another S3-compatible service",
+    "title": "`fsAdapters`: use DigitalOcean Spaces or another S3-compatible service",
     "description": "Set a custom endpoint for Spaces and other S3-compatible storage.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": ["concept:XFAws:remote-file-storage"]
   },
   {
     "id": "customer-area:XF:assign-xfmg",
@@ -9319,7 +9380,7 @@
     "id": "feature:XF:push-notifications",
     "kind": "feature",
     "addOn": "XF",
-    "title": "Turn on push notifications",
+    "title": "Get push notifications on your device",
     "description": "Receive notifications on your device even when the board is not open, and turn them off again.",
     "audience": "manual",
     "cloud": null,

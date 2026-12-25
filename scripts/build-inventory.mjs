@@ -50,6 +50,7 @@ import { fileURLToPath } from "node:url";
  * @property {boolean} [developmentOnly]
  * @property {boolean} [debugOnly]
  * @property {string} [command]
+ * @property {string | null} [link]
  */
 
 const DEVELOPER_COMMAND = /^xf-(?:addon|dev|make):/;
@@ -115,38 +116,97 @@ const readJson = (file) => JSON.parse(readFileSync(file, "utf8"));
 const isCovered = (kind, item) =>
   kind !== "route" || /^(?:admin|public):/.test(item.nativeId);
 
+// Developer-only admin pages, for routes no navigation entry links to.
+const DEVELOPER_PAGES = [
+  "admin-navigation",
+  "api-scopes",
+  "class-extensions",
+  "code-events",
+  "content-types",
+  "development",
+  "permission-definitions",
+  "routes",
+  "widgets/definitions",
+  "widgets/positions",
+];
+
+/**
+ * @param {string} page A route or navigation link, e.g. `widgets/positions`.
+ * @param {string} prefix
+ */
+const isWithin = (page, prefix) =>
+  page === prefix || page.startsWith(`${prefix}/`);
+
+/**
+ * The audience of an admin route is that of the navigation entry with the
+ * longest link leading to it.
+ *
+ * @param {GeneratedItem} route
+ * @param {GeneratedItem[]} navigation
+ * @returns {Audience}
+ */
+function adminRouteAudience(route, navigation) {
+  const page = route.nativeId.slice("admin:".length);
+  const matches = navigation
+    .map((entry) => ({ entry, link: (entry.link ?? "").replace(/\/$/, "") }))
+    .filter(({ link }) => link && isWithin(page, link));
+
+  if (matches.length === 0) {
+    return DEVELOPER_PAGES.some((prefix) => isWithin(page, prefix))
+      ? "devs"
+      : "manual";
+  }
+
+  const longest = Math.max(...matches.map(({ link }) => link.length));
+  return matches.some(
+    ({ entry, link }) =>
+      link.length === longest && !entry.developmentOnly && !entry.debugOnly,
+  )
+    ? "manual"
+    : "devs";
+}
+
 /**
  * @param {string} dataDir
  * @returns {InventoryItem[]}
  */
 function generatedItems(dataDir) {
-  return readdirSync(dataDir)
+  const files = readdirSync(dataDir)
     .filter((file) => file.endsWith(".json") && file !== "source.json")
     .sort(compare)
-    .flatMap((file) => {
-      const { kind, items } =
-        /** @type {{ kind: string, items: GeneratedItem[] }} */ (
-          readJson(path.join(dataDir, file))
-        );
-      const audience = GENERATED_KINDS[kind];
-      if (!audience) {
-        throw new Error(`${file}: unknown kind ${kind}`);
-      }
+    .map((file) => ({
+      file,
+      .../** @type {{ kind: string, items: GeneratedItem[] }} */ (
+        readJson(path.join(dataDir, file))
+      ),
+    }));
+  const navigation = files
+    .filter(({ kind }) => kind === "acp-navigation")
+    .flatMap(({ items }) => items);
 
-      return items
-        .filter((item) => isCovered(kind, item))
-        .map((item) => ({
-          id: item.id,
-          kind,
-          addOn: item.addOn,
-          title: item.title,
-          description: item.description,
-          audience: audience(item),
-          cloud: null,
-          newSince2314: item.newSince2314,
-          curated: false,
-        }));
-    });
+  return files.flatMap(({ file, kind, items }) => {
+    const audience = GENERATED_KINDS[kind];
+    if (!audience) {
+      throw new Error(`${file}: unknown kind ${kind}`);
+    }
+
+    return items
+      .filter((item) => isCovered(kind, item))
+      .map((item) => ({
+        id: item.id,
+        kind,
+        addOn: item.addOn,
+        title: item.title,
+        description: item.description,
+        audience:
+          kind === "route" && item.nativeId.startsWith("admin:")
+            ? adminRouteAudience(item, navigation)
+            : audience(item),
+        cloud: null,
+        newSince2314: item.newSince2314,
+        curated: false,
+      }));
+  });
 }
 
 /**

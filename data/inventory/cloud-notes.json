@@ -13,6 +13,5 @@
   "option:XF:jobRunTrigger": "On XenForo Cloud, this option is set up for you when your site is created.",
   "option:XFMG:xfmgFfmpeg": "On XenForo Cloud, FFmpeg features are set up for you when your site is created.",
   "acp-navigation:XFES:xfes": "On XenForo Cloud, Enhanced Search is set up for you when your site is created.",
-  "acp-navigation:XF:listAddOns": "On XenForo Cloud, official XenForo software is updated for you, and other add-ons you upload must be compatible with XenForo Cloud and approved.",
-  "cron:XF:activitySummaryEmail": "On XenForo Cloud, the time of day this task runs is set for you, and changing its hours or minutes has no effect."
+  "acp-navigation:XF:listAddOns": "On XenForo Cloud, official XenForo software is updated for you, and other add-ons you upload must be compatible with XenForo Cloud and approved."
 }
