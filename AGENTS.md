@@ -63,8 +63,9 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
 - `pnpm build`: production build into `build/`. Fails on broken links and
   anchors.
 - `pnpm lint`: every lint check (ESLint, Prettier, remark with the prose rule,
-  cspell, tsc).
+  cspell, tsc, coverage report).
 - `pnpm fix`: fix formatting and lint issues where it can.
+- `pnpm check:coverage`: the strict coverage check (see [Checks](#checks)).
 - `pnpm test`: tests for `scripts/` (`node --test scripts/`).
 - `pnpm generate:reference --source <checkout>`: regenerate `data/2.3/` from a
   local checkout of the XenForo source. The checkout needs the `2314` tag, which
@@ -166,10 +167,10 @@ reply, never in a pull request or the repository.
 ## Checks
 
 - `pnpm lint` and `pnpm build` must pass before you finish.
-- **Coverage check** (coming, `pnpm check:coverage`): fails when an inventory
-  item has no page, when a page's `covers` names an id that isn't in the
-  inventory, or when a page has no `type`. `pnpm lint` runs it as a report
-  until every page is written.
+- **Coverage check** (`pnpm check:coverage`): fails when an inventory item has
+  no page, when a page's `covers` names an id that isn't in the inventory, or
+  when a page has no `type`. `pnpm lint` runs it as a report
+  (`pnpm lint:coverage`) until every page is written.
 - **Redirect check** (coming, part of `pnpm build`): builds `build/_redirects`
   from every page's `replaces`, and fails when an old URL in
   `data/old-urls.txt` has no page, or when two pages replace the same URL.

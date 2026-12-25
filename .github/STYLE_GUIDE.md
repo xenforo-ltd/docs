@@ -537,9 +537,9 @@ hurry:
   They catch only the clear cases, so the rest of this guide still needs a
   reader. Rewrite a flagged sentence rather than working around the rule.
 
-The coverage and redirect checks (coming, see
-[`AGENTS.md`](../AGENTS.md#checks)) make sure every inventory item has a page
-and every old URL has a new home.
+The coverage check and the redirect check (coming) make sure every inventory
+item has a page and every old URL has a new home (see
+[`AGENTS.md`](../AGENTS.md#checks)).
 
 Lint can't tell whether a page makes sense or is true. Each page is written,
 then reviewed by a fresh reader who has seen only the docs, then verified
