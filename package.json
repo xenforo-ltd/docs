@@ -15,6 +15,7 @@
   "scripts": {
     "build": "pn docusaurus:api-docs:clean && pn docusaurus:api-docs:gen && pn docusaurus:build",
     "start": "pn docusaurus:api-docs:clean && pn docusaurus:api-docs:gen && pn docusaurus:start",
+    "test": "node --test scripts/",
     "docusaurus": "docusaurus",
     "docusaurus:api-docs:clean": "docusaurus clean-api-docs all",
     "docusaurus:api-docs:gen": "docusaurus gen-api-docs all",
