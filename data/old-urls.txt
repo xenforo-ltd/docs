@@ -91,6 +91,7 @@
 /api/get-users-find-name
 /api/get-users-id
 /api/get-users-id-profile-posts
+/api/index
 /api/me
 /api/media
 /api/media-albums

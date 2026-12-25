@@ -20,6 +20,11 @@ describe("normalizeUrl", () => {
     assert.equal(normalizeUrl("/index.html"), "/");
   });
 
+  it("keeps a route named index", () => {
+    assert.equal(normalizeUrl("/api/index"), "/api/index");
+    assert.equal(normalizeUrl("/api/index/"), "/api/index");
+  });
+
   it("drops .html and adds a leading slash", () => {
     assert.equal(normalizeUrl("devs/xenforo-cli.html"), "/devs/xenforo-cli");
   });
@@ -35,6 +40,9 @@ describe("listSiteUrls", () => {
       "index.html",
       "404.html",
       "manual.html",
+      "api.html",
+      "api/index.html",
+      "upgrade/index.html",
       "devs/index.html",
       "devs/xenforo-cli.html",
       "assets/js/chunk.html",
@@ -53,9 +61,12 @@ describe("listSiteUrls", () => {
   it("lists HTML pages, sorted, without assets or the 404 page", () => {
     assert.deepEqual(listSiteUrls(fixtureDir), [
       "/",
+      "/api",
+      "/api/index",
       "/devs",
       "/devs/xenforo-cli",
       "/manual",
+      "/upgrade",
     ]);
   });
 });
