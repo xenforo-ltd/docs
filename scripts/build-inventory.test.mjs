@@ -66,6 +66,7 @@ const FIXTURE = {
       nav("permissionDefinitions", "permission-definitions", {
         developmentOnly: true,
       }),
+      nav("devHeading", "", { parent: "routes" }),
     ],
   ],
   "bb-codes": ["bb-code", [generated("bb-code", "b")]],
@@ -197,6 +198,8 @@ describe("buildInventory", () => {
       "entity-column-type:XF:BINARY",
       "acp-navigation:XF:routes",
       "acp-navigation:XF:debug",
+      // Under a developer-only entry
+      "acp-navigation:XF:devHeading",
     ]) {
       assert.equal(find(inventory, id)?.audience, "devs", id);
     }

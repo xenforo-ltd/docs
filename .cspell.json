@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
   "version": "0.2",
-  "language": "en",
+  "language": "en-US",
   "name": "XenForo Docs",
   "files": [
     "docs/**/*.{md,mdx}",
@@ -355,12 +355,22 @@
     "strtoupper",
     "apcu",
     "enabletfa",
-    "enableaddonarchiveinstaller"
+    "enableaddonarchiveinstaller",
+    "featurable",
+    "invision",
+    "purchasables",
+    "undeleting",
+    "unposted",
+    "unreviewed",
+    "unviewed",
+    "unwritable",
+    "upgrader",
+    "upvote"
   ],
+  "ignoreRegExpList": ["/^\\s+- [a-z][a-z-]*:[A-Za-z0-9]+:\\S+$/gm"],
   "flagWords": [],
   "dictionaries": [
     "en_US",
-    "en-gb",
     "softwareTerms",
     "typescript",
     "node",

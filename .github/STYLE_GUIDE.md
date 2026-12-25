@@ -326,8 +326,7 @@ A page that reads well but is wrong does more harm than no page.
 ## Language
 
 - **US English.** XenForo's own interface is in US English. `pnpm lint` checks
-  spelling. It still accepts British spellings until the old pages are removed
-  (US-only spelling is coming), so check them yourself.
+  spelling against a US English dictionary.
 - **Plain words, precise terms.** Use the everyday word when it means the same
   thing ("use", not "utilize"). Use XenForo's term when it's the right one.
 - **Active voice and present tense.** "XenForo sends an alert", not "an alert
@@ -524,8 +523,7 @@ hurry:
 `pnpm lint` runs on every pull request. It checks:
 
 - **Spelling**, with cspell. Add real terms such as product names to
-  `.cspell.json` rather than rewording around them. US-only spelling is coming;
-  until then, British spellings pass.
+  `.cspell.json` rather than rewording around them. Only US spellings pass.
 - **Markdown style**, with remark.
 - **Prose patterns that are always wrong**: minimizing words, filler, leftover
   chat text, placeholders such as `TODO`, Latin abbreviations, em dashes,

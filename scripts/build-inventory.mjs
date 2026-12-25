@@ -51,6 +51,7 @@ import { fileURLToPath } from "node:url";
  * @property {boolean} [debugOnly]
  * @property {string} [command]
  * @property {string | null} [link]
+ * @property {string | null} [parent] An admin navigation entry's parent.
  */
 
 const DEVELOPER_COMMAND = /^xf-(?:addon|dev|make):/;
@@ -167,6 +168,30 @@ function adminRouteAudience(route, navigation) {
 }
 
 /**
+ * The audience of an admin navigation entry: devs when it, or any entry
+ * above it, shows only in development or debug mode.
+ *
+ * @param {GeneratedItem} entry
+ * @param {GeneratedItem[]} navigation
+ * @returns {Audience}
+ */
+function navigationAudience(entry, navigation) {
+  const byNativeId = new Map(navigation.map((item) => [item.nativeId, item]));
+  const seen = new Set();
+  for (
+    let current = /** @type {GeneratedItem | undefined} */ (entry);
+    current && !seen.has(current);
+    current = current.parent ? byNativeId.get(current.parent) : undefined
+  ) {
+    if (current.developmentOnly || current.debugOnly) {
+      return "devs";
+    }
+    seen.add(current);
+  }
+  return "manual";
+}
+
+/**
  * @param {string} dataDir
  * @returns {InventoryItem[]}
  */
@@ -201,7 +226,9 @@ function generatedItems(dataDir) {
         audience:
           kind === "route" && item.nativeId.startsWith("admin:")
             ? adminRouteAudience(item, navigation)
-            : audience(item),
+            : kind === "acp-navigation"
+              ? navigationAudience(item, navigation)
+              : audience(item),
         cloud: null,
         newSince2314: item.newSince2314,
         curated: false,

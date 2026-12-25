@@ -453,7 +453,7 @@
       "addOn": "XF",
       "title": "Navigation",
       "description": null,
-      "audience": "manual",
+      "audience": "devs",
       "cloud": null,
       "newSince2314": false,
       "curated": false
@@ -464,7 +464,7 @@
       "addOn": "XF",
       "title": "Permissions",
       "description": null,
-      "audience": "manual",
+      "audience": "devs",
       "cloud": null,
       "newSince2314": false,
       "curated": false
@@ -519,7 +519,7 @@
       "addOn": "XF",
       "title": "Execution manipulation",
       "description": null,
-      "audience": "manual",
+      "audience": "devs",
       "cloud": null,
       "newSince2314": false,
       "curated": false
@@ -10975,7 +10975,7 @@
       "addOn": "XF",
       "title": "Development mode",
       "description": "What development mode is, why the Development section and some controls only appear with it, and why it shouldn't be on for a live forum.",
-      "audience": "manual",
+      "audience": "devs",
       "cloud": null,
       "newSince2314": false,
       "curated": true,

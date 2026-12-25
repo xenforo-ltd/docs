@@ -38,17 +38,26 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
   `static/api/openapi.json` by `docusaurus-plugin-openapi-docs` (with
   `src/openapi/`). Don't edit it; it's gitignored and rebuilt by `pnpm start`
   and `pnpm build`.
-- `data/`: generated data. Don't edit it by hand; change the script that
-  writes it and run it again. It holds:
+- `data/`: the data the scripts and checks use. Most of it is generated:
+  don't edit a generated file by hand; change the script that writes it and
+  run it again. It holds:
   - `data/old-urls.txt`: every URL of the site before the rewrite, which the
     redirect check uses.
   - `data/2.3/`: reference data generated from the pinned XenForo 2.3 source,
     with the pin itself in `data/2.3/source.json`.
-  - `data/inventory/2.3.json` (coming): every item the docs must cover. It's
-    built from `data/2.3/` and `data/inventory/curated.json`, the one file in
-    `data/` that is edited by hand.
-  - `data/page-plan.json` (coming): every planned page, with its path, type,
-    the inventory items it covers and the old URLs it replaces.
+  - `data/inventory/2.3.json`: every item the docs must cover. It's built
+    from `data/2.3/` and `data/inventory/curated.json`, which is edited by
+    hand.
+  - `data/page-plan.json`: every planned page, with its path, URL, title,
+    description, type, the inventory items it covers, the old URLs it
+    replaces and its writing batch. The curated pages in it are edited by
+    hand; `node scripts/plan-reference-pages.mjs` plans the reference pages
+    and the generated items again, and fills `replaces`. It fails when two
+    pages share a title (ignoring case and a trailing "s") or a reference
+    page covers more than 60 items.
+  - `data/old-url-map.json`: the page that replaces each old URL, edited by
+    hand. An old URL that a page is served at needs no entry: it goes in
+    that page's `replaces` without one.
 - `scripts/`: Node.js scripts and their tests (`*.test.mjs`). Never published.
 - `.github/`: the style guide, the page templates, the contributing guide,
   issue templates and CI workflows. Never published.
@@ -83,7 +92,9 @@ that matter most:
   "article forum".
 - **Front matter.** Every page has `title`, `description`, `type`, `covers`,
   `replaces` and `verified`. When a page exists as a stub, keep its front
-  matter, and write its body from the template for its `type`.
+  matter, add `verified: ""` after `replaces`, and write its body from the
+  template for its `type`. Stubs come from `data/page-plan.json`, written by
+  `node scripts/scaffold-pages.mjs`, which never changes a written page.
 - **Pages are `.md`**, parsed as CommonMark, so a brace in prose can't break
   the build. Use `.mdx` only when a page needs a React component.
 - **Code and placeholders go in code.** Commands, paths, configuration and

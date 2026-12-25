@@ -4386,7 +4386,7 @@
     "addOn": "XF",
     "title": "Development mode",
     "description": "What development mode is, why the Development section and some controls only appear with it, and why it shouldn't be on for a live forum.",
-    "audience": "manual",
+    "audience": "devs",
     "cloud": null,
     "related": ["acp-navigation:XF:development"]
   },
