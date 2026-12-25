@@ -13,12 +13,14 @@
   },
   "private": true,
   "scripts": {
-    "build": "pn docusaurus:api-docs:clean && pn docusaurus:api-docs:gen && pn docusaurus:build",
+    "build": "pn docusaurus:api-docs:clean && pn docusaurus:api-docs:gen && pn docusaurus:build && pn build:redirects",
     "start": "pn docusaurus:api-docs:clean && pn docusaurus:api-docs:gen && pn docusaurus:start",
     "test": "node --test scripts/",
     "generate:reference": "node scripts/generate-reference/index.mjs",
+    "build:redirects": "node scripts/build-redirects.mjs --out build/_redirects",
     "build:inventory": "node scripts/build-inventory.mjs",
     "check:coverage": "node scripts/check-coverage.mjs --strict",
+    "check:redirects": "node scripts/build-redirects.mjs --strict",
     "docusaurus": "docusaurus",
     "docusaurus:api-docs:clean": "docusaurus clean-api-docs all",
     "docusaurus:api-docs:gen": "docusaurus gen-api-docs all",
@@ -36,6 +38,7 @@
     "lint:coverage": "node scripts/check-coverage.mjs",
     "lint:eslint": "eslint",
     "lint:prettier": "prettier --check .",
+    "lint:redirects": "node scripts/build-redirects.mjs",
     "lint:remark": "remark docs .github .agents README.md AGENTS.md --ext md --frail --quiet && remark docs .github --ext mdx --no-config --rc-path .remarkrc.mdx.mjs --frail --quiet",
     "lint:spell": "cspell lint --no-progress",
     "lint:tsc": "pn docusaurus:api-docs:gen && tsc"

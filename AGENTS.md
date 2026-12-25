@@ -172,9 +172,12 @@ reply, never in a pull request or the repository.
   in the inventory, or when a page has no `type` or one that isn't a page type.
   Only pages with a page type count as homes. `pnpm lint` runs it as a report
   (`pnpm lint:coverage`) until every page is written.
-- **Redirect check** (coming, part of `pnpm build`): builds `build/_redirects`
-  from every page's `replaces`, and fails when an old URL in
-  `data/old-urls.txt` has no page, or when two pages replace the same URL.
+- **Redirect check** (`pnpm check:redirects`): fails when a URL in
+  `data/old-urls.txt` is neither a page nor in a page's `replaces`, when two
+  pages replace the same URL, or when a `replaces` entry isn't a URL path. The
+  home page, `/search` and `/api` URLs count as served. `pnpm build` ends by
+  writing `build/_redirects` from every page's `replaces`, and `pnpm lint` runs
+  the check as a report (`pnpm lint:redirects`) until every page is written.
 
 ## Skills
 

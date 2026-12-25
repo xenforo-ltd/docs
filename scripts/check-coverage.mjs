@@ -55,7 +55,7 @@ const EXAMPLES = 5;
  * @param {string} docsDir
  * @returns {string[]}
  */
-function listPages(docsDir) {
+export function listPages(docsDir) {
   return readdirSync(docsDir, { recursive: true, encoding: "utf8" })
     .map((file) => file.split(path.sep).join("/"))
     .filter(
@@ -71,7 +71,7 @@ function listPages(docsDir) {
  * @param {string} content
  * @returns {Record<string, unknown>}
  */
-function readFrontMatter(content) {
+export function readFrontMatter(content) {
   const match = /^---[ \t]*\r?\n((?:.*\r?\n)*?)---[ \t]*(?:\r?\n|$)/.exec(
     content.replace(/^\uFEFF/, ""),
   );
