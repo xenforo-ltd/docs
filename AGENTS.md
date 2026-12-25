@@ -62,7 +62,8 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
 - `pnpm start`: development server at `http://localhost:3000`.
 - `pnpm build`: production build into `build/`. Fails on broken links and
   anchors.
-- `pnpm lint`: every lint check (ESLint, Prettier, remark, cspell, tsc).
+- `pnpm lint`: every lint check (ESLint, Prettier, remark with the prose rule,
+  cspell, tsc).
 - `pnpm fix`: fix formatting and lint issues where it can.
 - `pnpm test`: tests for `scripts/` (`node --test scripts/`).
 - `pnpm generate:reference` (coming): regenerate `data/2.3/` from a local
@@ -89,7 +90,8 @@ that matter most:
 - **Links** between pages are relative `.md` file links, never URLs.
 - **URLs stay stable.** A page's URL comes from its path. When moving or
   renaming a page, set `slug` to keep its URL.
-- **US English**, and the prose rules in the style guide.
+- **US English**, and the prose rules in the style guide. `pnpm lint` fails on
+  the patterns in `scripts/prose-rules.mjs`, and on raw HTML in `.md` files.
 
 ## Facts
 

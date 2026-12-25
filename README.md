@@ -1,6 +1,10 @@
 # XenForo Documentation
 
+<!-- lint disable no-html -->
+
 <img src="static/img/icon-rounded.svg" width="96" hspace="16" vspace="4" align="left" alt="XenForo Documentation icon" />
+
+<!-- lint enable no-html -->
 
 [![XenForo](https://img.shields.io/badge/XenForo-%230F578A)](https://xenforo.com)
 [![License](https://img.shields.io/github/license/xenforo-ltd/docs)](https://github.com/xenforo-ltd/docs/blob/main/LICENSE)

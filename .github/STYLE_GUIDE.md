@@ -527,11 +527,15 @@ hurry:
   `.cspell.json` rather than rewording around them. US-only spelling is coming;
   until then, British spellings pass.
 - **Markdown style**, with remark.
-- **Prose patterns that are always wrong** (coming): minimizing words, filler,
-  leftover chat text, placeholders such as `TODO`, Latin abbreviations, em
-  dashes and misspelled product names. The templates mark everything to
-  replace with `TODO`, so once this check lands, a page can't pass with a
-  template instruction left in it. Until then, look for them yourself.
+- **Prose patterns that are always wrong**: minimizing words, filler, leftover
+  chat text, placeholders such as `TODO`, Latin abbreviations, em dashes,
+  misspelled product names, tracking parameters in links and vague link text.
+  It reads the text, the `title` and the `description`, and skips code, bold
+  labels and anything in quotation marks. The templates mark everything to
+  replace with `TODO`, so a page can't pass with a template instruction left in
+  its title, description or text. The rules are in `scripts/prose-rules.mjs`.
+  They catch only the clear cases, so the rest of this guide still needs a
+  reader. Rewrite a flagged sentence rather than working around the rule.
 
 The coverage and redirect checks (coming, see
 [`AGENTS.md`](../AGENTS.md#checks)) make sure every inventory item has a page

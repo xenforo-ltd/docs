@@ -24,9 +24,7 @@ export default defineConfig(
     languageOptions: {
       globals: globals.nodeBuiltin,
       parserOptions: {
-        projectService: {
-          allowDefaultProject: ["*.mjs"],
-        },
+        projectService: true,
       },
     },
   },
@@ -38,7 +36,11 @@ export default defineConfig(
         "error",
         {
           allowForKnownSafeCalls: [
-            { from: "package", name: ["describe", "it"], package: "node:test" },
+            {
+              from: "package",
+              name: ["describe", "it", "test"],
+              package: "node:test",
+            },
           ],
         },
       ],

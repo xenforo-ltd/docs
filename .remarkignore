@@ -1,2 +1,9 @@
-.github/
+# Generated from static/api/openapi.json
 docs/api/
+
+# The old pages. Task 10 deletes them and removes this exclusion.
+docs/devs/
+docs/manual/
+
+# Page templates, whose TODO markers are deliberate
+.github/templates/
