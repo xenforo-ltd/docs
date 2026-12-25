@@ -27,6 +27,9 @@ const config: Config = {
   onBrokenAnchors: "throw",
 
   markdown: {
+    // .md is CommonMark, so a brace or angle bracket in prose can't break the
+    // build; .mdx is MDX
+    format: "detect",
     hooks: {
       onBrokenMarkdownLinks: "throw",
     },
@@ -510,7 +513,16 @@ const config: Config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
-      additionalLanguages: ["apacheconf", "bash", "ini", "nginx", "php", "sql"],
+      additionalLanguages: [
+        "apacheconf",
+        "bash",
+        "diff",
+        "ini",
+        "less",
+        "nginx",
+        "php",
+        "sql",
+      ],
     },
 
     algolia: {

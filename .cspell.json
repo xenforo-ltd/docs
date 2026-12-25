@@ -3,7 +3,14 @@
   "version": "0.2",
   "language": "en",
   "name": "XenForo Docs",
-  "files": ["docs/**/*.mdx", "README.md", ".github/CONTRIBUTING.md"],
+  "files": [
+    "docs/**/*.{md,mdx}",
+    "README.md",
+    "AGENTS.md",
+    ".github/CONTRIBUTING.md",
+    ".github/STYLE_GUIDE.md",
+    ".github/templates/*.md"
+  ],
   "ignorePaths": [
     "node_modules",
     "build",
@@ -22,6 +29,7 @@
     "addon",
     "addons",
     "docusaurus",
+    "Diátaxis",
     "frontmatter",
     "mdx",
     "prism",
