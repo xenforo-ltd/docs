@@ -17,24 +17,8 @@ For a board on XenForo Cloud, XenForo can do the import for you. Contact XenForo
 ## Before you start
 
 - Back up your old forum, following its own instructions. The importers only read from it.
-
-- Check that XenForo can import from your software and version:
-
-  | Your software | Versions | Importer guide |
-  | --- | --- | --- |
-  | Discourse | 3.x (beta importer) | [Import from Discourse](../../official-add-ons/importers/sources/import-from-discourse.md) |
-  | Invision Community | 4.x | [Import from Invision Community](../../official-add-ons/importers/sources/import-from-invision-community.md) |
-  | MyBB | 1.8 | [Import from MyBB](../../official-add-ons/importers/sources/import-from-mybb.md) |
-  | phpBB | 3.2, 3.3 | [Import from phpBB](../../official-add-ons/importers/sources/import-from-phpbb.md) |
-  | SMF | 2.1 | [Import from SMF](../../official-add-ons/importers/sources/import-from-smf.md) |
-  | vBulletin | 3.6, 3.7, 3.8 | [Import from vBulletin 3](../../official-add-ons/importers/sources/import-from-vbulletin-3.md) |
-  | vBulletin | 4.x | [Import from vBulletin 4](../../official-add-ons/importers/sources/import-from-vbulletin-4.md) |
-  | vBulletin | 5.x, 6.x | [Import from vBulletin 5 or 6](../../official-add-ons/importers/sources/import-from-vbulletin-5-or-6.md) |
-
-  If you run an older version, upgrade the old forum to one in the table first. If your software isn't listed, XenForo has no official importer for it: [ask in the XenForo community](../../get-started/get-help.md) what others have used.
-
+- Check that [XenForo can import from your software and version](../../official-add-ons/importers/sources/index.md). If you run an older version, upgrade the old forum first. If your software isn't listed, XenForo has no official importer for it: [ask in the XenForo community](../../get-started/get-help.md) what others have used.
 - Read the guide for your software to see what it copies. The importers don't copy your old forum's design or plugins. You rebuild those with [styles](../../concepts/styles-and-languages/styles.md) and [add-ons](../../concepts/board/add-ons.md).
-
 - You need access to the old forum's database and files from the server that runs XenForo, and the **Import data** [administrator permission](../../concepts/groups-and-permissions/administrators.md).
 
 ## Steps

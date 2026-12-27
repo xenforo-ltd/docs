@@ -646,7 +646,7 @@
     "kind": "acp-task",
     "addOn": "XF",
     "title": "Store files in Amazon S3 or compatible storage",
-    "description": "Use the Amazon S3 SDK add-on and fsAdapters to store data and internal_data off the server.",
+    "description": "Use fsAdapters in config.php to store public files off the server.",
     "audience": "manual",
     "cloud": null,
     "related": []
@@ -3075,8 +3075,8 @@
     "id": "acp-task:XFAws:install",
     "kind": "acp-task",
     "addOn": "XFAws",
-    "title": "Install the Amazon S3 SDK add-on",
-    "description": "Install the add-on that supplies the libraries needed before any S3 configuration works.",
+    "title": "Remove the Amazon S3 SDK add-on",
+    "description": "Remove the add-on that supplied the S3 library, which XenForo 2.3 includes.",
     "audience": "manual",
     "cloud": null,
     "related": []
@@ -5433,7 +5433,7 @@
     "kind": "concept",
     "addOn": "XFES",
     "title": "Similar threads",
-    "description": "How Enhanced Search finds related threads for suggestions and the sidebar widget.",
+    "description": "How Enhanced Search finds related threads for suggestions and the widget below the quick reply.",
     "audience": "manual",
     "cloud": null,
     "related": [
@@ -6546,7 +6546,7 @@
     "kind": "config",
     "addOn": "XFAws",
     "title": "`fsAdapters['internal-data']`: store internal_data files in Amazon S3",
-    "description": "Point internal_data, which holds private files such as attachments, at a private bucket.",
+    "description": "Replace internal_data, which holds private files such as attachments.",
     "audience": "manual",
     "cloud": null,
     "related": ["concept:XFAws:remote-file-storage"]
@@ -9964,7 +9964,7 @@
     "kind": "feature",
     "addOn": "XFMG",
     "title": "View or download the original file",
-    "description": "Get the unmodified upload of a media item.",
+    "description": "See a media item at full size, or its image without the watermark.",
     "audience": "manual",
     "cloud": null,
     "related": ["permission:XFMG:xfmg.view"]
@@ -10150,7 +10150,7 @@
     "kind": "feature",
     "addOn": "XFMG",
     "title": "Use a gallery image as your avatar",
-    "description": "Set your own gallery image as your profile picture.",
+    "description": "Set a gallery image as your profile picture.",
     "audience": "manual",
     "cloud": null,
     "related": ["permission:XFMG:xfmg.view"]
@@ -10416,7 +10416,7 @@
     "kind": "feature",
     "addOn": "XFRM",
     "title": "Edit or delete a resource update",
-    "description": "Correct or remove an update you posted, with its edit history.",
+    "description": "Correct or remove an update you posted.",
     "audience": "manual",
     "cloud": null,
     "related": ["permission:XFRM:resource.updateOwn"]
@@ -11505,7 +11505,7 @@
     "kind": "mod-action",
     "addOn": "XFMG",
     "title": "Manage image notes and member tags",
-    "description": "Approve, reject, edit or delete notes and member tags on images.",
+    "description": "Edit or delete notes and member tags on images.",
     "audience": "manual",
     "cloud": null,
     "related": [

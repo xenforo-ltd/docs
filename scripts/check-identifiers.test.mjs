@@ -145,6 +145,13 @@ describe("identifiers", () => {
     );
   });
 
+  it("skips the config.php settings of an old forum's software", () => {
+    const content = "`$config['super_admins']`\n";
+    const importers = "manual/official-add-ons/importers/sources/a.md";
+    assert.deepEqual(values(content, importers), []);
+    assert.deepEqual(values(content), ["super_admins"]);
+  });
+
   it("checks config.php settings by their first key", () => {
     assert.deepEqual(
       values(

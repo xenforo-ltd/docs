@@ -9018,7 +9018,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/using/search-the-gallery.md",
       "url": "/manual/official-add-ons/media-gallery/using/search-the-gallery",
       "title": "Search the media gallery",
-      "description": "Search media, albums and media comments.",
+      "description": "Find media, albums and comments by the words in them, from a gallery page or with more filters.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/using",
       "covers": [
@@ -9046,7 +9046,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/using/view-a-media-item.md",
       "url": "/manual/official-add-ons/media-gallery/using/view-a-media-item",
       "title": "View a media item",
-      "description": "Open a media item, step through the gallery in the lightbox, and view or download the full-size original.",
+      "description": "Open a media item, step through the gallery in the lightbox, and view or download the full-size image.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/using",
       "covers": [
@@ -9073,7 +9073,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/using/comment-on-media.md",
       "url": "/manual/official-add-ons/media-gallery/using/comment-on-media",
       "title": "Comment on media and albums",
-      "description": "Post, quote, edit and delete comments on a media item or album.",
+      "description": "Post, quote, edit and delete comments on a media item or album, and link to one comment.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/using",
       "covers": [
@@ -9087,7 +9087,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/using/rate-media.md",
       "url": "/manual/official-add-ons/media-gallery/using/rate-media",
       "title": "Rate media and albums",
-      "description": "Give a star rating, with a comment if required, and see who rated.",
+      "description": "Give a star rating, with a comment if the board requires one, change it later, and see who rated.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/using",
       "covers": [
@@ -9100,7 +9100,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/using/react-to-media.md",
       "url": "/manual/official-add-ons/media-gallery/using/react-to-media",
       "title": "React to media, albums and comments",
-      "description": "Add a reaction and see who reacted.",
+      "description": "Add a reaction to gallery content, change or remove it, and see who else reacted.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/using",
       "covers": [
@@ -9113,7 +9113,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/using/report-media.md",
       "url": "/manual/official-add-ons/media-gallery/using/report-media",
       "title": "Report media, albums or comments",
-      "description": "Send gallery content to the staff for review.",
+      "description": "Send a media item, album or comment in the gallery to the moderators for review.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/using",
       "covers": [
@@ -9182,7 +9182,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/using/use-an-image-as-your-avatar.md",
       "url": "/manual/official-add-ons/media-gallery/using/use-an-image-as-your-avatar",
       "title": "Use a gallery image as your avatar",
-      "description": "Set your own gallery image as your profile picture.",
+      "description": "Set an image from the media gallery as your profile picture and choose how it is cropped.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/using",
       "covers": [
@@ -9232,7 +9232,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/posting/upload-not-showing.md",
       "url": "/manual/official-add-ons/media-gallery/posting/upload-not-showing",
       "title": "Your upload isn't showing yet",
-      "description": "Your media is waiting to be processed or approved before others can see it, and the alert tells you when it's ready.",
+      "description": "Find out whether your media is still being processed, awaiting approval or in a private album, and when others can see it.",
       "type": "troubleshooting",
       "section": "official-add-ons/media-gallery/posting",
       "covers": [
@@ -9258,7 +9258,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/posting/move-your-media.md",
       "url": "/manual/official-add-ons/media-gallery/posting/move-your-media",
       "title": "Move your media",
-      "description": "Change where one of your media items lives.",
+      "description": "Move a media item you added to another category or album, or to a new personal album.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/posting",
       "covers": [
@@ -9479,7 +9479,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/delete-and-restore-media.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/delete-and-restore-media",
       "title": "Delete and restore media and albums",
-      "description": "Delete members' media items and albums, and restore ones that were soft-deleted.",
+      "description": "Delete members' media items and albums, and restore ones that were hidden rather than erased.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9533,7 +9533,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/feature-media.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/feature-media",
       "title": "Feature or unfeature media items",
-      "description": "Highlight media as featured content.",
+      "description": "Add images, video or audio to the board's featured content, change how they look there, or remove them.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9546,7 +9546,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/change-members-album-privacy.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/change-members-album-privacy",
       "title": "Change the privacy of members' albums",
-      "description": "Set who can view or add to albums.",
+      "description": "Set who can view a member's personal album, and who can add media to it.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9559,7 +9559,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/edit-media-tags.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/edit-media-tags",
       "title": "Edit tags on members' media",
-      "description": "Add or remove content tags on other members' media.",
+      "description": "Add, correct or remove the tags on media that other members added.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9572,7 +9572,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/manage-image-notes.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/manage-image-notes",
       "title": "Manage image notes and member tags",
-      "description": "Approve, reject, edit or delete notes and member tags on images.",
+      "description": "Edit or delete the notes and member tags on images, and find tags that are waiting for approval.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9585,7 +9585,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/watermark-members-media.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/watermark-members-media",
       "title": "Watermark members' media",
-      "description": "Watermark members' images, or remove the watermark.",
+      "description": "Add your board's watermark to images that members uploaded, or take it off.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9598,7 +9598,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/warn-and-handle-reports.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/warn-and-handle-reports",
       "title": "Handle reported gallery content",
-      "description": "Warn members for media, albums or comments and handle reports about them.",
+      "description": "Review reports about media, albums and gallery comments, and warn the member who posted them.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9611,7 +9611,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/check-ips-and-clean-spam.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/check-ips-and-clean-spam",
       "title": "Clean up gallery spam",
-      "description": "Use the IP and spam cleaner links on media, albums and comments.",
+      "description": "Check the IP address behind media, albums or comments, and remove everything a spammer added to the gallery.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9624,7 +9624,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/moderating/view-the-moderator-log.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/view-the-moderator-log",
       "title": "View gallery moderator actions",
-      "description": "See the history of moderator actions on a media item or album.",
+      "description": "See what moderators have done to a media item or album and its comments, who did it and when.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
       "covers": [
@@ -9661,7 +9661,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/running/set-category-permissions.md",
       "url": "/manual/official-add-ons/media-gallery/running/set-category-permissions",
       "title": "Set media category permissions",
-      "description": "Override gallery permissions for a category by user group or user.",
+      "description": "Give a user group or one member different gallery permissions in one category, or make it private.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/running",
       "covers": [
@@ -9930,7 +9930,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/importing/import-from-invision-gallery.md",
       "url": "/manual/official-add-ons/media-gallery/importing/import-from-invision-gallery",
       "title": "Import from Invision Community Gallery",
-      "description": "Import an Invision Community Gallery 4.x gallery.",
+      "description": "Copy the albums, images, ratings and comments of an Invision Community 4.x gallery into the XenForo Media Gallery.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/importing",
       "covers": [
@@ -9943,7 +9943,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/importing/import-from-photopost-pro.md",
       "url": "/manual/official-add-ons/media-gallery/importing/import-from-photopost-pro",
       "title": "Import from Photopost Pro",
-      "description": "Import a Photopost Pro 8.x gallery and match its users to XenForo accounts.",
+      "description": "Import a Photopost Pro 8.x gallery and link its photos, ratings and comments to the right members of your board.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/importing",
       "covers": [
@@ -10563,7 +10563,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/using/review-a-resource.md",
       "url": "/manual/official-add-ons/resource-manager/using/review-a-resource",
       "title": "Rate and review a resource",
-      "description": "Give a resource a star rating and a written review, and edit or delete your review later.",
+      "description": "Give a resource a star rating and a written review, and replace or delete your review later.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/using",
       "covers": [
@@ -10577,7 +10577,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/using/vote-on-reviews.md",
       "url": "/manual/official-add-ons/resource-manager/using/vote-on-reviews",
       "title": "Vote a review helpful or unhelpful",
-      "description": "Vote on other members' reviews.",
+      "description": "Tell other members whether a resource review helped you, and change or remove your vote.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/using",
       "covers": [
@@ -10590,7 +10590,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/using/discuss-a-resource.md",
       "url": "/manual/official-add-ons/resource-manager/using/discuss-a-resource",
       "title": "Discuss a resource in its thread",
-      "description": "Follow the link between a resource and its discussion thread.",
+      "description": "Ask a resource's author a question, or read what others have said about it.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/using",
       "covers": [
@@ -10746,7 +10746,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/tag-a-resource.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/tag-a-resource",
       "title": "Tag a resource",
-      "description": "Add or edit keyword tags on a resource.",
+      "description": "Add or edit the keywords that help people find your resource.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10759,7 +10759,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/add-support-links.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/add-support-links",
       "title": "Add support and more information links",
-      "description": "Give readers an external page for more information or support.",
+      "description": "Add buttons to your resource that open your own website or the place where you answer questions.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10772,7 +10772,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/edit-a-resource.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/edit-a-resource",
       "title": "Edit your resource",
-      "description": "Change a resource's details and description without releasing anything new.",
+      "description": "Change a resource's title, description, links and other details without releasing anything new.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10785,7 +10785,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/change-a-resource-type.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/change-a-resource-type",
       "title": "Change a resource's type",
-      "description": "Switch between file, external download, external purchase and fileless where the category allows it.",
+      "description": "Switch your resource between uploaded files, a download link, a purchase link and no file.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10798,7 +10798,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/post-an-update.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/post-an-update",
       "title": "Post a resource update",
-      "description": "Announce a change with a titled message that readers and watchers see.",
+      "description": "Tell people who follow your resource what's changed, with a titled message on its page.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10811,7 +10811,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/edit-or-delete-an-update.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/edit-or-delete-an-update",
       "title": "Edit or delete a resource update",
-      "description": "Correct or remove an update you posted, with its edit history.",
+      "description": "Correct or remove an update you posted on a resource, and find out who can see its earlier text.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10824,7 +10824,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/release-a-new-version.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/release-a-new-version",
       "title": "Release a new version",
-      "description": "Publish a new file or link with a new version number, or swap the current file.",
+      "description": "Replace the files, link or price of a resource you've published, with a new version number if the category uses them.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10837,7 +10837,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/delete-an-old-version.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/delete-an-old-version",
       "title": "Delete an old version",
-      "description": "Remove a version that is no longer current from the history.",
+      "description": "Take a version that's no longer current off your resource's History tab, so people can't download it.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10850,7 +10850,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/reply-to-a-review.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/reply-to-a-review",
       "title": "Reply to a review of your resource",
-      "description": "Post or remove a public author response.",
+      "description": "Answer a review in public, once, and remove your reply if you need to change it.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10863,7 +10863,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/manage-a-resource-team.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/manage-a-resource-team",
       "title": "Add or remove resource team members",
-      "description": "Invite members to co-manage your resource or remove them.",
+      "description": "Let up to 10 other members help to maintain your resource, or remove them from its team.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10876,7 +10876,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/leave-a-resource-team.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/leave-a-resource-team",
       "title": "Leave a resource team",
-      "description": "Stop being a team member of someone's resource.",
+      "description": "Stop helping to maintain another member's resource, and see what happens to the things you posted there.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10889,7 +10889,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/publishing/delete-a-resource.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/delete-a-resource",
       "title": "Delete your resource",
-      "description": "Remove a resource you published.",
+      "description": "Remove a resource you published from the board, and see what happens to its reviews and discussion thread.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
@@ -10913,7 +10913,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/approve-resources.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/approve-resources",
       "title": "Approve resources, updates and versions",
-      "description": "Approve or unapprove held resources and their updates and new versions.",
+      "description": "Let members see content that's waiting for a moderator, or hide something until it has been checked.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -10939,7 +10939,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/apply-a-prefix-to-resources.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/apply-a-prefix-to-resources",
       "title": "Apply a prefix to several resources",
-      "description": "Set the same prefix on the selected resources.",
+      "description": "Set or remove the short label before the titles of several resources in one action.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -10952,7 +10952,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/delete-and-restore-resources.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/delete-and-restore-resources",
       "title": "Delete and restore resources",
-      "description": "Soft or hard delete resources, optionally posting a public reason in the discussion thread, and undelete them.",
+      "description": "Hide or erase a member's resource, explain why in its discussion thread, and restore one that was hidden.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -10965,7 +10965,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/delete-and-restore-updates.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/delete-and-restore-updates",
       "title": "Delete and restore resource updates",
-      "description": "Delete or undelete individual update posts.",
+      "description": "Remove a single update from a member's resource, or bring back one that was hidden.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -10978,7 +10978,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/edit-members-resources.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/edit-members-resources",
       "title": "Edit members' resources and updates",
-      "description": "Change another member's resource, icon, type, updates and versions, including viewing update history.",
+      "description": "Correct another member's resource, icon, version number or updates, see earlier text, and delete old versions.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -10991,7 +10991,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/feature-resources.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/feature-resources",
       "title": "Feature or unfeature resources",
-      "description": "Highlight resources as featured content.",
+      "description": "Add a resource to the board's featured content, change how it looks there, or take it out again.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -11004,7 +11004,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/move-resources.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/move-resources",
       "title": "Move resources",
-      "description": "Move resources to another category, optionally setting a prefix.",
+      "description": "Move one or more resources to another category, change their prefix, and choose who's told about it.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -11017,7 +11017,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/reassign-a-resource.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/reassign-a-resource",
       "title": "Reassign a resource to another member",
-      "description": "Change who owns a resource.",
+      "description": "Make a different member the owner of a resource, and tell both members about it.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -11030,7 +11030,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/change-the-discussion-thread.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/change-the-discussion-thread",
       "title": "Change a resource's discussion thread",
-      "description": "Link a resource to a different thread or disconnect its discussion.",
+      "description": "Connect a resource to a different thread, connect one that has none, or disconnect its discussion.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -11043,7 +11043,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/manage-tags-and-teams.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/manage-tags-and-teams",
       "title": "Manage resource tags and teams",
-      "description": "Edit tags or remove team members on another member's resource.",
+      "description": "Edit the tags on another member's resource, or remove members from its team.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -11056,7 +11056,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/moderate-reviews.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/moderate-reviews",
       "title": "Moderate resource reviews",
-      "description": "Delete, restore, warn for and handle reports on reviews and author replies.",
+      "description": "Delete or restore members' reviews, delete an author's reply, and deal with reviews that break the rules.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -11069,7 +11069,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/moderating/warn-and-handle-reports.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/warn-and-handle-reports",
       "title": "Handle reported resources",
-      "description": "Warn members for resource updates or reviews and handle reports about them.",
+      "description": "Review reports about resources, updates and reviews, and warn the member who posted them.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
       "covers": [
@@ -11311,7 +11311,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/running/import-from-another-resource-manager.md",
       "url": "/manual/official-add-ons/resource-manager/running/import-from-another-resource-manager",
       "title": "Import from another Resource Manager",
-      "description": "Merge categories, permissions, prefixes, fields, resources, ratings, reactions and tags from an XFRM 2.0 to 2.3 site.",
+      "description": "Merge the categories, resources, files, reviews and tags of another board's Resource Manager, version 2.0 to 2.3, into yours.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
       "covers": [
@@ -11611,7 +11611,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/index.md",
       "url": "/manual/official-add-ons/enhanced-search",
       "title": "XenForo Enhanced Search",
-      "description": "What the add-on changes compared with the built-in MySQL search and when a forum needs it.",
+      "description": "What the add-on changes compared with XenForo's built-in search, what it needs to run, and when a board is likely to need it.",
       "type": "explanation",
       "section": "official-add-ons/enhanced-search",
       "covers": [
@@ -11638,7 +11638,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/setup/elasticsearch-requirements.md",
       "url": "/manual/official-add-ons/enhanced-search/setup/elasticsearch-requirements",
       "title": "Elasticsearch requirements",
-      "description": "Enhanced Search needs a separate Elasticsearch 7.2 or newer server, or OpenSearch.",
+      "description": "The Elasticsearch or OpenSearch version that Enhanced Search needs, and the network access, sign-in and privileges XenForo uses.",
       "type": "reference",
       "section": "official-add-ons/enhanced-search/setup",
       "covers": [
@@ -11651,7 +11651,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/setup/connect-to-elasticsearch.md",
       "url": "/manual/official-add-ons/enhanced-search/setup/connect-to-elasticsearch",
       "title": "Connect XenForo to Elasticsearch",
-      "description": "Enter the server address, credentials and index name, test them and enable Enhanced Search.",
+      "description": "Enter the server address, sign-in details and index name, test them and turn on Enhanced Search.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/setup",
       "covers": [
@@ -11665,7 +11665,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/setup/connect-over-https.md",
       "url": "/manual/official-add-ons/enhanced-search/setup/connect-over-https",
       "title": "Connect to Elasticsearch over HTTPS",
-      "description": "Use TLS and choose how the certificate is verified.",
+      "description": "Encrypt the connection between your board and its search server, and choose how XenForo checks the server's certificate.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/setup",
       "covers": [
@@ -11678,7 +11678,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/setup/build-the-search-index.md",
       "url": "/manual/official-add-ons/enhanced-search/setup/build-the-search-index",
       "title": "Build the Elasticsearch index",
-      "description": "Index existing content after enabling or changing Enhanced Search.",
+      "description": "Copy your board's existing content into Elasticsearch, so that searches find it after you turn on or change Enhanced Search.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/setup",
       "covers": [
@@ -11691,7 +11691,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/setup/turn-enhanced-search-on-or-off.md",
       "url": "/manual/official-add-ons/enhanced-search/setup/turn-enhanced-search-on-or-off",
       "title": "Turn Enhanced Search on or off",
-      "description": "Switch between Elasticsearch and MySQL search, optionally emptying the MySQL search index.",
+      "description": "Switch your board's searches between Elasticsearch and MySQL, and choose whether to empty the MySQL search index.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/setup",
       "covers": [
@@ -11704,7 +11704,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/setup/elasticsearch-version-too-old.md",
       "url": "/manual/official-add-ons/enhanced-search/setup/elasticsearch-version-too-old",
       "title": "Your Elasticsearch version is too old",
-      "description": "Enhanced Search needs a newer server.",
+      "description": "Why Enhanced Search refuses a server older than Elasticsearch 7.2.0, and how to replace it without leaving members unable to search.",
       "type": "troubleshooting",
       "section": "official-add-ons/enhanced-search/setup",
       "covers": [
@@ -11717,7 +11717,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/setup/connection-and-indexing-errors.md",
       "url": "/manual/official-add-ons/enhanced-search/setup/connection-and-indexing-errors",
       "title": "Elasticsearch connection and indexing errors",
-      "description": "What to check when the server cannot be reached, searches fail or indexing logs errors.",
+      "description": "What to check when XenForo can't reach the search server, members' searches fail, or content isn't being indexed.",
       "type": "troubleshooting",
       "section": "official-add-ons/enhanced-search/setup",
       "covers": [
@@ -11780,7 +11780,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/tuning/configure-text-indexing.md",
       "url": "/manual/official-add-ons/enhanced-search/tuning/configure-text-indexing",
       "title": "Configure how text is indexed",
-      "description": "Set word stemming language, accent removal and stop words.",
+      "description": "Choose whether searches match other forms of a word, ignore accents or leave out common words.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/tuning",
       "covers": [
@@ -11793,7 +11793,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/tuning/favor-newer-content.md",
       "url": "/manual/official-add-ons/enhanced-search/tuning/favor-newer-content",
       "title": "Favor newer content in search results",
-      "description": "Weight relevance toward recent content with a half-life.",
+      "description": "Set how strongly recent posts are ranked above older ones when members search by relevance, using a half-life in days.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/tuning",
       "covers": [
@@ -11806,7 +11806,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/tuning/search-by-relevance.md",
       "url": "/manual/official-add-ons/enhanced-search/tuning/search-by-relevance",
       "title": "Search by relevance",
-      "description": "How relevance-ordered results differ once Elasticsearch ranks them, including shorter words and word stemming.",
+      "description": "Get the best matches first on a board with Enhanced Search, and learn how short words and word forms are matched.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/tuning",
       "covers": [
@@ -11819,7 +11819,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/tuning/turn-on-search-suggestions.md",
       "url": "/manual/official-add-ons/enhanced-search/tuning/turn-on-search-suggestions",
       "title": "Turn on search suggestions",
-      "description": "Enable the suggestions shown in the search box, which need Enhanced Search.",
+      "description": "Let the search box suggest matching threads and other content while members type, then rebuild the index to support it.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/tuning",
       "covers": [
@@ -11832,7 +11832,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/tuning/use-search-suggestions.md",
       "url": "/manual/official-add-ons/enhanced-search/tuning/use-search-suggestions",
       "title": "Pick a result from search suggestions",
-      "description": "With Enhanced Search, the search box can suggest matching content while you type.",
+      "description": "Open a thread or other content straight from the list that appears under the search box while you type.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/tuning",
       "covers": [
@@ -11845,7 +11845,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/similar-threads/index.md",
       "url": "/manual/official-add-ons/enhanced-search/similar-threads",
       "title": "Similar threads",
-      "description": "How Enhanced Search finds related threads for suggestions and the sidebar widget.",
+      "description": "How Enhanced Search finds threads on the same subject, and the two places it shows them.",
       "type": "explanation",
       "section": "official-add-ons/enhanced-search/similar-threads",
       "covers": [
@@ -11858,7 +11858,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/similar-threads/configure-similar-threads.md",
       "url": "/manual/official-add-ons/enhanced-search/similar-threads/configure-similar-threads",
       "title": "Configure similar threads",
-      "description": "Turn on suggestions and the widget, set the number of results and the same-forum boost, and clear the caches.",
+      "description": "Turn suggestions and the widget on or off, change how many threads they show, favor the same forum, and clear the caches.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/similar-threads",
       "covers": [
@@ -11871,7 +11871,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/similar-threads/exclude-forums-from-similar-threads.md",
       "url": "/manual/official-add-ons/enhanced-search/similar-threads/exclude-forums-from-similar-threads",
       "title": "Turn off similar threads in some forums",
-      "description": "Exclude forums from suggestions, from the Enhanced search page or a forum's settings.",
+      "description": "Stop suggesting existing threads to members who start a thread in certain forums, and hide the widget there.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/similar-threads",
       "covers": [
@@ -11884,7 +11884,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/similar-threads/check-similar-threads-before-posting.md",
       "url": "/manual/official-add-ons/enhanced-search/similar-threads/check-similar-threads-before-posting",
       "title": "Check similar threads before posting",
-      "description": "While typing a new thread title, members see existing threads that may already cover it.",
+      "description": "Use the suggestions under a new thread's title to see whether someone has already started a thread on your subject.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/similar-threads",
       "covers": [
@@ -12055,7 +12055,7 @@
       "path": "docs/manual/official-add-ons/importers/import-fails.md",
       "url": "/manual/official-add-ons/importers/import-fails",
       "title": "An import stops or fails",
-      "description": "An import cannot connect to the source, find its files or finish.",
+      "description": "Fix an import that can't connect to the old forum, stops partway or leaves out files.",
       "type": "troubleshooting",
       "section": "official-add-ons/importers",
       "covers": [
@@ -12094,7 +12094,7 @@
       "path": "docs/manual/official-add-ons/importers/imported-users-and-passwords.md",
       "url": "/manual/official-add-ons/importers/imported-users-and-passwords",
       "title": "Imported users, merging and passwords",
-      "description": "How users with the same name or email are handled and how old passwords keep working.",
+      "description": "How members with the same name or email are handled and how old passwords keep working.",
       "type": "explanation",
       "section": "official-add-ons/importers",
       "covers": [
@@ -12107,7 +12107,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/index.md",
       "url": "/manual/official-add-ons/importers/sources",
       "title": "Forum software you can import from",
-      "description": "The forum software the importers support, with what each importer brings over and the notes for that software.",
+      "description": "The forum software the XenForo Importers add-on supports, the guide for each one, and how the results differ.",
       "type": "explanation",
       "section": "official-add-ons/importers/sources",
       "covers": [],
@@ -12118,7 +12118,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-xenforo.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-xenforo",
       "title": "Import or merge another XenForo forum",
-      "description": "Steps for merging a XenForo 2.0 to 2.3 forum into this one.",
+      "description": "Merge the members, forums and content of a XenForo 2.0 to 2.3 board into yours.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12131,7 +12131,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-phpbb.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-phpbb",
       "title": "Import from phpBB",
-      "description": "Steps for bringing a phpBB 3.2 or 3.3 forum into XenForo.",
+      "description": "Copy the members, forums, topics and private messages of a phpBB 3.2 or 3.3 forum into XenForo.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12144,7 +12144,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-mybb.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-mybb",
       "title": "Import from MyBB",
-      "description": "Steps and uploads path for a MyBB 1.8 forum.",
+      "description": "Copy the members, forums, threads and private messages of a MyBB 1.8 forum into XenForo.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12157,7 +12157,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-smf.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-smf",
       "title": "Import from SMF",
-      "description": "Steps and attachment and avatar paths for an SMF 2.1 forum.",
+      "description": "Copy the members, boards, topics and personal messages of an SMF 2.1 forum into XenForo.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12170,7 +12170,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-discourse.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-discourse",
       "title": "Import from Discourse",
-      "description": "Steps for a Discourse 3.x site, which uses a PostgreSQL database and a files directory.",
+      "description": "Copy the members, categories, topics and messages of a Discourse 3.x site into XenForo.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12183,7 +12183,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-invision-community.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-invision-community",
       "title": "Import from Invision Community",
-      "description": "Steps for an Invision Community Forums 4.x site.",
+      "description": "Copy the members, forums, topics, messages and files of an Invision Community 4.x site into XenForo.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12196,7 +12196,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-vbulletin-3.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-vbulletin-3",
       "title": "Import from vBulletin 3",
-      "description": "Steps and file paths for bringing a vBulletin 3 forum into XenForo.",
+      "description": "Copy the members, threads, messages, files and permissions of a vBulletin 3.6, 3.7 or 3.8 forum into XenForo.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12209,7 +12209,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-vbulletin-4.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-vbulletin-4",
       "title": "Import from vBulletin 4",
-      "description": "Steps for bringing a vBulletin 4.x forum into XenForo.",
+      "description": "Copy the members, threads, messages, files and permissions of a vBulletin 4 forum into XenForo.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12227,7 +12227,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-from-vbulletin-5-or-6.md",
       "url": "/manual/official-add-ons/importers/sources/import-from-vbulletin-5-or-6",
       "title": "Import from vBulletin 5 or 6",
-      "description": "Steps for vBulletin 5.x and 6.x, including whether to import blogs and groups.",
+      "description": "Copy a vBulletin 5 or 6 forum into XenForo, and choose whether its blogs and groups become forums.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12240,7 +12240,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-vbulletin-blog.md",
       "url": "/manual/official-add-ons/importers/sources/import-vbulletin-blog",
       "title": "Import vBulletin with vBulletin Blog",
-      "description": "Bring blogs, entries, comments and attachments over as forums and threads from vBulletin 3.x or 4.x.",
+      "description": "Bring vBulletin Blog entries, comments, tags and attachments into a XenForo forum, together with the rest of a vBulletin 3.7, 3.8 or 4 forum.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12253,7 +12253,7 @@
       "path": "docs/manual/official-add-ons/importers/sources/import-vbulletin-smilies.md",
       "url": "/manual/official-add-ons/importers/sources/import-vbulletin-smilies",
       "title": "Import smilies after a vBulletin import",
-      "description": "Use the generated smilie XML file to add chosen vBulletin smilies.",
+      "description": "Add the smilies from an old vBulletin forum, using the XML file that the import made, and keep their images working.",
       "type": "how-to",
       "section": "official-add-ons/importers/sources",
       "covers": [
@@ -12266,7 +12266,7 @@
       "path": "docs/manual/official-add-ons/amazon-s3/index.md",
       "url": "/manual/official-add-ons/amazon-s3",
       "title": "Remote file storage with Amazon S3",
-      "description": "Why you might store attachments, avatars and other files in object storage instead of on the web server, and what this add-on provides.",
+      "description": "Why you might keep avatars, thumbnails and other public files in online storage instead of on your web server, and what XenForo needs for it.",
       "type": "explanation",
       "section": "official-add-ons/amazon-s3",
       "covers": [
@@ -12278,8 +12278,8 @@
     {
       "path": "docs/manual/official-add-ons/amazon-s3/install-the-amazon-s3-add-on.md",
       "url": "/manual/official-add-ons/amazon-s3/install-the-amazon-s3-add-on",
-      "title": "Install the Amazon S3 add-on",
-      "description": "Install the add-on that supplies the libraries needed before any S3 configuration works.",
+      "title": "Remove the Amazon S3 add-on",
+      "description": "XenForo 2.3 doesn't need the Amazon S3 add-on. Check whether your board still has it, and remove it.",
       "type": "how-to",
       "section": "official-add-ons/amazon-s3",
       "covers": [
@@ -12292,7 +12292,7 @@
       "path": "docs/manual/official-add-ons/amazon-s3/store-files-in-amazon-s3.md",
       "url": "/manual/official-add-ons/amazon-s3/store-files-in-amazon-s3",
       "title": "Store files in Amazon S3",
-      "description": "Use the Amazon S3 add-on to store your board's data and internal data in Amazon S3 or compatible storage, off your server.",
+      "description": "Set up XenForo to keep avatars, thumbnails and other public files in Amazon S3 or a compatible service instead of on your server.",
       "type": "how-to",
       "section": "official-add-ons/amazon-s3",
       "covers": [
@@ -12305,7 +12305,7 @@
       "path": "docs/manual/official-add-ons/amazon-s3/s3-storage-settings.md",
       "url": "/manual/official-add-ons/amazon-s3/s3-storage-settings",
       "title": "Amazon S3 settings in config.php",
-      "description": "The config.php settings that store XenForo's data and internal data in Amazon S3 or compatible storage.",
+      "description": "The config.php settings that store XenForo's public files in Amazon S3 or compatible storage.",
       "type": "reference",
       "section": "official-add-ons/amazon-s3",
       "covers": [
@@ -12320,7 +12320,7 @@
       "path": "docs/manual/official-add-ons/amazon-s3/move-existing-files.md",
       "url": "/manual/official-add-ons/amazon-s3/move-existing-files",
       "title": "Move existing files to remote storage",
-      "description": "Copy the files already on the server to the bucket before switching over.",
+      "description": "Copy the public files already on your server to Amazon S3 or a compatible service before you switch your board over.",
       "type": "how-to",
       "section": "official-add-ons/amazon-s3",
       "covers": [
@@ -12348,7 +12348,7 @@
       "path": "docs/manual/official-add-ons/vbulletin-redirects/set-up-redirects.md",
       "url": "/manual/official-add-ons/vbulletin-redirects/set-up-redirects",
       "title": "Set up vBulletin redirects",
-      "description": "Install the vBulletin redirects add-on and its files so old links still work.",
+      "description": "Install the vBulletin redirects add-on and choose your import log table, so that old links still work.",
       "type": "how-to",
       "section": "official-add-ons/vbulletin-redirects",
       "covers": [
@@ -12374,7 +12374,7 @@
       "path": "docs/manual/official-add-ons/vbulletin-redirects/redirects-not-working.md",
       "url": "/manual/official-add-ons/vbulletin-redirects/redirects-not-working",
       "title": "Old vBulletin links don't redirect",
-      "description": "What to check when the log table is unset, rejected or deleted.",
+      "description": "Fix old vBulletin links that show an error: check the import log table, the add-on, the link and the server rules.",
       "type": "troubleshooting",
       "section": "official-add-ons/vbulletin-redirects",
       "covers": [

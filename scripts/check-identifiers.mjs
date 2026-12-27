@@ -328,6 +328,10 @@ function labeled(code, before, after) {
  */
 export function checkPage(page, content, known) {
   const forDevelopers = page.startsWith("devs/");
+  // Their `$config` is in the old forum software's own `config.php`
+  const forOldForum = page.startsWith(
+    "manual/official-add-ons/importers/sources/",
+  );
   // Blank the generated blocks, so that the lines after them keep their number
   const written = content.replaceAll(
     /<!-- generated:start -->.*?<!-- generated:end -->/gsu,
@@ -392,6 +396,7 @@ export function checkPage(page, content, known) {
       if (
         valid.has(name) ||
         ALLOWED_NAMES.has(name) ||
+        (forOldForum && kind === "config") ||
         // The examples in the developer docs define ids of their own
         (forDevelopers && /(?:^|[.:-])demo/iu.test(name))
       ) {

@@ -9,7 +9,7 @@ verified: ""
 sidebar_position: 5
 ---
 
-The XenForo vBulletin Redirects add-on adds this option. Administrators find it in the admin control panel at **Setup > Options > vBulletin import**.
+The XenForo Redirects for vBulletin add-on adds this option. Administrators find it in the admin control panel at **Setup > Options > vBulletin import**.
 
 <!-- generated:start -->
 

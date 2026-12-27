@@ -5,7 +5,7 @@ type: how-to
 covers:
   - feature:XF:profile-posts
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -45,7 +45,7 @@ A message can have up to 420 characters, unless the board's administrators have 
 
 ## Check that it worked
 
-A post you've written is at the top of the **Profile posts** tab, and one you've deleted is gone from it. If it says "This message is awaiting moderator approval, and is invisible to normal visitors.", others can't see it until a moderator approves it. See [Content awaiting approval](../posting/content-awaiting-approval.md).
+A post you've written is at the top of the **Profile posts** tab, and one you've deleted is gone from it, or shows as deleted if you can view deleted posts. If it says "This message is awaiting moderator approval, and is invisible to normal visitors.", others can't see it until a moderator approves it. See [Content awaiting approval](../posting/content-awaiting-approval.md).
 
 ## Undo the change
 
