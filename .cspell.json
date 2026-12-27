@@ -25,6 +25,7 @@
     "*.css"
   ],
   "words": [
+    "Authorised",
     "dbname",
     "fpassthru",
     "fsockopen",
@@ -32,6 +33,10 @@
     "mysqld",
     "popen",
     "snuffleupagus",
+    "Unban",
+    "Undiscourage",
+    "unreact",
+    "unsub",
     "upvotes",
     "xenforo",
     "xenfor",

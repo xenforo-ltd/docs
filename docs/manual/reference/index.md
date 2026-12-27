@@ -9,7 +9,7 @@ verified: ""
 sidebar_position: 1
 ---
 
-These pages list the parts XenForo comes with, for anyone who runs, styles or extends a board. Use them to look up an exact name, ID or default. To learn how to do something, start with [Running a forum](../running/index.md) instead.
+These pages list the parts XenForo comes with, for anyone who runs, styles or extends a board. Use them to look up an exact name, ID or default. To learn how to do something, start with [Running your board](../running/index.md) instead.
 
 <!-- generated:start -->
 

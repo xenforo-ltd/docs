@@ -1411,7 +1411,7 @@
       "path": "docs/manual/running/forums-and-content/nodes/change-a-forums-type.md",
       "url": "/manual/running/forums-and-content/nodes/change-a-forums-type",
       "title": "Change a forum's type",
-      "description": "Convert a forum to another forum type, for example from discussion to question, and choose what happens to its threads.",
+      "description": "Convert a forum to another type, such as from general discussion to question, and control what happens to its threads.",
       "type": "how-to",
       "section": "running/forums-and-content/nodes",
       "covers": [
@@ -1450,7 +1450,7 @@
       "path": "docs/manual/running/forums-and-content/nodes/feature-new-threads-automatically.md",
       "url": "/manual/running/forums-and-content/nodes/feature-new-threads-automatically",
       "title": "Feature new threads automatically",
-      "description": "Make every new thread in a forum featured content as soon as it's posted.",
+      "description": "Make every new thread in a forum appear in your board's featured content, without a moderator choosing it.",
       "type": "how-to",
       "section": "running/forums-and-content/nodes",
       "covers": [
@@ -1463,7 +1463,7 @@
       "path": "docs/manual/running/forums-and-content/nodes/convert-reactions-to-votes.md",
       "url": "/manual/running/forums-and-content/nodes/convert-reactions-to-votes",
       "title": "Convert reactions to votes",
-      "description": "Turn the existing reactions on threads in a suggestion forum into votes.",
+      "description": "Count the reactions members gave to suggestions before you had voting as upvotes and downvotes.",
       "type": "how-to",
       "section": "running/forums-and-content/nodes",
       "covers": [
@@ -1718,7 +1718,7 @@
       "path": "docs/manual/running/forums-and-content/posting/index.md",
       "url": "/manual/running/forums-and-content/posting",
       "title": "Set up the editor, smilies and reactions",
-      "description": "Customize the editor toolbar, and add your own BB codes, media sites, smilies and reactions.",
+      "description": "Find the guides for changing how members write and respond, from the editor's buttons to smilies, GIFs, reactions and censored words.",
       "type": "explanation",
       "section": "running/forums-and-content/posting",
       "covers": [],
@@ -1729,7 +1729,7 @@
       "path": "docs/manual/running/forums-and-content/posting/customize-the-editor-toolbar.md",
       "url": "/manual/running/forums-and-content/posting/customize-the-editor-toolbar",
       "title": "Customize the editor toolbar",
-      "description": "Use the BB code button manager to add, remove and reorder editor buttons for each screen size, and add dropdowns.",
+      "description": "Choose which buttons the message editor shows at each width, change their order, and group buttons into dropdown menus.",
       "type": "how-to",
       "section": "running/forums-and-content/posting",
       "covers": [
@@ -1746,7 +1746,7 @@
       "path": "docs/manual/running/forums-and-content/posting/create-a-custom-bb-code.md",
       "url": "/manual/running/forums-and-content/posting/create-a-custom-bb-code",
       "title": "Create a custom BB code",
-      "description": "Add your own BB code with a replacement, a template or a PHP callback, and import or export BB codes.",
+      "description": "Add a formatting tag of your own that XenForo replaces with HTML, give it a toolbar button, and copy tags between boards.",
       "type": "how-to",
       "section": "running/forums-and-content/posting",
       "covers": [
@@ -1761,7 +1761,7 @@
       "path": "docs/manual/running/forums-and-content/posting/add-a-media-site.md",
       "url": "/manual/running/forums-and-content/posting/add-a-media-site",
       "title": "Add a BB code media site",
-      "description": "Let members embed videos and other media from a site by pasting its URL, using a match pattern and embed HTML or oEmbed.",
+      "description": "Let members embed videos and other media from a website by pasting a link, using the site's embed HTML or oEmbed.",
       "type": "how-to",
       "section": "running/forums-and-content/posting",
       "covers": [
@@ -1779,7 +1779,7 @@
       "path": "docs/manual/running/forums-and-content/posting/add-a-smilie.md",
       "url": "/manual/running/forums-and-content/posting/add-a-smilie",
       "title": "Add a smilie",
-      "description": "Add a smilie image with its replacement text, or edit and reorder existing smilies.",
+      "description": "Replace typed text such as :) with an emoji or an image of your own, and edit, reorder or delete the smilies you have.",
       "type": "how-to",
       "section": "running/forums-and-content/posting",
       "covers": [
@@ -1872,7 +1872,7 @@
       "path": "docs/manual/running/members/index.md",
       "url": "/manual/running/members",
       "title": "Manage members and staff",
-      "description": "Manage member accounts, profiles, registration, user groups, permissions, staff and paid user upgrades.",
+      "description": "Find the guides for member accounts, registration, user groups, permissions, administrators, moderators and paid upgrades.",
       "type": "explanation",
       "section": "running/members",
       "covers": [],
@@ -1967,7 +1967,7 @@
       "path": "docs/manual/running/members/users/change-a-members-avatar-or-banner.md",
       "url": "/manual/running/members/users/change-a-members-avatar-or-banner",
       "title": "Change a member's avatar or banner",
-      "description": "Upload, change or delete the avatar or profile banner of a user.",
+      "description": "Upload, replace or remove a member's profile picture or profile banner from the admin control panel.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -1980,7 +1980,7 @@
       "path": "docs/manual/running/members/users/turn-off-two-step-verification.md",
       "url": "/manual/running/members/users/turn-off-two-step-verification",
       "title": "Turn off two-step for a member",
-      "description": "Remove a user's two-step verification when they've lost access to their device.",
+      "description": "Remove two-step verification from the account of a member who has lost their phone or backup codes and can't log in.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -1993,7 +1993,7 @@
       "path": "docs/manual/running/members/users/resend-a-confirmation-email.md",
       "url": "/manual/running/members/users/resend-a-confirmation-email",
       "title": "Resend a member's confirmation email",
-      "description": "Send the account confirmation email again to a user awaiting email confirmation.",
+      "description": "Send the account confirmation email again to a member who hasn't confirmed their email address.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2006,7 +2006,7 @@
       "path": "docs/manual/running/members/users/delete-a-member.md",
       "url": "/manual/running/members/users/delete-a-member",
       "title": "Delete a member",
-      "description": "Delete a user account; their content stays, and you can rename the account so it no longer shows their username.",
+      "description": "Delete a member's account for good. Their posts stay, and you can replace the username shown on them.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2019,7 +2019,7 @@
       "path": "docs/manual/running/members/users/merge-two-members.md",
       "url": "/manual/running/members/users/merge-two-members",
       "title": "Merge two member accounts",
-      "description": "Combine two accounts into one, moving the content of one to the other.",
+      "description": "Move everything from a duplicate account to another account, then delete the duplicate.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2032,7 +2032,7 @@
       "path": "docs/manual/running/members/users/batch-update-members.md",
       "url": "/manual/running/members/users/batch-update-members",
       "title": "Batch update members",
-      "description": "Find users matching criteria and change them all at once: move them to user groups, ban, delete, or change other settings.",
+      "description": "Find members who match criteria, then change their user groups, user state or other settings, or ban or delete them, all at once.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2048,7 +2048,7 @@
       "path": "docs/manual/running/members/users/export-a-member-list.md",
       "url": "/manual/running/members/users/export-a-member-list",
       "title": "Export a list of members",
-      "description": "Download the users matching a search as a CSV file.",
+      "description": "Download your members' names, email addresses, user groups and activity as a CSV file, for all members or only those you search for.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2061,7 +2061,7 @@
       "path": "docs/manual/running/members/users/manage-a-members-watched-content.md",
       "url": "/manual/running/members/users/manage-a-members-watched-content",
       "title": "Manage a member's watched content",
-      "description": "Turn off email notifications for, or stop watching, all of a user's watched threads or forums.",
+      "description": "Turn off the emails a member gets about every thread they watch, or stop them watching all of those threads.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2074,7 +2074,7 @@
       "path": "docs/manual/running/members/users/delete-a-members-direct-messages.md",
       "url": "/manual/running/members/users/delete-a-members-direct-messages",
       "title": "Delete a member's direct messages",
-      "description": "Remove all the direct messages a user has started.",
+      "description": "Permanently delete every direct message a member has started, for everyone in them.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2087,7 +2087,7 @@
       "path": "docs/manual/running/members/users/remove-a-members-reactions.md",
       "url": "/manual/running/members/users/remove-a-members-reactions",
       "title": "Remove a member's reactions",
-      "description": "Remove all the reactions a user gave within a recent period.",
+      "description": "Delete all the reactions a member gave in the last few hours, days, weeks or months, and take back the points they gave.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2100,7 +2100,7 @@
       "path": "docs/manual/running/members/users/revert-a-members-message-edits.md",
       "url": "/manual/running/members/users/revert-a-members-message-edits",
       "title": "Revert a member's message edits",
-      "description": "Undo every edit a user made to their messages within a recent period, for example after they blanked their posts.",
+      "description": "Undo every edit a member made to messages within a recent period, for example after they blanked their posts.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2113,7 +2113,7 @@
       "path": "docs/manual/running/members/users/revoke-a-members-authorized-applications.md",
       "url": "/manual/running/members/users/revoke-a-members-authorized-applications",
       "title": "Revoke a member's applications",
-      "description": "See the OAuth2 applications and connected accounts linked to a user, and revoke an application's access.",
+      "description": "See which outside applications and accounts are linked to a member's account, and stop an application using it.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -2217,7 +2217,7 @@
       "path": "docs/manual/running/members/registration-and-login/configure-registration.md",
       "url": "/manual/running/members/registration-and-login/configure-registration",
       "title": "Configure registration",
-      "description": "Turn registration on or off and set its requirements: email confirmation, manual approval, minimum age, default preferences and the welcome message.",
+      "description": "Turn registration on or off, choose what new members must provide, and set their default preferences and welcome message.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2230,7 +2230,7 @@
       "path": "docs/manual/running/members/registration-and-login/configure-two-step-verification-methods.md",
       "url": "/manual/running/members/registration-and-login/configure-two-step-verification-methods",
       "title": "Configure two-step verification methods",
-      "description": "Turn on or off the two-step methods members can use (authenticator app, email, passkeys, backup codes) and change their settings.",
+      "description": "Change the order in which members are offered passkeys, app codes, email codes and backup codes at the second login step.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2275,7 +2275,7 @@
       "path": "docs/manual/running/members/registration-and-login/log-in-with-apple.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-apple",
       "title": "Let members log in with Apple",
-      "description": "Create the app at Apple, then enter its credentials in the Apple connected account provider.",
+      "description": "Create the credentials at Apple, enter them in XenForo, and make sure members who hide their email address get your email.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2305,7 +2305,7 @@
       "path": "docs/manual/running/members/registration-and-login/log-in-with-github.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-github",
       "title": "Let members log in with GitHub",
-      "description": "Create the app at GitHub, then enter its credentials in the GitHub connected account provider.",
+      "description": "Register your board with GitHub, then enter the client ID and secret so people can register and log in with a GitHub account.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2320,7 +2320,7 @@
       "path": "docs/manual/running/members/registration-and-login/log-in-with-google.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-google",
       "title": "Let members log in with Google",
-      "description": "Create the app at Google, then enter its credentials in the Google connected account provider.",
+      "description": "Register your board with Google, then enter the client ID and secret so people can register and log in with a Google account.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2335,7 +2335,7 @@
       "path": "docs/manual/running/members/registration-and-login/log-in-with-linkedin.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-linkedin",
       "title": "Let members log in with LinkedIn",
-      "description": "Create the app at LinkedIn, then enter its credentials in the LinkedIn connected account provider.",
+      "description": "Register your board with LinkedIn, then enter the client ID and secret so people can register and log in with a LinkedIn account.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2350,7 +2350,7 @@
       "path": "docs/manual/running/members/registration-and-login/log-in-with-microsoft.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-microsoft",
       "title": "Let members log in with Microsoft",
-      "description": "Create the app at Microsoft, then enter its credentials in the Microsoft connected account provider.",
+      "description": "Register your board with Microsoft, then enter the client ID and secret so people can register and log in with a personal Microsoft account.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2365,7 +2365,7 @@
       "path": "docs/manual/running/members/registration-and-login/log-in-with-x.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-x",
       "title": "Let members log in with X (Twitter)",
-      "description": "Create the app at X (Twitter), then enter its credentials in the X (Twitter) connected account provider.",
+      "description": "Connect an existing X app to your board so people can register and log in with an X (Twitter) account. New X apps can't be used.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2380,7 +2380,7 @@
       "path": "docs/manual/running/members/registration-and-login/log-in-with-xenforo.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-xenforo",
       "title": "Set up login with another XenForo board",
-      "description": "Create the app at the other XenForo forum, then enter its credentials in the XenForo forum connected account provider.",
+      "description": "Let people register and log in to your board with their account on another XenForo board, using an OAuth2 client on that board.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2393,7 +2393,7 @@
       "path": "docs/manual/running/members/registration-and-login/log-in-with-yahoo.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-yahoo",
       "title": "Let members log in with Yahoo",
-      "description": "Create the app at Yahoo, then enter its credentials in the Yahoo connected account provider.",
+      "description": "Register your board with Yahoo, then enter the client ID and secret so people can register and log in with a Yahoo account.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
       "covers": [
@@ -2490,7 +2490,7 @@
       "path": "docs/manual/running/members/groups-and-permissions/set-node-permissions.md",
       "url": "/manual/running/members/groups-and-permissions/set-node-permissions",
       "title": "Set node permissions",
-      "description": "Change what a user group or user can do in one category, forum or other node, and in the nodes inside it.",
+      "description": "Change what a user group or one member can do in one category, forum or other node, and in the nodes inside it.",
       "type": "how-to",
       "section": "running/members/groups-and-permissions",
       "covers": [
@@ -2506,7 +2506,7 @@
       "path": "docs/manual/running/members/groups-and-permissions/make-a-forum-private.md",
       "url": "/manual/running/members/groups-and-permissions/make-a-forum-private",
       "title": "Make a forum private",
-      "description": "Hide a node from everyone by default with the Private node setting, then grant access to chosen user groups.",
+      "description": "Hide a forum or category from everyone, then let in only the user groups or members you choose.",
       "type": "how-to",
       "section": "running/members/groups-and-permissions",
       "covers": [
@@ -2530,7 +2530,7 @@
       "path": "docs/manual/running/members/groups-and-permissions/analyze-permissions.md",
       "url": "/manual/running/members/groups-and-permissions/analyze-permissions",
       "title": "Analyze a member's permissions",
-      "description": "See how a user's groups and individual settings combine into the final value of each permission, globally or in one node.",
+      "description": "Find out why a member can or can't do something, on the whole board or in one forum, and which user group is responsible.",
       "type": "how-to",
       "section": "running/members/groups-and-permissions",
       "covers": [
@@ -2545,7 +2545,7 @@
       "path": "docs/manual/running/members/groups-and-permissions/promote-members-automatically.md",
       "url": "/manual/running/members/groups-and-permissions/promote-members-automatically",
       "title": "Promote members automatically",
-      "description": "Add members to a user group automatically when they meet criteria such as message count, days registered or reaction score.",
+      "description": "Add members to a user group when they meet conditions such as message count or days registered, and remove them when they don't.",
       "type": "how-to",
       "section": "running/members/groups-and-permissions",
       "covers": [
@@ -2566,7 +2566,7 @@
       "path": "docs/manual/running/members/groups-and-permissions/promote-or-demote-a-member.md",
       "url": "/manual/running/members/groups-and-permissions/promote-or-demote-a-member",
       "title": "Promote or demote a member",
-      "description": "Apply a promotion to one user, take it away, or see the promotion history.",
+      "description": "Give one member a user group promotion by hand, stop them receiving it, or see who has been promoted and when.",
       "type": "how-to",
       "section": "running/members/groups-and-permissions",
       "covers": [
@@ -2579,7 +2579,7 @@
       "path": "docs/manual/running/members/staff/index.md",
       "url": "/manual/running/members/staff",
       "title": "Add administrators and moderators",
-      "description": "Give members administrator or moderator access, and choose what each staff member can do.",
+      "description": "Choose between an administrator and a moderator, find the guide for adding one, and keep staff accounts safe.",
       "type": "explanation",
       "section": "running/members/staff",
       "covers": [],
@@ -2592,7 +2592,7 @@
       "path": "docs/manual/running/members/staff/add-an-administrator.md",
       "url": "/manual/running/members/staff/add-an-administrator",
       "title": "Add an administrator",
-      "description": "Give a user access to the admin control panel, as a super administrator or with chosen admin permissions.",
+      "description": "Give a member access to the admin control panel, with every permission or only the ones you choose.",
       "type": "how-to",
       "section": "running/members/staff",
       "covers": [
@@ -2607,7 +2607,7 @@
       "path": "docs/manual/running/members/staff/set-administrator-permissions.md",
       "url": "/manual/running/members/staff/set-administrator-permissions",
       "title": "Set an administrator's permissions",
-      "description": "Limit an administrator to chosen sections of the admin control panel, or remove their access.",
+      "description": "Choose which parts of the admin control panel an administrator can use, or remove their access.",
       "type": "how-to",
       "section": "running/members/staff",
       "covers": [
@@ -2620,7 +2620,7 @@
       "path": "docs/manual/running/members/staff/add-a-super-moderator.md",
       "url": "/manual/running/members/staff/add-a-super-moderator",
       "title": "Add a super moderator",
-      "description": "Make a user a moderator of all content on the forum, with chosen moderator permissions.",
+      "description": "Make a member a moderator of every forum, and choose which moderation tools they can use.",
       "type": "how-to",
       "section": "running/members/staff",
       "covers": [
@@ -2636,7 +2636,7 @@
       "path": "docs/manual/running/members/staff/add-a-forum-moderator.md",
       "url": "/manual/running/members/staff/add-a-forum-moderator",
       "title": "Add a forum moderator",
-      "description": "Make a user a moderator of one forum or other content only, with chosen moderator permissions.",
+      "description": "Make a member a moderator of one forum or category, and choose which moderation tools they can use there.",
       "type": "how-to",
       "section": "running/members/staff",
       "covers": [
@@ -2650,7 +2650,7 @@
       "path": "docs/manual/running/members/staff/edit-or-remove-a-moderator.md",
       "url": "/manual/running/members/staff/edit-or-remove-a-moderator",
       "title": "Edit or remove a moderator",
-      "description": "Change a moderator's permissions, the extra user groups they're added to, or remove them as a moderator.",
+      "description": "Change a moderator's permissions or user groups, switch them between types, or take the role away.",
       "type": "how-to",
       "section": "running/members/staff",
       "covers": [
@@ -2663,7 +2663,7 @@
       "path": "docs/manual/running/members/user-upgrades/index.md",
       "url": "/manual/running/members/user-upgrades",
       "title": "Sell user upgrades",
-      "description": "Connect a payment provider, create paid user upgrades, and manage the upgrades members have bought.",
+      "description": "Find the guides for taking payments, creating paid upgrades, and looking after the upgrades members have bought.",
       "type": "explanation",
       "section": "running/members/user-upgrades",
       "covers": [],
@@ -2677,7 +2677,7 @@
       "path": "docs/manual/running/members/user-upgrades/configure-a-payment-profile.md",
       "url": "/manual/running/members/user-upgrades/configure-a-payment-profile",
       "title": "Configure a payment profile",
-      "description": "Connect a payment provider account so you can take payments for user upgrades and add-on purchasables.",
+      "description": "Choose a payment provider and connect your account with it to your board, so you can sell user upgrades.",
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
@@ -2694,7 +2694,7 @@
       "path": "docs/manual/running/members/user-upgrades/take-payments-with-stripe.md",
       "url": "/manual/running/members/user-upgrades/take-payments-with-stripe",
       "title": "Take payments with Stripe",
-      "description": "Create the Stripe payment profile: get the keys from Stripe, enter them, and set up any webhook the provider needs.",
+      "description": "Add a Stripe payment profile and set up Stripe's messages to your board, so you can sell user upgrades.",
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
@@ -2707,7 +2707,7 @@
       "path": "docs/manual/running/members/user-upgrades/take-payments-with-paypal.md",
       "url": "/manual/running/members/user-upgrades/take-payments-with-paypal",
       "title": "Take payments with PayPal",
-      "description": "Create the PayPal payment profile: get the keys from PayPal, enter them, and set up any webhook the provider needs.",
+      "description": "Add a PayPal payment profile and let XenForo set up PayPal's messages to your board, so you can sell user upgrades.",
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
@@ -2720,7 +2720,7 @@
       "path": "docs/manual/running/members/user-upgrades/take-payments-with-paypal-legacy.md",
       "url": "/manual/running/members/user-upgrades/take-payments-with-paypal-legacy",
       "title": "Take payments with PayPal (Legacy)",
-      "description": "Create the PayPal (Legacy) payment profile: get the keys from PayPal, enter them, and set up any webhook the provider needs.",
+      "description": "Set up or keep using XenForo's older PayPal provider, or move your user upgrades to the newer one.",
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
@@ -2733,7 +2733,7 @@
       "path": "docs/manual/running/members/user-upgrades/take-payments-with-braintree.md",
       "url": "/manual/running/members/user-upgrades/take-payments-with-braintree",
       "title": "Take payments with Braintree",
-      "description": "Create the Braintree payment profile: get the keys from Braintree, enter them, and set up any webhook the provider needs.",
+      "description": "Add a Braintree payment profile for one-off or monthly payments, and tell Braintree where to send payment messages.",
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
@@ -2848,7 +2848,7 @@
       "path": "docs/manual/running/spam-and-safety/spam/set-up-spam-checks.md",
       "url": "/manual/running/spam-and-safety/spam/set-up-spam-checks",
       "title": "Set up spam checks",
-      "description": "Turn on Stop Forum Spam, DNS blacklist and Project Honey Pot, Akismet, spam phrases and the registration timer to block spammers.",
+      "description": "Check registrations and new members' messages with Stop Forum Spam, Project Honey Pot, Akismet and phrases you choose.",
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
       "covers": [
@@ -2861,7 +2861,7 @@
       "path": "docs/manual/running/spam-and-safety/spam/set-up-captcha.md",
       "url": "/manual/running/spam-and-safety/spam/set-up-captcha",
       "title": "Set up CAPTCHA",
-      "description": "Choose a CAPTCHA (Turnstile, hCaptcha, reCAPTCHA, KeyCaptcha, Q&A or text CAPTCHA), enter its keys, and decide where guests have to solve it.",
+      "description": "Choose the test guests must pass to register, such as hCaptcha, Turnstile, reCAPTCHA or your own questions, and enter its keys.",
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
       "covers": [
@@ -2892,7 +2892,7 @@
       "path": "docs/manual/running/spam-and-safety/spam/configure-the-spam-cleaner.md",
       "url": "/manual/running/spam-and-safety/spam/configure-the-spam-cleaner",
       "title": "Configure the spam cleaner",
-      "description": "Set what the spam cleaner does by default (delete or move messages and threads, ban the user) and which users it can be used on.",
+      "description": "Choose what the spam cleaner does with a spammer's threads and messages, and which members it can be used on.",
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
       "covers": [
@@ -2907,7 +2907,7 @@
       "path": "docs/manual/running/spam-and-safety/spam/undo-a-spam-cleaner-action.md",
       "url": "/manual/running/spam-and-safety/spam/undo-a-spam-cleaner-action",
       "title": "Undo a spam cleaner action",
-      "description": "Find a spam cleaner action in the spam cleaner log and restore the user and content it removed.",
+      "description": "Use the spam cleaner log to lift the ban and restore the content when a genuine member was treated as a spammer.",
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
       "covers": [
@@ -2922,7 +2922,7 @@
       "path": "docs/manual/running/spam-and-safety/spam/view-the-spam-trigger-log.md",
       "url": "/manual/running/spam-and-safety/spam/view-the-spam-trigger-log",
       "title": "View the spam trigger log",
-      "description": "See which registrations and messages the spam checks flagged or blocked, and why.",
+      "description": "See which registrations and messages the spam checks held or refused, and which check was the reason.",
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
       "covers": [
@@ -2937,7 +2937,7 @@
       "path": "docs/manual/running/spam-and-safety/spam/view-the-rejected-user-log.md",
       "url": "/manual/running/spam-and-safety/spam/view-the-rejected-user-log",
       "title": "View the rejected user log",
-      "description": "See the registrations moderators rejected, and the reasons.",
+      "description": "See whose registrations were rejected, by whom and why, and accept someone who was rejected by mistake.",
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
       "covers": [
@@ -2952,7 +2952,7 @@
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/index.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings",
       "title": "Ban, discourage and warn members",
-      "description": "How bans and discouragement differ, then how to ban or discourage members and addresses and set up warnings.",
+      "description": "How bans, discouragement and warnings differ, when to use each, and the guides for setting them up.",
       "type": "explanation",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
@@ -2970,7 +2970,7 @@
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/ban-a-member.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/ban-a-member",
       "title": "Ban a member in the control panel",
-      "description": "Ban a user permanently or until a date, with a reason they'll see.",
+      "description": "Shut a member out of your board permanently or until a date, with a reason they'll see.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
@@ -2988,7 +2988,7 @@
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/ban-an-email-address.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/ban-an-email-address",
       "title": "Ban an email address",
-      "description": "Stop registrations from an email address or a wildcard pattern such as a whole domain, and import or export the list of banned emails.",
+      "description": "Stop people registering with an email address or any address at a domain, and copy your list of banned emails to another board.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
@@ -3003,7 +3003,7 @@
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/ban-an-ip-address.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/ban-an-ip-address",
       "title": "Ban an IP address",
-      "description": "Block an IP address or range from the forum, and import or export the list of banned IPs.",
+      "description": "Block everyone at an IP address or in a range from opening your board, and copy your list of banned IPs to another board.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
@@ -3017,7 +3017,7 @@
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/discourage-a-member.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/discourage-a-member",
       "title": "Discourage a member",
-      "description": "Turn on discouragement for one user account so the forum becomes slow and unreliable for them.",
+      "description": "Make your board slow and unreliable for one member, without telling them, so that they lose interest and leave.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
@@ -3030,7 +3030,7 @@
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/discourage-an-ip-address.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/discourage-an-ip-address",
       "title": "Discourage an IP address",
-      "description": "Make the forum slow and unreliable for visitors from an IP address so they give up, without telling them they're blocked.",
+      "description": "Make your board slow and unreliable for everyone at an IP address or in a range, without telling them why.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
@@ -3044,7 +3044,7 @@
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/create-a-warning-type.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/create-a-warning-type",
       "title": "Create a warning type",
-      "description": "Create a preset warning moderators can give, with its points, expiry and the message sent to the user.",
+      "description": "Create a ready-made warning for moderators to give, with its points, expiry and the message sent to the member.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
@@ -3059,7 +3059,7 @@
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/create-a-warning-action.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/create-a-warning-action",
       "title": "Create a warning action",
-      "description": "Apply a penalty automatically, such as a ban or a user group change, when a user's warning points reach a level.",
+      "description": "Ban, discourage or restrict members automatically when their warning points reach a number you choose.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
@@ -3100,7 +3100,7 @@
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/make-members-accept-updated-terms.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/make-members-accept-updated-terms",
       "title": "Require acceptance of new terms",
-      "description": "Require every member to accept the terms and rules again before they can keep using the forum.",
+      "description": "Make every member accept the terms and rules again before they can go on using the board.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
@@ -3114,7 +3114,7 @@
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/make-members-accept-an-updated-privacy-policy.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/make-members-accept-an-updated-privacy-policy",
       "title": "Require acceptance of a privacy policy",
-      "description": "Require every member to accept the privacy policy again before they can keep using the forum.",
+      "description": "Make every member accept the privacy policy again before they can go on using the board.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
@@ -3128,7 +3128,7 @@
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/set-up-cookie-consent.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/set-up-cookie-consent",
       "title": "Set up cookie consent",
-      "description": "Choose whether and how visitors are asked to accept cookies, and see what they agreed to in the cookie consent log.",
+      "description": "Choose whether and how visitors are asked to accept cookies, and what waits until they agree.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
@@ -3141,7 +3141,7 @@
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/view-the-cookie-consent-log.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/view-the-cookie-consent-log",
       "title": "View the cookie consent log",
-      "description": "See the cookie consent choices visitors have made.",
+      "description": "See which types of cookies visitors agreed to, with the date and IP address, and set how long the entries are kept.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
@@ -3156,7 +3156,7 @@
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/export-a-members-data.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/export-a-members-data",
       "title": "Export a member's data",
-      "description": "Download a file with a user's account data, for a data portability request or to move them to another XenForo forum.",
+      "description": "Download a file of a member's account details, to give them a copy or move them to another XenForo board.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
@@ -3171,7 +3171,7 @@
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/import-a-members-data.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/import-a-members-data",
       "title": "Import a member from another board",
-      "description": "Create a user from a data portability file exported from another XenForo forum.",
+      "description": "Create a member account from a data portability file exported from another XenForo board.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
@@ -3263,7 +3263,7 @@
       "path": "docs/manual/running/appearance/styles/turn-on-style-variations.md",
       "url": "/manual/running/appearance/styles/turn-on-style-variations",
       "title": "Turn on light and dark style variations",
-      "description": "Enable variations in a style so it has a default and an alternate (light and dark) set of style property values, and set the values for each.",
+      "description": "Give a style a light and a dark version, so visitors can pick one or follow their device's setting, and choose the colors for each.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3276,7 +3276,7 @@
       "path": "docs/manual/running/appearance/styles/add-custom-css.md",
       "url": "/manual/running/appearance/styles/add-custom-css",
       "title": "Add custom CSS to a style",
-      "description": "Put your own CSS and LESS in the extra.less template so it survives upgrades.",
+      "description": "Put your own CSS and LESS in the extra.less template, where XenForo upgrades leave it alone.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3289,7 +3289,7 @@
       "path": "docs/manual/running/appearance/styles/upload-a-style-image.md",
       "url": "/manual/running/appearance/styles/upload-a-style-image",
       "title": "Upload an image for a style",
-      "description": "Upload an image such as a logo from a style property field, so it's stored with the style's assets.",
+      "description": "Upload a logo, icon or other image from a style property's field, without needing access to the server's files.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3302,7 +3302,7 @@
       "path": "docs/manual/running/appearance/styles/set-a-styles-asset-locations.md",
       "url": "/manual/running/appearance/styles/set-a-styles-asset-locations",
       "title": "Set a style's asset locations",
-      "description": "Tell a style where its images, fonts and other files are stored, so they can be referenced and exported with it.",
+      "description": "Name the folders that hold a style's images, fonts and other files, so you can refer to them by name and export them with it.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3315,7 +3315,7 @@
       "path": "docs/manual/running/appearance/styles/create-a-style.md",
       "url": "/manual/running/appearance/styles/create-a-style",
       "title": "Create a style",
-      "description": "Create a new style, usually as a child of an existing style so it inherits everything you don't change.",
+      "description": "Add a style to your board, usually as a child of an existing one so it inherits everything you don't change.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3330,7 +3330,7 @@
       "path": "docs/manual/running/appearance/styles/set-the-default-style.md",
       "url": "/manual/running/appearance/styles/set-the-default-style",
       "title": "Set the default style",
-      "description": "Choose the style guests and members who haven't picked one see.",
+      "description": "Choose the style that guests see, and members who haven't picked one for themselves.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3343,7 +3343,7 @@
       "path": "docs/manual/running/appearance/styles/let-members-choose-a-style.md",
       "url": "/manual/running/appearance/styles/let-members-choose-a-style",
       "title": "Let members choose a style",
-      "description": "Turn a style's user selection on or off so members can, or can't, switch to it.",
+      "description": "Decide which styles members and guests can switch to, and keep unfinished ones to administrators.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3369,7 +3369,7 @@
       "path": "docs/manual/running/appearance/styles/export-a-style.md",
       "url": "/manual/running/appearance/styles/export-a-style",
       "title": "Export a style",
-      "description": "Export a style as XML or as an archive with its assets, to back it up or move it to another forum.",
+      "description": "Export a style as XML or as an archive with its assets, to back it up or move it to another board.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3382,7 +3382,7 @@
       "path": "docs/manual/running/appearance/styles/delete-a-style.md",
       "url": "/manual/running/appearance/styles/delete-a-style",
       "title": "Delete a style",
-      "description": "Delete a style and its customizations.",
+      "description": "Remove a style you no longer need, and see what happens to the members, forums and child styles that use it.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3395,7 +3395,7 @@
       "path": "docs/manual/running/appearance/styles/see-what-a-style-has-customized.md",
       "url": "/manual/running/appearance/styles/see-what-a-style-has-customized",
       "title": "See what a style has customized",
-      "description": "List the templates, style properties and phrases a style has changed from its parent.",
+      "description": "List the templates and style properties that have been changed or added in a style.",
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
@@ -3432,7 +3432,7 @@
       "path": "docs/manual/running/appearance/styles/templates/find-which-template-to-edit.md",
       "url": "/manual/running/appearance/styles/templates/find-which-template-to-edit",
       "title": "Find which template renders a page",
-      "description": "Turn on \"Embed template names in HTML\" to see which templates a page uses before you edit one.",
+      "description": "Use your browser's developer tools to see the name of the template behind any part of a page, before you edit it.",
       "type": "how-to",
       "section": "running/appearance/styles/templates",
       "covers": [
@@ -3663,7 +3663,7 @@
       "path": "docs/manual/running/appearance/languages/add-a-phrase.md",
       "url": "/manual/running/appearance/languages/add-a-phrase",
       "title": "Add a phrase",
-      "description": "Create a new phrase in a language, for example for text used in a custom template or notice.",
+      "description": "Create your own phrase, so that text you add to a template or a message to members can be translated.",
       "type": "how-to",
       "section": "running/appearance/languages",
       "covers": [
@@ -3676,7 +3676,7 @@
       "path": "docs/manual/running/appearance/languages/search-phrases.md",
       "url": "/manual/running/appearance/languages/search-phrases",
       "title": "Search phrases",
-      "description": "Find phrases by title or text in a language.",
+      "description": "Find the phrase behind some text on your board, by its wording or its title.",
       "type": "how-to",
       "section": "running/appearance/languages",
       "covers": [
@@ -3929,7 +3929,7 @@
       "path": "docs/manual/running/communication-and-seo/search-engines/index.md",
       "url": "/manual/running/communication-and-seo/search-engines",
       "title": "Help search engines index the board",
-      "description": "Set up the XML sitemap, control indexing, and change page URLs with route filters.",
+      "description": "Decide what search engines can list from your board, help them find it, and change the addresses of its pages.",
       "type": "explanation",
       "section": "running/communication-and-seo/search-engines",
       "covers": [],
@@ -3943,7 +3943,7 @@
       "path": "docs/manual/running/communication-and-seo/search-engines/set-up-the-xml-sitemap.md",
       "url": "/manual/running/communication-and-seo/search-engines/set-up-the-xml-sitemap",
       "title": "Set up the XML sitemap",
-      "description": "Choose what goes in the XML sitemap, how often it's rebuilt and whether it's submitted to search engines.",
+      "description": "Choose what goes in the list of pages your board offers to search engines, tell them where it is, and rebuild it.",
       "type": "how-to",
       "section": "running/communication-and-seo/search-engines",
       "covers": [
@@ -3958,7 +3958,7 @@
       "path": "docs/manual/running/communication-and-seo/search-engines/view-the-sitemap-log.md",
       "url": "/manual/running/communication-and-seo/search-engines/view-the-sitemap-log",
       "title": "View the sitemap log",
-      "description": "See when each XML sitemap was built, how many URLs it holds, and whether it was submitted.",
+      "description": "See when your board's sitemap was last built and how many pages it lists, and find out why it isn't updating.",
       "type": "how-to",
       "section": "running/communication-and-seo/search-engines",
       "covers": [
@@ -3973,7 +3973,7 @@
       "path": "docs/manual/running/communication-and-seo/search-engines/control-search-engine-indexing-for-a-forum.md",
       "url": "/manual/running/communication-and-seo/search-engines/control-search-engine-indexing-for-a-forum",
       "title": "Control indexing of a forum",
-      "description": "Choose whether search engines may index all threads in a forum, none, or only threads that meet criteria.",
+      "description": "Choose whether search engines may list all of a forum's threads in their results, none, or only those that meet your rules.",
       "type": "how-to",
       "section": "running/communication-and-seo/search-engines",
       "covers": [
@@ -3986,7 +3986,7 @@
       "path": "docs/manual/running/communication-and-seo/search-engines/create-a-route-filter.md",
       "url": "/manual/running/communication-and-seo/search-engines/create-a-route-filter",
       "title": "Create a route filter",
-      "description": "Change the URL of a page on your forum (for example, /forums/ to /community/) or redirect an old URL.",
+      "description": "Change part of your board's page addresses, such as forums to community, or send visitors from an old address to the right page.",
       "type": "how-to",
       "section": "running/communication-and-seo/search-engines",
       "covers": [

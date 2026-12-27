@@ -144,7 +144,7 @@ export function childPages(page, context) {
 /** @type {Record<string, (link: (to: string, text: string) => string) => string>} */
 const LANDING_INTROS = {
   "docs/manual/reference/index.md": (link) =>
-    `These pages list the parts XenForo comes with, for anyone who runs, styles or extends a board. Use them to look up an exact name, ID or default. To learn how to do something, start with ${link("docs/manual/running/index.md", "Running a forum")} instead.`,
+    `These pages list the parts XenForo comes with, for anyone who runs, styles or extends a board. Use them to look up an exact name, ID or default. To learn how to do something, start with ${link("docs/manual/running/index.md", "Running your board")} instead.`,
   "docs/manual/reference/options/index.md": (link) =>
     `${link("docs/manual/concepts/board/options.md", "Options")} are the settings that change how your whole board works. Administrators find them in the admin control panel at **Setup > Options**, where they're sorted into groups. Each page here lists one group, with what each option controls, its type and its default.`,
   "docs/manual/reference/permissions/index.md": (link) =>
