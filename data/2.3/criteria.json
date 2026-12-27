@@ -1,0 +1,366 @@
+{
+  "kind": "criteria",
+  "items": [
+    {
+      "id": "criteria:XF:page.after",
+      "addOn": "XF",
+      "nativeId": "page.after",
+      "title": "Current date and time is after:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:page.before",
+      "addOn": "XF",
+      "nativeId": "page.before",
+      "title": "Current date and time is before:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:page.controller",
+      "addOn": "XF",
+      "nativeId": "page.controller",
+      "title": "Controller and action is:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:page.nodes",
+      "addOn": "XF",
+      "nativeId": "page.nodes",
+      "title": "Page is within nodes:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:page.style",
+      "addOn": "XF",
+      "nativeId": "page.style",
+      "title": "User is browsing with the following style:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:page.tab",
+      "addOn": "XF",
+      "nativeId": "page.tab",
+      "title": "Selected navigation tab is:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:page.template",
+      "addOn": "XF",
+      "nativeId": "page.template",
+      "title": "Content template is:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:page.view",
+      "addOn": "XF",
+      "nativeId": "page.view",
+      "title": "View class is:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.activity_summary_disabled",
+      "addOn": "XF",
+      "nativeId": "user.activity_summary_disabled",
+      "title": "User has activity summary emails disabled",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.activity_summary_enabled",
+      "addOn": "XF",
+      "nativeId": "user.activity_summary_enabled",
+      "title": "User has activity summary emails enabled",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.birthday",
+      "addOn": "XF",
+      "nativeId": "user.birthday",
+      "title": "User's birthday is today",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.connected_accounts",
+      "addOn": "XF",
+      "nativeId": "user.connected_accounts",
+      "title": "User is associated with any of the selected connected account providers:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.email_search",
+      "addOn": "XF",
+      "nativeId": "user.email_search",
+      "title": "User's email address contains:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.has_avatar",
+      "addOn": "XF",
+      "nativeId": "user.has_avatar",
+      "title": "User has an avatar",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.has_highdpi_avatar",
+      "addOn": "XF",
+      "nativeId": "user.has_highdpi_avatar",
+      "title": "User has a high-resolution (retina) avatar",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.inactive_days",
+      "addOn": "XF",
+      "nativeId": "user.inactive_days",
+      "title": "User has not visited for at least X days:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.is_admin",
+      "addOn": "XF",
+      "nativeId": "user.is_admin",
+      "title": "User is an administrator",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.is_banned",
+      "addOn": "XF",
+      "nativeId": "user.is_banned",
+      "title": "User is banned",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.is_guest",
+      "addOn": "XF",
+      "nativeId": "user.is_guest",
+      "title": "User is a guest",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.is_logged_in",
+      "addOn": "XF",
+      "nativeId": "user.is_logged_in",
+      "title": "User is logged in",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.is_moderator",
+      "addOn": "XF",
+      "nativeId": "user.is_moderator",
+      "title": "User is a moderator",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.language",
+      "addOn": "XF",
+      "nativeId": "user.language",
+      "title": "User is browsing with the following language:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.messages_maximum",
+      "addOn": "XF",
+      "nativeId": "user.messages_maximum",
+      "title": "User has posted no more than X messages:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.messages_posted",
+      "addOn": "XF",
+      "nativeId": "user.messages_posted",
+      "title": "User has posted at least X messages:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.no_avatar",
+      "addOn": "XF",
+      "nativeId": "user.no_avatar",
+      "title": "User has no avatar",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.no_highdpi_avatar",
+      "addOn": "XF",
+      "nativeId": "user.no_highdpi_avatar",
+      "title": "User has no high-resolution (retina) avatar",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.not_user_groups",
+      "addOn": "XF",
+      "nativeId": "user.not_user_groups",
+      "title": "User is NOT a member of any of the selected user groups:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.questions_solved_max",
+      "addOn": "XF",
+      "nativeId": "user.questions_solved_max",
+      "title": "User has solved no more than X questions:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.questions_solved_min",
+      "addOn": "XF",
+      "nativeId": "user.questions_solved_min",
+      "title": "User has solved at least X questions:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.reaction_ratio",
+      "addOn": "XF",
+      "nativeId": "user.reaction_ratio",
+      "title": "User reaction score to messages ratio is at least:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.reaction_score",
+      "addOn": "XF",
+      "nativeId": "user.reaction_score",
+      "title": "User has received a reaction score of at least X:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.registered_days",
+      "addOn": "XF",
+      "nativeId": "user.registered_days",
+      "title": "User has been registered for at least X days:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.trophy_points",
+      "addOn": "XF",
+      "nativeId": "user.trophy_points",
+      "title": "User has at least X trophy points:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.user_groups",
+      "addOn": "XF",
+      "nativeId": "user.user_groups",
+      "title": "User is a member of any of the selected user groups:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.user_id",
+      "addOn": "XF",
+      "nativeId": "user.user_id",
+      "title": "User ID matches expression:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.user_state",
+      "addOn": "XF",
+      "nativeId": "user.user_state",
+      "title": "User state is:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.username",
+      "addOn": "XF",
+      "nativeId": "user.username",
+      "title": "Username is:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.username_search",
+      "addOn": "XF",
+      "nativeId": "user.username_search",
+      "title": "Username contains:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.with_tfa",
+      "addOn": "XF",
+      "nativeId": "user.with_tfa",
+      "title": "User has enabled two-step verification",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XF:user.without_tfa",
+      "addOn": "XF",
+      "nativeId": "user.without_tfa",
+      "title": "User has not enabled two-step verification",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XFMG:page.xfmg_categories",
+      "addOn": "XFMG",
+      "nativeId": "page.xfmg_categories",
+      "title": "Page is within media categories:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XFMG:user.xfmg_album_count",
+      "addOn": "XFMG",
+      "nativeId": "user.xfmg_album_count",
+      "title": "User has created at least X albums:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XFMG:user.xfmg_media_count",
+      "addOn": "XFMG",
+      "nativeId": "user.xfmg_media_count",
+      "title": "User has added at least X media items:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XFRM:page.xfrm_categories",
+      "addOn": "XFRM",
+      "nativeId": "page.xfrm_categories",
+      "title": "Page is within resource categories:",
+      "description": null,
+      "newSince2314": false
+    },
+    {
+      "id": "criteria:XFRM:user.resource_count",
+      "addOn": "XFRM",
+      "nativeId": "user.resource_count",
+      "title": "User has submitted at least X resources:",
+      "description": null,
+      "newSince2314": false
+    }
+  ],
+  "missingPhrases": []
+}

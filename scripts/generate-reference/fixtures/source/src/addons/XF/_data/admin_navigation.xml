@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<admin_navigation>
+  <admin_navigation_entry navigation_id="options" parent_navigation_id="setup" display_order="100" link="options" debug_only="0" development_only="0"/>
+  <admin_navigation_entry navigation_id="adminNavigation" parent_navigation_id="setup" display_order="600" link="admin-navigation" debug_only="1" development_only="1"/>
+  <admin_navigation_entry navigation_id="setup" display_order="100" link="setup" icon="fa-sliders-h"/>
+</admin_navigation>

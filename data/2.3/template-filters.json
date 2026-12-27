@@ -1,0 +1,474 @@
+{
+  "kind": "template-filter",
+  "items": [
+    {
+      "id": "template-filter:XF:censor",
+      "addOn": "XF",
+      "nativeId": "censor",
+      "title": "censor",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterCensor",
+      "arguments": [
+        "$censorChar = null"
+      ]
+    },
+    {
+      "id": "template-filter:XF:count",
+      "addOn": "XF",
+      "nativeId": "count",
+      "title": "count",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterCount",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:currency",
+      "addOn": "XF",
+      "nativeId": "currency",
+      "title": "currency",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterCurrency",
+      "arguments": [
+        "$code = ''",
+        "$format = null",
+        "$showZero = true"
+      ]
+    },
+    {
+      "id": "template-filter:XF:de_camel",
+      "addOn": "XF",
+      "nativeId": "de_camel",
+      "title": "de_camel",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterDeCamel",
+      "arguments": [
+        "$glue = ' '"
+      ]
+    },
+    {
+      "id": "template-filter:XF:default",
+      "addOn": "XF",
+      "nativeId": "default",
+      "title": "default",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterDefault",
+      "arguments": [
+        "$defaultValue"
+      ]
+    },
+    {
+      "id": "template-filter:XF:email_display",
+      "addOn": "XF",
+      "nativeId": "email_display",
+      "title": "email_display",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterEmailDisplay",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:email_mask",
+      "addOn": "XF",
+      "nativeId": "email_mask",
+      "title": "email_mask",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterEmailMask",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:emoji",
+      "addOn": "XF",
+      "nativeId": "emoji",
+      "title": "emoji",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterEmoji",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:escape",
+      "addOn": "XF",
+      "nativeId": "escape",
+      "title": "escape",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterEscape",
+      "arguments": [
+        "$type = true"
+      ]
+    },
+    {
+      "id": "template-filter:XF:file_size",
+      "addOn": "XF",
+      "nativeId": "file_size",
+      "title": "file_size",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterFileSize",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:first",
+      "addOn": "XF",
+      "nativeId": "first",
+      "title": "first",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterFirst",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:for_attr",
+      "addOn": "XF",
+      "nativeId": "for_attr",
+      "title": "for_attr",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterForAttr",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:format",
+      "addOn": "XF",
+      "nativeId": "format",
+      "title": "format",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterFormat",
+      "arguments": [
+        "...$args"
+      ]
+    },
+    {
+      "id": "template-filter:XF:hex",
+      "addOn": "XF",
+      "nativeId": "hex",
+      "title": "hex",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterHex",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:host",
+      "addOn": "XF",
+      "nativeId": "host",
+      "title": "host",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterHost",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:htmlspecialchars",
+      "addOn": "XF",
+      "nativeId": "htmlspecialchars",
+      "title": "htmlspecialchars",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterHtmlspecialchars",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:ip",
+      "addOn": "XF",
+      "nativeId": "ip",
+      "title": "ip",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterIp",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:join",
+      "addOn": "XF",
+      "nativeId": "join",
+      "title": "join",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterJoin",
+      "arguments": [
+        "$join = ','"
+      ]
+    },
+    {
+      "id": "template-filter:XF:json",
+      "addOn": "XF",
+      "nativeId": "json",
+      "title": "json",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterJson",
+      "arguments": [
+        "$prettyPrint = false"
+      ]
+    },
+    {
+      "id": "template-filter:XF:last",
+      "addOn": "XF",
+      "nativeId": "last",
+      "title": "last",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterLast",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:nl2br",
+      "addOn": "XF",
+      "nativeId": "nl2br",
+      "title": "nl2br",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterNl2Br",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:nl2nl",
+      "addOn": "XF",
+      "nativeId": "nl2nl",
+      "title": "nl2nl",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterNl2Nl",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:number",
+      "addOn": "XF",
+      "nativeId": "number",
+      "title": "number",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterNumber",
+      "arguments": [
+        "$precision = 0"
+      ]
+    },
+    {
+      "id": "template-filter:XF:number_short",
+      "addOn": "XF",
+      "nativeId": "number_short",
+      "title": "number_short",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterNumberShort",
+      "arguments": [
+        "$precision = 0"
+      ]
+    },
+    {
+      "id": "template-filter:XF:numeric_keys_only",
+      "addOn": "XF",
+      "nativeId": "numeric_keys_only",
+      "title": "numeric_keys_only",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterNumericKeysOnly",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:pad",
+      "addOn": "XF",
+      "nativeId": "pad",
+      "title": "pad",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterPad",
+      "arguments": [
+        "$padChar",
+        "$length",
+        "$postPad = false"
+      ]
+    },
+    {
+      "id": "template-filter:XF:parens",
+      "addOn": "XF",
+      "nativeId": "parens",
+      "title": "parens",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterParens",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:pluck",
+      "addOn": "XF",
+      "nativeId": "pluck",
+      "title": "pluck",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterPluck",
+      "arguments": [
+        "$valueField",
+        "$keyField = null"
+      ]
+    },
+    {
+      "id": "template-filter:XF:preescaped",
+      "addOn": "XF",
+      "nativeId": "preescaped",
+      "title": "preescaped",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterPreEscaped",
+      "arguments": [
+        "$type = 'html'"
+      ]
+    },
+    {
+      "id": "template-filter:XF:raw",
+      "addOn": "XF",
+      "nativeId": "raw",
+      "title": "raw",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterRaw",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:replace",
+      "addOn": "XF",
+      "nativeId": "replace",
+      "title": "replace",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterReplace",
+      "arguments": [
+        "$from",
+        "$to = null"
+      ]
+    },
+    {
+      "id": "template-filter:XF:split",
+      "addOn": "XF",
+      "nativeId": "split",
+      "title": "split",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterSplit",
+      "arguments": [
+        "$delimiter = ','",
+        "$limit = PHP_INT_MAX"
+      ]
+    },
+    {
+      "id": "template-filter:XF:split_long",
+      "addOn": "XF",
+      "nativeId": "split_long",
+      "title": "split_long",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterSplitLong",
+      "arguments": [
+        "$breakLength",
+        "$inserter = null"
+      ]
+    },
+    {
+      "id": "template-filter:XF:strip_tags",
+      "addOn": "XF",
+      "nativeId": "strip_tags",
+      "title": "strip_tags",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterStripTags",
+      "arguments": [
+        "$allowableTags = null"
+      ]
+    },
+    {
+      "id": "template-filter:XF:substr",
+      "addOn": "XF",
+      "nativeId": "substr",
+      "title": "substr",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterSubstr",
+      "arguments": [
+        "$start = null",
+        "$length = null"
+      ]
+    },
+    {
+      "id": "template-filter:XF:to_lower",
+      "addOn": "XF",
+      "nativeId": "to_lower",
+      "title": "to_lower",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterToLower",
+      "arguments": [
+        "$type = 'strtolower'"
+      ]
+    },
+    {
+      "id": "template-filter:XF:to_upper",
+      "addOn": "XF",
+      "nativeId": "to_upper",
+      "title": "to_upper",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterToUpper",
+      "arguments": [
+        "$type = 'strtoupper'"
+      ]
+    },
+    {
+      "id": "template-filter:XF:url",
+      "addOn": "XF",
+      "nativeId": "url",
+      "title": "url",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterUrl",
+      "arguments": [
+        "$component = null",
+        "$fallback = ''"
+      ]
+    },
+    {
+      "id": "template-filter:XF:url_display",
+      "addOn": "XF",
+      "nativeId": "url_display",
+      "title": "url_display",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterUrlDisplay",
+      "arguments": [
+        "$component = null",
+        "$fallback = ''"
+      ]
+    },
+    {
+      "id": "template-filter:XF:urlencode",
+      "addOn": "XF",
+      "nativeId": "urlencode",
+      "title": "urlencode",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterUrlencode",
+      "arguments": []
+    },
+    {
+      "id": "template-filter:XF:zerofill",
+      "addOn": "XF",
+      "nativeId": "zerofill",
+      "title": "zerofill",
+      "description": null,
+      "newSince2314": false,
+      "method": "XF\\Template\\Templater::filterZeroFill",
+      "arguments": [
+        "$length = 3"
+      ]
+    }
+  ],
+  "missingPhrases": [],
+  "unresolved": []
+}

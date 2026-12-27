@@ -1,0 +1,238 @@
+{
+  "kind": "style-property",
+  "items": [
+    {
+      "id": "style-property:XF:avatar",
+      "addOn": "XF",
+      "nativeId": "avatar",
+      "title": "Avatars",
+      "description": "Avatars are graphical representations of users. Some users may upload their own images, while others will use the default letter-based imagery. Styling for both of these types is controlled here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:basic",
+      "addOn": "XF",
+      "nativeId": "basic",
+      "title": "Basic options",
+      "description": "Defines the location of various commonly-used assets etc.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:bbCode",
+      "addOn": "XF",
+      "nativeId": "bbCode",
+      "title": "BB code elements",
+      "description": "This section contains properties and options relating to BB codes used to style messages and other user-generated content.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:block",
+      "addOn": "XF",
+      "nativeId": "block",
+      "title": "Blocks",
+      "description": "Most content within XenForo is presented within a structure of 'blocks', which wrap content in a collection of HTML boxes, allowing very flexible styling. Settings controlling those boxes are located here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:borderSpacing",
+      "addOn": "XF",
+      "nativeId": "borderSpacing",
+      "title": "Borders and spacing",
+      "description": "Settings controlling the thickness and color of structural borders, as well as global settings for element spacing and padding.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:button",
+      "addOn": "XF",
+      "nativeId": "button",
+      "title": "Buttons",
+      "description": "Various text-button types are in use within XenForo but all share common styling properties, which are located here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:color",
+      "addOn": "XF",
+      "nativeId": "color",
+      "title": "Basic colors",
+      "description": "These settings define the colors that will be used throughout the system for specific content or structure types. For consistency and ease of editing, the colors used should come primarily from the Color Palette.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:content",
+      "addOn": "XF",
+      "nativeId": "content",
+      "title": "Content areas",
+      "description": "The styling for content areas, namely those areas on which dynamic information is presented, is controlled here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:dataList",
+      "addOn": "XF",
+      "nativeId": "dataList",
+      "title": "Data lists",
+      "description": "Data lists are used to display content organized into rows and columns (tabular content).",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:email",
+      "addOn": "XF",
+      "nativeId": "email",
+      "title": "Emails",
+      "description": "Basic settings for HTML email styling are included here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:fonts",
+      "addOn": "XF",
+      "nativeId": "fonts",
+      "title": "Typography",
+      "description": "Settings controlling the style and size of text within the system.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:footer",
+      "addOn": "XF",
+      "nativeId": "footer",
+      "title": "Footer",
+      "description": "The lower elements of public-facing pages are controlled here, including the footer background and text styling.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:form",
+      "addOn": "XF",
+      "nativeId": "form",
+      "title": "Forms",
+      "description": "Styling for form structural elements, such as form headers, label columns etc., as well as dimensions for elements within differing viewport sizes, are housed here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:headerNav",
+      "addOn": "XF",
+      "nativeId": "headerNav",
+      "title": "Header and navigation",
+      "description": "The upper elements of public-facing pages are controlled with these settings, including navigation tabs and the header logo.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:inlineMod",
+      "addOn": "XF",
+      "nativeId": "inlineMod",
+      "title": "Inline moderation",
+      "description": "Inline moderation allows moderators to take actions against multiple pieces of content simultaneously. It may also be exposed to members via systems like direct messages.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:input",
+      "addOn": "XF",
+      "nativeId": "input",
+      "title": "Inputs",
+      "description": "Individual form controls - primarily text boxes, are styled here, including focused and disabled variants.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:member",
+      "addOn": "XF",
+      "nativeId": "member",
+      "title": "Member profiles",
+      "description": "Elements for the special page on which the full information for a user is displayed are styled here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:menu",
+      "addOn": "XF",
+      "nativeId": "menu",
+      "title": "Popup menus",
+      "description": "Most popup menus within the system share common styling attributes, which are located here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:message",
+      "addOn": "XF",
+      "nativeId": "message",
+      "title": "Messages",
+      "description": "The various elements that combine to form the main message block, including the message itself, the user info block and the signature, are controlled here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:misc",
+      "addOn": "XF",
+      "nativeId": "misc",
+      "title": "Miscellaneous",
+      "description": "Various settings that don't fit elsewhere are included here, including badges, chips and animation parameters.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:nodeList",
+      "addOn": "XF",
+      "nativeId": "nodeList",
+      "title": "Node/forum list",
+      "description": "Specific styling elements for the hierarchical list of forums, pages etc. are included here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:overlay",
+      "addOn": "XF",
+      "nativeId": "overlay",
+      "title": "Overlays",
+      "description": "Common styling controls for the various overlays (windows of content that open over the top of the rest of the page) are found here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:page",
+      "addOn": "XF",
+      "nativeId": "page",
+      "title": "Page setup",
+      "description": "Settings related to the layout of pages and how they respond to different viewport sizes. Also styling for some universal elements.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:pageNav",
+      "addOn": "XF",
+      "nativeId": "pageNav",
+      "title": "Page numbers",
+      "description": "Controls the appearance of controls used to jump to numbered pages.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:palette",
+      "addOn": "XF",
+      "nativeId": "palette",
+      "title": "Color palette",
+      "description": "This defines the base set of colors that your site will use. Specific usages of these colors can be defined within individual groups.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:rte",
+      "addOn": "XF",
+      "nativeId": "rte",
+      "title": "Rich text editor",
+      "description": "The rich text (or WYSIWYG) editor is the preferred method of entering text for messages posted to the forum. Various parts of the editor can be styled with the settings in this group.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:tab",
+      "addOn": "XF",
+      "nativeId": "tab",
+      "title": "Tabs",
+      "description": "Standalone tabs - those that are not part of the main page navigation, are controlled here.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XF:tooltip",
+      "addOn": "XF",
+      "nativeId": "tooltip",
+      "title": "Tooltips",
+      "description": "Tooltips are (usually) small hints that appear when the mouse pointer hovers over page elements that may require additional information to convey their purpose or content.",
+      "newSince2314": false
+    },
+    {
+      "id": "style-property:XFMG:xfmgAppearance",
+      "addOn": "XFMG",
+      "nativeId": "xfmgAppearance",
+      "title": "XFMG: Appearance",
+      "description": "A number of properties to control the appearance of XenForo Media Gallery",
+      "newSince2314": false
+    }
+  ],
+  "missingPhrases": []
+}

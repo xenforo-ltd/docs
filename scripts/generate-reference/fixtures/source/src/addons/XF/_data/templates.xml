@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+  <template type="admin" title="helper_criteria" version_id="2030010"><![CDATA[<xf:option name="user_criteria[is_banned][rule]" value="is_banned" selected="{$criteria.is_banned}"
+	label="{{ phrase('user_is_banned') }}"/>
+<xf:option name="page_criteria[tab][rule]" value="tab" selected="{$criteria.tab}"
+	label="{{ phrase('selected_navigation_tab_id_is:') }}">
+	<xf:textbox name="page_criteria[tab][data][id]" value="{$criteria.tab.id}" />
+</xf:option>]]></template>
+  <template type="admin" title="option_template_activitySummaryEmail" version_id="2030010"><![CDATA[<xf:checkboxrow label="{$option.title}">
+	<xf:option name="{$inputName}[enabled]" selected="$option.option_value.enabled" label="{$option.title}">
+		<xf:dependent>
+			<dl class="inputLabelPair">
+				<dt><label for="{$inputName}_min">{{ phrase('inactive_for:') }}</label></dt>
+				<dd>
+					<div class="inputGroup">
+						<xf:numberbox name="{$inputName}[last_activity_min_days]" min="1"
+							value="{{ ($option.option_value.enabled ? $option.option_value.last_activity_min_days : 14) }}" />
+						<span class="inputGroup-text">{{ phrase('days') }}</span>
+					</div>
+				</dd>
+			</dl>
+			<xf:radio name="{$inputName}[format]" value="{$option.option_value.format}">
+				<xf:option value="html"><xf:label>HTML <a href="https://example.com/">{{ phrase('(beta)') }}</a></xf:label><xf:hint>A hint</xf:hint></xf:option>
+				<xf:option label="Nothing" />
+			</xf:radio>
+		</xf:dependent>
+	</xf:option>
+</xf:checkboxrow>
+<xf:hiddenval name="{$inputName}[last_sent]">1</xf:hiddenval>]]></template>
+  <template type="admin" title="option_template_minMax" version_id="2030010"><![CDATA[<xf:formrow label="{$option.title}">
+	<div class="inputGroup">
+		<xf:numberbox name="{$inputName}[min]" placeholder="Minimum" />
+		<span class="inputGroup-text">-</span>
+		<xf:numberbox name="{$inputName}[max]" placeholder="Maximum" />
+	</div>
+</xf:formrow>]]></template>
+  <template type="admin" title="other" version_id="2030010"><![CDATA[nothing]]></template>
+</templates>

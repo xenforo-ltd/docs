@@ -43,6 +43,12 @@ jobs:
           cache: true
           require-lockfile: true
 
+      - name: Check that the docs cover every inventory item
+        run: pnpm check:coverage
+
+      - name: Check that every old URL redirects
+        run: pnpm check:redirects
+
       - name: Build website
         run: pnpm build
 

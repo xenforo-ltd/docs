@@ -1,2 +1,5 @@
-.github/
+# Generated from static/api/openapi.json
 docs/api/
+
+# Page templates, whose TODO markers are deliberate
+.github/templates/

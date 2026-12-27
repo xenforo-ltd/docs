@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<option_groups>
+  <group group_id="basicBoard" display_order="20" debug_only="0"/>
+  <group group_id="debug" display_order="900" debug_only="1"/>
+</option_groups>
