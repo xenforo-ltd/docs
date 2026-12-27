@@ -64,6 +64,7 @@ Each template you customize is one more to check after an upgrade, so see first 
 ## Related
 
 - [Edit a template](../../running/appearance/styles/templates/edit-a-template.md)
+- [Edit a style as files](../../running/appearance/styles/edit-a-style-as-files.md): work on templates in your own code editor, on a self-hosted board
 - [Search templates](../../running/appearance/styles/templates/search-templates.md)
 - [Revert a template](../../running/appearance/styles/templates/revert-a-template.md)
 - [Merge outdated templates](../../running/appearance/styles/templates/merge-outdated-templates.md)

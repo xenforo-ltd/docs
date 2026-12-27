@@ -32,7 +32,7 @@ sidebar_position: 2
 This page is for self-hosted boards. If your board is on XenForo Cloud, you can skip it.
 :::
 
-The `xf` commands install, upgrade and maintain XenForo and its add-ons. Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
+The `xf` commands install, upgrade and maintain XenForo and its add-ons. Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. These commands aren't part of the [XenForo CLI](../../../devs/xenforo-cli/index.md), a separate tool that's also named `xf`. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
 
 <!-- generated:start -->
 

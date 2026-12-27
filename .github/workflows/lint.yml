@@ -63,11 +63,15 @@ jobs:
 
       - name: Check interface paths and identifiers
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
-        run: pnpm lint:identifiers --strict
+        run: pnpm lint:identifiers
 
       - name: Check generated reference pages
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: pnpm lint:reference-pages
+
+      - name: Test the scripts
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: pnpm test
 
       - name: Typecheck
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}

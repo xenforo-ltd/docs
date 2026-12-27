@@ -13,7 +13,7 @@ These docs are for PHP developers who extend XenForo, and for anyone who connect
 
 ## Build an add-on
 
-An [add-on](../manual/concepts/board/add-ons.md) changes what XenForo does without editing its files. If you haven't made one before, start with these:
+An [add-on](../manual/concepts/board/add-ons.md) changes what XenForo does without editing its files. If you haven't made one before, [get started](./get-started/index.md) with these:
 
 1. [Set up a development environment](./get-started/set-up-a-development-environment.md)
 2. [Turn on development mode](./get-started/turn-on-development-mode.md)
@@ -21,6 +21,7 @@ An [add-on](../manual/concepts/board/add-ons.md) changes what XenForo does witho
 
 If you have, go to the part you need:
 
+- [The XenForo CLI](./xenforo-cli/index.md): a tool that creates and runs boards on your own computer
 - [Guides](./guides/index.md): steps for one task, such as adding a page, an option or a widget
 - [Add-on development concepts](./concepts/index.md): how XenForo's code works, and why
 - [Developer reference](./reference/index.md): code events, commands, column types and other lists to look things up in
@@ -30,6 +31,7 @@ If you have, go to the part you need:
 
 You don't need an add-on to read or change a board's data from outside it:
 
+- [The REST API](./rest-api/index.md): how requests, keys, scopes and results work
 - [Make your first API request](./rest-api/make-your-first-api-request.md): create a key and call the REST API
 - [Call the API with OAuth2](./rest-api/call-the-api-with-oauth2.md): act for members who give your app access
 - [Receive webhooks](./rest-api/receive-webhooks.md): have the board tell your software when something happens

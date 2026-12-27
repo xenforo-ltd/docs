@@ -76,10 +76,9 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
 - `pnpm build`: production build into `build/`. Fails on broken links and
   anchors.
 - `pnpm lint`: every lint check (ESLint, Prettier, remark with the prose rule,
-  cspell, tsc, coverage, redirect and identifier reports, generated reference
-  pages).
+  cspell, tsc, coverage, redirects, identifiers, generated reference pages).
 - `pnpm fix`: fix formatting and lint issues where it can.
-- `pnpm check:coverage`: the strict coverage check (see [Checks](#checks)).
+- `pnpm check:coverage`: the coverage check (see [Checks](#checks)).
 - `pnpm test`: tests for `scripts/` (`node --test scripts/`).
 - `pnpm generate:reference --source <checkout>`: regenerate `data/2.3/` from a
   local checkout of the XenForo source. The checkout needs the `2314` tag, which
@@ -193,24 +192,22 @@ reply, never in a pull request or the repository.
 
 ## Checks
 
-- `pnpm lint` and `pnpm build` must pass before you finish.
+- `pnpm lint`, `pnpm test` and `pnpm build` must pass before you finish.
 - **Coverage check** (`pnpm check:coverage`): fails when an inventory item has
   no home page or more than one, when a page's `covers` names an id that isn't
   in the inventory, or when a page has no `type` or one that isn't a page type.
-  Only pages with a page type count as homes. `pnpm lint` runs it as a report
-  (`pnpm lint:coverage`) until every page is written.
+  Only pages with a page type count as homes.
 - **Redirect check** (`pnpm check:redirects`): fails when a URL in
   `data/old-urls.txt` is neither a page nor in a page's `replaces`, when two
   pages replace the same URL, or when a `replaces` entry isn't a URL path. The
   home page, `/search` and `/api` URLs count as served. `pnpm build` ends by
   writing `build/_redirects` from every page's `replaces`, with and without a
-  trailing slash, and `pnpm lint` runs the check as a report
-  (`pnpm lint:redirects`) until every page is written.
+  trailing slash. It repeats the check, and also fails when an old `/api` URL
+  isn't in the generated API reference.
 - **Identifier check** (`pnpm lint:identifiers`): finds admin control panel
   paths and identifiers on the written pages that aren't in `data/2.3/`, so a
   renamed or removed one shows up when the data is regenerated. It skips stubs
-  and generated blocks. It prints what it finds and passes; `--strict` makes it
-  fail. In the developer docs, ids that start with `demo` are the examples'
+  and generated blocks. In the developer docs, ids that start with `demo` are the examples'
   own. When a finding is right on the page but can't be in the data, add it to
   `ALLOWED_PATHS` or `ALLOWED_NAMES` in `scripts/check-identifiers.mjs`, with
   the reason. It checks:

@@ -136,6 +136,36 @@ describe("buildRedirects", () => {
     assert.deepEqual(result.unmapped, ["/apis"]);
   });
 
+  it("checks API URLs against the generated reference when asked", (t) => {
+    const result = buildRedirects({
+      checkApi: true,
+      ...fixture(
+        t,
+        {
+          "a.md": replacing("/api/get-me", "/api/removed"),
+          "api/xenforo-api.info.mdx": page({ id: "xenforo-api", slug: "/api" }),
+          "api/get-me.api.mdx": page({ id: "get-me" }),
+          "api/index.tag.mdx": page({ id: "index" }),
+          "api/schemas/node.schema.mdx": page({ id: "node" }),
+        },
+        [
+          "/api",
+          "/api/get-me",
+          "/api/gone",
+          "/api/index",
+          "/api/removed",
+          "/api/schemas/node",
+        ],
+      ),
+    });
+
+    assert.deepEqual(result.lines, [
+      "/api/removed /a 301",
+      "/api/removed/ /a 301",
+    ]);
+    assert.deepEqual(result.unmapped, ["/api/gone"]);
+  });
+
   it("derives each page's URL as Docusaurus does", (t) => {
     const pages = {
       "index.md": "/",

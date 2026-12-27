@@ -13,6 +13,8 @@ import { pageGroup } from "./options.mjs";
 
 const ADMIN_PANEL = "docs/manual/running/system/admin-control-panel/index.md";
 const CONFIG_SETTINGS = "docs/devs/guides/development-tools/config-settings.md";
+const DESIGNER_MODE =
+  "docs/manual/running/appearance/styles/edit-a-style-as-files.md";
 const COMMAND_LINE =
   "docs/manual/installing/command-line/use-the-command-line.md";
 const DEVELOPMENT_MODE = "docs/devs/concepts/add-ons/development-mode.md";
@@ -66,7 +68,7 @@ const CONCEPTS = {
 const PAGE_CONCEPTS = [
   {
     test: /^docs\/manual\/reference\/commands\/xf-designer\.md$/u,
-    pages: [CONFIG_SETTINGS],
+    pages: [DESIGNER_MODE, CONFIG_SETTINGS],
   },
   {
     test: /^docs\/devs\/reference\/commands\/xf-dev\//u,
@@ -337,7 +339,7 @@ On XenForo Cloud, **Send activity summary email** runs at a time of day set for 
         : `The ${owner} add-on adds these commands, for administrators of the server.`;
       const designer =
         file === "xf-designer"
-          ? ` They work only when \`$config['designer']['enabled']\` is \`true\` in \`src/config.php\`: see ${link(CONFIG_SETTINGS, context.page(CONFIG_SETTINGS).title)}.`
+          ? ` ${link(DESIGNER_MODE, context.page(DESIGNER_MODE).title)} has the steps. They work only when \`$config['designer']['enabled']\` is \`true\` in \`src/config.php\`: see ${link(CONFIG_SETTINGS, context.page(CONFIG_SETTINGS).title)}.`
           : "";
       return `${isDevs ? "" : SERVER_PAGE}${group}${designer} Run them on your server from the folder XenForo is installed in; ${link(COMMAND_LINE, context.page(COMMAND_LINE).title)} explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.`;
     }

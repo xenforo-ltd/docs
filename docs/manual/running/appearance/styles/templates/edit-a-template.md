@@ -53,6 +53,7 @@ If an add-on's feature disappears from the page, your change may have removed th
 ## Related
 
 - [Add a template](./add-a-template.md)
+- [Edit a style as files](../edit-a-style-as-files.md): use your own code editor, on a self-hosted board
 - [Add custom CSS to a style](../add-custom-css.md): for changes that need only CSS
 - [Merge outdated templates](./merge-outdated-templates.md): what to do with your copy after an upgrade
 - [Customize a phrase](../../languages/customize-a-phrase.md): to change wording rather than layout

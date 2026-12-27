@@ -47,6 +47,7 @@ Before you open the pull request, run the checks:
 
 ```sh
 pnpm lint
+pnpm test
 pnpm build
 ```
 

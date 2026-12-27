@@ -3418,6 +3418,19 @@
       "batch": "running-28"
     },
     {
+      "path": "docs/manual/running/appearance/styles/edit-a-style-as-files.md",
+      "url": "/manual/running/appearance/styles/edit-a-style-as-files",
+      "title": "Edit a style as files",
+      "description": "Turn on designer mode to edit a style's templates in your own code editor and keep them under version control.",
+      "type": "how-to",
+      "section": "running/appearance/styles",
+      "covers": [],
+      "replaces": [
+        "/devs/designing-styles"
+      ],
+      "batch": "running-46"
+    },
+    {
       "path": "docs/manual/running/appearance/styles/templates/index.md",
       "url": "/manual/running/appearance/styles/templates",
       "title": "Templates in a style",
@@ -14225,9 +14238,7 @@
         "cli:XF:xf-designer:sync-templates",
         "cli:XF:xf-designer:touch-template"
       ],
-      "replaces": [
-        "/devs/designing-styles"
-      ],
+      "replaces": [],
       "batch": "reference-17"
     },
     {
@@ -14457,7 +14468,7 @@
       "path": "docs/devs/get-started/set-up-a-development-environment.md",
       "url": "/devs/get-started/set-up-a-development-environment",
       "title": "Set up a development environment",
-      "description": "Install a private copy of XenForo on your own computer, with Docker or your own web server, to build and test add-ons on.",
+      "description": "Install a private copy of XenForo on your own computer, with the XenForo CLI or your own web server, to build and test add-ons on.",
       "type": "how-to",
       "section": "get-started",
       "covers": [
@@ -14468,13 +14479,7 @@
         "/devs/appendix/cli",
         "/devs/appendix/linux-dev",
         "/devs/appendix/macos-dev",
-        "/devs/appendix/windows-dev",
-        "/devs/xenforo-cli",
-        "/devs/xenforo-cli/account-and-licenses",
-        "/devs/xenforo-cli/add-on-development",
-        "/devs/xenforo-cli/environments",
-        "/devs/xenforo-cli/install",
-        "/devs/xenforo-cli/troubleshooting"
+        "/devs/appendix/windows-dev"
       ],
       "batch": "devs-01"
     },
@@ -14504,6 +14509,72 @@
         "/devs/lets-build-an-add-on"
       ],
       "batch": "devs-01"
+    },
+    {
+      "path": "docs/devs/xenforo-cli/index.md",
+      "url": "/devs/xenforo-cli",
+      "title": "The XenForo CLI",
+      "description": "What the xf command line tool does, how it runs XenForo on your own computer, and how it differs from cmd.php.",
+      "type": "explanation",
+      "section": "xenforo-cli",
+      "covers": [],
+      "replaces": [],
+      "batch": "devs-37"
+    },
+    {
+      "path": "docs/devs/xenforo-cli/install.md",
+      "url": "/devs/xenforo-cli/install",
+      "title": "Install and update the XenForo CLI",
+      "description": "Install a container app and the xf tool on macOS, Windows or Linux, then keep the tool up to date or remove it.",
+      "type": "how-to",
+      "section": "xenforo-cli",
+      "covers": [],
+      "replaces": [],
+      "batch": "devs-37"
+    },
+    {
+      "path": "docs/devs/xenforo-cli/account-and-licenses.md",
+      "url": "/devs/xenforo-cli/account-and-licenses",
+      "title": "Log in and download XenForo",
+      "description": "Connect the xf tool to your XenForo customer account, list your licenses, and download XenForo and official add-ons.",
+      "type": "how-to",
+      "section": "xenforo-cli",
+      "covers": [],
+      "replaces": [],
+      "batch": "devs-37"
+    },
+    {
+      "path": "docs/devs/xenforo-cli/environments.md",
+      "url": "/devs/xenforo-cli/environments",
+      "title": "Create and manage environments",
+      "description": "Create a XenForo board on your own computer with xf init, open it, run commands in it, change its settings, and upgrade or remove it.",
+      "type": "how-to",
+      "section": "xenforo-cli",
+      "covers": [],
+      "replaces": [],
+      "batch": "devs-37"
+    },
+    {
+      "path": "docs/devs/xenforo-cli/add-on-development.md",
+      "url": "/devs/xenforo-cli/add-on-development",
+      "title": "Develop add-ons with the XenForo CLI",
+      "description": "Step through code with Xdebug, try a change on a separate copy of your board, and build a release with the xf tool.",
+      "type": "how-to",
+      "section": "xenforo-cli",
+      "covers": [],
+      "replaces": [],
+      "batch": "devs-37"
+    },
+    {
+      "path": "docs/devs/xenforo-cli/troubleshooting.md",
+      "url": "/devs/xenforo-cli/troubleshooting",
+      "title": "The XenForo CLI isn't working",
+      "description": "Fix xf commands that stop with an error, a login that doesn't finish, a board that doesn't open, and builds that fail.",
+      "type": "troubleshooting",
+      "section": "xenforo-cli",
+      "covers": [],
+      "replaces": [],
+      "batch": "devs-37"
     },
     {
       "path": "docs/devs/guides/index.md",

@@ -30,6 +30,7 @@ If you do edit templates, work in a [child style](../../../../concepts/styles-an
 
 - [Edit a template](./edit-a-template.md)
 - [Add a template](./add-a-template.md): for code that you want to use in several places
+- [Edit a style as files](../edit-a-style-as-files.md): use your own code editor instead of the admin control panel, on a self-hosted board
 
 ## Check or undo your changes
 

@@ -39,7 +39,7 @@ Run these commands on the server that hosts your board, over SSH, from your home
 1. Export the database. The command asks for the database password.
 
    ```bash
-   mysqldump --single-transaction --no-tablespaces -h <database-host> -u <database-user> -p <database-name> > board.sql
+   mysqldump --single-transaction --no-tablespaces --default-character-set=utf8mb4 -h <database-host> -u <database-user> -p <database-name> > board.sql
    ```
 
    It prints nothing else when it succeeds, apart from a possible warning such as "Deprecated program name". On some MariaDB servers the command is named `mariadb-dump`.

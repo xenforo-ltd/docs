@@ -1,8 +1,9 @@
 // Redirects the old URLs to the pages that replace them:
-// node scripts/build-redirects.mjs [--strict] [--out <file>] [--docs <dir>] [--old-urls <file>]
+// node scripts/build-redirects.mjs [--strict] [--out <file>] [--docs <dir>] [--old-urls <file>] [--check-api]
 // --out writes a Cloudflare `_redirects` file. By default findings are only
-// printed. With --strict, any finding fails.
-import { readFileSync, writeFileSync } from "node:fs";
+// printed. With --strict, any finding fails. --check-api needs the generated API
+// reference in `docs/api/`, as in a build; without it, every `/api` URL passes.
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
@@ -44,14 +45,42 @@ const URL_PATH = /^\/[\w.~%/-]*$/;
 const NUMBER_PREFIX = /(?:^|\/)\d+\s*[-_.]+\s*[^-_.\d\s]/;
 
 /**
- * URLs the site serves without a page under `docs/`: the home page, the search
- * page and the generated API reference.
+ * The URLs of the API reference that a build generates in `docs/api/`.
+ *
+ * @param {string} docsDir
+ * @returns {Set<string>}
+ */
+function listApiUrls(docsDir) {
+  const apiDir = path.join(docsDir, "api");
+
+  return new Set(
+    readdirSync(apiDir, { recursive: true, encoding: "utf8" })
+      .map((file) => file.split(path.sep).join("/"))
+      .filter((file) => file.endsWith(".mdx"))
+      .map((file) =>
+        pageUrl(
+          `api/${file}`,
+          readFrontMatter(readFileSync(path.join(apiDir, file), "utf8")),
+        ),
+      ),
+  );
+}
+
+/**
+ * Whether the site serves a URL without a page of ours: the home page, the
+ * search page or the generated API reference. Without a list of the reference's
+ * URLs, every `/api` URL counts.
  *
  * @param {string} url
+ * @param {Set<string> | null} apiUrls
  * @returns {boolean}
  */
-function isKept(url) {
-  return url === "/" || url === "/search" || /^\/api(\/|$)/.test(url);
+function isKept(url, apiUrls) {
+  return (
+    url === "/" ||
+    url === "/search" ||
+    (apiUrls ? apiUrls.has(url) : /^\/api(\/|$)/.test(url))
+  );
 }
 
 /**
@@ -81,15 +110,16 @@ function pageUrl(page, { slug, id }) {
 }
 
 /**
- * @param {{ docsDir: string, oldUrlsPath: string }} paths
+ * @param {{ docsDir: string, oldUrlsPath: string, checkApi?: boolean }} options
  * @returns {Redirects}
  */
-export function buildRedirects({ docsDir, oldUrlsPath }) {
+export function buildRedirects({ docsDir, oldUrlsPath, checkApi = false }) {
   const oldUrls = readFileSync(oldUrlsPath, "utf8")
     .split("\n")
     .filter((line) => line.trim())
     .map((line) => normalizeUrl(line.trim()));
 
+  const apiUrls = checkApi ? listApiUrls(docsDir) : null;
   /** @type {Set<string>} */
   const served = new Set();
   /** @type {Map<string, Map<string, string>>} Old URL to page to new URL. */
@@ -157,7 +187,7 @@ export function buildRedirects({ docsDir, oldUrlsPath }) {
   )) {
     if (pages.size > 1) {
       conflicts.push({ url: old, pages: [...pages.keys()] });
-    } else if (!served.has(old) && !isKept(old)) {
+    } else if (!served.has(old) && !isKept(old, apiUrls)) {
       for (const url of pages.values()) {
         if (URL_PATH.test(url)) {
           // Cloudflare matches the path exactly, so each form needs a rule.
@@ -176,7 +206,7 @@ export function buildRedirects({ docsDir, oldUrlsPath }) {
   return {
     lines,
     unmapped: oldUrls.filter(
-      (url) => !served.has(url) && !replaced.has(url) && !isKept(url),
+      (url) => !served.has(url) && !replaced.has(url) && !isKept(url, apiUrls),
     ),
     conflicts,
     invalid,
@@ -190,6 +220,7 @@ function main(args) {
     args,
     options: {
       strict: { type: "boolean", default: false },
+      "check-api": { type: "boolean", default: false },
       out: { type: "string" },
       docs: { type: "string", default: path.join(root, "docs") },
       "old-urls": {
@@ -201,6 +232,7 @@ function main(args) {
   const { lines, unmapped, conflicts, invalid } = buildRedirects({
     docsDir: values.docs,
     oldUrlsPath: values["old-urls"],
+    checkApi: values["check-api"],
   });
 
   if (values.out) {

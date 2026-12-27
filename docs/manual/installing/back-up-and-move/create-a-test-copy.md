@@ -21,7 +21,7 @@ The copy starts with your live board's settings, so it would email real members 
 ## Before you start
 
 - [Back up your board](./back-up.md). You make the copy from this backup.
-- Choose a place for the copy: a subdomain such as `test.example.com` with its own folder, or a computer that meets the [server requirements](../install/server-requirements.md).
+- Choose a place for the copy: a subdomain such as `test.example.com` with its own folder, or a computer that meets the [server requirements](../install/server-requirements.md). To run the copy on your own computer without setting up a web server, [use the XenForo CLI](../../../devs/xenforo-cli/environments.md#use-existing-files), a command line tool. That page has its own steps for making the copy. Then come back here to [disconnect it from other services](#disconnect-it-from-other-services).
 - Create a new, empty database, with a database user who can use only that database. The copy then can't change your live one.
 - Protect the copy's address with a password in your host's control panel or web server ([Apache](https://httpd.apache.org/docs/2.4/howto/auth.html), [nginx](https://nginx.org/en/docs/http/ngx_http_auth_basic_module.html)). The [license agreement](https://xenforo.com/license-agreement/) allows extra installations for testing only if they're password protected, at an address that makes the purpose clear, and open only to you and your staff.
 
@@ -86,5 +86,6 @@ Check that you're deleting the test copy. Deleting your live board's folder or d
 ## Related
 
 - [Upgrades](../upgrade/index.md)
+- [Create and manage environments](../../../devs/xenforo-cli/environments.md): run a copy on your own computer with the XenForo CLI
 - [Set up a development environment](../../../devs/get-started/set-up-a-development-environment.md): for writing add-ons
 - [Restore your board from a backup](./restore.md)

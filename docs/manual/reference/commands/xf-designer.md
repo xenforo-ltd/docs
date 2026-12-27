@@ -18,8 +18,7 @@ covers:
   - cli:XF:xf-designer:revert-template
   - cli:XF:xf-designer:sync-templates
   - cli:XF:xf-designer:touch-template
-replaces:
-  - /devs/designing-styles
+replaces: []
 verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
@@ -28,7 +27,7 @@ sidebar_position: 3
 This page is for self-hosted boards. If your board is on XenForo Cloud, you can skip it.
 :::
 
-The `xf-designer` commands turn on designer mode for a style, and copy its templates and style properties between the database and files. They're for people who build styles in their own editor. They work only when `$config['designer']['enabled']` is `true` in `src/config.php`: see [Development settings in config.php](../../../devs/guides/development-tools/config-settings.md). Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
+The `xf-designer` commands turn on designer mode for a style, and copy its templates and style properties between the database and files. They're for people who build styles in their own editor. [Edit a style as files](../../running/appearance/styles/edit-a-style-as-files.md) has the steps. They work only when `$config['designer']['enabled']` is `true` in `src/config.php`: see [Development settings in config.php](../../../devs/guides/development-tools/config-settings.md). Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
 
 <!-- generated:start -->
 
@@ -236,6 +235,7 @@ php cmd.php xf-designer:touch-template [options] <designer-mode> <template>
 
 ## Related
 
+- [Edit a style as files](../../running/appearance/styles/edit-a-style-as-files.md)
 - [Development settings in config.php](../../../devs/guides/development-tools/config-settings.md)
 - [Use the command line tools](../../installing/command-line/use-the-command-line.md)
 - [Command line commands](./index.md)

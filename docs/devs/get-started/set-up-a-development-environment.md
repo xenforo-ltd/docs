@@ -1,6 +1,6 @@
 ---
 title: Set up a development environment
-description: Install a private copy of XenForo on your own computer, with Docker or your own web server, to build and test add-ons on.
+description: Install a private copy of XenForo on your own computer, with the XenForo CLI or your own web server, to build and test add-ons on.
 type: how-to
 covers:
   - concept:XF:development-environment
@@ -10,12 +10,6 @@ replaces:
   - /devs/appendix/linux-dev
   - /devs/appendix/macos-dev
   - /devs/appendix/windows-dev
-  - /devs/xenforo-cli
-  - /devs/xenforo-cli/account-and-licenses
-  - /devs/xenforo-cli/add-on-development
-  - /devs/xenforo-cli/environments
-  - /devs/xenforo-cli/install
-  - /devs/xenforo-cli/troubleshooting
 verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
@@ -31,16 +25,16 @@ To build an [add-on](../../manual/concepts/board/add-ons.md), you need a copy of
 
 Choose one of these:
 
-- **[The XenForo CLI](#with-the-xenforo-cli)** creates the web server, database and board for you in Docker.
+- **[The XenForo CLI](#with-the-xenforo-cli)** creates the web server, database and board for you, in containers.
 - **[Your own web server](#with-your-own-web-server)** suits you if you already run PHP and MySQL on your computer.
 
 ### With the XenForo CLI
 
-The [XenForo CLI](https://github.com/xenforo-ltd/cli) is a separate command line tool, `xf`, for license holders. It downloads XenForo with your customer account and runs it in Docker.
+The [XenForo CLI](../xenforo-cli/index.md) is a separate command line tool, `xf`, for license holders. It downloads XenForo with your customer account, and runs it in containers: ready-made systems that a container app runs on your computer.
 
-1. Install Docker with the Compose plugin, and start it.
+1. [Install a container app](../xenforo-cli/install.md#requirements), and start it. On macOS, we recommend [OrbStack](https://orbstack.dev/).
 
-2. Install the tool. On macOS or Linux, use Homebrew:
+2. Install the tool. On macOS, use Homebrew:
 
    ```bash
    brew install xenforo-ltd/tap/xf-cli
@@ -52,11 +46,19 @@ The [XenForo CLI](https://github.com/xenforo-ltd/cli) is a separate command line
    winget install XenForo.CLI
    ```
 
+   Then open a new terminal window, so that it finds the `xf` command.
+
+   On Linux, [install it from an archive](../xenforo-cli/install.md#install-from-an-archive).
+
 3. Log in to your customer account:
 
    ```bash
    xf auth login
    ```
+
+   :::danger
+   If you've already made a board with the tool in a folder of the same name, even in a different place, the next command erases that board's database. Use a folder name you haven't used before.
+   :::
 
 4. Create the board in a new folder:
 
@@ -64,13 +66,13 @@ The [XenForo CLI](https://github.com/xenforo-ltd/cli) is a separate command line
    xf init ./my-project
    ```
 
-   The command asks which license, products and XenForo version to use, and for the username, password and email address of the administrator account to create. Then it downloads XenForo, starts the environment, installs the board and prints its address.
+   The command asks which license, products and XenForo version to use, and for the username, password and email address of the administrator account to create. Then it downloads XenForo, starts the containers, installs the board and prints its address.
 
-Run other `xf` commands from the new folder. `xf down` stops the environment and `xf up` starts it again. The tool passes any command it doesn't recognize to XenForo's own `cmd.php`, so where these docs say `php cmd.php xf-addon:create`, run `xf xf-addon:create`.
+The new board and its containers are called an environment. Run other `xf` commands from its folder. `xf down` stops the environment and `xf up` starts it again. The tool passes any command it doesn't recognize to XenForo's own `cmd.php`, so where these docs say `php cmd.php xf-addon:create`, run `xf xf-addon:create`.
 
-[Development mode](../concepts/add-ons/development-mode.md) is already on in this environment. Put your own settings in `src/config.override.php`, not `src/config.php`.
+[Development mode](../concepts/add-ons/development-mode.md) is already on in this environment. Put your own settings in `src/config.override.php`, not `src/config.php`. To change the PHP version or open the test mailbox, see [Create and manage environments](../xenforo-cli/environments.md).
 
-The environment uses predictable passwords, so don't make it reachable from the internet. If something doesn't work, run `xf doctor`.
+The environment uses predictable passwords, so don't make it reachable from the internet. If something doesn't work, see [The XenForo CLI isn't working](../xenforo-cli/troubleshooting.md).
 
 ### With your own web server
 
@@ -129,5 +131,6 @@ This command permanently deletes the board's database. You can't get it back.
 ## Related
 
 - [Build your first add-on](./build-your-first-add-on.md): try out your new environment
+- [Develop add-ons with the XenForo CLI](../xenforo-cli/add-on-development.md): use a debugger, and try changes on a separate copy of the board
 - [Set up IDE helpers](../guides/development-tools/set-up-ide-helpers.md): code completion for XenForo's classes
 - [Development settings in config.php](../guides/development-tools/config-settings.md): every setting for developers

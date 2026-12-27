@@ -37,6 +37,7 @@ Use these when no style property does what you want.
 - [Upload an image for a style](./upload-a-style-image.md): for use in your CSS or templates
 - [Set a style's asset locations](./set-a-styles-asset-locations.md): where the style's image files are kept
 - [Templates in a style](./templates/index.md): change the HTML of the [templates](../../../concepts/styles-and-languages/templates.md) that pages are built from
+- [Edit a style as files](./edit-a-style-as-files.md): use your own code editor and version control, on a self-hosted board
 
 ## Add, share or remove a style
 
