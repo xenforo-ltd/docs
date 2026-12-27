@@ -9,12 +9,12 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
-A [direct message](./index.md) is a private conversation with one or more members that you choose. Send one when what you have to say isn't for everyone who reads the forums. You need the **Start direct messages** [permission](../../concepts/groups-and-permissions/permissions.md), which registered members have on a new board.
+A [direct message](./index.md) is a private conversation with one or more members that you choose. Send one when what you have to say isn't for everyone who reads the forums. You need the **Start direct messages** [permission](../../concepts/groups-and-permissions/permissions.md), which registered members have by default.
 
 ## Before you start
 
 - You need to be logged in.
-- The board limits how many people you can include. On a new board, it's five besides you for most members.
+- The board limits how many people you can include. By default, it's five besides you for most members.
 - Members [choose who can send them direct messages](../settings/control-your-privacy.md), so you may not be able to write to everyone.
 
 ## Steps
@@ -24,7 +24,7 @@ A [direct message](./index.md) is a private conversation with one or more member
 3. Enter a title. Everyone in the conversation sees it.
 4. Write your message. [The message editor](../editor/index.md) covers formatting and links. If there's an **Attach files** button, you can [add files](../editor/attach-files.md).
 5. Choose the options you want. Both are off unless you select them, and you can [change them later](./edit-and-react.md):
-   - **Allow anyone in the direct message to invite others**: the other participants can add people, who then see the whole conversation. Without it, only you can, apart from members with the **Always invite participants to direct messages** permission, such as administrators on a new board.
+   - **Allow anyone in the direct message to invite others**: the other participants can add people, who then see the whole conversation. Without it, only you can, apart from members with the **Always invite participants to direct messages** permission, which administrators have by default.
    - **Lock direct message (no responses will be allowed)**: nobody can reply, including you. Use it for an announcement.
 6. Select **Send direct message**.
 
@@ -40,7 +40,7 @@ If it isn't sent, the board says why:
 | --- | --- |
 | "The following recipients could not be found:" | Check the spelling of the names it lists. |
 | "You may not send a direct message to the following recipients:" | Remove the names it lists. Their privacy settings, or the board, don't let you write to them. |
-| "You must wait at least 60 seconds before performing this action.", or another number of seconds | Wait, then send it again. On a new board, most members have to leave three minutes between new direct messages. |
+| "You must wait at least 60 seconds before performing this action.", or another number of seconds | Wait, then send it again. By default, most members have to leave three minutes between new direct messages. |
 
 ## Undo the change
 

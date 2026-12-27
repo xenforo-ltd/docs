@@ -53,6 +53,12 @@ Open the board in the style you changed. If you use a different style yourself, 
 
 Installed apps can take up to 24 hours to show a new icon.
 
+## If the logo is blurry on phones
+
+Phones show the **Logo URL** file, not the **2x logo URL** one, at up to 100 pixels wide. Their screens use two or three dots for each of those pixels, so a small image gets stretched.
+
+Upload an SVG to **Logo URL**, or an image at least 300 pixels wide, following the steps above. If there are two fields, do it for both. Keep **Public logo width** and **Public logo height** at the size you want on larger screens, so the bigger file doesn't make the logo bigger there.
+
 ## Undo the change
 
 Go back to **Basic options**, select **Revert customized value** beside each field you changed, and select **Save**. The logo from the [parent style](../../../concepts/styles-and-languages/style-inheritance.md) comes back, or XenForo's own if there isn't one. [Revert a style property](./revert-a-style-property.md) has more detail.

@@ -6,7 +6,7 @@ covers:
   - feature:XF:connected-accounts
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 7
+sidebar_position: 8
 ---
 
 A [connected account](../../concepts/members/connected-accounts.md) is an account you have with another service, such as Google or Apple, that you've linked to your account on the board. You can then log in through that service, called a provider, without entering a password on the board. The board never sees your password for the other service. Any member can link one account from each provider the board offers.

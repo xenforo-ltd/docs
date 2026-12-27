@@ -9,12 +9,12 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
-You can bring more people into a [direct message](./index.md), a private conversation between members, after it has started. The member who started it can always do this, up to the board's limit. The other participants can do it only if that member allowed it, or if they have the **Always invite participants to direct messages** permission, as administrators do on a new board.
+You can bring more people into a [direct message](./index.md), a private conversation between members, after it has started. The member who started it can always do this, up to the board's limit. The other participants can do it only if that member allowed it, or if they have the **Always invite participants to direct messages** permission, as administrators do by default.
 
 ## Before you start
 
-- You need the **Start direct messages** [permission](../../concepts/groups-and-permissions/permissions.md), which registered members have on a new board.
-- The board limits how many people can be in one direct message. On a new board, most members can invite until there are five people besides the one who started it. People who have left still count.
+- You need the **Start direct messages** [permission](../../concepts/groups-and-permissions/permissions.md), which registered members have by default.
+- The board limits how many people can be in one direct message. By default, most members can invite until there are five people besides the one who started it. People who have left still count.
 
 ## Steps
 

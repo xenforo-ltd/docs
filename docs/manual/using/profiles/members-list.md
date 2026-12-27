@@ -6,7 +6,7 @@ covers:
   - feature:XF:members-list
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 13
+sidebar_position: 14
 ---
 
 The **Members** page shows the board's notable members, such as those with the most messages, and lets you find a member by name. Anyone whose [user group](../../concepts/groups-and-permissions/user-groups.md) has the **View member lists** [permission](../../concepts/groups-and-permissions/permissions.md) can open it. This can include guests (visitors who aren't logged in).
@@ -43,7 +43,7 @@ The suggestions leave out members who haven't visited for about six months. To f
 
 ### Browse every member
 
-Select **Registered members** in the menu at the side for a list of all members, except those who are banned or whose accounts aren't active yet. It's there only if the board's administrators have turned it on, and it's off on a new board.
+Select **Registered members** in the menu at the side for a list of all members, except those who are banned or whose accounts aren't active yet. It's there only if the board's administrators have turned it on, and it's off by default.
 
 ## Check that it worked
 

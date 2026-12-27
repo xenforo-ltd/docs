@@ -19,11 +19,11 @@ covers:
   - route:XFRM:admin:resource-manager
   - route:XFRM:admin:resource-manager/prefixes/group
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-This list has every route of the admin control panel, by menu, for administrators who link to one of its pages. It includes the routes the official add-ons add, and a few that only answer requests from XenForo's own pages. [Development routes](../../../devs/reference/routes.md) lists those of the **Development** menu. The URLs start from the folder XenForo is installed in. Replace each part in angle brackets with the value it names, such as the ID of an item.
+This list has every route of the admin control panel, by menu, for administrators who link to one of its pages. It includes the routes the official add-ons add, and a few that only answer requests from XenForo's own pages. [Development routes](../../../devs/reference/routes.md) lists those of the **Development** menu. The URLs start from the folder XenForo is installed in. Replace each part in angle brackets with the value it names, such as the ID of an item. To open the form for one item, add an action after it, such as `admin.php?cron/<entry_id>/edit`. Without one, most of these URLs lead to the list of items.
 
 <!-- generated:start -->
 
@@ -45,7 +45,7 @@ This list has every route of the admin control panel, by menu, for administrator
 | `languages` | `admin.php?languages/<title>.<language_id>/` | [Create a language](../../running/appearance/languages/create-a-language.md) |
 | `phrases` | `admin.php?phrases/<title>.<phrase_id>/` | [Customize a phrase](../../running/appearance/languages/customize-a-phrase.md) |
 | `style-properties` | `admin.php?style-properties/<property_name>.<property_id>/` | [Customize style properties](../../running/appearance/styles/customize-style-properties.md) |
-| `style-properties/groups` | `admin.php?style-properties/groups/<group_name>.<property_group_id>/` | [Ship a style property](../../../devs/guides/templates/add-a-style-property.md) |
+| `style-properties/groups` | `admin.php?style-properties/groups/<group_name>.<property_group_id>/` | |
 | `styles` | `admin.php?styles/<title>.<style_id>/` | [Create a style](../../running/appearance/styles/create-a-style.md) |
 | `template-modifications` | `admin.php?template-modifications/<modification_id>/` | [Create a template modification](../../running/appearance/styles/templates/create-a-template-modification.md) |
 | `templates` | `admin.php?templates/<title>.<template_id>/` | [Edit a template](../../running/appearance/styles/templates/edit-a-template.md) |
@@ -137,7 +137,7 @@ This list has every route of the admin control panel, by menu, for administrator
 
 | Route | URL | Read more |
 | --- | --- | --- |
-| `media-gallery` | `admin.php?media-gallery/` | |
+| `media-gallery` | `admin.php?media-gallery/` | [XenForo Media Gallery](../../official-add-ons/media-gallery/index.md) |
 | `media-gallery/batch-update` | `admin.php?media-gallery/batch-update/` | |
 | `media-gallery/batch-update/albums` | `admin.php?media-gallery/batch-update/albums` | [Batch update media and albums](../../official-add-ons/media-gallery/running/batch-update-media.md) |
 | `media-gallery/batch-update/media` | `admin.php?media-gallery/batch-update/media` | [Batch update media and albums](../../official-add-ons/media-gallery/running/batch-update-media.md) |
@@ -148,7 +148,7 @@ This list has every route of the admin control panel, by menu, for administrator
 
 | Route | URL | Read more |
 | --- | --- | --- |
-| `resource-manager` | `admin.php?resource-manager/` | |
+| `resource-manager` | `admin.php?resource-manager/` | [XenForo Resource Manager](../../official-add-ons/resource-manager/index.md) |
 | `resource-manager/categories` | `admin.php?resource-manager/categories/<title>.<resource_category_id>/` | [Create a resource category](../../official-add-ons/resource-manager/running/create-a-category.md) |
 | `resource-manager/fields` | `admin.php?resource-manager/fields/<field_id>/` | [Create custom resource fields](../../official-add-ons/resource-manager/running/create-resource-fields.md) |
 | `resource-manager/prefixes` | `admin.php?resource-manager/prefixes/<title>.<prefix_id>/` | [Create resource prefixes](../../official-add-ons/resource-manager/running/create-resource-prefixes.md) |
@@ -166,7 +166,7 @@ This list has every route of the admin control panel, by menu, for administrator
 | `navigation` | `admin.php?navigation/<navigation_id>/` | [Add or edit a navigation entry](../../running/appearance/navigation-and-widgets/add-a-navigation-entry.md) |
 | `oauth2/clients` | `admin.php?oauth2/clients/<client_id>/` | [Create an OAuth2 client](../../running/communication-and-seo/integrations/create-an-oauth2-client.md) |
 | `options` | `admin.php?options/<option_id>/` | [Change an option](../../running/system/admin-control-panel/change-an-option.md) |
-| `options/groups` | `admin.php?options/groups/<group_id>/` | [Add an option group](../../../devs/guides/options-and-permissions/add-an-option-group.md) |
+| `options/groups` | `admin.php?options/groups/<group_id>/` | |
 | `payment-profiles` | `admin.php?payment-profiles/<title>.<payment_profile_id>/` | [Configure a payment profile](../../running/members/user-upgrades/configure-a-payment-profile.md) |
 | `pwa` | `admin.php?pwa/` | [Make the board installable as an app](../../running/system/board-settings/make-the-board-installable.md) |
 | `route-filters` | `admin.php?route-filters/<route_filter_id>/` | [Create a route filter](../../running/communication-and-seo/search-engines/create-a-route-filter.md) |
@@ -179,10 +179,10 @@ This list has every route of the admin control panel, by menu, for administrator
 
 | Route | URL | Read more |
 | --- | --- | --- |
-| `cron` | `admin.php?cron/<entry_id>/` | [Add a cron entry](../../../devs/guides/jobs-and-commands/add-a-cron-entry.md) |
+| `cron` | `admin.php?cron/<entry_id>/` | [Manage cron entries](../../running/system/logs-and-maintenance/manage-cron-entries.md) |
 | `import` | `admin.php?import/` | [Imports from other forum software](../../official-add-ons/importers/index.md) |
 | `tools` | `admin.php?tools/` | [View PHP information](../../running/system/logs-and-maintenance/view-php-information.md) |
-| `tools/file-check` | `admin.php?tools/file-check/<check_id>/` | |
+| `tools/file-check` | `admin.php?tools/file-check/<check_id>/` | [Run a file health check](../../installing/maintenance/check-file-health.md) |
 
 ## Users
 

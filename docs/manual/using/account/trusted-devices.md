@@ -6,7 +6,7 @@ covers:
   - feature:XF:trusted-devices
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 17
+sidebar_position: 18
 ---
 
 A trusted device is a browser that skips the second step of [two-step verification](../../concepts/members/two-step-verification.md) when you log in, so it asks only for your password. Any member who uses two-step verification can trust their own devices, and should stop trusting one they've lost, sold or shared.

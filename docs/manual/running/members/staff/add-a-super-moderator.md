@@ -30,7 +30,7 @@ The person needs an account on your board. If they don't have one, ask them to r
 8. Select the [permissions](../../../concepts/groups-and-permissions/permissions.md) they need. None is selected for you. To give them every moderation tool, use the **Select all** checkbox that's on its own above **General moderator permissions**. Otherwise, choose from each group:
    - [**General moderator permissions**](../../../reference/permissions/general-moderator.md): dealing with members, such as banning them, giving warnings and cleaning up spam
    - [**Forum moderator permissions**](../../../reference/permissions/forum-moderator.md): threads and posts
-   - [**Direct message moderator permissions**](../../../reference/permissions/direct-message-moderator.md): [direct messages](../../../using/direct-messages/index.md), such as editing any message
+   - [**Direct message moderator permissions**](../../../reference/permissions/direct-message-moderator.md): [direct messages](../../../using/direct-messages/index.md), such as editing other people's messages, but only in the direct messages the moderator is in
    - [**Profile post moderator permissions**](../../../reference/permissions/profile-post-moderator.md): [profile posts](../../../using/profiles/post-on-profiles.md), the posts on members' profiles
 9. Select **Save**.
 

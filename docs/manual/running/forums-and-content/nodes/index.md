@@ -12,7 +12,7 @@ Your board's forum list is built from [nodes](../../../concepts/forums/index.md)
 
 ## Plan the structure
 
-A common layout has a few categories at the top level, with forums inside them. XenForo starts you with one of each, "Main category" and "Main forum", which you can rename and build on.
+A common layout has a few categories at the top level, with forums inside them. XenForo's installer creates one of each, "Main category" and "Main forum", which you can rename and build on.
 
 You don't have to plan everything now. You can add a forum when a subject needs one, and a [moderator](../../../moderating/concepts/moderators.md) can [move threads](../../../moderating/threads/move-threads.md) into it.
 

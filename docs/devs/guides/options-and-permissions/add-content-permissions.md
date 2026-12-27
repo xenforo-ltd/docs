@@ -269,6 +269,8 @@ public function canView(&$error = null)
 }
 ```
 
+If you followed [Build pages for your content](../controllers-and-routes/build-content-pages.md), an item's `canView()` calls the one of its category, so the items follow this change too. Make the same change to the other checks that should vary by category, such as `canAddItem()`.
+
 Before you check many categories in a loop, load all their permissions with one query:
 
 ```php

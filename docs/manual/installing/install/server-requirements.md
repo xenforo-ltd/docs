@@ -43,6 +43,13 @@ XenForo checks these requirements when you [install](./install-in-browser.md) an
 
 To test a server before you install, get the **Download requirements test script** file from [xenforo.com](https://xenforo.com/purchase/self-hosted#requirements). Unzip it, upload `xenforo_requirements.php` to a folder that your website serves, and open the file's address in your browser. Delete the file afterwards. It tests PHP only, not the database. On a board that's already installed, [check your server environment](./check-server-environment.md).
 
+## Web server and hosting
+
+- **Web server:** one that can run PHP. XenForo comes with configuration files for Apache and LiteSpeed. On nginx and IIS, you [add the rules yourself](../server/set-up-friendly-urls.md), including the ones that keep visitors out of private folders.
+- **Type of hosting:** shared hosting, where many customers' websites share a server, is enough if it meets the requirements on this page. You can install and run XenForo without terminal access. Some optional extras, such as a [cache](../server/set-up-a-cache.md), may need software that only your host can install.
+- **Memory:** XenForo asks PHP for at least 128 MB for each request, and more for some tasks.
+- **Disk space:** XenForo sets no minimum. Allow for the database and members' uploads to grow, and for a second copy of both when you [back up](../back-up-and-move/back-up.md).
+
 ## PHP version
 
 XenForo is written in PHP, so the server must run it.
@@ -113,7 +120,15 @@ XenForo runs without these, but each one adds something. The last column is the 
 
 ## HTTPS
 
-XenForo runs without HTTPS, but you can't turn on push notifications until your board's address starts with `https://`. Your host can provide the certificate this needs.
+XenForo runs without HTTPS, but set it up before you install. It encrypts what people send to your board, including passwords, and the installer asks for the board's address, which is then `https://` from the start. Your host can provide the certificate this needs.
+
+These features work only if the board's address starts with `https://`:
+
+- [push notifications](../../running/system/board-settings/turn-on-push-notifications.md)
+- [passkeys](../../using/account/passkeys.md)
+- [installing the board as an app](../../running/system/board-settings/make-the-board-installable.md)
+- payments with [Stripe](../../running/members/user-upgrades/take-payments-with-stripe.md) or [PayPal](../../running/members/user-upgrades/take-payments-with-paypal.md)
+- [logging in with Facebook](../../running/members/registration-and-login/log-in-with-facebook.md)
 
 ## Related
 

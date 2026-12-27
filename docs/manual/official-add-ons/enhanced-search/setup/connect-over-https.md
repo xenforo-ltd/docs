@@ -33,7 +33,7 @@ Use HTTPS to encrypt what your board and its Elasticsearch server send each othe
 
    | Choice | When to use it |
    | --- | --- |
-   | **Enable SSL certificate verification** | A public authority issued the certificate. XenForo checks it against the list of authorities that comes with XenForo, not your server's own list. If you saved one of the other two choices before, this one doesn't replace it: see [Undo the change](#undo-the-change). |
+   | **Enable SSL certificate verification** | A public authority issued the certificate. XenForo checks it against the list of authorities that comes with XenForo, not your server's own list. If you saved one of the other two choices before, follow [Undo the change](#undo-the-change) instead. |
    | **Use a custom bundle for SSL certificate verification** | A private authority issued it. In **Path to custom bundle**, enter the full path of the file from step 1, such as `/etc/ssl/certs/search-ca.pem`. |
    | **Disable SSL certificate verification** | Only for a short test. The connection is encrypted, but XenForo doesn't check which server it's talking to, so another machine could pose as it and read the password. To turn checking back on afterward, see [Undo the change](#undo-the-change). |
 

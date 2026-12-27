@@ -64,7 +64,7 @@ A move can change who sees the content, because its new place decides that.
 
 Each album you move this way has its view privacy replaced, as described under [Move an album](#move-an-album).
 
-For media items, there are two differences. XenForo doesn't check that the new place allows each type of media, and it doesn't send the owners an alert, even if you select **Notify author of this action.** To alert them, move the items one at a time.
+Before you move several media items, check that the new place accepts their types of media. The owners aren't sent an alert, even if you select **Notify author of this action.** To alert them, move the items one at a time.
 
 ## Check that it worked
 

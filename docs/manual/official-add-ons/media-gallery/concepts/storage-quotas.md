@@ -30,7 +30,7 @@ If an image is over the width or height limit and has too many pixels for the se
 **Maximum file size (MB)** doesn't apply to MP4, M4V, MOV or WebM videos, however large they are. For those files, only the storage quota and your server's own upload limit apply.
 :::
 
-When a member is in several groups, the highest number wins, and **Unlimited** beats any number. If the result is `0`, there's no limit. To stop a group uploading, take away its **Add media items** permission instead. That doesn't stop a member adding to an album that they already own in a category.
+When a member is in several groups, the highest number wins, and **Unlimited** beats any number. If the result is `0`, there's no limit. To stop a group uploading, take away its **Add media items** permission instead. If the member already has albums in a category, check those too.
 
 ## Different limits in one category
 

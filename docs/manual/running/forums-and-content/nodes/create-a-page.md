@@ -42,7 +42,7 @@ A page is a [node](../../../concepts/forums/index.md) that shows content you wri
 
 - **Log and count visits to this page** shows the date the page was published and its number of views below the content.
 - **List sibling nodes** and **List child nodes** add a menu at the side of the page. Siblings are the nodes with the same parent, and children are the nodes inside the page. This suits a guide made of several pages. The menu leaves out nodes that aren't displayed in the node list.
-- **PHP callback** runs a developer's PHP code each time the page is viewed, to fetch data or change the page. Enter the class and the method. Both must already be on your board, for example in an [add-on](../../../concepts/board/add-ons.md), and the method must be public and static.
+- **PHP callback** runs a developer's PHP code each time the page is viewed, to fetch data or change the page. Enter the class and the method. Both must already be on your board, for example in an [add-on](../../../concepts/board/add-ons.md), and the method must be public and static. The developer docs have [an example](../../../../devs/guides/controllers-and-routes/add-a-public-page.md#use-a-page-node-instead).
 - **Advanced mode** removes the box XenForo puts around the content, so your HTML controls the whole layout.
 - **Override user style choice** shows the page in one [style](../../../concepts/styles-and-languages/styles.md) for everyone. See [Use a different style in one node](./use-a-different-style-in-a-node.md).
 

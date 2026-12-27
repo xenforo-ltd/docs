@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:export-a-language
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 4
+sidebar_position: 5
 ---
 
 Exporting a [language](../../../concepts/styles-and-languages/languages.md) saves its settings and its translated or reworded [phrases](../../../concepts/styles-and-languages/phrases.md) in an XML file. Do it to keep a copy before a big change, to move a translation to another [board](../../../concepts/board/index.md), or to share it. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).

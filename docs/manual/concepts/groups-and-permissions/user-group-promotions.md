@@ -18,7 +18,7 @@ A promotion has two parts: the groups to add, and the [criteria](../board/criter
 
 Promotions only add secondary groups. They never replace the member's primary group or remove other groups.
 
-For example, to check new members' first posts, you could set **Submit content without approval** to **No** in the **Registered** group, so that their posts wait for a moderator to approve them. Then create a "Trusted" group with it set to **Yes**, and a promotion that adds members to it once they have five messages. A post counts toward the five only once it's approved. Use **No**, not **Never**, in **Registered**: a group can't give back something that's set to [**Never**](./permission-values.md).
+For example, to check new members' first posts, create a "Trusted" group with **Submit content without approval** set to **Yes**, and a promotion that adds members to it once they have five messages. Then set the same permission to **No** in the **Registered** group, so that everyone else's posts wait for a moderator to approve them. A post counts toward the five only once it's approved. Use **No**, not **Never**, in **Registered**: a group can't give back something that's set to [**Never**](./permission-values.md). [Promote members automatically](../../running/members/groups-and-permissions/promote-members-automatically.md) has the steps, in an order that doesn't hold up your existing members.
 
 ## When members are checked
 

@@ -37,7 +37,7 @@ Unless the administrators change it, guests (visitors who aren't logged in) can 
 - [The message editor](./editor/index.md): format text, quote posts, mention members and add files
 - [Direct messages](./direct-messages/index.md): talk to chosen members away from the forums
 
-If the board won't let you write something, see [You can't post or reply](./posting/cant-post-or-reply.md).
+If the board won't let you write something, see [You can't post or reply](./posting/cant-post-or-reply.md). If someone is bothering you, see [Deal with harassment](./profiles/deal-with-harassment.md).
 
 ## Your account and profile
 

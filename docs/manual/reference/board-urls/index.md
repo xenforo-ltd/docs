@@ -4,7 +4,7 @@ description: The URLs of your board's pages and of its admin control panel pages
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

@@ -19,7 +19,7 @@ covers:
   - option:XF:unsubscribeEmailHandling
   - option:XF:watchAlertActiveOnly
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
@@ -52,7 +52,7 @@ If specified, emails sent by XenForo will default to being from this name. If no
 ## Email transport method {#emailTransport}
 
 - **Option ID:** `emailTransport`
-- **Type:** One of: PHP built-in mail system; SMTP
+- **Type:** One of: PHP built-in mail system; SMTP; Google OAuth; Microsoft OAuth. Select Change to choose
 - **Default:** PHP built-in mail system
 - **Read more:** [Test outbound email](../../installing/email/test-outbound-email.md), [Email settings in config.php](../../installing/config/email.md), [Email isn't sending](../../troubleshooting/email/email-not-sending.md)
 

@@ -29,7 +29,7 @@ The menu lists up to ten direct messages, unread ones first. By default, one you
 1. Open the direct message and go to the box below the messages, which says "Write your reply...".
 2. To answer one message in particular, select **Reply** under it. This puts a quote of it in the box. [Quote posts](../editor/quote-posts.md) covers quoting part of a message, or several.
 3. Write your reply. [The message editor](../editor/index.md) covers formatting, links and previewing.
-4. To add a file, select **Attach files**. If there's no such button, the board doesn't let you [attach files](../editor/attach-files.md) here. On a new board, only its staff can.
+4. To add a file, select **Attach files**. If there's no such button, the board doesn't let you [attach files](../editor/attach-files.md) here. By default, only the board's staff can.
 5. Select **Post reply**.
 
 Everyone in the direct message sees your reply. To answer only one of them, [send a new direct message](./send-a-direct-message.md).

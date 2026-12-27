@@ -33,6 +33,7 @@ XenForo also sells an installation service. See [Request an install or upgrade s
 - [Set up your first board](../../get-started/set-up-your-first-board.md): create forums and get ready for members
 - [Set up outgoing email](../email/set-up-outgoing-email.md): members need email to confirm new accounts and reset passwords
 - [Set up friendly URLs](../server/set-up-friendly-urls.md): shorter page addresses, without `index.php?`
+- [Set up a server cron job to run jobs](../server/set-up-cron-job.md): run scheduled work on time, even when nobody visits the board
 - [Check your server environment](./check-server-environment.md): see the server details XenForo reports
 - [Back up your board](../back-up-and-move/back-up.md)
 

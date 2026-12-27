@@ -21,7 +21,7 @@ On XenForo Cloud, you can only upload the ZIP file, and it's checked first. Foll
 ## Before you start
 
 - [Back up your board](../../../installing/back-up-and-move/back-up.md), both the database and the files.
-- Download the add-on's ZIP file, and check that it supports your version of XenForo. Your version is at the bottom of every page in the admin control panel.
+- Download the add-on's ZIP file, and [check that it supports your version of XenForo](../../../concepts/board/add-ons.md#which-versions-of-xenforo-an-add-on-supports). Your version is at the bottom of every page in the admin control panel.
 - Read any instructions that come with the add-on.
 - Choose a way to install it. Uploading the ZIP file takes fewer steps, but it's off until someone [allows add-on installs from archives](./allow-add-on-archive-installs.md) on the server. Copying the files works on any server, and needs an FTP client or your host's file manager.
 

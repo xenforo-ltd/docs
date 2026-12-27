@@ -46,7 +46,7 @@ Reload the broken pages. To undo the fix, restore your backup.
 
 ## Update or disable add-ons
 
-Add-ons can also need a newer version after a large upgrade.
+Add-ons can also need a newer version after a large upgrade. If an add-on stops you opening the admin control panel, turn it off as described in [An add-on has broken the board](../add-ons/add-on-broke-the-board.md), then go to step 4.
 
 1. [Disable all add-ons](../../running/system/add-ons/disable-all-add-ons.md). Their features stop working for everyone while they're off.
 2. Reload the broken pages. If they're now right, an add-on is involved.
@@ -54,6 +54,10 @@ Add-ons can also need a newer version after a large upgrade.
 4. [Upgrade the add-ons](../../running/system/add-ons/upgrade-an-add-on.md) that have a newer version, or keep the faulty one [disabled](../../running/system/add-ons/enable-or-disable-an-add-on.md) and ask its author.
 
 Reload the pages to check. To undo the fix, enable any add-on you left disabled. An add-on upgrade can only be reversed by restoring your backup.
+
+## If buttons do nothing
+
+If the page looks right but buttons and menus don't respond, or a pop-up mentions the browser console, something may be interfering with the page's scripts. See [If you use Cloudflare](../errors/unexpected-error.md#if-you-use-cloudflare).
 
 ## If none of these fixed it
 

@@ -9,7 +9,7 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
-If you started a [thread](../../concepts/content/threads-and-posts.md), you can correct its title, change its [prefix](../../concepts/content/thread-prefixes.md) (the label in front of the title), or update the details that the [forum](../../concepts/forums/index.md) asked for. A seller could mark an item as sold, for example. Members need two [permissions](../../concepts/groups-and-permissions/permissions.md), **Edit own post** and **Edit own thread (requires edit own post)**, and have both on a new board.
+If you started a [thread](../../concepts/content/threads-and-posts.md), you can correct its title, change its [prefix](../../concepts/content/thread-prefixes.md) (the label in front of the title), or update the details that the [forum](../../concepts/forums/index.md) asked for. A seller could mark an item as sold, for example. Members need two [permissions](../../concepts/groups-and-permissions/permissions.md), **Edit own post** and **Edit own thread (requires edit own post)**, and have both by default.
 
 ## Before you start
 

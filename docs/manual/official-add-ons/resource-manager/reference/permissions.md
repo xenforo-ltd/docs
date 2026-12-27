@@ -33,11 +33,11 @@ covers:
   - permission:XFRM:resource.viewUpdateAttach
   - permission:XFRM:resource.warn
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
-The XenForo Resource Manager add-on adds these [permissions](../../../concepts/groups-and-permissions/permissions.md). Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. They also set those in the moderator groups for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+The XenForo Resource Manager add-on adds these [permissions](../../../concepts/groups-and-permissions/permissions.md). Administrators set them in the admin control panel, for a user group at **Groups & permissions > Permissions > User group permissions** and for one member at **Groups & permissions > Permissions > User permissions**. They also set those in the moderator groups for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 

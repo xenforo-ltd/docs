@@ -22,7 +22,7 @@ A [user group promotion](../../../concepts/groups-and-permissions/user-group-pro
 
 [Create the user group](./create-a-user-group.md) that the promotion adds members to, with the permissions or banner they should get. Two examples:
 
-- **Check new members' first posts:** [set **Submit content without approval**](./set-user-group-permissions.md) to **No** for the **Registered** group, so that posts wait for a [moderator's approval](../../../moderating/approvals/approval-queue.md). Then create a "Trusted" group with it set to **Yes**.
+- **Check new members' first posts:** create a "Trusted" group with **Submit content without approval** set to **Yes**. When the promotion is set up and you've checked every member (see the end of [Steps](#steps)), [set the same permission](./set-user-group-permissions.md) to **No** for the **Registered** group, so that other members' posts wait for a [moderator's approval](../../../moderating/approvals/approval-queue.md). If you do that first, posts by your existing members wait too.
 - **Birthday banner:** create a "Birthday today" group with a [banner](./style-a-user-group.md) such as "It's my birthday!" and no permissions.
 
 ## Steps

@@ -57,6 +57,8 @@ You can't remove an import from your board afterward, or separate members it has
 - Go to **Groups & permissions > Staff > Administrators**. Members whose main SMF group was the administrators' group are super administrators, with full access.
 - Go to **Groups & permissions > Staff > Moderators**, and [check what each moderator can do](../../../running/members/staff/edit-or-remove-a-moderator.md). The permission to edit other members' posts isn't carried over for moderators of particular forums.
 
+When you're happy with the result, [redirect the old forum's links](../content-ids.md#redirect-old-links-from-other-software).
+
 ## Undo the change
 
 There's no button that removes an import. [Restore the backup](../../../installing/back-up-and-move/restore.md) you made before you started, which also loses anything posted since. The importer only reads from SMF, so you can correct the problem and import again.

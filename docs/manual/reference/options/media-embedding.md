@@ -9,7 +9,7 @@ covers:
   - option:XF:oEmbedCacheRefresh
   - option:XF:oEmbedCacheTTL
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 14
 ---
 

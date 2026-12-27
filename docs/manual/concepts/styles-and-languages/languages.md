@@ -30,7 +30,7 @@ Members choose a language in their preferences, and guests can pick one from the
 
 If you turn off **Allow user selection** on a language's edit page, only administrators can use it. Members who had chosen it see the default language instead. This is useful while you're still translating. The default language must stay selectable.
 
-If you delete a language, its translations go with it, and its members move to the default language.
+If you [delete a language](../../running/appearance/languages/delete-a-language.md), its translations go with it, and its members move to the default language.
 
 ## How inheritance works
 

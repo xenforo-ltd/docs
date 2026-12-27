@@ -10,7 +10,7 @@ covers:
   - option:XF:usernameLength
   - option:XF:usernameValidation
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 29
 ---
 
@@ -48,7 +48,7 @@ If enabled, guests will be able to write supported content but asked to register
 - **Option ID:** `preRegAction`
 - **Type:** Several settings
 - **Default:** Enable writing before registering: Off
-- **Read more:** [Post before registering](../../using/account/post-before-registering.md), [Support actions before registration](../../../devs/guides/users/support-guest-actions.md), [Configure registration](../../running/members/registration-and-login/configure-registration.md)
+- **Read more:** [Post before registering](../../using/account/post-before-registering.md), [Configure registration](../../running/members/registration-and-login/configure-registration.md)
 
 ## New user welcome {#registrationWelcome}
 
@@ -127,7 +127,6 @@ XenForo also shows these options in this group:
 - [Configure registration](../../running/members/registration-and-login/configure-registration.md)
 - [Register an account](../../using/account/register.md)
 - [Post before registering](../../using/account/post-before-registering.md)
-- [Support actions before registration](../../../devs/guides/users/support-guest-actions.md)
 - [Options](../../concepts/board/options.md)
 - [Change an option](../../running/system/admin-control-panel/change-an-option.md)
 - [Options by group](./index.md)

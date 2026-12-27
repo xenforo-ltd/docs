@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:add-a-phrase
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 8
+sidebar_position: 9
 ---
 
 A [phrase](../../../concepts/styles-and-languages/phrases.md) is a named piece of text that can have a different version in each [language](../../../concepts/styles-and-languages/languages.md). Add your own when you put text in a [template](../../../concepts/styles-and-languages/templates.md), an advertisement, or an email, alert or direct message to members, and your board has more than one language. With one language, you can type the text where you need it instead. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).

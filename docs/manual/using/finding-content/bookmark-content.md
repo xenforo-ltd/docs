@@ -11,7 +11,7 @@ sidebar_position: 7
 
 A bookmark saves a link to a [post](../../concepts/content/threads-and-posts.md) in your account, so you can find it again without searching. You can add a note to remind you why you saved it, and labels to group your bookmarks. Other members can't see them, and the post's author isn't told.
 
-You need to be [logged in](../account/log-in.md), with the **View own bookmarks** and **Create bookmark** [permissions](../../concepts/groups-and-permissions/permissions.md). Members have both on a new board.
+You need to be [logged in](../account/log-in.md), with the **View own bookmarks** and **Create bookmark** [permissions](../../concepts/groups-and-permissions/permissions.md). Members have both by default.
 
 ## Steps
 

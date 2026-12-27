@@ -5,7 +5,7 @@ type: reference
 covers:
   - widget:XFES:xfes_similar_threads
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 

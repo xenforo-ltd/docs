@@ -9,11 +9,11 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-In a [direct message](./index.md), a private conversation between members, you can correct your own messages and [react](../../concepts/content/reactions.md) to other people's. If you started it, you can also change its title and who can reply or invite. Editing and reacting each need a [permission](../../concepts/groups-and-permissions/permissions.md), **Edit own messages** and **React to messages**, which registered members have on a new board.
+In a [direct message](./index.md), a private conversation between members, you can correct your own messages and [react](../../concepts/content/reactions.md) to other people's. If you started it, you can also change its title and who can reply or invite. Editing and reacting each need a [permission](../../concepts/groups-and-permissions/permissions.md), **Edit own messages** and **React to messages**, which registered members have by default.
 
 ## Before you start
 
-- The board can limit how long you have to edit a message. On a new board, it's five minutes after you sent it.
+- The board can limit how long you have to edit a message. By default, it's five minutes after you sent it.
 - Nobody can edit messages while the direct message is locked. If you started it, unlock it first.
 
 ## Steps

@@ -27,7 +27,7 @@ XenForo doesn't tell you whether the alert was sent. A member gets no alert if:
 
 - they can't see the forum or thread
 - they [ignore](../profiles/ignore-a-member.md) you, or have turned off [alerts for mentions](../notifications/alert-preferences.md)
-- you mentioned more members than your **Maximum mention alerts** [permission](../../concepts/groups-and-permissions/permissions.md) lets one message alert. On a new board, only the first five get one, unless you're a moderator or administrator. The other names are still links.
+- you mentioned more members than your **Maximum mention alerts** [permission](../../concepts/groups-and-permissions/permissions.md) lets one message alert. By default, only the first five get one, unless you're a moderator or administrator. The other names are still links.
 - you added the name by editing a message that was already posted. Mention them in a new reply instead.
 
 ## Undo the change

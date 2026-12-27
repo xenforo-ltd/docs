@@ -6,7 +6,7 @@ covers:
   - feature:XF:two-step-verification
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 15
+sidebar_position: 16
 ---
 
 [Two-step verification](../../concepts/members/two-step-verification.md) asks for a second proof that it's you when you log in, after your password. Someone who learns your password still can't get into your account. Any member can turn it on for their own account, and some boards require it: you then see "You must enable two-step verification to continue." until you do.
@@ -48,7 +48,7 @@ Do this while you can still log in:
 2. Select **Regenerate secret for a new device**, then **Confirm**.
 3. Scan the new QR code with the app on the new phone, enter the code it shows and select **Confirm**. Codes from the old phone stop working.
 
-If you've already lost the old phone, log in with a backup code or another method first. If you have neither, ask the board's administrators to [turn off two-step verification](../../running/members/users/turn-off-two-step-verification.md) for you.
+If you've already lost the old phone, log in with a backup code or another method first. If you have neither, [contact the board](../getting-around/contact-the-board.md) and ask an administrator to turn off two-step verification for you. You don't need to be logged in to do that. Give your username, and use the email address on your account.
 
 ## Check that it worked
 

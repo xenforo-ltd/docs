@@ -11,7 +11,7 @@ sidebar_position: 6
 Pages on your [board](../../concepts/board/index.md) take several seconds to open, for everyone or at certain times of day. This is for the board's [administrators](../../concepts/groups-and-permissions/administrators.md). If only one person has the problem, their device or connection is the likelier cause, so try another device or connection first.
 
 :::note[XenForo Cloud]
-On XenForo Cloud, XenForo looks after the server, the database and caching. Look for a [Cloud status alert](../../xenforo-cloud/subscription/read-status-alerts.md), then check your add-ons, background work and longest lists, below. If neither helps, [contact support](../../account/customer-area/contact-support.md).
+On XenForo Cloud, XenForo looks after the server, the database and caching. Look for a [Cloud status alert](../../xenforo-cloud/subscription/read-status-alerts.md), then check your add-ons, background work, bots and longest lists, below. If neither helps, [contact support](../../account/customer-area/contact-support.md).
 :::
 
 ## Before you start
@@ -52,6 +52,24 @@ A [cache](../../concepts/system/caching.md) keeps data ready to use, so XenForo 
 
 - [Set up a cache with Redis or Memcached](../../installing/server/set-up-a-cache.md): for the data that XenForo reads on every page. Do this first.
 - [Set up guest page caching](../../installing/server/set-up-guest-page-caching.md): for boards with many visitors who aren't logged in.
+
+## If most of your visitors are bots
+
+Bots are programs that read websites automatically, for search engines, AI companies and others. Thousands of guests on a board that normally has a few hundred are probably bots.
+
+1. Open [**Current visitors**](../../using/profiles/whos-online.md). The **Robots** tab lists the bots that XenForo recognizes, by the name they send with each request. The rest are under **Guests**. XenForo counts guests by IP address, so 70,000 guests means 70,000 addresses.
+2. On a self-hosted board, [set up guest page caching](../../installing/server/set-up-guest-page-caching.md), so that repeat visits to a page cost less.
+3. If guests don't need to search, set **Search** to **No** for the **Unregistered / Unconfirmed** [user group](../../running/members/groups-and-permissions/set-user-group-permissions.md).
+4. Block the bots before they reach XenForo. Ask your host, or use a service in front of your server. Cloudflare, for example, has [Bot Fight Mode](https://developers.cloudflare.com/bots/get-started/bot-fight-mode/), [AI crawler controls](https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/) and [rate limiting](https://developers.cloudflare.com/waf/rate-limiting-rules/).
+5. Afterward, check that search engines, payment notifications and anything that uses your board's API still get through. These are automatic visits too.
+
+XenForo can't stop a flood by itself:
+
+- A [CAPTCHA](../../running/spam-and-safety/spam/set-up-captcha.md) protects forms such as registration. It doesn't stop a bot reading pages.
+- A `robots.txt` file only asks bots to stay away, and [they can ignore it](https://developers.google.com/search/docs/crawling-indexing/robots/intro).
+- [Banning IP addresses](../../running/spam-and-safety/bans-and-warnings/ban-an-ip-address.md) helps if the visits come from a few networks, but XenForo still has to answer each one.
+
+To undo the fix, set **Search** back to **Yes**, or turn off the rule that blocks too much.
 
 ## Shorten long lists and searches
 

@@ -19,6 +19,7 @@ A one-click upgrade downloads a new version of XenForo, copies its files over th
 
 - [Back up your board](../back-up-and-move/back-up.md), both the database and the files. XenForo doesn't do this for you.
 - Read [Before you upgrade](./index.md#before-you-upgrade), especially if you're moving to a version such as 2.3 from 2.2.
+- Check that PHP can change XenForo's files on your server. Except on Windows, it must also run as the user that owns them. XenForo checks this when you select **Upgrade now**, and [tells you if it can't go on](../../troubleshooting/installing-and-upgrading/one-click-upgrade-unavailable.md#fix-file-ownership-and-permissions). If you don't know, ask your host.
 - Choose a quiet time. Visitors can't use the board during the upgrade.
 
 ## Steps

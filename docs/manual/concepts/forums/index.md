@@ -30,7 +30,7 @@ A search forum doesn't hold the threads it lists. They stay in their own forums,
 
 ## The node tree
 
-Nodes form a tree: any node can have other nodes inside it. The node above is the parent, and the nodes inside it are its children. A XenForo board starts with one category, "Main category", with one forum inside it, "Main forum". A larger board might look like this:
+Nodes form a tree: any node can have other nodes inside it. The node above is the parent, and the nodes inside it are its children. XenForo's installer creates one category, "Main category", with one forum inside it, "Main forum". A larger board might look like this:
 
 - Support (category)
   - Troubleshooting (forum)

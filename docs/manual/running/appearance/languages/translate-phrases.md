@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:translate-phrases
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 10
+sidebar_position: 11
 ---
 
 The translation view puts many [phrases](../../../concepts/styles-and-languages/phrases.md), the pieces of text XenForo shows, on one page, each with its original text beside a box for yours. Use it to translate your board or an [add-on](../../../concepts/board/add-ons.md) into another [language](../../../concepts/styles-and-languages/languages.md), or to fill the gaps in a translation. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).

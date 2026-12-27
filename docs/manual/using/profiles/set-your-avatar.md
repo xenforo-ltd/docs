@@ -42,6 +42,18 @@ Your avatar is the small picture shown beside your name on the board. Any member
 
 Your new avatar appears at the top of the page and beside your [posts](../../concepts/content/threads-and-posts.md).
 
+## If you can't upload a picture
+
+| What you see | What to do |
+| --- | --- |
+| No **Edit** on your avatar | You don't have permission. If a notice says that your account is awaiting confirmation or approval, [deal with that first](../posting/cant-post-or-reply.md#check-for-a-notice-about-your-account). Otherwise, [ask the board](../getting-around/contact-the-board.md). |
+| "The uploaded file is too large for the server to process." | The file is too big. Make the picture smaller, for example 400 x 400 pixels, and save it as a JPEG. |
+| "The uploaded image is too big." | The picture has too many pixels. Make its width and height smaller. |
+| "The uploaded file must be a valid image." or "The new avatar could not be processed. Please try another image." | The board can't read the file. Open it in an image editor and save a copy as a JPEG or PNG. Renaming the file doesn't convert it. |
+| "The uploaded image contains invalid content. Please upload a different image." | Save a new copy from an image editor, or use another picture. |
+
+If every picture fails, tell the board's administrators, who can follow [Images can't be processed](../../troubleshooting/features/images-not-processed.md).
+
 ## Undo the change
 
 To remove your avatar, open the window again (steps 1 and 2) and select **Delete**. This removes your uploaded picture from the board, so you need your own copy to use it again. It also stops using Gravatar. XenForo then shows a default avatar, usually the first letter of your username.

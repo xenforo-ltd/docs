@@ -6,7 +6,7 @@ covers:
   - feature:XF:security-lock
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 11
+sidebar_position: 12
 ---
 
 Sometimes the board won't let you go on until you deal with your password. An administrator may have put a [security lock](../../concepts/members/security-locks.md) on your account, usually because someone else may know your password, so you need a new one. Or you may only be asked to enter your password again before a page that affects your account's security. This can happen to any member, and you can sort it out yourself.

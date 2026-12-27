@@ -5,7 +5,7 @@ type: reference
 covers:
   - template-function:XFRM:resource_icon
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 

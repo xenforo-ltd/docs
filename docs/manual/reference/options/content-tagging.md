@@ -11,7 +11,7 @@ covers:
   - option:XF:tagLength
   - option:XF:tagValidation
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -30,7 +30,7 @@ Tagging is a system that allows keywords to be applied to content to aid searchi
 - **Option ID:** `enableTagging`
 - **Type:** On or off
 - **Default:** Off
-- **Read more:** [Add a tag handler](../../../devs/guides/content/add-tags.md), [Browse and search tags](../../using/finding-content/browse-tags.md), [Add, edit or delete tags](../../running/forums-and-content/threads/manage-tags.md)
+- **Read more:** [Browse and search tags](../../using/finding-content/browse-tags.md), [Add, edit or delete tags](../../running/forums-and-content/threads/manage-tags.md), [Tag a resource](../../official-add-ons/resource-manager/publishing/tag-a-resource.md)
 
 ## Max content tags {#maxContentTags}
 

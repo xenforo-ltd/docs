@@ -63,7 +63,7 @@ const ADD_ON_NAMES = {
   XFMG: "Media Gallery",
   XFRM: "Resource Manager",
   XFES: "Enhanced Search",
-  XF301VB: "vBulletin Redirects",
+  XF301VB: "Redirects for vBulletin",
 };
 
 /**
@@ -72,6 +72,21 @@ const ADD_ON_NAMES = {
  */
 export const addOnName = (addOn) =>
   Object.hasOwn(ADD_ON_NAMES, addOn) ? ADD_ON_NAMES[addOn] : addOn;
+
+/** The manual's pages that developers and style designers use as well. */
+const FOR_BUILDERS =
+  /^docs\/manual\/reference\/(?:commands\/xf-designer|options\/debug|templates\/.*)\.md$/u;
+
+/**
+ * @param {Page} page
+ * @param {Page} task
+ * @returns {boolean} Whether a task is for the people who read the page. The
+ *   manual's readers run a board, so guides to building add-ons don't help them.
+ */
+export const suits = (page, task) =>
+  !page.path.startsWith("docs/manual/") ||
+  !task.path.startsWith("docs/devs/") ||
+  FOR_BUILDERS.test(page.path);
 
 /**
  * @param {string} from The path of the page the link is on.
@@ -184,7 +199,7 @@ export class Context {
   tasks(page, id, limit = 3) {
     const size = (/** @type {Page} */ p) => this.uses.get(p)?.size ?? 0;
     return [...(this.usage.get(id) ?? [])]
-      .filter((task) => task !== page)
+      .filter((task) => task !== page && suits(page, task))
       .sort(
         (a, b) =>
           size(a) - size(b) || this.pages.indexOf(a) - this.pages.indexOf(b),
@@ -209,6 +224,7 @@ export class Context {
     }
     counts.delete(page);
     return [...counts]
+      .filter(([task]) => suits(page, task))
       .sort(
         ([a, countA], [b, countB]) =>
           countB - countA || this.pages.indexOf(a) - this.pages.indexOf(b),

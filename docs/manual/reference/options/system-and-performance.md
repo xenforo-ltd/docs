@@ -9,7 +9,7 @@ covers:
   - option:XF:jobRunTrigger
   - option:XF:lostPasswordTimeLimit
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 24
 ---
 

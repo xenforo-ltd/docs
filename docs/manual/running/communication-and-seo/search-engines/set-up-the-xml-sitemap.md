@@ -79,7 +79,7 @@ Open `<board-url>/sitemap.php`. You should see a list of your board's addresses,
 
 ## Undo the change
 
-Change the options back, then rebuild the sitemap. Leaving something out of the sitemap doesn't remove it from search results: for that, see [Control indexing of a forum](./control-search-engine-indexing-for-a-forum.md).
+Change the options back, then rebuild the sitemap. Leaving something out of the sitemap doesn't remove it from search results: for that, see [Control indexing of a forum](./control-search-engine-indexing-for-a-forum.md) or [Keep member profiles out of search results](./index.md#keep-member-profiles-out-of-search-results).
 
 ## Related
 

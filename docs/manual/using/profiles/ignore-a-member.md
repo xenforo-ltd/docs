@@ -40,6 +40,7 @@ In the account menu, select **Ignoring**, then **Unignore** next to the member. 
 
 ## Related
 
+- [Deal with harassment](./deal-with-harassment.md): what else to do when someone keeps bothering you
 - [Manage posts on your own profile](./manage-posts-on-your-profile.md): delete what someone wrote on your profile
 - [Leave a direct message](../direct-messages/leave-a-direct-message.md)
 - [Follow and unfollow members](./follow-members.md)

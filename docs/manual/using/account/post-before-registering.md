@@ -6,7 +6,7 @@ covers:
   - feature:XF:post-before-registering
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 4
+sidebar_position: 5
 ---
 
 Some boards let guests (visitors who aren't logged in) write a [thread or a reply](../../concepts/content/threads-and-posts.md) first and register afterward. XenForo keeps what you wrote and publishes it once your account is ready. It's off unless an administrator [turns it on](../../running/members/registration-and-login/configure-registration.md).

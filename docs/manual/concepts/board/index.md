@@ -60,5 +60,5 @@ People often call a whole community website a "forum". In XenForo, a forum is on
 
 - [Use the admin control panel](../../running/system/admin-control-panel/index.md): how it's laid out and how to find things in it
 - [Log in to the admin control panel](../../running/system/admin-control-panel/log-in.md)
-- [Moderator tools on the front end](../../moderating/concepts/moderator-tools.md)
+- [Where to find moderator tools](../../moderating/concepts/moderator-tools.md)
 - [The control panel on XenForo Cloud](../../xenforo-cloud/how-cloud-changes-the-admin-control-panel.md): what differs if XenForo hosts your board

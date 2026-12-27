@@ -38,7 +38,17 @@ If the button says **Push notifications blocked** or **Push notifications not su
 
 On the same device and in the same browser, go back to **Preferences** and select **Disable push notifications**. Your other devices aren't affected, and you still get your alerts on the board.
 
-Logging out also stops push notifications on that device. After you log in again, check the button in **Preferences**: if it says **Enable push notifications**, select it to turn them back on.
+## If notifications stop
+
+Logging out stops push notifications on that device. They can also stop if the browser or its notification service cancels them. Turn them on again on the device that stopped:
+
+1. Open the board and log in. On an iPhone or iPad, open it from its icon on the Home Screen, not in the browser.
+2. Go to **Preferences** and look at the button under **Push notifications**:
+   - **Enable push notifications:** select it.
+   - **Disable push notifications:** select it, then select **Enable push notifications**. This registers your device again.
+   - **Push notifications blocked** or **Push notifications not supported:** see [Push notifications can't be enabled](../../troubleshooting/features/push-notifications-cannot-enable.md).
+3. If you get the notification that confirms it but no others, check [which alerts you've chosen](./alert-preferences.md).
+4. If you don't get that notification, check your device's own settings. On an iPhone or iPad, the board has its own entry in the [notification settings](https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios), like any other app. Check that a Focus isn't silencing it.
 
 ## Related
 

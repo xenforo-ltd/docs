@@ -26,7 +26,18 @@ sidebar_position: 8
 
 From now on, each new resource in the category gets a thread, started in its author's name. The author doesn't need permission to post in the forum. The first post has the resource's title, its tag line (the one-line summary) and a link to it. It also quotes the start of the description, except for a [fileless resource](../concepts/resource-types.md), one without a file. When the author posts an [update](../concepts/versions-and-updates.md), XenForo adds a reply about it.
 
-Some things don't change:
+### Change the text of the posts
+
+The text of these posts comes from [phrases](../../../concepts/styles-and-languages/phrases.md), so you can reword it. This needs the **Manage languages and phrases** admin permission. [Customize the phrase](../../../running/appearance/languages/customize-a-phrase.md):
+
+- `xfrm_resource_thread_create` is the first post of the thread.
+- `xfrm_resource_thread_update` is the reply about an update.
+
+Both contain [BB code](../../../reference/bb-codes.md), such as `[url]`. Names in braces, such as `{title}`, `{tag_line}` and `{snippet}` (the quoted description), are filled in by XenForo. You can move or remove them, but don't rename them. XenForo uses the language of the person who adds the resource or update, so change the phrase in each language your board offers. Posts that already exist keep their text.
+
+### What the setting doesn't change
+
+Choosing a forum affects only new resources in this category:
 
 - Resources that were already in the category don't get a thread. A moderator can [link one to an existing thread](../moderating/change-the-discussion-thread.md).
 - Threads that already exist stay in their forum if you choose a different one here.

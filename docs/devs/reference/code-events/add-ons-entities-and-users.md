@@ -32,7 +32,7 @@ covers:
   - code-event:XF:visitor_guest_setup
   - code-event:XF:visitor_setup
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -267,6 +267,8 @@ This event makes it possible to format member statistic result values.
 ## `mounted_file_write`
 
 Called when a mounted filesystem file is written to. By default, this includes data, internal data, and code cache files.
+
+**Event hint:** The type of file written to, such as data or internal-data.
 
 | Argument | Type | Description |
 | --- | --- | --- |

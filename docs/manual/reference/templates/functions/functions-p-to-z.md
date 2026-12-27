@@ -54,7 +54,7 @@ covers:
   - template-function:XF:widget_data
   - template-function:XF:x_logo
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 

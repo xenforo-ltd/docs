@@ -92,12 +92,19 @@ If the permission is selected and the tool is still missing, one of the person's
 
 Analyze the person again: the permission says **Yes**, and the tool appears when they reload the page. To undo the fix, set the old value again.
 
+## If the menu offers only Deselect all
+
+When you [select several threads or posts](./inline-moderation.md), the menu in the bar at the bottom lists only what you can do to every one of them. Merging also needs at least two. Look at the number in the bar, beside **Threads** or **Posts**:
+
+- **It matches what you selected.** There's no action that you're allowed to use on all of them. Clear the selection with **Deselect all**, then try a single item. If that shows no actions either, an administrator can check the permissions as described above.
+- **It's 0, although you selected some.** Your selection isn't reaching XenForo. The browser sends it in a cookie, so first allow cookies for the board, and try another browser. If it's still 0, something between the browser and the server, such as a firewall or Cloudflare, may be removing the cookie or sending back a stored answer. An administrator can check that service's log and its caching rules, then add an exception for only the address `<board-url>/inline-mod/`, or `<board-url>/index.php?inline-mod/` without [friendly URLs](../../installing/server/set-up-friendly-urls.md).
+
 ## If none of these fixed it
 
 Note your XenForo version, the tool, the address of the page where it's missing, and what the permission analyzer shows, then see [Get help with XenForo](../../get-started/get-help.md).
 
 ## Related
 
-- [Moderator tools on the front end](../concepts/moderator-tools.md)
+- [Where to find moderator tools](../concepts/moderator-tools.md)
 - [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md)
 - [Edit or remove a moderator](../../running/members/staff/edit-or-remove-a-moderator.md)

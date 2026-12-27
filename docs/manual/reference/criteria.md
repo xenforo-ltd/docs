@@ -44,11 +44,11 @@ covers:
   - criteria:XF:user.with_tfa
   - criteria:XF:user.without_tfa
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-[Criteria](../concepts/board/criteria.md) decide which members, or which pages, something applies to. Administrators choose them in the admin control panel when they edit a notice, a trophy or a user group promotion. The rule is the name XenForo stores the criterion under.
+[Criteria](../concepts/board/criteria.md) decide which members, or which pages, something applies to. Administrators choose them in the admin control panel when they edit a notice (**Communication > Notices**), a trophy (**Users > User customization > Trophies**) or a user group promotion (**Groups & permissions > User group promotions**). Only notices have page criteria. Your custom user fields have criteria too, which this list doesn't include. The rule is the name XenForo stores the criterion under.
 
 <!-- generated:start -->
 

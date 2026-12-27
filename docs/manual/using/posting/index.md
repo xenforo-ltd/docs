@@ -44,7 +44,7 @@ A [reaction](../../concepts/content/reactions.md) is a quick response to a post,
 
 - [Content awaiting approval](./content-awaiting-approval.md): your post is waiting for a moderator
 - [You can't post or reply](./cant-post-or-reply.md)
-- [Moderator changes to your content](./warnings-and-moderator-changes.md)
+- [Removed or edited posts and warnings](./warnings-and-moderator-changes.md)
 
 ## Related
 

@@ -13,7 +13,7 @@ sidebar_position: 1
 
 Spammers join boards to post advertising and harmful links, often with automated programs called bots. XenForo has tools to stop them registering, catch their messages, and remove what gets through. Administrators set these tools up in the [admin control panel](../../system/admin-control-panel/index.md). Moderators use them on the [board](../../../concepts/board/index.md).
 
-If a spammer is posting now, start with [Clean up a spammer](../../../moderating/members/clean-up-a-spammer.md).
+If a spammer is posting now, start with [Clean up a spammer](../../../moderating/members/clean-up-a-spammer.md). If many spam accounts are registering, see [If spam accounts are flooding in](#if-spam-accounts-are-flooding-in).
 
 ## How the tools fit together
 
@@ -25,6 +25,17 @@ Each tool works at a different point, so what one misses, another can catch:
 - **When spam gets through.** The spam cleaner bans the spammer and removes everything they posted in one step.
 
 A new board already uses a CAPTCHA (hCaptcha), the registration timer and the Stop Forum Spam list of known spammers. Messages aren't checked until you add spam phrases or an Akismet key.
+
+## If spam accounts are flooding in
+
+Stop new ones first, then remove the ones you have:
+
+- **Hold every new account.** Go to **Setup > Options > User registration** and select **Enable manual approval**. New accounts then can't do more than a guest until a moderator approves them. To stop registrations completely for a while, clear **Enable registration** instead. See [Configure registration](../../members/registration-and-login/configure-registration.md).
+- **Change the CAPTCHA.** The bots may be passing the one you use. [Choose another type](./set-up-captcha.md), such as questions you write yourself.
+- **Make the registration checks stricter.** [Lower the number of warning flags](./set-up-spam-checks.md#check-registrations) that hold or reject a registration.
+- **Remove the accounts.** [Batch update members](../../members/users/batch-update-members.md) can ban or delete them all at once, for example everyone who joined this week and has never posted. Check the list of matches first, because genuine new members can be in it. Deleting an account leaves its posts, so [use the spam cleaner](../../../moderating/members/clean-up-a-spammer.md) on accounts that have posted.
+
+When it's over, turn off manual approval if you don't want to keep it. Accounts that are already waiting still need a decision.
 
 ## Who is checked
 

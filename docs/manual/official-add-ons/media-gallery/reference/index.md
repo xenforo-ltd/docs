@@ -4,7 +4,7 @@ description: Lists of the Media Gallery add-on's options, permissions and other 
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

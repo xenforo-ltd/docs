@@ -41,7 +41,7 @@ covers:
   - code-event:XF:templater_template_pre_render
   - code-event:XFMG:xfmg_embed_data_handler_prepare
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 

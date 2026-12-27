@@ -40,7 +40,17 @@ If you made a tab for a node, also [edit the node](../../forums-and-content/node
 2. To turn it off or on, use the switch next to it. This takes effect straight away. Turning off an entry also hides everything under it.
 3. To change it, select its title, make your changes, and select **Save**.
 
-You can't change the **Navigation ID** or **Title** of an entry that came with XenForo or an [add-on](../../../concepts/board/add-ons.md). The title is a [phrase](../../../concepts/styles-and-languages/phrases.md), so to rename the entry, [customize the phrase](../languages/customize-a-phrase.md). The phrase's name is `nav.` followed by the navigation ID, such as `nav.whatsNew` for **What's new**.
+You can't change the **Navigation ID** or **Title** of an entry that came with XenForo or an [add-on](../../../concepts/board/add-ons.md). To change its title, follow the next section.
+
+### Rename an entry that came with XenForo
+
+The title of an entry that came with XenForo or an add-on is a [phrase](../../../concepts/styles-and-languages/phrases.md), a piece of text that you change separately. For example, to change the name of the **Forums** tab:
+
+1. Go to **Appearance > Languages & phrases > Phrases**. You need the **Manage languages and phrases** admin permission.
+2. Type `nav.forums` in the **Filter...** box, then select the phrase.
+3. Enter the new name in **Phrase text**, then select **Save**.
+
+For any other entry, the phrase is `nav.` followed by its navigation ID, such as `nav.whatsNew` for **What's new**. If your board has more than one language, or to go back to the original name, see [Customize a phrase](../languages/customize-a-phrase.md).
 
 ### Delete an entry
 

@@ -9,7 +9,7 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
-You installed, upgraded or enabled an [add-on](../../concepts/board/add-ons.md), and now pages on your [board](../../concepts/board/index.md) fail. Visitors might see "An unexpected error occurred. Please try again later.", and you may not be able to open the [admin control panel](../../running/system/admin-control-panel/index.md). An [administrator](../../concepts/groups-and-permissions/administrators.md) can fix this by disabling the add-on, which turns it off and keeps its data.
+You installed, upgraded or enabled an [add-on](../../concepts/board/add-ons.md), or upgraded XenForo to a version that an add-on doesn't support, and now pages on your [board](../../concepts/board/index.md) fail. Visitors might see "An unexpected error occurred. Please try again later." or a blank page, and you may not be able to open the [admin control panel](../../running/system/admin-control-panel/index.md). An [administrator](../../concepts/groups-and-permissions/administrators.md) can fix this by disabling the add-on, which turns it off and keeps its data.
 
 Don't uninstall the add-on or delete its files to fix this. Uninstalling deletes its data.
 
@@ -26,7 +26,7 @@ On XenForo Cloud, [disable the add-on in the admin control panel](#disable-the-a
 
 Try this first. The control panel often still opens when the board doesn't.
 
-1. If you don't know which add-on is at fault, go to **Logs > Errors > Server error log** (this needs the **View logs** permission) and open the latest entries. Look for a path that starts `src/addons/`. What follows is the add-on's ID: `XFMG` in `src/addons/XFMG/`, or `Demo/Example` in `src/addons/Demo/Example/`.
+1. If you don't know which add-on is at fault, go to **Logs > Errors > Server error log** (this needs the **View logs** permission) and open the latest entries. If pages are blank and nothing is logged there, see [If the page is blank](../errors/unexpected-error.md#if-the-page-is-blank). Look for a path that starts `src/addons/`. What follows is the add-on's ID: `XFMG` in `src/addons/XFMG/`, or `Demo/Example` in `src/addons/Demo/Example/`.
 2. Go to **Add-ons > Add-ons**.
 3. Select the gear icon beside the add-on, then **Disable**. If you still don't know which one it is, select **Disable all** at the top of the page and confirm.
 

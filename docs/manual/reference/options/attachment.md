@@ -14,7 +14,7 @@ covers:
   - option:XF:imageOptimization
   - option:XF:lightBoxUniversal
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -109,7 +109,7 @@ XenForo can make use of various different image processing libraries to produce 
 - **Type:** One of: PHP built-in GD image library; ImageMagick (via PIE)
 - **Default:** PHP built-in GD image library
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
-- **Read more:** [Resize and manipulate images](../../../devs/guides/files-and-http/resize-images.md), [Server requirements](../../installing/install/server-requirements.md), [Choose GD or ImageMagick for images](../../installing/server/choose-image-library.md)
+- **Read more:** [Server requirements](../../installing/install/server-requirements.md), [Choose GD or ImageMagick for images](../../installing/server/choose-image-library.md), [Images can't be processed](../../troubleshooting/features/images-not-processed.md)
 
 ## Image optimization {#imageOptimization}
 

@@ -38,7 +38,7 @@ covers:
   - bb-code:XF:url
   - bb-code:XF:user
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -201,7 +201,7 @@ Display an image, using the wrapped text as the URL.
 For example:
 
 ```text
-[IMG]{url}[/IMG]
+[IMG]https://www.example.com/image.png[/IMG]
 ```
 
 **Read more:** [Attach files and images](../using/editor/attach-files.md)
@@ -337,7 +337,7 @@ Links to a user's profile. This is generally inserted automatically when mention
 For example:
 
 ```text
-[USER={id}]{name}[/USER]
+[USER=1]Username[/USER]
 ```
 
 **Read more:** [Mention a member](../using/editor/mention-a-member.md)

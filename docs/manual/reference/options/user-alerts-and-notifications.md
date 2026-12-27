@@ -11,7 +11,7 @@ covers:
   - option:XF:enablePush
   - option:XF:userMentionKeepAt
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 26
 ---
 
@@ -40,7 +40,7 @@ If enabled, a user will be able to subscribe to receive their alerts via devices
 User alerts will disappear from the alerts list this many days after being viewed. Unviewed alerts will automatically expire after 30 days.
 
 - **Option ID:** `alertExpiryDays`
-- **Type:** A whole number, 0 or more, in days
+- **Type:** A whole number, 1 or more, in days
 - **Default:** 4 days
 - **Read more:** [Read your alerts](../../using/notifications/read-your-alerts.md)
 

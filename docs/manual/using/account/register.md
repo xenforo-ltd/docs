@@ -50,7 +50,7 @@ You're logged in straight away, and a message tells you what happens next:
 
 ## Undo the change
 
-You can't delete your account yourself. To have it removed, [contact the board](../getting-around/contact-the-board.md).
+You can't remove an account yourself, but you can ask the board to do it: see [Delete your account](./delete-your-account.md).
 
 ## Related
 

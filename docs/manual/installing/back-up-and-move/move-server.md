@@ -57,8 +57,9 @@ If the address is changing too, finish this move first, then [change your board'
 ### Switch over
 
 1. Test the new server before visitors reach it. Your host may give you a preview method, or you can add your domain and the new server's IP address to the hosts file on your own computer. Log in as an administrator and look around. The board is still closed to everyone else.
-2. Remove any hosts file entry, then change your domain's DNS records to the new server.
-3. When your domain opens the new server, [open the board again](../../running/system/logs-and-maintenance/close-the-board.md) there. Leave the old copy closed. Some visitors may reach it for a while, until the DNS change has spread.
+2. If you use XenForo Enhanced Search, check that the new server can reach Elasticsearch while you're logged in there, and correct its address in **Setup > Enhanced search** if it changed. If the search server is new too, rebuild the search index. See [Elasticsearch connection and indexing errors](../../official-add-ons/enhanced-search/setup/connection-and-indexing-errors.md).
+3. Remove any hosts file entry, then change your domain's DNS records to the new server.
+4. When your domain opens the new server, [open the board again](../../running/system/logs-and-maintenance/close-the-board.md) there. Leave the old copy closed. Some visitors may reach it for a while, until the DNS change has spread.
 
 ## Check that it worked
 

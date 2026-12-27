@@ -40,8 +40,7 @@ Once you're logged in, most of these tasks start from the [account menu](../gett
 - [Change your username](./change-your-username.md)
 - [Change your email address](./change-your-email.md)
 - [Fix a bouncing email address](./fix-a-bouncing-email.md): when the board can't deliver email to you
-
-You can't delete your account yourself. To have it removed, [contact the board](../getting-around/contact-the-board.md).
+- [Delete your account](./delete-your-account.md): ask the board to do it, because you can't do it yourself
 
 ## Paid upgrades
 

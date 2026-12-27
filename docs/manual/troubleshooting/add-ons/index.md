@@ -12,7 +12,7 @@ sidebar_position: 1
 
 ## Find your problem
 
-- [An add-on has broken the board](./add-on-broke-the-board.md): pages show errors, or you can't open the admin control panel, since you installed, upgraded or enabled an add-on
+- [An add-on has broken the board](./add-on-broke-the-board.md): pages show errors, or you can't open the admin control panel, since you installed, upgraded or enabled an add-on, or upgraded XenForo
 - [An add-on is stuck part-way](./add-on-stuck.md): the add-ons list says **Action pending**, or the add-on's pages say they're temporarily unavailable
 - [An add-on archive won't install](./archive-install-fails.md): XenForo refuses the ZIP file you upload
 - [An add-on upload is refused](../../xenforo-cloud/add-on-upload-refused.md): XenForo Cloud, XenForo's hosted service, says that an add-on isn't compatible or needs approval

@@ -13,7 +13,7 @@ You can make new [threads](../../../concepts/content/threads-and-posts.md), repl
 
 The setting applies to nearly everyone who posts in the [forum](../../../concepts/forums/index.md). Only members with the **Approve / unapprove threads / posts** [permission](../../../concepts/groups-and-permissions/permissions.md) there, who are normally its moderators, skip the wait.
 
-To check everything certain members post, across the whole board, put them in a [user group](../../../concepts/groups-and-permissions/user-groups.md) and [set its permission](../../members/groups-and-permissions/set-user-group-permissions.md) **Submit content without approval** to **Never**. **No** isn't enough, because their other groups can still give them a **Yes**.
+To check everything certain members post, across the whole board, put them in a [user group](../../../concepts/groups-and-permissions/user-groups.md) and [set its permission](../../members/groups-and-permissions/set-user-group-permissions.md) **Submit content without approval** to **Never**. **No** isn't enough, because their other groups can still give them a **Yes**. For new members, see [Check only new members' posts](#check-only-new-members-posts).
 
 ## Before you start
 
@@ -39,6 +39,17 @@ Then log in as a moderator and select **Approval queue** at the top of the page.
 ## Undo the change
 
 Clear the settings and select **Save**. New threads and replies then appear at once. Anything already waiting still needs to be approved or deleted.
+
+## Check only new members' posts
+
+The forum's settings can't tell new members from others. Instead, hold posts across the whole board, and let a [promotion](../../../concepts/groups-and-permissions/user-group-promotions.md) exempt members once they've had a few approved. [Promote members automatically](../../members/groups-and-permissions/promote-members-automatically.md) has the steps for each part. Do them in this order, so that existing members aren't held as well:
+
+1. Create a "Trusted" user group with **Submit content without approval** set to **Yes**.
+2. Create a promotion that adds members to it when they've posted, for example, 5 messages.
+3. Run **Rebuild user group promotions**. It adds the existing members who already have enough messages.
+4. Set **Submit content without approval** to **No** for the **Registered** group. Don't use **Never**, which would overrule the "Trusted" group.
+
+Existing members with fewer messages are held too, until they have enough.
 
 ## Related
 

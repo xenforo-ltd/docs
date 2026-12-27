@@ -7,7 +7,7 @@ covers:
   - route:XF:public:account/applications
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 18
+sidebar_position: 19
 ---
 
 An application is another website, a mobile app or a program that can use your account on the board, with your agreement. For example, another site might let you log in with your account here, or an app might show you your threads. This works through OAuth2, a standard way to give access without sharing your password. Any member can authorize an application, see what they've allowed, and take the access back.

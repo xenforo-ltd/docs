@@ -13,7 +13,7 @@ Upload a video or audio file of your own to play it inside your message. You can
 
 ## Before you start
 
-- Video and audio uploads are off on a new board. An administrator turns them on, chooses the largest size (audio files must also fit the size limit for other attachments), and gives members a separate [permission](../../concepts/groups-and-permissions/permissions.md) for posts, profile posts and direct messages. See [Set attachment limits](../../running/forums-and-content/attachments/set-attachment-limits.md).
+- Video and audio uploads are off by default. An administrator turns them on, chooses the largest size (audio files must also fit the size limit for other attachments), and gives members a separate [permission](../../concepts/groups-and-permissions/permissions.md) for posts, profile posts and direct messages. See [Set attachment limits](../../running/forums-and-content/attachments/set-attachment-limits.md).
 - XenForo accepts these types:
   - **Video:** `.mp4`, `.m4v`, `.mp4v`, `.mov`, `.mpg`, `.mpeg`, `.ogv` and `.webm`
   - **Audio:** `.mp3`, `.ogg`, `.opus` and `.wav`

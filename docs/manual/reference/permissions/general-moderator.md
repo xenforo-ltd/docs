@@ -14,11 +14,11 @@ covers:
   - permission:XF:general.viewWarning
   - permission:XF:general.warn
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
-These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **General moderator permissions** group. Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. They also set them for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **General moderator permissions** group. Administrators set them in the admin control panel, for a user group at **Groups & permissions > Permissions > User group permissions** and for one member at **Groups & permissions > Permissions > User permissions**. They also set them for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 
@@ -31,7 +31,7 @@ These [permissions](../../concepts/groups-and-permissions/permissions.md) are in
 | View IP addresses | Yes, No or Never | `general.viewIps` | [Find accounts that share IP addresses](../../moderating/members/shared-ip-addresses.md), [List a member's IP addresses](../../moderating/members/member-ip-addresses.md) |
 | Bypass user privacy | Yes, No or Never | `general.bypassUserPrivacy` | [Moderators and member privacy](../../moderating/concepts/bypassing-member-privacy.md), [Control your privacy](../../using/settings/control-your-privacy.md) |
 | Use the spam cleaner | Yes, No or Never | `general.cleanSpam` | [Clean up gallery spam](../../official-add-ons/media-gallery/moderating/check-ips-and-clean-spam.md), [Clean up a spammer](../../moderating/members/clean-up-a-spammer.md) |
-| View warning details | Yes, No or Never | `general.viewWarning` | [View a member's warnings](../../moderating/warnings/view-warnings.md), [Moderator changes to your content](../../using/posting/warnings-and-moderator-changes.md) |
+| View warning details | Yes, No or Never | `general.viewWarning` | [View a member's warnings](../../moderating/warnings/view-warnings.md), [Removed or edited posts and warnings](../../using/posting/warnings-and-moderator-changes.md) |
 | Give users warnings directly | Yes, No or Never | `general.warn` | [Warn a member from their profile](../../moderating/warnings/warn-a-member.md), [Warnings](../../moderating/warnings/index.md) |
 | Delete all warnings | Yes, No or Never | `general.manageWarning` | [Expire or delete a warning](../../moderating/warnings/expire-or-delete-a-warning.md), [Create a warning type](../../running/spam-and-safety/bans-and-warnings/create-a-warning-type.md) |
 | Edit basic user profiles | Yes, No or Never | `general.editBasicProfile` | [Edit a member's profile](../../moderating/members/edit-a-members-profile.md), [Edit your account details](../../using/profiles/edit-your-account-details.md) |

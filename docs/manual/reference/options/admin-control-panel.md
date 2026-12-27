@@ -8,7 +8,7 @@ covers:
   - option:XF:emailFileCheckWarning
   - option:XF:templateHistoryLength
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -56,7 +56,7 @@ When using the quick search facility in the control panel, content from the foll
 - **Type:** Any of the types of content the quick search can find
 - **Default:** All of them
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
-- **Read more:** [Add a control panel search handler](../../../devs/guides/search/add-a-control-panel-search-handler.md), [Search the admin control panel](../../running/system/admin-control-panel/search-the-admin-control-panel.md)
+- **Read more:** [Search the admin control panel](../../running/system/admin-control-panel/search-the-admin-control-panel.md)
 
 <!-- lint enable prose maximum-heading-length -->
 

@@ -32,7 +32,7 @@ For a board on XenForo Cloud, XenForo can do the import for you. Contact XenForo
 7. Choose a date and tell your members. Close the old forum when the time comes.
 8. [Restore the backup](./restore.md) from step 4, so that the practice import isn't mixed with the real one, then run and finalize the import again.
 9. Point your domain at the new board, or [change the board's address](./change-url.md) to the one your members know.
-10. Send visitors from old links to the right threads. For vBulletin, use the official [vBulletin link redirects](../../official-add-ons/vbulletin-redirects/index.md) add-on. For other software, ask in the XenForo community before you turn off the old forum.
+10. Send visitors from old links to the right threads. For vBulletin, use the official [vBulletin link redirects](../../official-add-ons/vbulletin-redirects/index.md) add-on. For other software, see [Redirect old links from other software](../../official-add-ons/importers/content-ids.md#redirect-old-links-from-other-software) before the real import, because it's easier if you keep the old ID numbers.
 
 ## Check that it worked
 

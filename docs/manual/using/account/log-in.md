@@ -6,7 +6,7 @@ covers:
   - feature:XF:log-in
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 6
+sidebar_position: 7
 ---
 
 Logging in tells the board who you are, so that you can post, read your alerts and use your own settings. Anyone with an account on the board can log in.

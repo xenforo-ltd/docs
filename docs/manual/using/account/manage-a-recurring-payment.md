@@ -6,7 +6,7 @@ covers:
   - feature:XF:cancel-subscription
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 20
+sidebar_position: 21
 ---
 
 If you bought a [user upgrade](../../concepts/members/user-upgrades-and-payments.md) that renews itself, the payment provider, such as Stripe or PayPal, charges you every period until you cancel. As a member, you can cancel your own recurring payments from your account. If you paid through Stripe, you can also change the card or other payment method it uses.

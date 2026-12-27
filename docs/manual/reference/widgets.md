@@ -23,7 +23,7 @@ covers:
   - widget:XF:trending_content
   - widget:XF:visitor_panel
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -38,7 +38,7 @@ A widget definition is a kind of [widget](../concepts/board/widgets.md) you can 
 | Widget | Description | Definition ID | Read more |
 | --- | --- | --- | --- |
 | Today's birthdays | A block containing a heap of avatars of users whose birthday is today. | `birthdays` | |
-| Featured content | Displays featured content. | `featured_content` | [Browse featured content](../using/finding-content/featured-content.md), [Add a featured content handler](../../devs/guides/discovery/add-a-featured-content-handler.md) |
+| Featured content | Displays featured content. | `featured_content` | [Browse featured content](../using/finding-content/featured-content.md), [Feature new threads automatically](../running/forums-and-content/nodes/feature-new-threads-automatically.md) |
 | Find member | Adds an auto complete block to the page which allows you to find a member's profile by their username. | `find_member` | [Browse the members list](../using/profiles/members-list.md) |
 | Forum statistics | Displays a block which shows the forum's current statistics on things like total discussions, messages and members. | `forum_statistics` | |
 | HTML | Widget that lets you add custom HTML. This widget supports XenForo template syntax. | `html` | [Set up a widget](../running/appearance/navigation-and-widgets/set-up-a-widget.md) |
@@ -54,7 +54,7 @@ A widget definition is a kind of [widget](../concepts/board/widgets.md) you can 
 | Share this page | Adds a set of sharing buttons into a block to allow the current page to be shared across social media. | `share_page` | [Share a thread or post](../using/posting/share-content.md) |
 | Thread poll | Displays the specified poll in a widget. | `thread_poll` | [Vote in a poll](../using/posting/vote-in-a-poll.md) |
 | Thread statistics | Displays a block showing the current statistics for the specified thread including views, attachments, dates etc. | `thread_statistics` | |
-| Trending content | Displays trending content, calculated from metrics recorded in the content activity log. | `trending_content` | [Add a trending content handler](../../devs/guides/discovery/add-a-trending-content-handler.md), [Browse trending content](../using/finding-content/trending-content.md) |
+| Trending content | Displays trending content, calculated from metrics recorded in the content activity log. | `trending_content` | [Browse trending content](../using/finding-content/trending-content.md) |
 | Visitor panel | Displays the visitor's avatar and basic information to the visitor about themselves. | `visitor_panel` | |
 
 <!-- lint enable prose maximum-heading-length -->

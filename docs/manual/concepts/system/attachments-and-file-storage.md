@@ -42,7 +42,7 @@ After that, the attachment lasts as long as its content. Permanently deleting a 
 
 XenForo stores each file under a number and a random key, not its original name. When someone opens an attachment in `internal_data`, XenForo first checks that they can see the content it belongs to, and, for posts and profile posts, that they have permission to view attachments.
 
-Files in `data` don't go through that check. XenForo shows the address of a video or audio file only to people who can view it, but anyone they pass the address to can open the file. The small preview images of attached pictures are in `data` too, and XenForo shows them even to people who can read a post but can't open its attachments.
+Files in `data` don't go through that check: anyone with a file's address can open it. That includes video and audio files. The small preview images of attached pictures are in `data` too, and XenForo shows them even to people who can read a post but can't open its attachments.
 
 ## Thumbnails
 

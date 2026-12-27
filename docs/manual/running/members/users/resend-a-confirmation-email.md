@@ -15,7 +15,7 @@ Members can also [send it again themselves](../../../using/account/confirm-your-
 
 ## Before you start
 
-The member's [user state](../../../concepts/members/user-states.md), which says whether their account is in full use, must be **Awaiting email confirmation** or **Awaiting email confirmation (from edit)**. To list everyone who's waiting, go to **Users > Search for users** clear every box under **User state** except those two, then select **Search**.
+The member's [user state](../../../concepts/members/user-states.md), which says whether their account is in full use, must be **Awaiting email confirmation** or **Awaiting email confirmation (from edit)**. To list everyone who's waiting, go to **Users > Search for users**, clear every box under **User state** except those two, then select **Search**.
 
 ## Steps
 

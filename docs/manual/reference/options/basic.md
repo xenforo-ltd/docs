@@ -29,7 +29,7 @@ covers:
   - option:XF:upgradeCheckStableOnly
   - option:XF:useFriendlyUrls
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -216,7 +216,7 @@ When advanced is selected, all visitors will see a panel providing the ability t
 - **Option ID:** `cookieConsent`
 - **Type:** One of: Disabled; Simple; Advanced (Beta)
 - **Default:** Disabled
-- **Read more:** [Manage cookie consent](../../using/settings/manage-cookie-consent.md), [Register cookies with cookie consent](../../../devs/guides/payments-captcha-and-spam/register-cookies.md), [Set up cookie consent](../../running/spam-and-safety/terms-and-privacy/set-up-cookie-consent.md)
+- **Read more:** [Manage cookie consent](../../using/settings/manage-cookie-consent.md), [Set up cookie consent](../../running/spam-and-safety/terms-and-privacy/set-up-cookie-consent.md), [Privacy and GDPR tools](../../concepts/members/privacy-tools.md)
 
 ## Guests' time zone {#guestTimeZone}
 
@@ -237,7 +237,7 @@ CAPTCHAs help prevent spammers from registering or posting.
 - **Default:** Use hCaptcha
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > Spam management**, **Setup > Options > User registration**
-- **Read more:** [Add a CAPTCHA provider](../../../devs/guides/payments-captcha-and-spam/add-a-captcha-provider.md), [Add a Q\&A CAPTCHA question](../../running/spam-and-safety/spam/add-a-qa-captcha-question.md), [Set up CAPTCHA](../../running/spam-and-safety/spam/set-up-captcha.md)
+- **Read more:** [Add a Q\&A CAPTCHA question](../../running/spam-and-safety/spam/add-a-qa-captcha-question.md), [Set up CAPTCHA](../../running/spam-and-safety/spam/set-up-captcha.md), [Register an account](../../using/account/register.md)
 
 ## Use full friendly URLs {#useFriendlyUrls}
 

@@ -8,7 +8,7 @@ covers:
   - option:XF:searchResultsPerPage
   - option:XF:searchSuggestions
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 20
 ---
 
@@ -41,8 +41,8 @@ This number reflects the maximum number of search or find new results that will 
 This is the minimum length of a word that can be searched by the index. With the default search system, this should correspond with the MySQL full-text minimum word length (normally 3).
 
 - **Option ID:** `searchMinWordLength`
-- **Type:** A whole number, 1 or more
-- **Default:** 3
+- **Type:** A whole number, 1 or more, in characters
+- **Default:** 3 characters
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Search returns missing or no results](../../troubleshooting/features/search-results-missing.md), [Search the board](../../using/finding-content/search-the-board.md), [Search and the search index](../../concepts/system/search.md)
 

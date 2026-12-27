@@ -37,7 +37,7 @@ Paste the link into a new browser tab. It opens the thread, or goes straight to 
 
 ## If a button or the embed code is missing
 
-Administrators choose which buttons appear: in the admin control panel, go to **Setup > Options > Sharing**. The embed code also needs **Allow external embedding of content** in the same place, which is off on a new board, and **Enable embed code sharing**, which is on by default. Embedded content shows on other websites only if guests can view it.
+Administrators choose which buttons appear: in the admin control panel, go to **Setup > Options > Sharing**. The embed code also needs **Allow external embedding of content** in the same place, which is off by default, and **Enable embed code sharing**, which is on. Embedded content shows on other websites only if guests can view it.
 
 ## Related
 

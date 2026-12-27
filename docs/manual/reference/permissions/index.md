@@ -4,11 +4,11 @@ description: Every permission you can set on user groups, members and nodes, one
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
-[Permissions](../../concepts/groups-and-permissions/permissions.md) decide what each member and moderator can do. Administrators set them in the admin control panel at **Groups & permissions > Permissions**, where they're sorted into groups. Each page here lists one group, with the exact name and ID of each permission.
+[Permissions](../../concepts/groups-and-permissions/permissions.md) decide what each member and moderator can do. Administrators set them in the admin control panel, for a user group at **Groups & permissions > Permissions > User group permissions** and for one member at **Groups & permissions > Permissions > User permissions**, where they're sorted into groups. Each page here lists one group, with the exact name and ID of each permission.
 
 <!-- generated:start -->
 

@@ -1,5 +1,5 @@
 ---
-title: Moderator tools on the front end
+title: Where to find moderator tools
 description: "Where moderators find their tools: the staff bar, action links, menus and member cards."
 type: explanation
 covers:

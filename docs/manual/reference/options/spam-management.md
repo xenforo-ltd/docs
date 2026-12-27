@@ -17,7 +17,7 @@ covers:
   - option:XF:spamUserCriteria
   - option:XF:stopForumSpam
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 22
 ---
 
@@ -149,8 +149,8 @@ This controls what happens to messages made by spammers when the spam cleaner is
 When checking for other users having used the same IP addresses, this control limits the search to the last X days.
 
 - **Option ID:** `sharedIpsCheckLimit`
-- **Type:** A whole number, 1 or more
-- **Default:** 28
+- **Type:** A whole number, 1 or more, in days
+- **Default:** 28 days
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > User options**
 

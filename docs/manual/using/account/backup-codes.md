@@ -6,7 +6,7 @@ covers:
   - feature:XF:backup-codes
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 16
+sidebar_position: 17
 ---
 
 Backup codes get you into your account when you can't use your usual [two-step verification](../../concepts/members/two-step-verification.md) method, for example because you've lost your phone. Every member who turns on two-step verification gets ten of them, and each one works once. Save them before you need them, because you have to be logged in to see them.
@@ -39,6 +39,8 @@ The board emails you each time a backup code is used. If you get that email and 
 
 If you've lost your phone for good, [set up a new method](./two-step-verification.md) while you're logged in.
 
+If you've lost your codes too, [contact the board](../getting-around/contact-the-board.md) and ask an administrator to turn off two-step verification for you. You don't need to be logged in to do that. Give your username, and use the email address on your account.
+
 ### Replace your codes
 
 Do this if someone else may have seen your codes, or you're running out. The old codes stop working at once and can't be brought back.
@@ -57,4 +59,4 @@ Compare your saved copy with the list on the board. They should match, apart fro
 
 - [Set up two-step verification](./two-step-verification.md): add a second method, so you rarely need a backup code
 - [Manage trusted devices](./trusted-devices.md)
-- [Turn off two-step for a member](../../running/members/users/turn-off-two-step-verification.md): what an administrator can do if you've lost your codes too
+- [Turn off two-step for a member](../../running/members/users/turn-off-two-step-verification.md): for administrators

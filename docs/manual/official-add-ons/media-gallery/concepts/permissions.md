@@ -25,7 +25,7 @@ If you select **Private category** there, nobody can view the category, includin
 
 ## What members need
 
-- **To add media:** **Add media items**, though adding to your own album in a category doesn't check it. In a category, the category must also accept that [type of media](./media-types.md). In a personal album, the member also needs the permission for the type, such as **Upload image to album**.
+- **To add media:** **Add media items**. In a category, the category must also accept that [type of media](./media-types.md). In a personal album, the member also needs the permission for the type, such as **Upload image to album**.
 - **To create an album:** **Add media items** and **Create new album**, and at least one of **Upload image to album**, **Upload video to album**, **Upload audio to album** and **Embed media in album** set globally, even if the album goes in a category.
 - **To comment:** **Add comment**. **View comments** is separate, and lets someone read them.
 - **To rate:** **Rate media items** and **Rate album**. Nobody can rate their own.

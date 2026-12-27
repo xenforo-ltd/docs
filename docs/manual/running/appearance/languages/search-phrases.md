@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:searchPhrases
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 9
+sidebar_position: 10
 ---
 
 When you want to reword something on your board, you usually know the text but not the title of its [phrase](../../../concepts/styles-and-languages/phrases.md), the named piece of text that XenForo shows there. Searching finds phrases by their text, their title, or both. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).

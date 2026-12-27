@@ -13,8 +13,8 @@ An attachment is a file you upload with a message, such as a photo or a PDF. You
 
 ## Before you start
 
-- To attach a file, you need to be logged in and see an **Attach files** button below the editor. If it isn't there, you can't attach files in that place. On a new board, most members can attach files to posts and profile posts, but not to direct messages.
-- Administrators [set which types of file you can upload](../../running/forums-and-content/attachments/set-attachment-limits.md), how large they can be and how many fit in one message. On a new board, that's ten files of up to 1 MB each: images, PDFs, text files and ZIP files.
+- To attach a file, you need to be logged in and see an **Attach files** button below the editor. If it isn't there, you can't attach files in that place. By default, most members can attach files to posts and profile posts, but not to direct messages.
+- Administrators [set which types of file you can upload](../../running/forums-and-content/attachments/set-attachment-limits.md), how large they can be and how many fit in one message. By default, that's ten files of up to 1 MB each: images, PDFs, text files and ZIP files.
 
 ## Steps
 
@@ -34,7 +34,7 @@ To resize an image, line it up to one side or describe it for people who can't s
 
 ### Open or download other members' files
 
-Select an image to see it full size. Select any other file to open it in a new tab or download it, depending on its type. You need permission to view attachments, which guests (visitors who aren't logged in) don't have on a new board.
+Select an image to see it full size. Select any other file to open it in a new tab or download it, depending on its type. You need permission to view attachments, which guests (visitors who aren't logged in) don't have by default.
 
 ## Check that it worked
 

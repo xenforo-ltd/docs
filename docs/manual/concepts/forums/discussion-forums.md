@@ -27,7 +27,7 @@ Members can always post a discussion. When you create or edit the forum under **
 - **Polls**, which are discussions with a vote at the top
 - **Questions**, where a reply can be marked as the solution
 
-A forum you create allows only discussions until you select more. The "Main forum" that comes with a XenForo board also allows polls. Suggestions aren't in the list, because they belong only in [suggestion forums](./suggestion-forums.md).
+A forum you create allows only discussions until you select more. The "Main forum" that XenForo's installer creates also allows polls. Suggestions aren't in the list, because they belong only in [suggestion forums](./suggestion-forums.md).
 
 When a forum allows more than one type, members choose a type as they write the thread. You can drag the types into the order members see them in, after **Discussion**. In the thread list, an icon marks each thread that isn't an ordinary discussion, and the **Filters** menu can show only one type.
 

@@ -13,7 +13,7 @@ A tag is a keyword you add to a [thread](../../concepts/content/threads-and-post
 
 ## Before you start
 
-- Tagging is off on a new board. An administrator has to [turn it on](../../running/forums-and-content/threads/turn-on-tagging.md).
+- Tagging is off by default. An administrator has to [turn it on](../../running/forums-and-content/threads/turn-on-tagging.md).
 - To make up a tag that nobody has used, you also need the **Create new content tag** permission. Registered members have it by default.
 - To tag a thread someone else started, you need the **Tag any thread** or **Manage any tags** permission.
 

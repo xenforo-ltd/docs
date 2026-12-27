@@ -19,7 +19,7 @@ If your board is on XenForo Cloud, you don't download XenForo. The software is a
 
 ## Before you start
 
-[Set the license's site URL](./set-license-site-details.md). Until you do, the download button is faded and doesn't work.
+[Set the license's site URL](./set-license-site-details.md). You can't download without it.
 
 ## Steps
 
@@ -48,6 +48,16 @@ Keep the file private. It's made for your license, with your license key in its 
 ## Check that it worked
 
 The name of the file starts with the product and version. For XenForo, it ends with `_full.zip` or `_upgrade.zip`, so you can tell which package you have. In the customer area, the license's **Recent downloads** tab lists it. On a narrow screen, that tab is only a download icon.
+
+## If you can't download
+
+- **The button is faded:** the license has no site URL. [Set it](./set-license-site-details.md).
+- **The version you want isn't listed:** support and updates ended before it was released. [Renew them](./renew-support-and-updates.md).
+- **The license isn't there:** you may have only just paid. Most purchases go through within minutes, but a PayPal eCheck can take up to five days. Wait for the ["Purchase completed" email](./buy-a-license.md#check-that-it-worked).
+- **You've had that email, but there's still no license:** you may be logged in to a different customer account from the one that bought it.
+- **Your login doesn't work:** the customer area has its own accounts. The login for your board or for XenForo's community forums doesn't work there. See [Your customer account and your other accounts](../customer-area/index.md#your-customer-account-and-your-other-accounts).
+
+If it's none of these, [contact support](../customer-area/contact-support.md).
 
 ## Undo the change
 

@@ -26,7 +26,7 @@ These are the tools and habits that every [moderator](../concepts/moderators.md)
 
 ## Related
 
-- [Moderator tools on the front end](../concepts/moderator-tools.md): where each kind of tool is on the page
+- [Where to find moderator tools](../concepts/moderator-tools.md)
 - [Thread moderation](../threads/index.md)
 - [Post moderation](../posts/index.md)
 - [Member moderation](../members/index.md)

@@ -8,9 +8,13 @@ covers:
   - cli:XFRM:xf-rebuild:xfrm-resource-items
   - cli:XFRM:xf-rebuild:xfrm-user-resource-counts
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
+
+:::note[XenForo Cloud]
+This page is for self-hosted boards. If your board is on XenForo Cloud, you can skip it.
+:::
 
 The XenForo Resource Manager add-on adds these commands, for administrators of the server. Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
 
@@ -49,7 +53,7 @@ php cmd.php xf-rebuild:xfrm-icon-optimization [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Rebuild resource data](../running/rebuild-resource-data.md)
 
@@ -65,7 +69,7 @@ php cmd.php xf-rebuild:xfrm-resource-items [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Rebuild resource data](../running/rebuild-resource-data.md)
 
@@ -81,7 +85,7 @@ php cmd.php xf-rebuild:xfrm-user-resource-counts [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Rebuild resource data](../running/rebuild-resource-data.md)
 

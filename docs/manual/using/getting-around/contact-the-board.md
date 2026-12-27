@@ -9,9 +9,9 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
-The **Contact us** form sends an email to the people who run the board. Use it for a question or problem that isn't about one particular post, such as trouble with your account. Members and guests can both use it, if their [user group](../../concepts/groups-and-permissions/user-groups.md) has the **Use contact form** [permission](../../concepts/groups-and-permissions/permissions.md). On a new board, everyone has it.
+The **Contact us** form sends an email to the people who run the board. Use it for a question or problem that isn't about one particular post, such as trouble with your account. Members and guests can both use it, if their [user group](../../concepts/groups-and-permissions/user-groups.md) has the **Use contact form** [permission](../../concepts/groups-and-permissions/permissions.md). By default, everyone has it.
 
-To tell moderators about a post or a member that breaks the rules, [report it](../posting/report-content.md) instead.
+To tell moderators about a post or a member that breaks the rules, [report it](../posting/report-content.md) instead, unless it's about [someone on the board's staff](../profiles/deal-with-harassment.md#if-the-person-is-on-the-boards-staff).
 
 ## Before you start
 
@@ -42,7 +42,7 @@ You can't take a message back once it's sent. Send another one to correct it.
 
 ## If there's no Contact us link
 
-The board may have turned the link off, your user group may not have the permission, or you may be banned. The link can also lead somewhere else, such as another website, if the board handles questions there. In that case, follow the instructions on that page.
+The board may have turned the link off, or your user group may not have the permission. If your account is banned, the link is hidden while you're logged in: see [how to contact the staff about a ban](../posting/cant-post-or-reply.md#check-whether-youre-banned). The link can also lead somewhere else, such as another website, if the board handles questions there. In that case, follow the instructions on that page.
 
 If you run the board, two [options](../../concepts/board/options.md) in **Setup > Options > Basic options** control this. [**Contact URL**](../../reference/options/basic.md) sets where the link goes, or removes it. **Contact email address** sets who receives the messages. If **Contact email address** is empty, the messages go to the **Default email address**, which is in **Setup > Options > Email options**.
 

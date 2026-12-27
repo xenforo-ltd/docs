@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:let-members-choose-a-language
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 6
+sidebar_position: 7
 ---
 
 If your [board](../../../concepts/board/index.md) has more than one [language](../../../concepts/styles-and-languages/languages.md), you decide which ones members and guests (visitors who aren't logged in) can switch to. Turn selection off for a language that you're still translating, and on when it's ready. A language you add can be chosen from the start, unless you turned this off when you created it, or the language pack you installed turned it off. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).

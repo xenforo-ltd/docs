@@ -37,7 +37,7 @@ Start with the sender details. If you're keeping the PHP built-in mail system, t
 ### Set the sender details
 
 1. In the admin control panel, go to **Setup > Options > Email options**.
-2. In **Default email address**, enter the address your board's email comes from. Use one that your server or email service is allowed to send from.
+2. In **Default email address**, enter the address your board's email comes from. Use one at your own domain, or the address of the mailbox you send through. With any other, such as a free address sent through your own server, email is [likely to go to spam](../../troubleshooting/email/email-goes-to-spam.md).
 3. In **Contact email address**, enter the address where you want to receive messages about the board, such as those from its contact form.
 4. If you want a sender name other than your board's title, enter it in **Default email sender name**.
 5. Select **Save**. Do this before you change the method, which reloads the page.

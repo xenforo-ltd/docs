@@ -50,6 +50,8 @@ You can't remove an import from your board afterward, or separate members it has
 - Go to **Groups & permissions > Staff > Moderators**. Only members chosen as moderators of particular forums are there. [Add the others](../../../running/members/staff/index.md), such as global moderators, yourself.
 - [Stick](../../../moderating/threads/stick-a-thread.md) the threads that were sticky in phpBB.
 
+When you're happy with the result, [redirect the old forum's links](../content-ids.md#redirect-old-links-from-other-software).
+
 ## Undo the change
 
 There's no button that removes an import. [Restore the backup](../../../installing/back-up-and-move/restore.md) you made before you started, which also loses anything posted since. The importer only reads from phpBB, so you can correct the problem and import again.

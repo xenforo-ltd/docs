@@ -41,7 +41,7 @@ An IP address is the number that identifies an internet connection. Two accounts
 
 ## Related
 
-- [Moderator tools on the front end](../concepts/moderator-tools.md): where else to find moderation controls
+- [Where to find moderator tools](../concepts/moderator-tools.md)
 - [Find past reports about a member](../reports/reports-about-a-member.md)
 - [A moderation option is missing](../basics/moderator-tool-missing.md)
 - [Manage member accounts](../../running/members/users/index.md): what administrators can do from the admin control panel

@@ -303,6 +303,13 @@ export function extract(source, addOns) {
     };
     run({ classes, command, definition }, "configure", command);
 
+    // Symfony's other way to describe a command
+    const fallback = command.properties.get("defaultDescription");
+    if (definition.description === null && fallback !== undefined) {
+      const value = evaluate(fallback, { classes, command, body: "" });
+      definition.description = typeof value === "string" ? value : null;
+    }
+
     // Hidden commands are ones XenForo runs itself.
     return definition.command && !definition.hidden
       ? [

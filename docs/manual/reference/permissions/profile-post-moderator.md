@@ -13,11 +13,11 @@ covers:
   - permission:XF:profilePost.viewModerated
   - permission:XF:profilePost.warn
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 
-These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Profile post moderator permissions** group. Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. They also set them for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Profile post moderator permissions** group. Administrators set them in the admin control panel, for a user group at **Groups & permissions > Permissions > User group permissions** and for one member at **Groups & permissions > Permissions > User permissions**. They also set them for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 

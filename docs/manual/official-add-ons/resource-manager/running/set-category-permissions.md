@@ -37,6 +37,16 @@ For example, to let only staff add resources to a category, set **Create resourc
 
 If a group can create resources only because of a category's permissions, its members see the **Add resource** button on that category's page, but not on the main **Resources** page.
 
+### Limit who can download one resource
+
+A single resource can't have permissions of its own. Put it in a category of its own instead:
+
+1. [Create a category](./create-a-category.md) and [move the resource](../moderating/move-resources.md) into it.
+2. In that category's permissions, set **Download resources** to **No** for **Registered** and for **Unregistered / Unconfirmed**.
+3. Set it to **Yes** for the group that may download it, and for your staff.
+
+Others can still see the resource's page. Its author and [team members](../concepts/resource-teams.md) can always download it.
+
 ### Make a category private
 
 1. Open the category's permissions as above.

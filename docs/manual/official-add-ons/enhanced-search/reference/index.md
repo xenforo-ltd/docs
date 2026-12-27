@@ -1,10 +1,10 @@
 ---
 title: Enhanced Search reference
-description: Lists of the Enhanced Search add-on's options, permissions and other built-in parts.
+description: Lists of the Enhanced Search add-on's options, widgets and scheduled tasks.
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

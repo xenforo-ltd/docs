@@ -44,7 +44,7 @@ If you see a message instead:
 | "You must enable two-step verification to access the control panel." | Follow the link in the message to set it up, then log in again. If you can't, see [Two-step verification locks out an admin](../../../troubleshooting/access/admin-locked-out-two-step.md). |
 | "Your account has temporarily been locked due to failed login attempts." | See [An account is locked after failed logins](../../../troubleshooting/access/account-locked.md). |
 
-If you've forgotten your password, [reset it on the board](../../../using/account/reset-your-password.md).
+If you've forgotten your password, [reset it on the board](../../../using/account/reset-your-password.md). That page also covers what to do if you're the only administrator and the reset email doesn't arrive.
 
 ## Undo the change
 

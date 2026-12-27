@@ -34,7 +34,7 @@ Warning points have nothing to do with **Points** on a member's profile, which c
 
 ## What the member sees
 
-XenForo doesn't send an alert about a warning. The member finds out only if the moderator [sends a direct message](./send-a-message-with-a-warning.md) or [posts a public warning](./delete-or-annotate-warned-content.md) on the content, or when a penalty takes effect. Members can't normally see their own warnings and points, or anyone else's. See [Moderator changes to your content](../../using/posting/warnings-and-moderator-changes.md) for their side of it.
+XenForo doesn't send an alert about a warning. The member finds out only if the moderator [sends a direct message](./send-a-message-with-a-warning.md) or [posts a public warning](./delete-or-annotate-warned-content.md) on the content, or when a penalty takes effect. Members can't normally see their own warnings and points, or anyone else's. See [Removed or edited posts and warnings](../../using/posting/warnings-and-moderator-changes.md) for their side of it.
 
 ## Who can give and manage warnings
 

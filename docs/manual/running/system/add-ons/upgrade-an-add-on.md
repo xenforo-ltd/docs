@@ -18,7 +18,7 @@ On XenForo Cloud, Media Gallery, Resource Manager and Enhanced Search are [upgra
 ## Before you start
 
 - Back up your board: [on your own server](../../../installing/back-up-and-move/back-up.md), both the database and the files, or [on XenForo Cloud](../../../xenforo-cloud/backups/back-up-now.md). You can't go back to the old version without a backup.
-- Read the developer's notes for the new version, and check that it supports your version of XenForo.
+- Read the developer's notes for the new version, and [check that it supports your version of XenForo](../../../concepts/board/add-ons.md#which-versions-of-xenforo-an-add-on-supports).
 - If the add-on is disabled and you want it to stay off, be ready to [disable it](./enable-or-disable-an-add-on.md) again. Upgrading turns it on.
 
 ## Steps

@@ -39,7 +39,7 @@ covers:
   - template-function:XF:number_short
   - template-function:XF:oembed_hash
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 

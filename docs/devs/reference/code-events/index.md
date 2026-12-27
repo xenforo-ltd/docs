@@ -4,7 +4,7 @@ description: Every code event XenForo fires, with its arguments and event hint.
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

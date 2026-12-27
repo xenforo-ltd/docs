@@ -8,9 +8,13 @@ covers:
   - cli:XF:xf-embed-metadata:profile-post-comments
   - cli:XF:xf-embed-metadata:profile-posts
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
+
+:::note[XenForo Cloud]
+This page is for self-hosted boards. If your board is on XenForo Cloud, you can skip it.
+:::
 
 The `xf-embed-metadata` commands rebuild the data XenForo stores with each message about what's embedded in it. They're for administrators of the server. Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
 

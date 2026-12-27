@@ -12,7 +12,7 @@ covers:
   - option:XF:imageProxyBypass
   - option:XF:imageProxyMaxSize
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 12
 ---
 
@@ -100,8 +100,8 @@ If enabled, whenever a proxied image or link is accessed, referrer information w
 This option controls the length of time for which the proxy logs will be maintained after the last request made to an image or a link. If an entry is not requested for this amount of time, its data (including first request time and total accesses) will be removed. Image proxy logs will never be removed unless the image data has been removed (Image cache lifetime). Use 0 to disable pruning of the logs.
 
 - **Option ID:** `imageLinkProxyLogLength`
-- **Type:** A whole number, 0 or more
-- **Default:** 90
+- **Type:** A whole number, 0 or more, in days
+- **Default:** 90 days
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > Logging options**
 - **Read more:** [View the image and link proxy logs](../../running/system/board-settings/view-the-image-and-link-proxy-logs.md)

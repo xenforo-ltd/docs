@@ -31,11 +31,11 @@ covers:
   - route:XF:public:warnings
   - route:XF:public:watched
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
-This list has every route of the public side of your board for members, accounts and messages, for administrators who write route filters, menu links or redirects. It includes a few that only answer requests from XenForo's own pages. The URLs start from your board's own URL. Replace each part in angle brackets with the value it names, such as the title or ID of a thread. Without [friendly URLs](../../installing/server/set-up-friendly-urls.md), `index.php?` comes before the route, and XenForo leaves titles out when [Include content title in URLs](../options/basic.md#includeTitleInUrls) is off.
+This list has every route of the public side of your board for members, accounts and messages, for administrators who write route filters, menu links or redirects. It includes a few that only answer requests from XenForo's own pages. The URLs start from your board's own URL. Replace each part in angle brackets with the value it names, such as the title or ID of a thread. Many pages have an action after that, such as `threads/<title>.<thread_id>/reply`. Without [friendly URLs](../../installing/server/set-up-friendly-urls.md), `index.php?` comes before the route, and XenForo leaves titles out when [Include content title in URLs](../options/basic.md#includeTitleInUrls) is off.
 
 <!-- generated:start -->
 

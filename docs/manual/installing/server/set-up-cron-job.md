@@ -19,13 +19,30 @@ XenForo does slow or scheduled work, such as sending queued emails and updating 
 
 - Find the full path to your board's folder on the server, such as `/var/www/example.com`. It's the folder that contains `cmd.php`.
 - Find out which system user PHP runs as for your website, often `www-data` or your hosting account's own user. Run the cron job as that user, so that the website can still change any files the job creates.
-- If your host lets you schedule web addresses but not commands, use [the second form](#request-jobphp-instead) below.
+- Choose how to add the cron job:
+  - If your hosting control panel has a page for cron jobs, [add it there](#add-the-command-in-your-hosting-control-panel). You don't need a terminal.
+  - If you manage the server yourself, [add it in a terminal](#add-the-command-in-a-terminal). You need terminal (SSH) access and an account that can use `sudo`.
+  - If you can schedule web addresses but not commands, [request `job.php`](#request-jobphp-instead).
 
 ## Steps
 
-Add the cron job first, then change the option. Once the option is changed, visits no longer run jobs, so nothing runs until the cron job works.
+Add the cron job in one of the first three ways, then [change the option](#change-the-job-run-trigger). Once the option is changed, visits no longer run jobs, so nothing runs until the cron job works.
 
-### Run the command every minute
+### Add the command in your hosting control panel
+
+1. In your hosting control panel, open the page for cron jobs.
+
+2. Set the schedule to every minute.
+
+3. Enter this command, with your own path. If your server has several versions of PHP, use the full path to the one your board uses in place of `php`. Your host can tell you what it is.
+
+   ```bash
+   php /var/www/example.com/cmd.php xf:run-jobs > /dev/null
+   ```
+
+4. Save the cron job.
+
+### Add the command in a terminal
 
 1. On the server, in your board's folder, run the command once as the user the website uses. For example, if that's `www-data`:
 
@@ -53,12 +70,6 @@ Add the cron job first, then change the option. Once the option is changed, visi
    * * * * * php /var/www/example.com/cmd.php xf:run-jobs > /dev/null
    ```
 
-   Many hosting control panels have a page for cron jobs instead. Set the schedule to every minute and enter the part of the line that starts with `php`.
-
-4. In the admin control panel, go to **Setup > Options > System and performance**.
-
-5. Set **Job run trigger** to **Server based trigger**, then select **Save**. If you can't see the option, select **Enable advanced mode.** on that page. See [show advanced options](../../running/system/admin-control-panel/show-advanced-options.md).
-
 ### Request job.php instead
 
 If you can't run commands, use your host's or another scheduling service to request this address every minute, with your board's own address in place of `<board-url>`:
@@ -67,7 +78,12 @@ If you can't run commands, use your host's or another scheduling service to requ
 <board-url>/job.php
 ```
 
-Then change **Job run trigger**, as in steps 4 and 5 above. Each request stops starting new work after about 8 seconds, but the command can keep working for most of a minute. Use the command if you can, especially on a busy board.
+Each request stops starting new work after about 8 seconds, but the command can keep working for most of a minute. Use the command if you can, especially on a busy board.
+
+### Change the job run trigger
+
+1. In the admin control panel, go to **Setup > Options > System and performance**.
+2. Set **Job run trigger** to **Server based trigger**, then select **Save**. If you can't see the option, select **Enable advanced mode.** on that page. See [show advanced options](../../running/system/admin-control-panel/show-advanced-options.md).
 
 ## Check that it worked
 

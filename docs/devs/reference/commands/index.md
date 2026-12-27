@@ -4,7 +4,7 @@ description: The command line commands for building add-ons, one page for each g
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

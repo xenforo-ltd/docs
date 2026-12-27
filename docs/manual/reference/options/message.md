@@ -25,7 +25,7 @@ covers:
   - option:XF:urlToPageTitle
   - option:XF:urlToRichPreview
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 15
 ---
 
@@ -44,7 +44,7 @@ Enabling this system allows multiple messages across multiple pages to be select
 - **Option ID:** `multiQuote`
 - **Type:** On or off
 - **Default:** Off
-- **Read more:** [Let users quote your content](../../../devs/guides/content/support-quotes.md), [Quote posts](../../using/editor/quote-posts.md)
+- **Read more:** [Quote posts](../../using/editor/quote-posts.md)
 
 ## Enable select-to-quote {#selectQuotable}
 
@@ -62,7 +62,7 @@ If enabled, drafts will be periodically sent to the server and stored to allow u
 - **Option ID:** `saveDrafts`
 - **Type:** On or off, with more settings
 - **Default:** On; Store drafts for X hours: 24; Save drafts every X seconds: 60
-- **Read more:** [Save and restore drafts](../../using/posting/save-drafts.md), [Save drafts in your editor](../../../devs/guides/content/save-drafts.md)
+- **Read more:** [Save and restore drafts](../../using/posting/save-drafts.md)
 
 ## Convert URLs to page titles {#urlToPageTitle}
 
@@ -92,7 +92,7 @@ If an internal URL is inserted into a post it can be automatically converted to 
 - **Option ID:** `urlToEmbedResolver`
 - **Type:** On or off
 - **Default:** On
-- **Read more:** [Add an embed resolver handler](../../../devs/guides/content/embed-your-content.md), [Embed a post or thread from the board](../../using/editor/embed-board-content.md)
+- **Read more:** [Embed a post or thread from the board](../../using/editor/embed-board-content.md)
 
 ## Convert Markdown-style content to BB code {#convertMarkdownToBbCode}
 
@@ -179,8 +179,8 @@ If enabled, users will be able to search for GIFs while composing messages using
 The maximum number of characters that can be in a message. This includes BB code. Setting this value too large or disabling it entirely may cause performance issues and is not recommended.
 
 - **Option ID:** `messageMaxLength`
-- **Type:** A whole number, 0 or more
-- **Default:** 10000
+- **Type:** A whole number, 0 or more, in characters
+- **Default:** 10000 characters
 - **Read more:** [Reply to a thread](../../using/posting/reply-to-a-thread.md)
 
 ## Maximum profile message length {#profilePostMaxLength}
@@ -188,8 +188,8 @@ The maximum number of characters that can be in a message. This includes BB code
 The maximum number of characters that can be in a profile post or comment. Setting this value too large or disabling it entirely may cause performance issues and is not recommended.
 
 - **Option ID:** `profilePostMaxLength`
-- **Type:** A whole number, 0 or more
-- **Default:** 420
+- **Type:** A whole number, 0 or more, in characters
+- **Default:** 420 characters
 - **Read more:** [Post on profiles](../../using/profiles/post-on-profiles.md)
 
 ## Messages per page {#messagesPerPage}

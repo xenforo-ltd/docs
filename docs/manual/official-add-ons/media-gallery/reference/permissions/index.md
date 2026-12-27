@@ -4,11 +4,11 @@ description: The permissions the Media Gallery add-on adds, with the values and 
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
-XenForo Media Gallery adds these permissions, which decide what each member and moderator can do in the gallery. Administrators set them in the admin control panel at **Groups & permissions > Permissions**. Each page here lists some of the add-on's permission groups, with the exact name and ID of each permission.
+XenForo Media Gallery adds these permissions, which decide what each member and moderator can do in the gallery. Administrators set them in the admin control panel, for a user group at **Groups & permissions > Permissions > User group permissions** and for one member at **Groups & permissions > Permissions > User permissions**. Each page here lists some of the add-on's permission groups, with the exact name and ID of each permission.
 
 <!-- generated:start -->
 

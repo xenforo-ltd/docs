@@ -2,7 +2,7 @@
 // for each item when they aren't.
 import path from "node:path";
 
-import { addOnName, relativeLink } from "./context.mjs";
+import { addOnName, relativeLink, suits } from "./context.mjs";
 import {
   code,
   fence,
@@ -33,6 +33,7 @@ import { boardUrlPage } from "../plan-reference-pages.mjs";
  * @typedef {(page: Page, context: Context) => Block[]} Render
  */
 
+const ADMIN_PANEL = "docs/manual/running/system/admin-control-panel/index.md";
 const DEBUG_MODE = "docs/devs/concepts/add-ons/debugging.md";
 
 /**
@@ -223,6 +224,13 @@ function renderCriteria(page, context) {
   });
 }
 
+/** What XenForo's help page fills in from the reader's own board. */
+const EXAMPLE_VALUES = /** @type {Record<string, string | undefined>} */ ({
+  "{id}": "1",
+  "{name}": "Username",
+  "{url}": "https://www.example.com/image.png",
+});
+
 /** @type {Render} */
 function renderBbCodes(page, context) {
   /**
@@ -272,7 +280,18 @@ function renderBbCodes(page, context) {
           ...join(tags.map(code), ", "),
         ]),
         ...fromHtml(description ?? "", context.linkResolver(page)),
-        ...(example ? [paragraph("For example:"), fence("text", example)] : []),
+        ...(example
+          ? [
+              paragraph("For example:"),
+              fence(
+                "text",
+                example.replaceAll(
+                  /\{\w+\}/gu,
+                  (name) => EXAMPLE_VALUES[name] ?? name,
+                ),
+              ),
+            ]
+          : []),
         ...(first ? itemNotes(page, context, item) : []),
       ];
     }),
@@ -502,6 +521,12 @@ const defaultNote = ({ default: value, description }) =>
     ? []
     : inline([" (default: ", code(value), ")"]);
 
+/** What the options that XenForo doesn't describe do. */
+const OPTION_NOTES = /** @type {Record<string, string | undefined>} */ ({
+  "--resume":
+    "Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning.",
+});
+
 /** @type {Render} */
 function renderCommands(page, context) {
   /** @type {(Item & { options: CommandInput[] })[]} */
@@ -542,7 +567,9 @@ function renderCommands(page, context) {
                   ", ",
                 ),
                 [
-                  ...fromText(input.description ?? ""),
+                  ...fromText(
+                    input.description ?? OPTION_NOTES[input.name] ?? "",
+                  ),
                   ...defaultNote(input),
                   ...inline(
                     input.multiple && input.type === "option"
@@ -559,6 +586,15 @@ function renderCommands(page, context) {
   });
 }
 
+/** Where XenForo's description of an event differs from how it fires it. */
+const EVENT_CORRECTIONS =
+  /** @type {Record<string, { byReference?: string[], hint?: string } | undefined>} */ ({
+    app_api_validate_request: { byReference: ["$result", "$error", "$code"] },
+    mounted_file_write: {
+      hint: "The type of file written to, such as data or internal-data.",
+    },
+  });
+
 /** @type {Render} */
 function renderCodeEvents(page, context) {
   /**
@@ -568,38 +604,46 @@ function renderCodeEvents(page, context) {
    * })[]}
    */
   const items = covered(page, context);
-  return items.flatMap((item) => [
-    heading(2, code(item.nativeId)),
-    // One description repeats its arguments, which are in the table
-    ...fromHtml(
-      (item.description ?? "").replace(/<p>Callback signature:[\s\S]*/u, ""),
-      context.linkResolver(page),
-    ),
-    ...(item.hint
-      ? [paragraph([strong("Event hint:"), " ", ...fromText(item.hint)])]
-      : []),
-    ...(item.arguments.length
-      ? [
-          table(
-            ["Argument", "Type", "Description"],
-            item.arguments.map((argument) => [
-              code(argument.name),
-              argument.type ? code(argument.type) : "",
-              join(
-                fromHtml(
-                  argument.description ?? "",
-                  context.linkResolver(page),
-                ).map((block) =>
-                  block.type === "paragraph" ? block.children : [],
+  return items.flatMap((item) => {
+    const correction = EVENT_CORRECTIONS[item.nativeId];
+    const hint = item.hint ?? correction?.hint;
+    return [
+      heading(2, code(item.nativeId)),
+      // One description repeats its arguments, which are in the table
+      ...fromHtml(
+        (item.description ?? "").replace(/<p>Callback signature:[\s\S]*/u, ""),
+        context.linkResolver(page),
+      ),
+      ...(hint
+        ? [paragraph([strong("Event hint:"), " ", ...fromText(hint)])]
+        : []),
+      ...(item.arguments.length
+        ? [
+            table(
+              ["Argument", "Type", "Description"],
+              item.arguments.map((argument) => [
+                code(
+                  correction?.byReference?.includes(argument.name)
+                    ? `&${argument.name}`
+                    : argument.name,
                 ),
-                " ",
-              ),
-            ]),
-          ),
-        ]
-      : []),
-    ...itemNotes(page, context, item),
-  ]);
+                argument.type ? code(argument.type) : "",
+                join(
+                  fromHtml(
+                    argument.description ?? "",
+                    context.linkResolver(page),
+                  ).map((block) =>
+                    block.type === "paragraph" ? block.children : [],
+                  ),
+                  " ",
+                ),
+              ]),
+            ),
+          ]
+        : []),
+      ...itemNotes(page, context, item),
+    ];
+  });
 }
 
 /** @type {Render} */
@@ -818,6 +862,20 @@ function menuOf(route, context) {
 }
 
 /**
+ * @param {Item} route
+ * @param {Context} context
+ * @returns {Page[]} The page about the menu entry that leads to the route.
+ */
+function entryPage(route, context) {
+  const entry = /** @type {Navigation[]} */ (
+    context.reference("acp-navigation").items
+  ).find(({ link }) => link && route.nativeId === `admin:${link}`);
+  const home = entry && context.home.get(entry.id);
+  // Whole menus are on the page about the control panel, which says little here
+  return home && home.path !== ADMIN_PANEL ? [home] : [];
+}
+
+/**
  * @param {Page} page
  * @param {Context} context
  * @returns {Item[]} Every route of the part of the board the page is about,
@@ -872,7 +930,11 @@ function renderRoutes(page, context) {
       ],
       (item) => {
         const home = context.home.get(item.id);
-        return home && home !== page ? [home] : context.tasks(page, item.id, 2);
+        if (home && home !== page && suits(page, home)) {
+          return [home];
+        }
+        const tasks = context.tasks(page, item.id, 2);
+        return tasks.length ? tasks : entryPage(item, context);
       },
     ),
   ]);

@@ -49,6 +49,8 @@ You can't remove an import from your board afterward, or separate members it has
 - Go to **Groups & permissions > Staff > Administrators**. Every Discourse administrator is a super administrator, with full access.
 - Members who were silenced in Discourse are in a user group called **Silenced**, which can't post or start direct messages. This doesn't end on its date: [take them out of the group](../../../running/members/groups-and-permissions/promote-or-demote-a-member.md) yourself.
 
+When you're happy with the result, [redirect the old forum's links](../content-ids.md#redirect-old-links-from-other-software).
+
 ## Undo the change
 
 There's no button that removes an import. [Restore the backup](../../../installing/back-up-and-move/restore.md) you made before you started, which also loses anything posted since. The importer only reads from Discourse, so you can correct the problem and import again.

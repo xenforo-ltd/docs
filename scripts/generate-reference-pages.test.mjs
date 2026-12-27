@@ -189,6 +189,25 @@ describe("text from XenForo", () => {
     }
   });
 
+  it("keeps a quoted value in the code span of its option", () => {
+    assert.deepEqual(fromText("--a 'GET b/' --a 'GET b/{id}/'"), [
+      code("--a 'GET b/' --a 'GET b/{id}/'"),
+    ]);
+  });
+
+  it("drops the quotes around code, and knows dot files", () => {
+    assert.equal(
+      stringify([
+        paragraph(
+          fromText(
+            "Use 'public:template_name' in .phpstorm.meta.php or .claude/skills. It's fine.",
+          ),
+        ),
+      ]),
+      "Use `public:template_name` in `.phpstorm.meta.php` or `.claude/skills`. It's fine.\n",
+    );
+  });
+
   it("escapes what Markdown would swallow", () => {
     const value = stringify([
       paragraph("Enter <token> or *stars*"),
@@ -263,6 +282,14 @@ describe("options", () => {
     );
     assert.equal(
       typeOf({
+        editFormat: "spinbox",
+        dataType: "positive_integer",
+        params: { min: "0", units: "Days" },
+      }),
+      "A whole number, 1 or more, in days",
+    );
+    assert.equal(
+      typeOf({
         editFormat: "onofftextbox",
         dataType: "array",
         params: { type: "spinbox", min: "0" },
@@ -312,6 +339,10 @@ describe("options", () => {
       "The style with the ID `1`",
     );
     assert.equal(defaults(option("addBanUserGroup", { default: 0 })), "None");
+    assert.match(
+      defaults(option("import_vb_table", { default: "import_table_name" })),
+      /^`import_table_name`, a placeholder/u,
+    );
   });
 
   it("shows the default of an option's own control with its labels", () => {
@@ -656,6 +687,38 @@ describe("a page for each kind", () => {
     }
     assert.match(everything, /--max-execution-time[^\n]*\(default: `55`\)/u);
     assert.doesNotMatch(everything, /Default: 500\. \(default/u);
+  });
+
+  it("shows no value from the reader's own board in a BB code example", () => {
+    const page = read("docs/manual/reference/bb-codes.md");
+    assert.match(page, /^\[IMG\]https:\/\/www\.example\.com/mu);
+    assert.match(page, /^\[USER=1\]Username\[\/USER\]$/mu);
+  });
+
+  it("marks the arguments a code event passes by reference", () => {
+    const page = read(
+      "docs/devs/reference/code-events/application-and-requests.md",
+    );
+    assert.match(
+      page,
+      /`app_api_validate_request`[\s\S]*?`\$request`[\s\S]*?`&\$result`[\s\S]*?`&\$error`[\s\S]*?`&\$code`/u,
+    );
+  });
+
+  it("describes every command option", () => {
+    assert.doesNotMatch(everything, /^\| `[^|]*--[a-z-]+[^|]*` \| \|$/mu);
+  });
+
+  it("sends the manual's readers to pages for them", () => {
+    for (const [path, content] of pages) {
+      if (/^docs\/manual\/(?!.*(?:xf-designer|options\/debug))/u.test(path)) {
+        assert.doesNotMatch(content, /\]\([./]*\/devs\/guides\//u, path);
+      }
+    }
+    assert.match(
+      read("docs/manual/reference/board-urls/admin-control-panel.md"),
+      /^\| `cron` \|.*manage-cron-entries\.md/mu,
+    );
   });
 
   it("has every template tag, and those that go inside others", () => {

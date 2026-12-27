@@ -15,7 +15,7 @@ You do almost all of it on the board itself, while logged in to your own account
 ## If you're new to moderating
 
 - [Use the staff bar](./basics/staff-bar.md): the bar at the top of the board that shows what's waiting for you
-- [Moderator tools on the front end](./concepts/moderator-tools.md): where to find the tools for a thread, a post or a member
+- [Where to find moderator tools](./concepts/moderator-tools.md): on a thread, a post or a member
 - [Use inline moderation](./basics/inline-moderation.md): act on several threads or posts at once
 - [Moderation basics](./basics/index.md): these tasks and the others that every moderator needs
 

@@ -41,6 +41,21 @@ CSS is the code that sets how a page looks. Add your own to a [style](../../../c
 
 If the box already holds CSS from a parent style, keep it. Saving gives this style its own copy of the template, and later changes to the parent's copy don't reach it. See [Parent and child styles](../../../concepts/styles-and-languages/style-inheritance.md).
 
+### Make forum descriptions bigger
+
+No style property sets the size of the descriptions on the forum list by itself. Add this to `extra.less` in the same way, and change `17px` to the size you want. They're `13px` in XenForo's original style.
+
+```less
+.node-description
+{
+	font-size: 17px;
+}
+```
+
+On a computer, that style shows a description only in a tooltip, when you point at the forum's name, and this CSS doesn't change the tooltip. To show descriptions on the page, set the [style property](./customize-style-properties.md) **Description display style**, in the **Node/forum list** group, to **Inline**.
+
+For the forums' names, use `.node-title` instead of `.node-description`.
+
 ## Check that it worked
 
 Open a page of your board in the style you changed, and reload it. To change style, select the current style's name at the bottom of the page. The admin control panel doesn't use your CSS, so you won't see a change there.

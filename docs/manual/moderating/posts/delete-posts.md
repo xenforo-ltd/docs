@@ -9,7 +9,7 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
-Delete a [post](../../concepts/content/threads-and-posts.md) to take it out of a thread, for example because it breaks your board's rules. You can hide it so that it can be brought back (a soft deletion), or remove it for good (a hard or permanent deletion). You need to be a [moderator](../concepts/moderators.md) with the **Delete any post** [permission](../../concepts/groups-and-permissions/permissions.md) in that forum.
+Delete a [post](../../concepts/content/threads-and-posts.md) to take it out of a thread, for example because it breaks your board's rules. You can hide it so that it can be brought back (a soft deletion), or remove it for good (a hard or permanent deletion). You need to be a [moderator](../concepts/moderators.md) with the **Delete any post** [permission](../../concepts/groups-and-permissions/permissions.md) in that forum. A thread's first post is the exception: deleting it deletes the whole thread, so it needs **Delete any thread** instead.
 
 ## Before you start
 
@@ -21,12 +21,10 @@ Some deletions need another permission as well:
 | --- | --- |
 | Several posts at once | **Use inline moderation on threads / posts** |
 | A post permanently | **Hard-delete any post** |
-| The first post of a thread | **Delete any thread**, and **Hard-delete any thread** to do it permanently |
+| The first post of a thread | **Delete any thread** (in place of **Delete any post**), and **Hard-delete any thread** to do it permanently |
 | A post in a locked thread | **Lock / unlock threads** |
 
-Removing a first post from public view doesn't need **Delete any post**.
-
-Deleting the first post deletes the whole thread, including everyone's replies. To remove only what the first post says, [edit it](./edit-a-post.md) instead.
+Deleting the first post also deletes everyone's replies. To remove only what the first post says, [edit it](./edit-a-post.md) instead.
 
 ## Steps
 

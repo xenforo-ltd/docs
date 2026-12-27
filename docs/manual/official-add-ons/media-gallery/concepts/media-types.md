@@ -41,7 +41,7 @@ In the gallery's lists, every item is a [thumbnail](./thumbnails-and-posters.md)
 
 ## Which types a member can add
 
-In a [category](./categories.md), and in the [albums](./albums.md) inside it, the category's **Allowed media types** setting decides, with one exception: while creating an album in a category, a member with the **Embed media in album** permission can add embeds even if the category doesn't accept them. In a personal album, four [permissions](./permissions.md) decide, one for each type, such as **Upload image to album**. If a member can't add a type that others can, check which of the two applies.
+In a [category](./categories.md), and in the [albums](./albums.md) inside it, the category's **Allowed media types** setting decides. In a personal album, four [permissions](./permissions.md) decide, one for each type, such as **Upload image to album**. If a member can't add a type that others can, check which of the two applies.
 
 ## Related
 

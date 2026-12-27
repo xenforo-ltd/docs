@@ -5,11 +5,11 @@ type: reference
 covers:
   - route:XF:admin:development
 replaces: []
-verified: ""
-sidebar_position: 6
+verified: "2.3.15@0d08fab"
+sidebar_position: 7
 ---
 
-This list has every route of the development pages in the admin control panel, for add-on developers. XenForo shows their menu only when [development mode](../concepts/add-ons/development-mode.md) is on. The URLs start from the folder XenForo is installed in. Replace each part in angle brackets with the value it names, such as the ID of an item.
+This list has every route of the development pages in the admin control panel, for add-on developers. XenForo shows their menu only when [development mode](../concepts/add-ons/development-mode.md) is on. The URLs start from the folder XenForo is installed in. Replace each part in angle brackets with the value it names, such as the ID of an item. To open the form for one item, add an action after it, such as `admin.php?code-events/<event_id>/edit`. Without one, most of these URLs lead to the list of items.
 
 <!-- generated:start -->
 
@@ -28,7 +28,7 @@ This list has every route of the development pages in the admin control panel, f
 | `code-events` | `admin.php?code-events/<event_id>/` | [Define and fire a custom code event](../guides/extending/define-a-code-event.md) |
 | `code-events/listeners` | `admin.php?code-events/listeners/<event_id>.<event_listener_id>/` | [Listen to a code event](../guides/extending/listen-to-a-code-event.md) |
 | `content-types` | `admin.php?content-types/<content_type>/<field_name>/` | [Register a content type](../guides/content/register-a-content-type.md) |
-| `development` | `admin.php?development/` | |
+| `development` | `admin.php?development/` | [Turn on development mode](../get-started/turn-on-development-mode.md) |
 | `permission-definitions` | `admin.php?permission-definitions/` | [Add a permission](../guides/options-and-permissions/add-a-permission.md) |
 | `permission-definitions/interface-groups` | `admin.php?permission-definitions/interface-groups/<interface_group_id>/` | [Add a permission interface group](../guides/options-and-permissions/add-a-permission-interface-group.md) |
 | `permission-definitions/permissions` | `admin.php?permission-definitions/permissions/<permission_group_id>/<permission_id>/` | [Add a permission](../guides/options-and-permissions/add-a-permission.md) |

@@ -6,7 +6,7 @@ covers:
   - feature:XF:change-email
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 12
+sidebar_position: 13
 ---
 
 Your account's email address is where XenForo sends notifications and password resets, and you can log in with it. If you get a new address, change it here while you can still log in. Any member can change their own, unless their registration is still waiting for approval.

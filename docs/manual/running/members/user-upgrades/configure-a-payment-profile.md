@@ -46,7 +46,16 @@ You can add several profiles, including more than one for the same provider. Whe
 
 ### Change a profile
 
-Select the profile in the list, change it, then select **Save**. Members with recurring payments stay on the profile they first paid with, so don't replace its details with those of a different account. Add another profile for the new account instead.
+Select the profile in the list, change it, then select **Save**. Don't replace its details with those of a different account: follow the next section instead.
+
+### Switch to a different account
+
+XenForo can't move recurring payments to another account, such as a new PayPal account. Members stay on the profile they first paid with, and the old account keeps charging them.
+
+1. Add another profile for the new account.
+2. [Edit each user upgrade](./create-a-user-upgrade.md), and in **Payment profile**, choose the new profile instead of the old one. New purchases then go to the new account.
+3. Keep the old profile, and keep the old account open, until its last recurring payment has ended.
+4. To move members sooner, ask them to [cancel their recurring payment](../../../using/account/manage-a-recurring-payment.md). They keep the upgrade until the end of the period they've paid for. After that, they can buy it again, which uses the new account.
 
 ## Check that it worked
 

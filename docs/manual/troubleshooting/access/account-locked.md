@@ -45,11 +45,11 @@ If you don't remember the password, waiting won't help.
 
 This logs you in to the board straight away, even during a lock. If you use two-step verification, you still need a code, unless you've trusted this browser. The admin control panel has its own login, so wait for the lock to end there.
 
-If the email doesn't arrive, an administrator can [set a new password for you](../../running/members/users/change-a-members-password.md), which works once the lock ends. The old password can't be brought back.
+If the email doesn't arrive, an administrator can [set a new password for you](../../running/members/users/change-a-members-password.md), which works once the lock ends. If you're the only administrator, [reset it through the database](../../using/account/reset-your-password.md#if-youre-the-only-administrator-and-email-doesnt-work). The old password can't be brought back.
 
 ## Show a CAPTCHA instead of locking people out
 
-If members are often locked out, you can ask them to pass a CAPTCHA, a test that's hard for automated programs, and let them keep trying. [Set up a CAPTCHA](../../running/spam-and-safety/spam/set-up-captcha.md) first and check that it works: without one, wrong passwords aren't limited at all.
+If members are often locked out, you can ask them to pass a CAPTCHA, a test that's hard for automated programs, and let them keep trying. [Set up a CAPTCHA](../../running/spam-and-safety/spam/set-up-captcha.md) first and check that it works. Don't choose this setting without one.
 
 1. In the [admin control panel](../../running/system/admin-control-panel/index.md), [show advanced options](../../running/system/admin-control-panel/show-advanced-options.md).
 2. Go to **Setup > Options > User options**.

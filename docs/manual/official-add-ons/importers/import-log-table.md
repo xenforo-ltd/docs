@@ -26,7 +26,7 @@ Here, the old thread 1520 is thread 48 on your board. If two old members were [m
 ## What uses it
 
 - **The import itself.** It uses the table to give each post to the right member and thread, and to avoid importing an item twice when you [continue an interrupted import](./resume-or-restart-an-import.md).
-- **Redirects from old links.** The [vBulletin link redirects](../vbulletin-redirects/index.md) add-on looks up each old address in the table you choose in its **vBulletin import log table** option. A redirect script for other software can use the table in the same way.
+- **Redirects from old links.** The [vBulletin link redirects](../vbulletin-redirects/index.md) add-on looks up each old address in the table you choose in its **vBulletin import log table** option. XenForo has no such add-on for other software: see [Redirect old links from other software](./content-ids.md#redirect-old-links-from-other-software).
 - **Later imports.** The [Media Gallery](../media-gallery/importing/index.md) and [Resource Manager](../resource-manager/running/import-from-another-resource-manager.md) importers ask for its name in **Forum import log**, so that they can give each picture or resource to the right member.
 
 ## Its name

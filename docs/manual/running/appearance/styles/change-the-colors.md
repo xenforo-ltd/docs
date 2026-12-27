@@ -46,7 +46,7 @@ Change the color palette to recolor the whole style, or a basic color to change 
 The **Basic colors** group sets the color of each kind of element, in fields such as **Link color** and **Page background color**. Change a color there when you want to leave the rest of the scheme alone.
 
 1. Go to **Appearance > Styles & templates > Style properties**, choose the style, and select **Basic colors**.
-2. Select the color box at the end of the field you want to change.
+2. Select the color box at the end of the field you want to change. For example, **Major heading background color** is the background of block headers, the bars at the top of blocks such as the categories on the forum list, and **Major heading text color** is their text. If a color has two fields, **Default** and **Alternate**, set both: they're for the light and dark variations.
 3. To use a color that's already in the style, select the **Palette** or **Basic** tab, then the color. The field shows its name, such as `@xf-paletteColor3`, and follows that color if you change it later. For any other color, use the **Picker** tab.
 4. Select **Update**, then **Save**.
 

@@ -23,11 +23,15 @@ covers:
   - cron:XF:views
   - cron:XF:warningExpiry
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
 [Cron entries](../concepts/system/cron-entries.md) are the jobs XenForo runs on a schedule. These are the ones XenForo includes, with the schedule each one starts with. Administrators find them in the admin control panel at **Tools > Cron entries**.
+
+:::note[XenForo Cloud]
+On XenForo Cloud, **Send activity summary email** runs at a time of day set for your board.
+:::
 
 <!-- generated:start -->
 
@@ -51,7 +55,7 @@ sidebar_position: 6
 | Rebuild forum statistics | Every 10 minutes, starting at 3 minutes past the hour | `forumStatistics` | |
 | Rebuild member stats cache | Every 10 minutes, starting on the hour | `memberStatsCache` | [Create a member statistic](../running/members/profiles-and-trophies/create-a-member-statistic.md) |
 | Rebuild expired search forum caches | Every 15 minutes, starting on the hour | `rebuildSearchForumCache` | [Create a search forum](../running/forums-and-content/nodes/create-a-search-forum.md) |
-| Rebuild sitemap | Monday, Wednesday and Friday at 05:37 UTC | `sitemap` | [Add a sitemap handler](../../devs/guides/discovery/add-a-sitemap-handler.md), [Set up the XML sitemap](../running/communication-and-seo/search-engines/set-up-the-xml-sitemap.md) |
+| Rebuild sitemap | Monday, Wednesday and Friday at 05:37 UTC | `sitemap` | [Set up the XML sitemap](../running/communication-and-seo/search-engines/set-up-the-xml-sitemap.md) |
 | Update user trophies | Every hour, at 40 minutes past the hour | `trophy` | [Create a trophy](../running/members/profiles-and-trophies/create-a-trophy.md), [Trophies and trophy points](../concepts/members/trophies.md) |
 | User group promotions | Every hour, at 20 minutes past the hour | `userGroupPromotions` | [User group promotions](../concepts/groups-and-permissions/user-group-promotions.md), [Promote members automatically](../running/members/groups-and-permissions/promote-members-automatically.md) |
 | Update view counters | Every 15 minutes, starting on the hour | `views` | |

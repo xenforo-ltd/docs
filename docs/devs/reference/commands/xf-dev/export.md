@@ -29,7 +29,7 @@ covers:
   - cli:XF:xf-dev:export-widget-definitions
   - cli:XF:xf-dev:export-widget-positions
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 

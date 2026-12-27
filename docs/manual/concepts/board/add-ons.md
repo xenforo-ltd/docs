@@ -40,7 +40,7 @@ An add-on's code runs as part of XenForo. It can do anything XenForo can do, inc
 
 - **Get add-ons from a developer you trust,** and directly from them.
 - **An add-on can break the board.** A mistake in its code can cause errors on any page. You can [disable all add-ons at once](../../running/system/add-ons/disable-all-add-ons.md) to get the board working again.
-- **An add-on can fall behind.** One written for an older version of XenForo may stop working after you upgrade. Before you upgrade XenForo, check that each add-on supports the new version.
+- **An add-on can fall behind.** One written for an older version of XenForo may stop working after you upgrade: see [Which versions of XenForo an add-on supports](#which-versions-of-xenforo-an-add-on-supports).
 - **You depend on its developer** for fixes and help. XenForo's list of installed add-ons shows the developer's name and support link when the add-on provides them.
 
 [Back up your board](../../installing/back-up-and-move/back-up.md) before you install, upgrade or uninstall an add-on. On a busy board, try it on [a test copy](../../installing/back-up-and-move/create-a-test-copy.md) first.
@@ -48,6 +48,14 @@ An add-on's code runs as part of XenForo. It can do anything XenForo can do, inc
 :::note[XenForo Cloud]
 On XenForo Cloud, an add-on must be compatible with XenForo Cloud and approved before you can install it. See [Add-on approval on XenForo Cloud](../../xenforo-cloud/add-on-approval.md).
 :::
+
+## Which versions of XenForo an add-on supports
+
+An add-on made for one version of XenForo may not work on another. The versions that matter are the first two numbers: an add-on made for 2.2 may fail on 2.3, and one made for XenForo 1 doesn't work on XenForo 2 at all.
+
+To find out whether an add-on works with your version, look at the page where you got it, which often lists the versions it supports. If it doesn't say, ask the developer. Check before you install an add-on, and check every add-on you have before you [upgrade XenForo](../../installing/upgrade/index.md) from one of those versions to the next.
+
+XenForo can't tell you this itself. If an add-on states the lowest version it needs, XenForo won't install it on an older one, but it has no check for an add-on that's too old.
 
 ## The official add-ons
 

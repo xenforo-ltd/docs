@@ -20,11 +20,15 @@ covers:
   - cli:XF:xf-designer:touch-template
 replaces:
   - /devs/designing-styles
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
-The `xf-designer` commands turn on designer mode for a style, and copy its templates and style properties between the database and files. They're for people who build styles in their own editor. Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
+:::note[XenForo Cloud]
+This page is for self-hosted boards. If your board is on XenForo Cloud, you can skip it.
+:::
+
+The `xf-designer` commands turn on designer mode for a style, and copy its templates and style properties between the database and files. They're for people who build styles in their own editor. They work only when `$config['designer']['enabled']` is `true` in `src/config.php`: see [Development settings in config.php](../../../devs/guides/development-tools/config-settings.md). Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
 
 <!-- generated:start -->
 
@@ -197,7 +201,7 @@ php cmd.php xf-designer:revert-template [options] <designer-mode> <template>
 | Argument or option | Description |
 | --- | --- |
 | `<designer-mode>` | Designer mode ID |
-| `<template>` | Template to mark as modified. Must include the type prefix, e.g. '`public:template_name`' |
+| `<template>` | Template to mark as modified. Must include the type prefix, e.g. `public:template_name` |
 | `-f`, `--force` | If specified, no confirmation is required. |
 
 ## `xf-designer:sync-templates` {#xf-designer-sync-templates}
@@ -223,7 +227,7 @@ php cmd.php xf-designer:touch-template [options] <designer-mode> <template>
 | Argument or option | Description |
 | --- | --- |
 | `<designer-mode>` | Designer mode ID |
-| `<template>` | Template to mark as modified. Must include the type prefix, e.g. '`public:template_name`' |
+| `<template>` | Template to mark as modified. Must include the type prefix, e.g. `public:template_name` |
 | `-c`, `--custom` | If specified, allows the creation of a custom template. |
 
 <!-- lint enable prose maximum-heading-length -->

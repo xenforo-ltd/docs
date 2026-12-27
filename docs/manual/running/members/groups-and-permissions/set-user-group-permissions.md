@@ -46,6 +46,17 @@ The settings under **Forum permissions** apply in every forum. To allow or refus
 
 The same permissions are on the group's edit page, under **Groups & permissions > User groups**. Changing them in either place has the same effect.
 
+## Allow links but not images
+
+You can't do this with permissions. No permission controls links or images in posts. Setting **Upload attachments to posts** to **No** stops a group from uploading images, but its members can still show an image that's on another website.
+
+These come closest:
+
+- **Limit images for everyone.** **Maximum images per message**, in **Setup > Options > Messages**, applies to every group. The lowest limit is 1, because 0 means no limit.
+- **Check the group's posts first.** Set **Submit content without approval** to **Never** for the group, and a moderator [approves or deletes each post](../../../moderating/approvals/approve-threads-and-posts.md).
+
+Signatures are different: they have separate **Allow links** and **Allow images** permissions, under **Signature permissions**.
+
 ## Check that it worked
 
 [Analyze the permissions](./analyze-permissions.md) of a member of the group. XenForo shows the final result for each permission and the value that each of their groups gave. The analyzer needs the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md). For more on how those combine, see [Permission values](../../../concepts/groups-and-permissions/permission-values.md).

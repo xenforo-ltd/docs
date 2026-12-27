@@ -9,7 +9,7 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
-Other members can write [posts](./post-on-profiles.md) and [comments](./comment-on-profile-posts.md) on your profile, the page about you. You can delete ones you don't want there, whoever wrote them, if your [user group](../../concepts/groups-and-permissions/user-groups.md) has the **Manage profile posts on own profile** [permission](../../concepts/groups-and-permissions/permissions.md). Members have it on a new board, but the board's administrators can take it away.
+Other members can write [posts](./post-on-profiles.md) and [comments](./comment-on-profile-posts.md) on your profile, the page about you. You can delete ones you don't want there, whoever wrote them, if your [user group](../../concepts/groups-and-permissions/user-groups.md) has the **Manage profile posts on own profile** [permission](../../concepts/groups-and-permissions/permissions.md). Members have it by default, but the board's administrators can take it away.
 
 This permission only lets you delete. You can't edit what someone else wrote.
 

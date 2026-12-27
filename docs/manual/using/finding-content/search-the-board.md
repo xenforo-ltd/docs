@@ -11,7 +11,7 @@ sidebar_position: 2
 
 Search finds [threads and posts](../../concepts/content/threads-and-posts.md) by the words in them. It also covers messages on members' profiles, your own [direct messages](../direct-messages/index.md), and content from [add-ons](../../concepts/board/add-ons.md) such as a media gallery. You can search the whole board, or only the [forum](../../concepts/forums/index.md) or thread you're reading.
 
-You need the **Search** [permission](../../concepts/groups-and-permissions/permissions.md). On a new board, members have it and guests (visitors who aren't logged in) don't.
+You need the **Search** [permission](../../concepts/groups-and-permissions/permissions.md). By default, members have it and guests (visitors who aren't logged in) don't.
 
 ## Steps
 

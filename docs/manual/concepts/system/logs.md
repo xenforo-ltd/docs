@@ -27,7 +27,7 @@ The server error log is the first place to look when a page shows an error. Each
 
 | Log | What it records | Kept by default |
 | --- | --- | --- |
-| [**Admin log**](../../running/system/logs-and-maintenance/view-the-admin-log.md) | Each form an administrator submits in the admin control panel, with their IP address and what they entered, except passwords | 60 days |
+| [**Admin log**](../../running/system/logs-and-maintenance/view-the-admin-log.md) | Each form an administrator submits in the admin control panel, with their IP address and most of what they entered, which can include passwords and keys | 60 days |
 | [**Moderator log**](../../running/system/logs-and-maintenance/view-the-moderator-log.md) | Actions by moderators on content and members, such as moving a [thread](../content/threads-and-posts.md) or editing someone else's post | Forever |
 | [**User change log**](../../running/system/logs-and-maintenance/view-the-user-change-log.md) | Changes to members' accounts and settings, with the old and new values | 60 days |
 | [**Username change log**](../../running/system/logs-and-maintenance/view-the-username-change-log.md) | Changes of username, including requests waiting for approval | Until the member is deleted |

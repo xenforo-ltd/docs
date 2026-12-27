@@ -12,7 +12,7 @@ covers:
   - option:XF:pollMaximumResponses
   - option:XF:readMarkingDataLifetime
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 25
 ---
 
@@ -56,8 +56,8 @@ If enabled, a discussion/thread preview will appear when hovering over the title
 The maximum number of characters of content to include in RSS feeds. Note that this includes any BB code mark up used in the message. 0 will disable content from being included in RSS feeds.
 
 - **Option ID:** `discussionRssContentLength`
-- **Type:** A whole number, 0 or more
-- **Default:** 500
+- **Type:** A whole number, 0 or more, in characters
+- **Default:** 500 characters
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Subscribe with RSS](../../using/getting-around/subscribe-with-rss.md)
 

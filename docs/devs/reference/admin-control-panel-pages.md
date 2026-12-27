@@ -7,8 +7,8 @@ covers:
   - acp-navigation:XF:devPermissions
   - acp-navigation:XF:executionManipulation
 replaces: []
-verified: ""
-sidebar_position: 5
+verified: "2.3.15@0d08fab"
+sidebar_position: 6
 ---
 
 This list has every entry in the **Development** menu of the admin control panel, for add-on developers, with a link to the page that covers it. XenForo shows that menu only when [development mode](../concepts/add-ons/development-mode.md) is on.

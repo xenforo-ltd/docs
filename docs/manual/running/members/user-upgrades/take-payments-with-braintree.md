@@ -32,7 +32,7 @@ Braintree is a payment provider that can take payments for the [user upgrades](.
 
 ### Send payment messages to your board
 
-One-off purchases work without this step. For recurring payments, XenForo starts and extends an upgrade only when Braintree tells it that a payment was taken. XenForo also needs these messages to end a one-off upgrade when Braintree reports a dispute, which is when a member asks their bank to take the payment back. It doesn't end an upgrade after a dispute about a recurring payment.
+One-off purchases work without this step. For recurring payments, XenForo starts and extends an upgrade only when Braintree tells it that a payment was taken. XenForo also needs these messages to end a one-off upgrade when Braintree reports a dispute, which is when a member asks their bank to take the payment back. After any dispute, [check the member's upgrade](./manage-active-upgrades.md), and end it yourself if you need to.
 
 1. In your Braintree account, [create a webhook](https://developer.paypal.com/braintree/articles/control-panel/webhooks), Braintree's name for these messages.
 

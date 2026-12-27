@@ -45,5 +45,6 @@ Either one can include a comment from the moderator. If you don't get an alert, 
 ## Related
 
 - [Ignore a member](../profiles/ignore-a-member.md): hide what someone posts from yourself
+- [Deal with harassment](../profiles/deal-with-harassment.md): when someone keeps bothering you, or the person is a moderator
 - [Leave a direct message](../direct-messages/leave-a-direct-message.md)
 - [Reports](../../moderating/reports/index.md): how moderators handle them

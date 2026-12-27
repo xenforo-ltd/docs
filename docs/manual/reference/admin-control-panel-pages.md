@@ -27,7 +27,7 @@ covers:
   - acp-navigation:XF:usersStaff
   - acp-navigation:XFMG:xfmgBatchUpdate
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 11
 ---
 

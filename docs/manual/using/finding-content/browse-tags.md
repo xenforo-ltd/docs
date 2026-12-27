@@ -9,7 +9,7 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
-A tag is a keyword that members [add](../posting/tag-a-thread.md) to a [thread](../../concepts/content/threads-and-posts.md) (a discussion), such as "recipes". Every tag has its own page, which lists everything on the board that has it, whichever [forum](../../concepts/forums/index.md) it's in. Anyone can browse tags if the board uses them. Tagging is off on a new board until an administrator [turns it on](../../running/forums-and-content/threads/turn-on-tagging.md).
+A tag is a keyword that members [add](../posting/tag-a-thread.md) to a [thread](../../concepts/content/threads-and-posts.md) (a discussion), such as "recipes". Every tag has its own page, which lists everything on the board that has it, whichever [forum](../../concepts/forums/index.md) it's in. Anyone can browse tags if the board uses them. Tagging is off by default, until an administrator [turns it on](../../running/forums-and-content/threads/turn-on-tagging.md).
 
 ## Steps
 

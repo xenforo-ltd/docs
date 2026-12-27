@@ -64,17 +64,25 @@ The server also needs the `mod_rewrite` module, and must allow `.htaccess` files
 ### Set up IIS
 
 :::warning[Unconfirmed]
-These rules match the ones XenForo supplies for Apache, but haven't been tested on IIS with XenForo 2.3. Keep a copy of your existing `web.config` file.
+These rules do the same job as the ones XenForo supplies for Apache, but haven't been tested on IIS with XenForo 2.3. Keep a copy of your existing `web.config` file.
 :::
 
 1. Install Microsoft's [URL Rewrite module](https://www.iis.net/downloads/microsoft/url-rewrite).
 
-2. In your board's main folder, create a file named `web.config`. If you already have one, add the `rewrite` and `httpErrors` sections to it.
+2. In your board's main folder, create a file named `web.config`. If you already have one, add the `security`, `rewrite` and `httpErrors` sections to it.
 
    ```xml
    <?xml version="1.0" encoding="UTF-8"?>
    <configuration>
      <system.webServer>
+       <security>
+         <requestFiltering>
+           <hiddenSegments>
+             <add segment="internal_data" />
+             <add segment="src" />
+           </hiddenSegments>
+         </requestFiltering>
+       </security>
        <rewrite>
          <rules>
            <rule name="XenForo friendly URLs" stopProcessing="true">
@@ -92,7 +100,7 @@ These rules match the ones XenForo supplies for Apache, but haven't been tested 
    </configuration>
    ```
 
-3. Block web access to the `internal_data` and `src` folders, because IIS ignores `.htaccess` files too.
+   The `security` section stops visitors opening private files, because IIS ignores the `.htaccess` files that protect the `internal_data` and `src` folders on Apache. It uses IIS's [request filtering](https://learn.microsoft.com/en-us/iis/configuration/system.webserver/security/requestfiltering/hiddensegments/), which is part of a default installation. The `rewrite` section sends addresses that aren't real files to XenForo.
 
 ### Test the server, then turn on friendly URLs
 
@@ -103,6 +111,8 @@ These rules match the ones XenForo supplies for Apache, but haven't been tested 
 ## Check that it worked
 
 Open your board and select a forum or thread. Its address no longer contains `index.php?`. Old links to forums, threads and members still work: XenForo redirects them to the new address.
+
+Then check that the private folders are blocked. Open `<board-url>/src/addons/XF/addon.json` and `<board-url>/internal_data/index.html`. Both should show an error. If the first shows text or the second a blank page, visitors can open private files: go back to the steps for your web server, or ask your host.
 
 ## Undo the change
 

@@ -37,6 +37,15 @@ If part of a page keeps the same color in both, that color is probably fixed in 
 
 Open the style again, as in step 1, clear **Enable variations**, and select **Save**. Everyone then sees the **Default** values. Your **Alternate** values are kept, and come back if you turn variations on again.
 
+## Turn dark mode on or off for everyone
+
+To give everyone the same colors, turn variations off, as in [Undo the change](#undo-the-change). Everyone then sees the **Default** colors, whatever their device is set to or they chose before, and the **Style variation** icon is gone. Do this in each style that visitors can use.
+
+- **Light for everyone:** that's all you need if your **Default** colors are light, as they are in XenForo's original style.
+- **Dark for everyone:** XenForo has no setting for this. It works only in a style whose **Default** colors are dark. You can [install a dark style](./import-a-style.md) and [make it the default](./set-the-default-style.md). To use the dark colors of your own style, first copy the **Alternate** value over the **Default** one for every property that has both fields, including **Style type**, then turn variations off.
+
+You can't keep both versions and start everyone on dark. Until a visitor chooses, the board follows their device.
+
 ## Related
 
 - [Switch between light and dark mode](../../../using/settings/light-and-dark-mode.md): what members do

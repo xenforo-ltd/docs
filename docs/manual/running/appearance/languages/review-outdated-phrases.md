@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:outdatedPhrases
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 11
+sidebar_position: 12
 ---
 
 When you translate or reword a [phrase](../../../concepts/styles-and-languages/phrases.md), a named piece of text that XenForo shows, your version stays the same when an upgrade changes the original. XenForo then lists your version as [outdated](../../../concepts/styles-and-languages/outdated-templates-and-phrases.md), so that you can check it still says the right thing. Review the list after you upgrade XenForo or an [add-on](../../../concepts/board/add-ons.md). You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).

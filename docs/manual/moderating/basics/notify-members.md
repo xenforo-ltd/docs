@@ -38,7 +38,7 @@ XenForo sends no alert for content that was posted by you, by a guest or by a ba
 
 ## Check that it worked
 
-XenForo makes the change, but doesn't confirm that the alert was sent, and you can't see it yourself. [Moderator changes to your content](../../using/posting/warnings-and-moderator-changes.md) shows the words the member sees. The alert doesn't name the moderator.
+XenForo makes the change, but doesn't confirm that the alert was sent, and you can't see it yourself. [Removed or edited posts and warnings](../../using/posting/warnings-and-moderator-changes.md) shows the words the member sees. The alert doesn't name the moderator.
 
 ## Undo the change
 

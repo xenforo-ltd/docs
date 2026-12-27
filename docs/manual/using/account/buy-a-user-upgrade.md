@@ -6,7 +6,7 @@ covers:
   - feature:XF:account-upgrades
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 19
+sidebar_position: 20
 ---
 
 Some boards sell [user upgrades](../../concepts/members/user-upgrades-and-payments.md): you pay, and your account gets something extra, such as access to a private forum. Any member with a confirmed account can buy one. The same page shows the upgrades you have and when they end.

@@ -24,9 +24,13 @@ covers:
   - cli:XF:xf:style-archive-import
   - cli:XF:xf:upgrade
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
+
+:::note[XenForo Cloud]
+This page is for self-hosted boards. If your board is on XenForo Cloud, you can skip it.
+:::
 
 The `xf` commands install, upgrade and maintain XenForo and its add-ons. Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
 
@@ -62,7 +66,7 @@ php cmd.php xf:addon-enable [<id>]
 | --- | --- |
 | `[<id>]` | Add-On ID |
 
-**Read more:** [Enable or disable an add-on](../../running/system/add-ons/enable-or-disable-an-add-on.md), [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md), [The add-on lifecycle and versioning](../../../devs/concepts/add-ons/add-on-lifecycle.md)
+**Read more:** [Enable or disable an add-on](../../running/system/add-ons/enable-or-disable-an-add-on.md), [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md)
 
 ## `xf:addon-install` {#xf-addon-install}
 
@@ -77,7 +81,7 @@ php cmd.php xf:addon-install [options] <id>
 | `<id>` | Add-On ID or path to add-on zip file |
 | `-f`, `--force` | Skip verifying that the add-on is installable |
 
-**Read more:** [Install an add-on](../../running/system/add-ons/install-an-add-on.md), [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md), [The add-on lifecycle and versioning](../../../devs/concepts/add-ons/add-on-lifecycle.md)
+**Read more:** [Install an add-on](../../running/system/add-ons/install-an-add-on.md), [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md)
 
 ## `xf:addon-list` {#xf-addon-list}
 
@@ -123,7 +127,7 @@ php cmd.php xf:addon-uninstall [options] <id>
 | `<id>` | Add-On ID |
 | `-f`, `--force` | Skip verifying that the add-on is uninstallable |
 
-**Read more:** [Uninstall an add-on](../../running/system/add-ons/uninstall-an-add-on.md), [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md), [The add-on lifecycle and versioning](../../../devs/concepts/add-ons/add-on-lifecycle.md)
+**Read more:** [Uninstall an add-on](../../running/system/add-ons/uninstall-an-add-on.md), [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md)
 
 ## `xf:addon-upgrade` {#xf-addon-upgrade}
 
@@ -139,9 +143,11 @@ php cmd.php xf:addon-upgrade [options] <id>
 | `-f`, `--force` | Skip verifying that the add-on is upgradeable |
 | `-s`, `--skip-unavailable` | Skip add-on if not installed, cannot be upgraded, or is disabled. |
 
-**Read more:** [Upgrade an add-on](../../running/system/add-ons/upgrade-an-add-on.md), [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md), [The add-on lifecycle and versioning](../../../devs/concepts/add-ons/add-on-lifecycle.md)
+**Read more:** [Upgrade an add-on](../../running/system/add-ons/upgrade-an-add-on.md), [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md)
 
 ## `xf:convert-search-innodb` {#xf-convert-search-innodb}
+
+Converts the MySQL search index to InnoDB
 
 ```bash
 php cmd.php xf:convert-search-innodb
@@ -202,7 +208,7 @@ php cmd.php xf:import [options]
 | `--processes=<value>` | If provided and set to a value more than 1, the importer will execute in parallel with this many processes. |
 | `--finalize` | If set, the import will be automatically finalized when the data import step completes. |
 
-**Read more:** [An import stops or fails](../../official-add-ons/importers/import-fails.md), [Run an import from the command line](../../official-add-ons/importers/run-an-import-from-the-command-line.md), [The import system](../../../devs/concepts/systems/import-system.md)
+**Read more:** [An import stops or fails](../../official-add-ons/importers/import-fails.md), [Run an import from the command line](../../official-add-ons/importers/run-an-import-from-the-command-line.md), [Configure and run an import](../../official-add-ons/importers/run-an-import.md)
 
 ## `xf:import-finalize` {#xf-import-finalize}
 
@@ -212,7 +218,7 @@ Finalize an import configured via the control panel
 php cmd.php xf:import-finalize
 ```
 
-**Read more:** [Finalize an import](../../official-add-ons/importers/finalize-an-import.md), [Run an import from the command line](../../official-add-ons/importers/run-an-import-from-the-command-line.md), [The import system](../../../devs/concepts/systems/import-system.md)
+**Read more:** [Finalize an import](../../official-add-ons/importers/finalize-an-import.md), [Run an import from the command line](../../official-add-ons/importers/run-an-import-from-the-command-line.md), [Configure and run an import](../../official-add-ons/importers/run-an-import.md)
 
 ## `xf:install` {#xf-install}
 
@@ -232,7 +238,7 @@ php cmd.php xf:install [options]
 | `--skip-statistics` | If set, the question to opt into anonymous server statistics collection will be skipped. |
 | `--clear` | If set, existing application tables will be cleared before installing. If not set and tables are found, an error will be triggered. |
 
-**Read more:** [Install XenForo from the command line](../../installing/install/install-from-command-line.md), [The installer says database tables already exist](../../troubleshooting/installing-and-upgrading/tables-already-exist.md), [Set up a development environment](../../../devs/get-started/set-up-a-development-environment.md)
+**Read more:** [Install XenForo from the command line](../../installing/install/install-from-command-line.md), [The installer says database tables already exist](../../troubleshooting/installing-and-upgrading/tables-already-exist.md)
 
 ## `xf:rebuild-master-data` {#xf-rebuild-master-data}
 
@@ -330,9 +336,9 @@ php cmd.php xf:upgrade [options]
 ## Related
 
 - [Manage add-ons from the command line](../../installing/command-line/manage-add-ons.md)
-- [The add-on lifecycle and versioning](../../../devs/concepts/add-ons/add-on-lifecycle.md)
 - [Use the command line tools](../../installing/command-line/use-the-command-line.md)
 - [Database settings in config.php](../../installing/config/database.md)
 - [Enable or disable an add-on](../../running/system/add-ons/enable-or-disable-an-add-on.md)
 - [Configure and run an import](../../official-add-ons/importers/run-an-import.md)
+- [Run an import from the command line](../../official-add-ons/importers/run-an-import-from-the-command-line.md)
 - [Command line commands](./index.md)

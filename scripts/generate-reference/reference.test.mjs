@@ -449,8 +449,13 @@ describe("cli", () => {
         "cli:XF:xf-dev:export-phrases",
         "cli:XF:xf-rebuild:threads",
         "cli:XF:xf:addon-install",
+        "cli:XF:xf:convert-search",
         "cli:XFMG:xf-rebuild:xfmg-albums",
       ],
+    );
+    assert.equal(
+      item(file, "cli:XF:xf:convert-search").description,
+      "Converts the search index",
     );
     const install = item(file, "cli:XF:xf:addon-install");
     assert.equal(install.command, "xf:addon-install");

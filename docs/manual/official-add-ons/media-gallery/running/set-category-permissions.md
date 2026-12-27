@@ -33,7 +33,7 @@ Media category [permissions](../../../concepts/groups-and-permissions/permission
    - **Never** removes it here and in every category inside, and no **Yes** can bring it back.
 5. Select **Save**.
 
-Your staff are normally in the **Registered** group too. To let only staff upload to a category, set **Add media items** to **No** for **Registered** and to **Yes** for the staff group. In a category for [albums](../concepts/albums.md), members can still add to albums they already have there.
+Your staff are normally in the **Registered** group too. To let only staff upload to a category, set **Add media items** to **No** for **Registered** and to **Yes** for the staff group. In a category for [albums](../concepts/albums.md), also check the albums that members already have there.
 
 Some permissions are numbers, such as **Maximum file size (MB)**. The highest number that applies to the member wins, so a category can raise a limit you set for the whole gallery but can't lower it. If the whole gallery's **Maximum file size (MB)** is 0, which means no limit, you can set one for the category alone. **Maximum allowed storage (MB)** isn't listed, because it always covers the whole gallery.
 

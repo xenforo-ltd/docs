@@ -57,7 +57,7 @@ People can also ask you to erase their data. Members can't delete their own acco
 | Messages that others left on the member's profile | Direct messages they sent, for the other people in the conversation |
 | Records of their registration and login IP addresses | IP addresses recorded with their posts, until the option above deletes them |
 
-The posts that stay still show the member's username. To break that link, choose **Rename this user to** when you delete the account, and XenForo puts a name such as "Deleted member 123" on everything they wrote. It can't change what people typed themselves: the old name can still appear in quotes, and posts can contain personal details. Check for those, and delete the posts first if they need to go.
+The posts that stay still show the member's username. To break that link, choose **Rename this user to** when you delete the account, and XenForo puts a name such as "Deleted member 123" on everything they wrote. It can't change what people typed themselves: the old name can still appear in quotes, and posts can contain personal details. Check for those, and [delete the posts first](../../running/members/users/delete-a-member.md#delete-their-threads-and-posts-first) if they need to go.
 
 ## Privacy between members
 

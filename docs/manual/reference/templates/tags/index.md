@@ -4,7 +4,7 @@ description: "The xf: tags you can use in XenForo templates, with the attributes
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

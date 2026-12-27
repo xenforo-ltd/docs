@@ -6,7 +6,7 @@ covers:
   - feature:XF:accept-terms
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 5
+sidebar_position: 6
 ---
 
 When a board changes its terms and rules or its privacy policy, its administrators can ask every member to agree again. The next time you open a page while logged in, you see "Please read and accept our terms and rules before continuing." or "Please read and accept our privacy policy before continuing." instead. You need to accept before you can go on using the board.

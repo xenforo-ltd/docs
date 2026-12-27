@@ -6,7 +6,7 @@ covers:
   - feature:XF:change-password
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 10
+sidebar_position: 11
 ---
 
 You can set a new password from your account pages whenever you're logged in. Do it if someone else may know your password, or if you use the same one on another site. Any member can change their own.

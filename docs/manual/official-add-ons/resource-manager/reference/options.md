@@ -26,7 +26,7 @@ covers:
   - option:XFRM:xfrmUpdateMaxLength
   - option:XFRM:xfrmUpdatesPerPage
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -70,8 +70,8 @@ If enabled, users must submit a review when rating a resource.
 If a review is entered, it will not be accepted unless it is at least this long. If a review is not required, this setting will be ignored if no review is entered.
 
 - **Option ID:** `xfrmMinimumReviewLength`
-- **Type:** A whole number, 0 or more
-- **Default:** 0
+- **Type:** A whole number, 0 or more, in characters
+- **Default:** 0 characters
 - **Read more:** [Rate and review a resource](../using/review-a-resource.md), [Configure how reviews work](../running/configure-reviews.md)
 
 ## Allow anonymous resource reviews {#xfrmAllowAnonReview}
@@ -167,8 +167,8 @@ List the file extensions that are allowed to be uploaded. Use spaces or line bre
 The maximum number of characters that can be in a resource update or description. This includes BB code. Setting this value too large or disabling it entirely may cause performance issues and is not recommended.
 
 - **Option ID:** `xfrmUpdateMaxLength`
-- **Type:** A whole number, 0 or more
-- **Default:** 50000
+- **Type:** A whole number, 0 or more, in characters
+- **Default:** 50000 characters
 - **Read more:** [Post a resource update](../publishing/post-an-update.md)
 
 ## Resources per page {#xfrmResourcesPerPage}

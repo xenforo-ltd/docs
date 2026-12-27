@@ -6,11 +6,11 @@ covers:
   - criteria:XFRM:page.xfrm_categories
   - criteria:XFRM:user.resource_count
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-[Criteria](../../../concepts/board/criteria.md) decide which members, or which pages, something applies to. Administrators choose them in the admin control panel when they edit a notice, a trophy or a user group promotion, and these are the ones the XenForo Resource Manager add-on adds. The rule is the name XenForo stores the criterion under.
+[Criteria](../../../concepts/board/criteria.md) decide which members, or which pages, something applies to. Administrators choose them in the admin control panel when they edit a notice (**Communication > Notices**), a trophy (**Users > User customization > Trophies**) or a user group promotion (**Groups & permissions > User group promotions**). Only notices have page criteria. These are the criteria the XenForo Resource Manager add-on adds. The rule is the name XenForo stores the criterion under.
 
 <!-- generated:start -->
 

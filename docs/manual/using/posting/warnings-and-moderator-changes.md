@@ -1,5 +1,5 @@
 ---
-title: Moderator changes to your content
+title: Removed or edited posts and warnings
 description: Read the alerts and warnings you get when staff warn you or edit, move, merge or delete your content.
 type: explanation
 covers:
@@ -25,6 +25,8 @@ These are the alerts about your [threads and posts](../../concepts/content/threa
 | Your thread was moved | "Your thread _title_ was moved to a different forum." |
 | Your thread was merged with another | "Your thread _title_ was merged into _thread_." |
 | Your thread was deleted | "Your thread _title_ was deleted." |
+
+If a whole thread is deleted, your replies in it go too. Only the member who started the thread can get an alert about that, so a reply can disappear without anyone telling you.
 
 There are similar alerts when your profile posts and comments are edited or deleted. An alert can end with **Reason:** and a note from the moderator. It doesn't say which moderator made the change. You can still get the alert when you can no longer see the content, for example because it moved to a private [forum](../../concepts/forums/index.md).
 

@@ -17,9 +17,13 @@ covers:
   - cli:XF:xf-rebuild:threads
   - cli:XF:xf-rebuild:users
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
+
+:::note[XenForo Cloud]
+This page is for self-hosted boards. If your board is on XenForo Cloud, you can skip it.
+:::
 
 The `xf-rebuild` commands rebuild caches, counters and other data XenForo works out from your content. They're for administrators of the server, and suit large boards, where the same jobs take a long time in a browser. Run them on your server from the folder XenForo is installed in; [Use the command line tools](../../installing/command-line/use-the-command-line.md) explains how. Under each command, a name in angle brackets is a value you fill in, and square brackets mean you can leave that part out.
 
@@ -41,7 +45,7 @@ php cmd.php xf-rebuild:attachment-optimization [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Optimize uploaded images](../../running/forums-and-content/attachments/optimize-images.md)
 
@@ -57,7 +61,7 @@ php cmd.php xf-rebuild:attachment-thumbnails [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Images can't be processed](../../troubleshooting/features/images-not-processed.md), [Optimize uploaded images](../../running/forums-and-content/attachments/optimize-images.md)
 
@@ -73,7 +77,7 @@ php cmd.php xf-rebuild:avatar-optimization [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Optimize uploaded images](../../running/forums-and-content/attachments/optimize-images.md)
 
@@ -89,7 +93,7 @@ php cmd.php xf-rebuild:forums [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Rebuild caches and counters](../../running/system/logs-and-maintenance/rebuild-caches.md)
 
@@ -105,9 +109,7 @@ php cmd.php xf-rebuild:icon-usage [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
-
-**Read more:** [Use icons in an add-on](../../../devs/guides/templates/use-icons.md)
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 ## `xf-rebuild:message-counts` {#xf-rebuild-message-counts}
 
@@ -121,7 +123,7 @@ php cmd.php xf-rebuild:message-counts [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Rebuild caches and counters](../../running/system/logs-and-maintenance/rebuild-caches.md)
 
@@ -137,7 +139,7 @@ php cmd.php xf-rebuild:profile-banner-optimization [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Optimize uploaded images](../../running/forums-and-content/attachments/optimize-images.md)
 
@@ -153,7 +155,7 @@ php cmd.php xf-rebuild:reaction-score [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Rebuild caches and counters](../../running/system/logs-and-maintenance/rebuild-caches.md)
 
@@ -169,11 +171,11 @@ php cmd.php xf-rebuild:search [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 | `--type=<value>` | Content type to rebuild search index for. Default: all (can be used more than once) |
 | `--truncate` | Delete the existing index before rebuilding. Default: false |
 
-**Read more:** [Add a search handler](../../../devs/guides/search/make-content-searchable.md), [The search system](../../../devs/concepts/systems/search.md), [Rebuild the search index](../../running/system/logs-and-maintenance/rebuild-the-search-index.md)
+**Read more:** [Rebuild the search index](../../running/system/logs-and-maintenance/rebuild-the-search-index.md), [Search returns missing or no results](../../troubleshooting/features/search-results-missing.md), [Search and the search index](../../concepts/system/search.md)
 
 ## `xf-rebuild:sitemap` {#xf-rebuild-sitemap}
 
@@ -187,9 +189,9 @@ php cmd.php xf-rebuild:sitemap [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
-**Read more:** [Add a sitemap handler](../../../devs/guides/discovery/add-a-sitemap-handler.md), [Set up the XML sitemap](../../running/communication-and-seo/search-engines/set-up-the-xml-sitemap.md)
+**Read more:** [Set up the XML sitemap](../../running/communication-and-seo/search-engines/set-up-the-xml-sitemap.md)
 
 ## `xf-rebuild:stats` {#xf-rebuild-stats}
 
@@ -203,7 +205,7 @@ php cmd.php xf-rebuild:stats [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 | `--delete` | Delete existing cached data. Default: false |
 
 **Read more:** [Rebuild daily statistics](../../running/system/logs-and-maintenance/rebuild-daily-statistics.md)
@@ -220,7 +222,7 @@ php cmd.php xf-rebuild:threads [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 | `--position_rebuild` | Rebuild position and post counters. This will slow the process down and is only needed if posts are shown in an incorrect order or to show users when they have posted in a thread. Default: false |
 
 **Read more:** [Rebuild caches and counters](../../running/system/logs-and-maintenance/rebuild-caches.md)
@@ -237,7 +239,7 @@ php cmd.php xf-rebuild:users [options]
 | --- | --- |
 | `--log-queries=<value>` | Enable query logger for this job. true / false Default: false |
 | `-b`, `--batch=<value>` | Batch size for this job. Default: 500. |
-| `--resume` | |
+| `--resume` | Resume an existing pending job instead of starting a new one. Without this flag, running the command again starts from the beginning. |
 
 **Read more:** [Rebuild caches and counters](../../running/system/logs-and-maintenance/rebuild-caches.md)
 

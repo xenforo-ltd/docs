@@ -10,7 +10,7 @@ covers:
   - option:XF:embedTemplateNames
   - option:XF:extraFaIcons
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -61,7 +61,6 @@ Icons are grouped into sprites to improve performance. Icons in use are typicall
 - **Type:** Text, on several lines
 - **Default:** Empty
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
-- **Read more:** [Use icons in an add-on](../../../devs/guides/templates/use-icons.md)
 
 ## Embed template names in HTML {#embedTemplateNames}
 

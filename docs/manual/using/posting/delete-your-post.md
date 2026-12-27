@@ -9,7 +9,7 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
-You can remove a post you wrote, or a whole [thread](../../concepts/content/threads-and-posts.md) you started in a [forum](../../concepts/forums/index.md), if the board allows it. These are separate [permissions](../../concepts/groups-and-permissions/permissions.md): **Delete own post** and **Delete own thread**. On a new board, members can delete their own posts, but not their own threads. The first post of a thread counts as the whole thread, so deleting it needs the thread permission.
+You can remove a post you wrote, or a whole [thread](../../concepts/content/threads-and-posts.md) you started in a [forum](../../concepts/forums/index.md), if the board allows it. These are separate [permissions](../../concepts/groups-and-permissions/permissions.md): **Delete own post** and **Delete own thread**. By default, members can delete their own posts, but not their own threads. The first post of a thread counts as the whole thread, so deleting it needs the thread permission.
 
 ## Before you start
 
@@ -57,4 +57,4 @@ You can't undo this yourself. The content is hidden, not erased, so moderators c
 
 - [Edit your post](./edit-your-post.md)
 - [Edit or delete your poll](./edit-your-poll.md): remove a poll but keep the thread
-- [Moderator changes to your content](./warnings-and-moderator-changes.md): when someone else deleted it
+- [Removed or edited posts and warnings](./warnings-and-moderator-changes.md): when someone else deleted it

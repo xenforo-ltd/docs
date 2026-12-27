@@ -4,7 +4,7 @@ description: The options under Setup > Options > PWA options, with what each one
 type: reference
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 18
 ---
 

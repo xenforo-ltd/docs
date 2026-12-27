@@ -9,7 +9,7 @@ verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-You can change a post after you've sent it, to correct a mistake or add something. A post is one message in a [thread](../../concepts/content/threads-and-posts.md). Members need the **Edit own post** [permission](../../concepts/groups-and-permissions/permissions.md), which they have on a new board.
+You can change a post after you've sent it, to correct a mistake or add something. A post is one message in a [thread](../../concepts/content/threads-and-posts.md). Members need the **Edit own post** [permission](../../concepts/groups-and-permissions/permissions.md), which they have by default.
 
 ## Before you start
 
@@ -38,4 +38,4 @@ Edit the post again and put the old text back. You can't open earlier versions y
 - [Edit your thread title and settings](./edit-your-thread.md)
 - [Edit or delete your poll](./edit-your-poll.md)
 - [Delete your post or thread](./delete-your-post.md)
-- [Moderator changes to your content](./warnings-and-moderator-changes.md): when someone else edited your post
+- [Removed or edited posts and warnings](./warnings-and-moderator-changes.md): when someone else edited your post

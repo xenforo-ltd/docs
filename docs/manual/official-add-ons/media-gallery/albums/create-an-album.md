@@ -49,7 +49,7 @@ Select **Media**, then **Your albums** in the **Navigation** list at the side of
 
 Other people find it under **Browse albums** in the same list. That page, at `media/albums` on your board, shows each visitor the albums they're allowed to view, newest first.
 
-- If the album says "Awaiting approval before being displayed publicly.", only you and moderators can see it until a moderator approves it.
+- If the album says "Awaiting approval before being displayed publicly.", only you and [moderators with permission](../concepts/hidden-gallery-content.md) can see it until one approves it.
 - If the album is there but some media is missing, see [Your upload isn't showing yet](../posting/upload-not-showing.md).
 
 ## Undo the change

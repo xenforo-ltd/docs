@@ -7,7 +7,7 @@ covers:
   - template-function:XFMG:xfmg_thumbnail
   - template-function:XFMG:xfmg_watermark
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 

@@ -6,7 +6,7 @@ covers:
   - feature:XF:change-username
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 14
+sidebar_position: 15
 ---
 
 Your username is the name other members see beside everything you post. If the board allows it, you can change it yourself, either straight away or after a moderator approves it. You need the **Change username** [permission](../../concepts/groups-and-permissions/permissions.md), which registered members have by default.

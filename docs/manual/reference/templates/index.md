@@ -4,7 +4,7 @@ description: The functions, filters and tags you can use in XenForo's template s
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

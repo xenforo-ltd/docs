@@ -9,11 +9,11 @@ covers:
   - option:XFES:xfesSimilarThreads
   - option:XFES:xfesSimilarThreadsExcludedForums
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
-XenForo Enhanced Search keeps its settings in these [options](../../../concepts/board/options.md). Administrators change them in the admin control panel at **Setup > Enhanced search**. They're also in the list of options, at **Setup > Options > Debug options**, but only in [debug mode](../../../../devs/concepts/add-ons/debugging.md) and with advanced options shown, and you can't change them there.
+XenForo Enhanced Search keeps its settings in these [options](../../../concepts/board/options.md). Administrators change them in the admin control panel at **Setup > Enhanced search**. They're also in the list of options, at **Setup > Options > Debug options**, but only in [debug mode](../../../../devs/concepts/add-ons/debugging.md) and with advanced options shown, and you can change only **Enhanced search enabled** there.
 
 <!-- generated:start -->
 

@@ -17,15 +17,28 @@ Deleting a member removes their account but keeps what they posted. Do it when s
 - To keep someone out, [ban them](../../spam-and-safety/bans-and-warnings/ban-a-member.md) instead. Deleting an account also deletes its ban, so the person can register again.
 - To check the result afterward, note a [thread](../../../concepts/content/threads-and-posts.md) the member posted in.
 - For a spammer, [clean up their posts](../../../moderating/members/clean-up-a-spammer.md) first. You can't do that once the account is gone.
+- If any other member wants their posts erased as well, [delete those first](#delete-their-threads-and-posts-first).
 - If the member pays for a [user upgrade](../../../concepts/members/user-upgrades-and-payments.md) with recurring payments, cancel the payments first, in your account with the payment provider. Deleting the member doesn't stop them.
 
 These things go and stay:
 
 | Deleted | Kept |
 | --- | --- |
-| Email address, password, profile, avatar and settings | Threads, posts and uploaded attachments |
+| Email address, password, profile, avatar and settings | Threads, posts and uploaded attachments, and anything they added to the [Media Gallery](../../../official-add-ons/media-gallery/index.md) or [Resource Manager](../../../official-add-ons/resource-manager/index.md) |
 | Messages other people left on the member's profile | Messages the member left on other profiles |
 | Poll votes, bookmarks, [trophies](../../../concepts/members/trophies.md), warnings and user upgrades | Direct messages they sent, for the other people in them |
+
+### Delete their threads and posts first
+
+Do this if the member asks for everything they wrote to be erased, for example under a privacy law such as the GDPR. Do it while the account exists: afterward, you can't search for posts by their name.
+
+:::danger
+Permanent deletion can't be undone. Deleting a thread also deletes everyone else's replies in it.
+:::
+
+1. **Threads they started:** [batch update threads](../../forums-and-content/threads/batch-update-threads.md). Enter the username in **Created by**, check the matches, because part of another name can match too, then use **Delete threads**.
+2. **Posts and profile posts:** as a [moderator](../../../moderating/concepts/moderators.md), open the member's profile on the board and select **Find**, then **Find all content by** followed by their name. Select **Enable moderation** and the type of content, select the items, and [delete them](../../../moderating/posts/delete-posts.md) with **Permanently delete**. **Remove from public view** only hides them. Comments on profile posts have no checkbox, so open and delete them one at a time. Repeat until nothing is left.
+3. **Direct messages they started:** [delete a member's direct messages](./delete-a-members-direct-messages.md). This removes them for everyone in them.
 
 ## Steps
 

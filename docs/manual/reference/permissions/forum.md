@@ -23,11 +23,11 @@ covers:
   - permission:XF:forum.viewOthers
   - permission:XF:forum.votePoll
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
-These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Forum permissions** group. Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. [Set node permissions](../../running/members/groups-and-permissions/set-node-permissions.md) explains how to give a group or member different values in one forum. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Forum permissions** group. Administrators set them in the admin control panel, for a user group at **Groups & permissions > Permissions > User group permissions** and for one member at **Groups & permissions > Permissions > User permissions**. [Set node permissions](../../running/members/groups-and-permissions/set-node-permissions.md) explains how to give a group or member different values in one forum. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 

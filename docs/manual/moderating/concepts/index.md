@@ -1,6 +1,6 @@
 ---
 title: How moderation works
-description: What moderators are, the tools they get on the front end, and what they can see that members can't.
+description: What moderators are, the tools they get on the board, and what they can see that members can't.
 type: explanation
 covers: []
 replaces: []
@@ -19,7 +19,7 @@ Three ideas explain most of what a moderator meets:
 ## The pages in this section
 
 - [Moderators](./moderators.md): super moderators and forum moderators, what each can do, and where their permissions come from
-- [Moderator tools on the front end](./moderator-tools.md): where to find each tool on the board
+- [Where to find moderator tools](./moderator-tools.md)
 - [Moderators and member privacy](./bypassing-member-privacy.md): what moderators can see that members can't
 
 ## Related

@@ -40,7 +40,7 @@ Start on the resource's **Reviews** tab. The links for each review are in the ro
 
 4. Select **Delete**.
 
-The review's stars no longer count toward the resource's average. If the member has an earlier review of the same resource, that one counts instead. They can also review the resource again. If they rate the same version again, XenForo erases the deleted review, and you can't restore it.
+The review's stars no longer count toward the resource's average. If the member has an earlier review of the same resource, that one counts instead. They can also review the resource again. If you may need the deleted review later, copy its text first, because it can't always be restored.
 
 ### Restore a review
 

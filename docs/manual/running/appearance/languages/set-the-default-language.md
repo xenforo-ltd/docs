@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:set-the-default-language
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 5
+sidebar_position: 6
 ---
 
 The default [language](../../../concepts/styles-and-languages/languages.md) is the one that guests (visitors who aren't logged in) see until they choose another. XenForo doesn't detect a visitor's language from their browser, so set the default to the language most of your visitors read. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).

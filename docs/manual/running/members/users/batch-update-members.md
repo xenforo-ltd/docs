@@ -54,6 +54,8 @@ First choose the members, then either update or delete them.
 
 ### Delete the members
 
+XenForo doesn't delete accounts by itself, whatever their state. To clear out rejected registrations, for example, leave only **Rejected** selected under **User state** when you choose the members, and repeat this from time to time.
+
 Deleted members' posts stay, under their usernames. A batch update can't rename them. Deleting doesn't stop recurring payments for [user upgrades](../../../concepts/members/user-upgrades-and-payments.md). See [Delete a member](./delete-a-member.md) for what to cancel first, and what else goes and stays.
 
 1. Under **Delete users**, select the **Confirm deletion of** checkbox. Its label ends with the number of matched accounts.

@@ -18,7 +18,7 @@ covers:
   - option:XF:usernameChangeRecentLimit
   - option:XF:viewCounts
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 13
 ---
 
@@ -58,7 +58,6 @@ The number of days that content activity log records will be kept. The content a
 - **Type:** A whole number from 0 to 365, in days
 - **Default:** 30 days
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
-- **Read more:** [Add an activity log handler](../../../devs/guides/discovery/log-content-activity.md)
 
 ## Trending content weights {#trendingContentWeights}
 
@@ -68,7 +67,7 @@ The trending content weights determine how much each metric counts towards the t
 - **Type:** Several settings
 - **Default:** see below
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
-- **Read more:** [Add a trending content handler](../../../devs/guides/discovery/add-a-trending-content-handler.md), [Browse trending content](../../using/finding-content/trending-content.md)
+- **Read more:** [Browse trending content](../../using/finding-content/trending-content.md)
 
 The default is:
 
@@ -163,8 +162,8 @@ Old IP logs are rarely useful and simply take up space. They can be pruned after
 Controls how long oEmbed logs are retained after the most recent request for the referenced oEmbed data. Logs are only removed if the oEmbed data has expired and been pruned. Set this to 0 to disable log pruning.
 
 - **Option ID:** `oEmbedLogLength`
-- **Type:** A whole number, 0 or more
-- **Default:** 90
+- **Type:** A whole number, 0 or more, in days
+- **Default:** 90 days
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > Media embedding**
 - **Read more:** [View the oEmbed log](../../running/system/logs-and-maintenance/view-the-oembed-log.md)

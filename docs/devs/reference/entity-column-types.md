@@ -17,11 +17,11 @@ covers:
   - entity-column-type:XF:STR
   - entity-column-type:XF:UINT
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-Add-on developers give each column of an [entity](../concepts/data/entities-finders-repositories.md) one of these types in its `getStructure()` method. They're constants of the `XF\Mvc\Entity\Entity` class.
+Add-on developers give each column of an [entity](../concepts/data/entities-finders-repositories.md) one of these types, in the `columns` array that its `getStructure()` method sets up. For example, `'title' => ['type' => self::STR]` is a column that holds text. They're constants of the `XF\Mvc\Entity\Entity` class.
 
 <!-- generated:start -->
 

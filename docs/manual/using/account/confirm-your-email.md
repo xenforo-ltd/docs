@@ -6,7 +6,7 @@ covers:
   - feature:XF:confirm-email
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 When you register, most boards email you a link to confirm that the address is yours. You may have to do it again when you [change your email address](./change-your-email.md). Some boards also have a person approve each new member. Until both are done, you can log in, but you can do only what a guest (a visitor who isn't logged in) can. On most boards, that means reading but not posting.

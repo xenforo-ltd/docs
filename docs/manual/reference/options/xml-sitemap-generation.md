@@ -8,7 +8,7 @@ covers:
   - option:XF:sitemapExclude
   - option:XF:sitemapExtraUrls
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 30
 ---
 

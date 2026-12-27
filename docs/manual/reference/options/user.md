@@ -18,7 +18,7 @@ covers:
   - option:XF:usernameChangeTimeLimit
   - option:XF:usernameReuseTimeLimit
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 28
 ---
 

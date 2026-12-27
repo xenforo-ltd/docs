@@ -51,6 +51,8 @@ Open a page that has the position you chose. On a narrow screen, the sidebar is 
 
 If you can't see the widget, check that it has a position on that page, that you meet its display condition, and that there's something for it to show. The **Today's birthdays**, [**Member stat**](../../members/profiles-and-trophies/create-a-member-statistic.md), **Members online** and **Newest members** widgets show only to people with the **View member lists** [permission](../../../concepts/groups-and-permissions/permissions.md). For a guest's view, open the board in a private browser window.
 
+If the widget shows in one [style](../../../concepts/styles-and-languages/styles.md) but not in another, the second style probably has its own version of the page's [template](../../../concepts/styles-and-languages/templates.md), without the widget position. [Choose another style](../../../using/settings/choose-a-style.md) to compare. Then [merge the outdated template](../styles/templates/merge-outdated-templates.md), or [revert it](../styles/templates/revert-a-template.md) if you don't need its changes.
+
 ## Undo the change
 
 [Change or remove the widget](#change-or-remove-a-widget). XenForo doesn't keep a widget's earlier settings.

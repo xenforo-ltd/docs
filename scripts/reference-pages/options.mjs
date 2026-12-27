@@ -74,8 +74,20 @@ export const forThePage = (html) =>
 /** Units that only the description of an option mentions. */
 const UNITS = /** @type {Record<string, string>} */ ({
   attachmentMaxFileSize: "KB",
+  discussionRssContentLength: "Characters",
+  imageLinkProxyLogLength: "Days",
   imageLinkProxyReferrer: "Days",
+  messageMaxLength: "Characters",
+  oEmbedLogLength: "Days",
   oEmbedRequestReferrer: "Days",
+  profilePostMaxLength: "Characters",
+  searchMinWordLength: "Characters",
+  sharedIpsCheckLimit: "Days",
+  xfmgMaxDescriptionLength: "Characters",
+  xfmgMaxTitleLength: "Characters",
+  xfmgMediaIndexLimit: "Days",
+  xfrmMinimumReviewLength: "Characters",
+  xfrmUpdateMaxLength: "Characters",
 });
 
 /**
@@ -110,13 +122,17 @@ function amount(units, value) {
  */
 function number(option) {
   const { params, dataType } = option;
-  const min =
-    params.min ??
-    (dataType === "positive_integer"
+  // XenForo raises a number that's too low for the type it's stored as
+  const least =
+    dataType === "positive_integer"
       ? "1"
       : dataType === "unsigned_integer"
         ? "0"
-        : undefined);
+        : undefined;
+  const min =
+    params.min === undefined || Number(params.min) < Number(least)
+      ? least
+      : params.min;
   const range =
     min !== undefined && params.max !== undefined
       ? ` from ${min} to ${params.max}`
@@ -135,7 +151,7 @@ const NOTHING_CHOSEN = "None";
  * The options XenForo draws with code, from what's on the reader's board, so
  * no template has their labels.
  *
- * @type {Record<string, { type: string, default?: string | { id: string } }>}
+ * @type {Record<string, { type: string, default?: string | Phrasing[] | { id: string } }>}
  */
 const FROM_THE_BOARD = {
   acpSearchExclude: {
@@ -156,13 +172,21 @@ const FROM_THE_BOARD = {
     default: { id: "language" },
   },
   defaultStyleId: { type: "One of your styles", default: { id: "style" } },
+  // The setup form has these four; the option's own template shows the result
+  emailTransport: {
+    type: "One of: PHP built-in mail system; SMTP; Google OAuth; Microsoft OAuth. Select Change to choose",
+    default: "PHP built-in mail system",
+  },
   guestTimeZone: {
     type: "One of the time zones",
     default: "(UTC) Dublin, Edinburgh, Lisbon, London",
   },
   import_vb_table: {
     type: "One of the tables in your database",
-    default: NOTHING_CHOSEN,
+    default: inline([
+      code("import_table_name"),
+      ", a placeholder that isn't a real table. The list shows None until you select one.",
+    ]),
   },
   reportIntoForumId: { type: "One of your forums", default: NOTHING_CHOSEN },
   rootBreadcrumb: {
@@ -286,7 +310,7 @@ export function defaultParts(option) {
 
   if (Object.hasOwn(FROM_THE_BOARD, nativeId)) {
     const known = FROM_THE_BOARD[nativeId].default;
-    if (typeof known === "string") {
+    if (typeof known === "string" || Array.isArray(known)) {
       return [known];
     }
     if (known) {

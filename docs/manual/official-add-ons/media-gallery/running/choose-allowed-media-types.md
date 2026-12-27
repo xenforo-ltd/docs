@@ -25,7 +25,7 @@ If the category will take videos or audio, [set up FFmpeg](./set-up-ffmpeg.md), 
 
 A category must accept at least one type. The setting does nothing in a **Container only** category, which holds no media itself.
 
-In an **Albums only** category, the setting applies to every [album](../concepts/albums.md) in it, with one exception: while creating an album there, a member with the **Embed media in album** [permission](../../../concepts/groups-and-permissions/permissions.md) can add embeds even if you clear **Embeds**. Personal albums aren't in a category, so [permissions](./set-up-gallery-permissions.md) decide what goes in those.
+In an **Albums only** category, the setting applies to every [album](../concepts/albums.md) in it. To keep embeds out, also take away the **Embed media in album** [permission](../../../concepts/groups-and-permissions/permissions.md). Personal albums aren't in a category, so [permissions](./set-up-gallery-permissions.md) decide what goes in those.
 
 Media that's already in the category stays, even if you no longer accept its type.
 

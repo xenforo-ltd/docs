@@ -3593,6 +3593,19 @@
       "batch": "running-31"
     },
     {
+      "path": "docs/manual/running/appearance/languages/delete-a-language.md",
+      "url": "/manual/running/appearance/languages/delete-a-language",
+      "title": "Delete a language",
+      "description": "Remove a language you no longer need, and see what happens to the members and languages that used it.",
+      "type": "how-to",
+      "section": "running/appearance/languages",
+      "covers": [
+        "acp-task:XF:delete-a-language"
+      ],
+      "replaces": [],
+      "batch": "running-45"
+    },
+    {
       "path": "docs/manual/running/appearance/languages/install-a-language-pack.md",
       "url": "/manual/running/appearance/languages/install-a-language-pack",
       "title": "Install a language pack",
@@ -5651,7 +5664,7 @@
       "path": "docs/manual/moderating/concepts/index.md",
       "url": "/manual/moderating/concepts",
       "title": "How moderation works",
-      "description": "What moderators are, the tools they get on the front end, and what they can see that members can't.",
+      "description": "What moderators are, the tools they get on the board, and what they can see that members can't.",
       "type": "explanation",
       "section": "moderating/concepts",
       "covers": [],
@@ -5674,7 +5687,7 @@
     {
       "path": "docs/manual/moderating/concepts/moderator-tools.md",
       "url": "/manual/moderating/concepts/moderator-tools",
-      "title": "Moderator tools on the front end",
+      "title": "Where to find moderator tools",
       "description": "Where moderators find their tools: the staff bar, action links, menus and member cards.",
       "type": "explanation",
       "section": "moderating/concepts",
@@ -5846,6 +5859,19 @@
       ],
       "replaces": [],
       "batch": "using-04"
+    },
+    {
+      "path": "docs/manual/using/account/delete-your-account.md",
+      "url": "/manual/using/account/delete-your-account",
+      "title": "Delete your account",
+      "description": "Ask the board to delete your account, and know first what happens to your posts and your other content.",
+      "type": "how-to",
+      "section": "using/account",
+      "covers": [
+        "feature:XF:delete-your-account"
+      ],
+      "replaces": [],
+      "batch": "using-22"
     },
     {
       "path": "docs/manual/using/account/confirm-your-email.md",
@@ -6235,6 +6261,19 @@
       ],
       "replaces": [],
       "batch": "using-08"
+    },
+    {
+      "path": "docs/manual/using/profiles/deal-with-harassment.md",
+      "url": "/manual/using/profiles/deal-with-harassment",
+      "title": "Deal with harassment",
+      "description": "Stop someone who is bothering you from reaching you, and report them to the people who run the board.",
+      "type": "how-to",
+      "section": "using/profiles",
+      "covers": [
+        "feature:XF:deal-with-harassment"
+      ],
+      "replaces": [],
+      "batch": "using-22"
     },
     {
       "path": "docs/manual/using/profiles/members-list.md",
@@ -6921,7 +6960,7 @@
       "path": "docs/manual/using/posting/cant-post-or-reply.md",
       "url": "/manual/using/posting/cant-post-or-reply",
       "title": "You can't post or reply",
-      "description": "Recognize locked threads, reply bans, flood limits and missing permissions.",
+      "description": "Recognize bans, locked threads, refused messages, waits between posts and missing permissions.",
       "type": "troubleshooting",
       "section": "using/posting",
       "covers": [
@@ -6933,7 +6972,7 @@
     {
       "path": "docs/manual/using/posting/warnings-and-moderator-changes.md",
       "url": "/manual/using/posting/warnings-and-moderator-changes",
-      "title": "Moderator changes to your content",
+      "title": "Removed or edited posts and warnings",
       "description": "Read the alerts and warnings you get when staff warn you or edit, move, merge or delete your content.",
       "type": "explanation",
       "section": "using/posting",
@@ -11897,7 +11936,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/reference/index.md",
       "url": "/manual/official-add-ons/enhanced-search/reference",
       "title": "Enhanced Search reference",
-      "description": "Lists of the Enhanced Search add-on's options, permissions and other built-in parts.",
+      "description": "Lists of the Enhanced Search add-on's options, widgets and scheduled tasks.",
       "type": "explanation",
       "section": "official-add-ons/enhanced-search/reference",
       "covers": [],
@@ -14394,7 +14433,7 @@
       "path": "docs/devs/index.md",
       "url": "/devs",
       "title": "Developer docs",
-      "description": "Build XenForo 2.3 add-ons: set up a development environment, learn how XenForo's code fits together, and extend it.",
+      "description": "Build add-ons for XenForo 2.3, or connect other software to a board with the REST API and webhooks.",
       "type": "explanation",
       "section": "",
       "covers": [],
@@ -14407,7 +14446,7 @@
       "path": "docs/devs/get-started/index.md",
       "url": "/devs/get-started",
       "title": "Get started with add-on development",
-      "description": "Set up a development environment, turn on development mode, and build a first add-on.",
+      "description": "What you need to know and install before you write code for XenForo, and the order to do it in.",
       "type": "explanation",
       "section": "get-started",
       "covers": [],
@@ -14418,7 +14457,7 @@
       "path": "docs/devs/get-started/set-up-a-development-environment.md",
       "url": "/devs/get-started/set-up-a-development-environment",
       "title": "Set up a development environment",
-      "description": "Setting up a local XenForo install to develop add-ons against.",
+      "description": "Install a private copy of XenForo on your own computer, with Docker or your own web server, to build and test add-ons on.",
       "type": "how-to",
       "section": "get-started",
       "covers": [
@@ -14443,7 +14482,7 @@
       "path": "docs/devs/get-started/turn-on-development-mode.md",
       "url": "/devs/get-started/turn-on-development-mode",
       "title": "Turn on development mode",
-      "description": "Turn on development mode in `src/config.php`, set a default add-on, and use the related options such as full JavaScript and job error reporting.",
+      "description": "Add the development settings to config.php, so that you can create and export an add-on's templates, phrases, routes and other data.",
       "type": "how-to",
       "section": "get-started",
       "covers": [
@@ -14457,7 +14496,7 @@
       "path": "docs/devs/get-started/build-your-first-add-on.md",
       "url": "/devs/get-started/build-your-first-add-on",
       "title": "Build your first add-on",
-      "description": "Build the Demo/Portal add-on step by step, from creating it to featuring threads on a portal page.",
+      "description": "Make a small add-on that lists featured threads on its own page, and meet the main parts of XenForo's code on the way.",
       "type": "tutorial",
       "section": "get-started",
       "covers": [],
@@ -14470,7 +14509,7 @@
       "path": "docs/devs/guides/index.md",
       "url": "/devs/guides",
       "title": "Guides",
-      "description": "How-to guides for each way an add-on can extend XenForo, from options and templates to content types and the API.",
+      "description": "Find the steps for one task in an add-on, such as adding a page, storing data, extending a class or sending an alert.",
       "type": "explanation",
       "section": "guides",
       "covers": [],
@@ -14492,7 +14531,7 @@
       "path": "docs/devs/guides/add-ons/create-an-add-on.md",
       "url": "/devs/guides/add-ons/create-an-add-on",
       "title": "Create an add-on",
-      "description": "Create a new add-on with `xf-addon:create`, choosing its add-on ID, title, version and Setup class.",
+      "description": "Run `xf-addon:create` to generate a new add-on's files, choosing its add-on ID, title, version and Setup class.",
       "type": "how-to",
       "section": "guides/add-ons",
       "covers": [
@@ -14505,7 +14544,7 @@
       "path": "docs/devs/guides/add-ons/addon-json.md",
       "url": "/devs/guides/add-ons/addon-json",
       "title": "addon.json properties",
-      "description": "The properties of `addon.json`, such as title, description, version ID and string, developer, URLs, icon and requirements, and how to validate and sync it.",
+      "description": "Each property of an add-on's `addon.json` file, from title and version to links, icon and requirements, and how to validate and sync the file.",
       "type": "reference",
       "section": "guides/add-ons",
       "covers": [
@@ -14531,7 +14570,7 @@
       "path": "docs/devs/guides/add-ons/write-a-setup-class.md",
       "url": "/devs/guides/add-ons/write-a-setup-class",
       "title": "Write a Setup class",
-      "description": "Use `AbstractSetup` and the step runner traits to split install, upgrade and uninstall work into numbered steps, and run a single step from the command line.",
+      "description": "Split an add-on's install, upgrade and uninstall work into numbered steps with the step runner traits, and run a single step from the command line.",
       "type": "how-to",
       "section": "guides/add-ons",
       "covers": [
@@ -14544,7 +14583,7 @@
       "path": "docs/devs/guides/add-ons/create-database-tables.md",
       "url": "/devs/guides/add-ons/create-database-tables",
       "title": "Create and alter database tables",
-      "description": "Create, alter and drop tables and columns from an add-on's Setup class with the schema manager.",
+      "description": "Use XenForo's schema manager in a Setup class to add your own tables, and to add, change or drop columns when your add-on is installed or upgraded.",
       "type": "how-to",
       "section": "guides/add-ons",
       "covers": [
@@ -14557,7 +14596,7 @@
       "path": "docs/devs/guides/add-ons/bundle-composer-dependencies.md",
       "url": "/devs/guides/add-ons/bundle-composer-dependencies",
       "title": "Bundle Composer dependencies",
-      "description": "Ship third-party PHP libraries with an add-on and load them through the `composer_autoload` property in `addon.json`.",
+      "description": "Ship third-party PHP libraries with an add-on, and have XenForo load them through the composer_autoload property in addon.json.",
       "type": "how-to",
       "section": "guides/add-ons",
       "covers": [
@@ -14570,7 +14609,7 @@
       "path": "docs/devs/guides/add-ons/build-a-release.md",
       "url": "/devs/guides/add-ons/build-a-release",
       "title": "Build an add-on release",
-      "description": "Export an add-on's data and build a release ZIP file, with build.json for extra files, minified JavaScript and build commands.",
+      "description": "Make the ZIP file that administrators install, and use build.json to add extra files, minify JavaScript and run your own build commands.",
       "type": "how-to",
       "section": "guides/add-ons",
       "covers": [
@@ -14583,7 +14622,7 @@
       "path": "docs/devs/guides/add-ons/update-an-add-on-for-xenforo-2-3.md",
       "url": "/devs/guides/add-ons/update-an-add-on-for-xenforo-2-3",
       "title": "Update an add-on for XenForo 2.3",
-      "description": "Change an add-on written for an earlier XenForo version so it works on XenForo 2.3.",
+      "description": "Find and fix what stops working when an add-on written for XenForo 2.2 runs on 2.3, from JavaScript and icons to email and event listeners.",
       "type": "how-to",
       "section": "guides/add-ons",
       "covers": [
@@ -14596,7 +14635,7 @@
       "path": "docs/devs/guides/add-ons/support-xenforo-cloud.md",
       "url": "/devs/guides/add-ons/support-xenforo-cloud",
       "title": "Make an add-on work on XenForo Cloud",
-      "description": "What XenForo Cloud allows in an add-on, and how to build one that passes XenForo Cloud's add-on approval.",
+      "description": "Build an add-on that customers can install by upload and run without access to files, config.php or the command line.",
       "type": "how-to",
       "section": "guides/add-ons",
       "covers": [],
@@ -14646,7 +14685,7 @@
       "path": "docs/devs/guides/development-tools/set-up-ide-helpers.md",
       "url": "/devs/guides/development-tools/set-up-ide-helpers",
       "title": "Set up IDE helpers",
-      "description": "Generate type hints for entities, a PhpStorm metadata file and an options stub, and check that classes load with `xf-dev:class-lint`.",
+      "description": "Generate type hints for entities, a PhpStorm metadata file and an options stub, and check that XenForo's own classes load with `xf-dev:class-lint`.",
       "type": "how-to",
       "section": "guides/development-tools",
       "covers": [
@@ -14685,7 +14724,7 @@
       "path": "docs/devs/guides/development-tools/config-settings.md",
       "url": "/devs/guides/development-tools/config-settings",
       "title": "Development settings in config.php",
-      "description": "The config.php settings for development mode, debug mode, designer mode and template modification callbacks.",
+      "description": "The config.php settings for development, debug and designer modes, JavaScript, template modification callbacks and container overrides.",
       "type": "reference",
       "section": "guides/development-tools",
       "covers": [
@@ -14873,7 +14912,7 @@
       "path": "docs/devs/guides/controllers-and-routes/index.md",
       "url": "/devs/guides/controllers-and-routes",
       "title": "Pages, controllers and navigation",
-      "description": "Add public and control panel pages with controllers and routes, and add them to the navigation.",
+      "description": "How routes, controllers and navigation entries fit together, and which guide to follow to add or change each one.",
       "type": "explanation",
       "section": "guides/controllers-and-routes",
       "covers": [],
@@ -14884,7 +14923,7 @@
       "path": "docs/devs/guides/controllers-and-routes/add-a-public-page.md",
       "url": "/devs/guides/controllers-and-routes/add-a-public-page",
       "title": "Add a public page",
-      "description": "Add a public route that maps a URL prefix to a controller, and write the controller actions that return replies.",
+      "description": "Write a public controller, connect it to a URL with a route, and show a template to members and guests.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
       "covers": [
@@ -14896,10 +14935,23 @@
       "batch": "devs-07"
     },
     {
+      "path": "docs/devs/guides/controllers-and-routes/build-content-pages.md",
+      "url": "/devs/guides/controllers-and-routes/build-content-pages",
+      "title": "Build pages for your content",
+      "description": "Build the pages an add-on's content needs: a list with page numbers, a page for one item, and a form to post and edit it.",
+      "type": "how-to",
+      "section": "guides/controllers-and-routes",
+      "covers": [
+        "extension-point:XF:content-pages"
+      ],
+      "replaces": [],
+      "batch": "devs-36"
+    },
+    {
       "path": "docs/devs/guides/controllers-and-routes/add-a-control-panel-page.md",
       "url": "/devs/guides/controllers-and-routes/add-a-control-panel-page",
       "title": "Add a control panel page",
-      "description": "Add an admin route, an admin controller that checks an admin permission, and an entry in the control panel navigation.",
+      "description": "Write an admin controller that checks an admin permission, then add its route and its entry in the admin control panel's navigation.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
       "covers": [
@@ -14914,7 +14966,7 @@
       "path": "docs/devs/guides/controllers-and-routes/change-a-controller-action.md",
       "url": "/devs/guides/controllers-and-routes/change-a-controller-action",
       "title": "Change an existing controller action",
-      "description": "Extend a controller to run code before or after an action and change the reply's parameters or template without replacing the action.",
+      "description": "Run code before or after an action in a XenForo controller, and change the data, template or message in its reply.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
       "covers": [
@@ -14927,7 +14979,7 @@
       "path": "docs/devs/guides/controllers-and-routes/use-a-controller-plugin.md",
       "url": "/devs/guides/controllers-and-routes/use-a-controller-plugin",
       "title": "Create or use a controller plugin",
-      "description": "Share controller logic across controllers with a controller plugin, or reuse core plugins for deleting, undeleting, inline moderation, reactions and more.",
+      "description": "Use XenForo's shared controller code for deleting, restoring, reactions, reports and more, or write a plugin that your own controllers share.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
       "covers": [
@@ -14937,10 +14989,36 @@
       "batch": "devs-07"
     },
     {
+      "path": "docs/devs/guides/controllers-and-routes/save-a-form.md",
+      "url": "/devs/guides/controllers-and-routes/save-a-form",
+      "title": "Save a form from a controller",
+      "description": "Check the input from an add-on's form, save it to an entity, and show errors or redirect the visitor, with a form action.",
+      "type": "how-to",
+      "section": "guides/controllers-and-routes",
+      "covers": [
+        "extension-point:XF:save-a-form"
+      ],
+      "replaces": [],
+      "batch": "devs-35"
+    },
+    {
+      "path": "docs/devs/guides/controllers-and-routes/describe-visitor-activity.md",
+      "url": "/devs/guides/controllers-and-routes/describe-visitor-activity",
+      "title": "Describe pages in Current visitors",
+      "description": "Say what visitors to an add-on's pages are doing in the list of current visitors.",
+      "type": "how-to",
+      "section": "guides/controllers-and-routes",
+      "covers": [
+        "extension-point:XF:session-activity-details"
+      ],
+      "replaces": [],
+      "batch": "devs-35"
+    },
+    {
       "path": "docs/devs/guides/controllers-and-routes/add-a-navigation-entry.md",
       "url": "/devs/guides/controllers-and-routes/add-a-navigation-entry",
       "title": "Add a navigation entry to your add-on",
-      "description": "Add a tab or link to the public navigation, with a basic link, a callback or a node, and make it the selected tab for your pages.",
+      "description": "Ship a tab or link in the public navigation with your add-on, and keep the tab selected while someone is on your pages.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
       "covers": [
@@ -14953,7 +15031,7 @@
       "path": "docs/devs/guides/controllers-and-routes/add-a-navigation-type.md",
       "url": "/devs/guides/controllers-and-routes/add-a-navigation-type",
       "title": "Add a navigation type",
-      "description": "Register a navigation type handler so administrators can add a new kind of public navigation entry.",
+      "description": "Write and register a handler that gives administrators another choice, with its own fields, when they add an entry to the public navigation.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
       "covers": [
@@ -14966,7 +15044,7 @@
       "path": "docs/devs/guides/controllers-and-routes/add-a-help-page.md",
       "url": "/devs/guides/controllers-and-routes/add-a-help-page",
       "title": "Add a help page to your add-on",
-      "description": "Add a page to the help section, optionally with a callback that supplies its content.",
+      "description": "Ship a page that explains your add-on in the board's Help section, and fill it with data from PHP if you need to.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
       "covers": [
@@ -15099,7 +15177,7 @@
       "path": "docs/devs/guides/templates/add-a-template.md",
       "url": "/devs/guides/templates/add-a-template",
       "title": "Ship a template",
-      "description": "Add a public, admin or email template to an add-on and render it from a controller reply or include it from another template.",
+      "description": "Create a public, admin or email template that belongs to your add-on, then show it from a controller or inside another template.",
       "type": "how-to",
       "section": "guides/templates",
       "covers": [
@@ -15112,7 +15190,7 @@
       "path": "docs/devs/guides/templates/modify-a-template.md",
       "url": "/devs/guides/templates/modify-a-template",
       "title": "Ship a template modification",
-      "description": "Change a public, admin or email template without editing it, using a find-and-replace string, a regular expression or a PHP callback.",
+      "description": "Change a template that belongs to XenForo or another add-on, using a find-and-replace string, a regular expression or a PHP callback.",
       "type": "how-to",
       "section": "guides/templates",
       "covers": [
@@ -15125,7 +15203,7 @@
       "path": "docs/devs/guides/templates/call-php-from-a-template.md",
       "url": "/devs/guides/templates/call-php-from-a-template",
       "title": "Call PHP from a template",
-      "description": "Use the `<xf:callback>` tag and the `callback` function to call an allowed PHP method from a template.",
+      "description": "Get a value or some HTML from a PHP method inside a template, using the `<xf:callback>` tag and a method name that XenForo allows.",
       "type": "how-to",
       "section": "guides/templates",
       "covers": [
@@ -15138,7 +15216,7 @@
       "path": "docs/devs/guides/templates/add-a-template-function.md",
       "url": "/devs/guides/templates/add-a-template-function",
       "title": "Add a template function or filter",
-      "description": "Register a custom template function or filter on the templater from a `templater_setup` listener.",
+      "description": "Register your own function or filter for template syntax with a `templater_setup` listener, and control how its output is escaped.",
       "type": "how-to",
       "section": "guides/templates",
       "covers": [
@@ -15164,7 +15242,7 @@
       "path": "docs/devs/guides/templates/add-css-and-less.md",
       "url": "/devs/guides/templates/add-css-and-less",
       "title": "Add CSS and LESS to an add-on",
-      "description": "Write `.less` templates that use style properties, include them with `<xf:css>`, and extend core styling through `extra.less` or template modifications.",
+      "description": "Style your add-on's pages with `.less` templates that read style properties, and change styling on every page with a template modification.",
       "type": "how-to",
       "section": "guides/templates",
       "covers": [
@@ -15369,7 +15447,7 @@
       "path": "docs/devs/guides/widgets/index.md",
       "url": "/devs/guides/widgets",
       "title": "Widgets, criteria and advertising",
-      "description": "Add widget definitions, widget and advertising positions, and criteria from an add-on.",
+      "description": "Choose between widgets, positions and criteria when your add-on needs to let administrators decide what appears, where and for whom.",
       "type": "explanation",
       "section": "guides/widgets",
       "covers": [],
@@ -15380,7 +15458,7 @@
       "path": "docs/devs/guides/widgets/create-a-widget.md",
       "url": "/devs/guides/widgets/create-a-widget",
       "title": "Create a widget definition",
-      "description": "Write a widget class with options and a template so administrators can place it in widget positions.",
+      "description": "Write a widget class with options and a template, so administrators can place your content anywhere widgets can go.",
       "type": "how-to",
       "section": "guides/widgets",
       "covers": [
@@ -15395,7 +15473,7 @@
       "path": "docs/devs/guides/widgets/add-a-widget-position.md",
       "url": "/devs/guides/widgets/add-a-widget-position",
       "title": "Add a widget position",
-      "description": "Add a widget position and output it in a template with `<xf:widgetpos>`.",
+      "description": "Give administrators a place for widgets on your add-on's pages, and output it in a template with `<xf:widgetpos>`.",
       "type": "how-to",
       "section": "guides/widgets",
       "covers": [
@@ -15410,7 +15488,7 @@
       "path": "docs/devs/guides/widgets/add-an-advertising-position.md",
       "url": "/devs/guides/widgets/add-an-advertising-position",
       "title": "Add an advertising position",
-      "description": "Add an advertising position to an add-on's templates so administrators can place ads there.",
+      "description": "Let administrators place ads on your add-on's pages, and pass the content on the page to each ad.",
       "type": "how-to",
       "section": "guides/widgets",
       "covers": [
@@ -15425,7 +15503,7 @@
       "path": "docs/devs/guides/widgets/create-a-criteria-type.md",
       "url": "/devs/guides/widgets/create-a-criteria-type",
       "title": "Create a criteria type",
-      "description": "Create a new criteria class for an add-on's own feature and render it with the `helper_criteria` template.",
+      "description": "Let administrators choose the conditions your add-on's own content must meet, with a criteria class, a stored column and a tabbed form.",
       "type": "how-to",
       "section": "guides/widgets",
       "covers": [
@@ -15438,7 +15516,7 @@
       "path": "docs/devs/guides/widgets/add-a-criterion.md",
       "url": "/devs/guides/widgets/add-a-criterion",
       "title": "Add a user or page criterion",
-      "description": "Add a user or page criterion that notices, trophies, promotions and advertising can use, with a template modification and a criteria listener.",
+      "description": "Give notices, trophies and user group promotions another condition to choose from, with a template modification and a code event listener.",
       "type": "how-to",
       "section": "guides/widgets",
       "covers": [
@@ -15451,7 +15529,7 @@
       "path": "docs/devs/guides/content/index.md",
       "url": "/devs/guides/content",
       "title": "Content features",
-      "description": "Give an add-on's content attachments, reactions, votes, bookmarks, tags, polls, prefixes and other content features.",
+      "description": "What it takes to give an add-on's content attachments, reactions, votes, bookmarks, tags, polls, prefixes and custom fields.",
       "type": "explanation",
       "section": "guides/content",
       "covers": [],
@@ -15462,7 +15540,7 @@
       "path": "docs/devs/guides/content/register-a-content-type.md",
       "url": "/devs/guides/content/register-a-content-type",
       "title": "Register a content type",
-      "description": "Register a content type for an add-on's entity and assign its handler classes through content type fields.",
+      "description": "Give your entity a content type ID, so that XenForo's reactions, attachments, alerts, search and other shared features can work with it.",
       "type": "how-to",
       "section": "guides/content",
       "covers": [
@@ -15477,7 +15555,7 @@
       "path": "docs/devs/guides/content/allow-attachments.md",
       "url": "/devs/guides/content/allow-attachments",
       "title": "Add an attachment handler",
-      "description": "Allow attachments on an add-on's content with an attachment handler that controls permissions, limits and context.",
+      "description": "Let members attach files to your add-on's content, and decide who can upload them, who can see them, and the limits.",
       "type": "how-to",
       "section": "guides/content",
       "covers": [
@@ -15490,7 +15568,7 @@
       "path": "docs/devs/guides/content/add-reactions.md",
       "url": "/devs/guides/content/add-reactions",
       "title": "Add a reaction handler",
-      "description": "Let users react to an add-on's content with a reaction handler and the `Reactable` behavior.",
+      "description": "Let members react to your add-on's content, and count the reactions toward the author's reaction score.",
       "type": "how-to",
       "section": "guides/content",
       "covers": [
@@ -15503,7 +15581,7 @@
       "path": "docs/devs/guides/content/add-voting.md",
       "url": "/devs/guides/content/add-voting",
       "title": "Add a content vote handler",
-      "description": "Let users vote an add-on's content up or down with a content vote handler and the `ContentVotable` behavior.",
+      "description": "Let members vote your add-on's content up or down, show its score, and choose which votes count for the author.",
       "type": "how-to",
       "section": "guides/content",
       "covers": [
@@ -15516,7 +15594,7 @@
       "path": "docs/devs/guides/content/add-bookmarks.md",
       "url": "/devs/guides/content/add-bookmarks",
       "title": "Add a bookmark handler",
-      "description": "Let users bookmark an add-on's content with a bookmark handler.",
+      "description": "Let members save your add-on's content to their bookmarks, with a message and labels, and find it again.",
       "type": "how-to",
       "section": "guides/content",
       "covers": [
@@ -15529,7 +15607,7 @@
       "path": "docs/devs/guides/content/add-tags.md",
       "url": "/devs/guides/content/add-tags",
       "title": "Add a tag handler",
-      "description": "Let users tag an add-on's content with a tag handler and the `Taggable` behavior.",
+      "description": "Let members tag your add-on's content, and list it on tag pages beside threads with the same tag.",
       "type": "how-to",
       "section": "guides/content",
       "covers": [
@@ -15542,7 +15620,7 @@
       "path": "docs/devs/guides/content/add-polls.md",
       "url": "/devs/guides/content/add-polls",
       "title": "Add a poll handler",
-      "description": "Attach polls to an add-on's content with a poll handler.",
+      "description": "Let members attach a poll to your add-on's content, and decide who can create, edit and vote in it.",
       "type": "how-to",
       "section": "guides/content",
       "covers": [
@@ -15722,7 +15800,7 @@
       "path": "docs/devs/guides/moderation/add-warnings.md",
       "url": "/devs/guides/moderation/add-warnings",
       "title": "Add a warning handler",
-      "description": "Let moderators warn users for an add-on's content with a warning handler.",
+      "description": "Let moderators warn a member for something they posted in your add-on, and delete or annotate it at the same time.",
       "type": "how-to",
       "section": "guides/moderation",
       "covers": [
@@ -15748,7 +15826,7 @@
       "path": "docs/devs/guides/moderation/keep-edit-history.md",
       "url": "/devs/guides/moderation/keep-edit-history",
       "title": "Add an edit history handler",
-      "description": "Keep and display the edit history of an add-on's content with an edit history handler.",
+      "description": "Keep earlier versions of your add-on's text, and let moderators compare them and go back to one.",
       "type": "how-to",
       "section": "guides/moderation",
       "covers": [
@@ -15761,7 +15839,7 @@
       "path": "docs/devs/guides/moderation/log-changes.md",
       "url": "/devs/guides/moderation/log-changes",
       "title": "Add a change log handler",
-      "description": "Record field changes on an add-on's content in a change log with a change log handler and the `ChangeLoggable` behavior.",
+      "description": "Record the old and new value of each field that changes on your add-on's content, and show the record to administrators.",
       "type": "how-to",
       "section": "guides/moderation",
       "covers": [
@@ -15774,7 +15852,7 @@
       "path": "docs/devs/guides/moderation/add-a-spam-cleaner-handler.md",
       "url": "/devs/guides/moderation/add-a-spam-cleaner-handler",
       "title": "Add a spam cleaner handler",
-      "description": "Let the spam cleaner remove a spammer's add-on content with a spam cleaner handler.",
+      "description": "Remove what a spammer posted in your add-on when a moderator runs the spam cleaner, and bring it back if they undo it.",
       "type": "how-to",
       "section": "guides/moderation",
       "covers": [
@@ -15787,7 +15865,7 @@
       "path": "docs/devs/guides/alerts-and-email/index.md",
       "url": "/devs/guides/alerts-and-email",
       "title": "Alerts and email",
-      "description": "Send alerts and email from an add-on, notify watchers, and add activity summary sections.",
+      "description": "Choose how an add-on tells members that something happened, and find the guide for each part.",
       "type": "explanation",
       "section": "guides/alerts-and-email",
       "covers": [],
@@ -15819,6 +15897,19 @@
       ],
       "replaces": [],
       "batch": "devs-18"
+    },
+    {
+      "path": "docs/devs/guides/alerts-and-email/let-users-watch-content.md",
+      "url": "/devs/guides/alerts-and-email/let-users-watch-content",
+      "title": "Let users watch your content",
+      "description": "Add a Watch button to an add-on's content, and keep a record of who watches it and how they want to be told.",
+      "type": "how-to",
+      "section": "guides/alerts-and-email",
+      "covers": [
+        "extension-point:XF:watch-content"
+      ],
+      "replaces": [],
+      "batch": "devs-35"
     },
     {
       "path": "docs/devs/guides/alerts-and-email/notify-watchers.md",
@@ -16017,7 +16108,7 @@
       "path": "docs/devs/guides/search/map-elasticsearch-metadata.md",
       "url": "/devs/guides/search/map-elasticsearch-metadata",
       "title": "Map search metadata to Elasticsearch",
-      "description": "How Enhanced Search builds its Elasticsearch mapping from a search handler's metadata structure, so an add-on's metadata can be filtered and sorted.",
+      "description": "Declare your search handler's metadata with the right types, so that filters and custom orders work on boards that use Enhanced Search.",
       "type": "how-to",
       "section": "guides/search",
       "covers": [
@@ -16272,6 +16363,19 @@
       "batch": "devs-23"
     },
     {
+      "path": "docs/devs/guides/payments-captcha-and-spam/check-content-for-spam.md",
+      "url": "/devs/guides/payments-captcha-and-spam/check-content-for-spam",
+      "title": "Check your content for spam",
+      "description": "Run XenForo's spam checks on an add-on's content when it's posted, then accept, hold or refuse it.",
+      "type": "how-to",
+      "section": "guides/payments-captcha-and-spam",
+      "covers": [
+        "extension-point:XF:check-content-for-spam"
+      ],
+      "replaces": [],
+      "batch": "devs-35"
+    },
+    {
       "path": "docs/devs/guides/payments-captcha-and-spam/register-cookies.md",
       "url": "/devs/guides/payments-captcha-and-spam/register-cookies",
       "title": "Register cookies with cookie consent",
@@ -16491,7 +16595,7 @@
       "path": "docs/devs/guides/importers/add-an-authentication-scheme.md",
       "url": "/devs/guides/importers/add-an-authentication-scheme",
       "title": "Add a password authentication scheme",
-      "description": "Let users imported from another platform log in with their old passwords by adding an authentication class.",
+      "description": "Let members imported from another platform log in with their old passwords by adding an authentication class.",
       "type": "how-to",
       "section": "guides/importers",
       "covers": [
@@ -16604,7 +16708,7 @@
       "path": "docs/devs/concepts/architecture/xf-class.md",
       "url": "/devs/concepts/architecture/xf-class",
       "title": "The \\XF class",
-      "description": "The static `\\XF` class and its shortcuts such as `visitor()`, `options()`, `phrase()`, `em()`, `finder()`, `repository()`, `service()`, `db()` and `dump()`.",
+      "description": "Reach the visitor, options, phrases, database and other shared objects from anywhere with the static shortcuts on `\\XF`.",
       "type": "explanation",
       "section": "concepts/architecture",
       "covers": [
@@ -16630,7 +16734,7 @@
       "path": "docs/devs/concepts/architecture/app-types.md",
       "url": "/devs/concepts/architecture/app-types",
       "title": "Application types",
-      "description": "The separate apps XenForo runs for the public site, the control panel, the REST API and the command line, and how they differ.",
+      "description": "The separate apps XenForo runs for the public site, the admin control panel, the REST API and the command line, and how they differ.",
       "type": "explanation",
       "section": "concepts/architecture",
       "covers": [
@@ -16805,7 +16909,7 @@
       "path": "docs/devs/concepts/data/entity-lifecycle.md",
       "url": "/devs/concepts/data/entity-lifecycle",
       "title": "The entity life cycle",
-      "description": "What happens when an entity is created, saved and deleted, including `_preSave`, `_postSave`, `_preDelete`, `_postDelete`, errors and transactions.",
+      "description": "What runs, and in what order, when an entity is created, saved or deleted, and how errors and transactions affect it.",
       "type": "explanation",
       "section": "concepts/data",
       "covers": [
@@ -16846,7 +16950,7 @@
       "path": "docs/devs/concepts/data/caching.md",
       "url": "/devs/concepts/data/caching",
       "title": "Caching and the data registry",
-      "description": "Where add-ons can store computed data: the configured cache, the per-add-on simple cache, and the data registry.",
+      "description": "How to choose between the data registry, the simple cache and the board's cache server for data that takes time to work out.",
       "type": "explanation",
       "section": "concepts/data",
       "covers": [
@@ -16872,7 +16976,7 @@
       "path": "docs/devs/concepts/data/job-queue.md",
       "url": "/devs/concepts/data/job-queue",
       "title": "The job queue",
-      "description": "How long-running work runs in batches through the job manager, what triggers jobs, and how unique and manual jobs behave.",
+      "description": "What runs XenForo's background work and when: batches, automatic and manual jobs, unique keys, and what happens after an error.",
       "type": "explanation",
       "section": "concepts/data",
       "covers": [
@@ -16885,7 +16989,7 @@
       "path": "docs/devs/concepts/data/content-types.md",
       "url": "/devs/concepts/data/content-types",
       "title": "Content types and content type handlers",
-      "description": "How a content type links an entity to the handler classes that alerts, search, reactions, reports and other systems use.",
+      "description": "How features such as alerts, search and reactions work with any kind of content, through a content type ID and handler classes.",
       "type": "explanation",
       "section": "concepts/data",
       "covers": [
@@ -16900,7 +17004,7 @@
       "path": "docs/devs/concepts/systems/index.md",
       "url": "/devs/concepts/systems",
       "title": "Built-in systems",
-      "description": "How XenForo's permissions, phrases, templates, JavaScript, BB code, search, criteria and widgets work in code.",
+      "description": "How XenForo's permissions, phrases, templates, JavaScript, BB code, search, widgets, nodes and imports work in code.",
       "type": "explanation",
       "section": "concepts/systems",
       "covers": [],
@@ -16978,7 +17082,7 @@
       "path": "docs/devs/concepts/systems/search.md",
       "url": "/devs/concepts/systems/search",
       "title": "The search system",
-      "description": "How content is indexed through search handlers, how queries and metadata constraints work, and how the search source (MySQL or Elasticsearch) is pluggable.",
+      "description": "How search handlers fill the index, how a query and its constraints find content, and how MySQL, Elasticsearch or another source does the work.",
       "type": "explanation",
       "section": "concepts/systems",
       "covers": [
@@ -16991,7 +17095,7 @@
       "path": "docs/devs/concepts/systems/criteria.md",
       "url": "/devs/concepts/systems/criteria",
       "title": "The criteria system",
-      "description": "How user and page criteria are stored, rendered in the control panel and matched, as used by notices, trophies, user group promotions and advertising.",
+      "description": "How the conditions that administrators choose for notices, trophies and user group promotions are stored, shown on forms and tested.",
       "type": "explanation",
       "section": "concepts/systems",
       "covers": [
@@ -17006,7 +17110,7 @@
       "path": "docs/devs/concepts/systems/widgets.md",
       "url": "/devs/concepts/systems/widgets",
       "title": "The widget system",
-      "description": "How widget definitions, widget positions and configured widgets fit together, and how widgets are rendered in positions.",
+      "description": "How widget definitions, positions and an administrator's widgets fit together, and what happens when a page renders them.",
       "type": "explanation",
       "section": "concepts/systems",
       "covers": [
@@ -17019,7 +17123,7 @@
       "path": "docs/devs/concepts/systems/nodes-and-types.md",
       "url": "/devs/concepts/systems/nodes-and-types",
       "title": "Nodes, forum types and thread types",
-      "description": "How the node tree organizes categories, forums, pages and links, and how forum types and thread types change behavior per forum and per thread.",
+      "description": "How the node tree is stored, what each kind of node adds to it, and how type handlers change what a forum or thread does.",
       "type": "explanation",
       "section": "concepts/systems",
       "covers": [
@@ -17034,7 +17138,7 @@
       "path": "docs/devs/concepts/systems/import-system.md",
       "url": "/devs/concepts/systems/import-system",
       "title": "The import system",
-      "description": "How importers move data from another platform in steps, map old IDs to new ones and run in parallel or from the command line.",
+      "description": "How an importer copies another platform's data in steps, connects old IDs to new ones, and runs in a browser or several processes.",
       "type": "explanation",
       "section": "concepts/systems",
       "covers": [
@@ -17493,6 +17597,19 @@
       ],
       "replaces": [],
       "batch": "reference-19"
+    },
+    {
+      "path": "docs/devs/reference/entity-structure-settings.md",
+      "url": "/devs/reference/entity-structure-settings",
+      "title": "Entity structure settings",
+      "description": "Every setting an entity's structure can have, for its table, columns, relations, getters and behaviors.",
+      "type": "reference",
+      "section": "reference",
+      "covers": [
+        "extension-point:XF:entity-structure-settings"
+      ],
+      "replaces": [],
+      "batch": "devs-35"
     },
     {
       "path": "docs/devs/reference/admin-control-panel-pages.md",

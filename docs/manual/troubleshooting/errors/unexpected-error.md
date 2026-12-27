@@ -48,15 +48,32 @@ XenForo can't always record an error. Check these in turn:
 
 - **An upgrade is unfinished.** XenForo doesn't log most errors until it's complete. [Finish the XenForo upgrade](../installing-and-upgrading/upgrade-stopped.md), or see [An add-on is stuck part-way](../add-ons/add-on-stuck.md).
 - **XenForo can't reach its database**, where the log is kept. The admin control panel doesn't open either. See [You see a database error](./database-error.md).
-- **Something outside XenForo sent the error**, such as the web server or a firewall. This is likely if the only message you see is the pop-up that mentions the browser console. Give your host the time and the page address, and ask them to check the web server's own error log.
+- **Something outside XenForo sent the error**, such as the web server or a firewall. This is likely if the only message you see is the pop-up that mentions the browser console. If you use Cloudflare, [check it first](#if-you-use-cloudflare). Otherwise, give your host the time and the page address, and ask them to check the web server's own error log.
 
 :::note[XenForo Cloud]
 On XenForo Cloud, you can't read the web server's log. [Contact support](../../account/customer-area/contact-support.md) with the time and the page address.
 :::
 
+## If you use Cloudflare
+
+Cloudflare sits between your visitors and your server, and can change or block what passes through. Check these if buttons do nothing, or if the pop-up that mentions the browser console appears:
+
+1. In Cloudflare, turn off [Rocket Loader](https://developers.cloudflare.com/speed/optimization/content/rocket-loader/), which delays a page's scripts. Cloudflare suggests this test for JavaScript problems. Reload the page and try again. If that fixes it, leave Rocket Loader off. To keep it for the rest of your website, set [`disableRocketLoader`](../../installing/config/performance.md#loading-css-and-scripts) to `true` on a self-hosted board.
+2. Look in Cloudflare's [security events](https://developers.cloudflare.com/waf/analytics/security-events/) for the time of the error. If a rule blocked the request, change the rule, or make an exception for only the address it blocked. An exception for the whole board would turn off that protection everywhere.
+
+To undo the fix, turn Rocket Loader or the rule back on.
+
+## If the page is blank
+
+A page with nothing on it usually means that PHP, the language XenForo is written in, stopped before XenForo could show an error.
+
+1. If the admin control panel opens, look in the server error log as above. XenForo tries to record this kind of error too.
+2. If it doesn't, or nothing is there, look in PHP's or the web server's error log. Your host can tell you where it is. On XenForo Cloud, [contact support](../../account/customer-area/contact-support.md).
+3. If the error names a file in `src/addons/`, or the page went blank after an upgrade or an add-on change, [turn off add-on code](../add-ons/add-on-broke-the-board.md#turn-off-add-on-code-in-configphp). If it says "Allowed memory size", see [PHP runs out of memory](./out-of-memory.md).
+
 ## If the admin control panel doesn't open
 
-If you recently installed, upgraded or changed an add-on, see [An add-on has broken the board](../add-ons/add-on-broke-the-board.md). If you recently changed `config.php`, a settings file on the server, put your old copy back: see [Edit config.php](../../installing/config/edit-config-php.md).
+If you recently upgraded XenForo, or installed, upgraded or changed an add-on, see [An add-on has broken the board](../add-ons/add-on-broke-the-board.md). If you recently changed `config.php`, a settings file on the server, put your old copy back: see [Edit config.php](../../installing/config/edit-config-php.md).
 
 Otherwise, on a self-hosted board (one on your own server), you can make XenForo show the full error on the page for a moment. On XenForo Cloud, [contact support](../../account/customer-area/contact-support.md) instead.
 

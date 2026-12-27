@@ -43,19 +43,7 @@ The language is in the list at **Appearance > Languages & phrases > Languages**,
 
 ## Undo the change
 
-Delete the language. You can't delete the [default language](./set-the-default-language.md), so make another one the default first. If you've translated any phrases, [export the language](./export-a-language.md) to keep a copy.
-
-1. Go to **Appearance > Languages & phrases > Languages**.
-
-2. Select the delete icon next to the language. XenForo asks you to confirm.
-
-   :::danger
-   Deleting a language also deletes every phrase you've translated or reworded in it. This can't be undone.
-   :::
-
-3. Select **Delete**.
-
-Members who used the language move to the default one. Any language that had it as a parent uses its parent instead.
+[Delete the language](./delete-a-language.md). That also deletes everything you've translated in it.
 
 ## Related
 

@@ -23,7 +23,7 @@ covers:
   - option:XFMG:xfmgVideoExtensions
   - option:XFMG:xfmgWatermarking
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -56,15 +56,15 @@ When adding media to the gallery, a thumbnail is created based on these dimensio
 ## Maximum media/album title length {#xfmgMaxTitleLength}
 
 - **Option ID:** `xfmgMaxTitleLength`
-- **Type:** A whole number from 30 to 65535
-- **Default:** 150
+- **Type:** A whole number from 30 to 65535, in characters
+- **Default:** 150 characters
 - **Read more:** [Upload media](../posting/upload-media.md)
 
 ## Maximum media/album description length {#xfmgMaxDescriptionLength}
 
 - **Option ID:** `xfmgMaxDescriptionLength`
-- **Type:** A whole number from 30 to 65535
-- **Default:** 300
+- **Type:** A whole number from 30 to 65535, in characters
+- **Default:** 300 characters
 - **Read more:** [Upload media](../posting/upload-media.md)
 
 ## Require comment when rating albums or media items {#xfmgRequireComment}
@@ -126,8 +126,8 @@ The style selected here will be displayed on all Gallery pages instead of the de
 If you have a large gallery, your media index or category view pages may load slowly. This option will mitigate that to only show media from the last X days. Set to 0 for unlimited. You can also control this on a per-category basis.
 
 - **Option ID:** `xfmgMediaIndexLimit`
-- **Type:** A whole number from 0 to 11000
-- **Default:** 0
+- **Type:** A whole number from 0 to 11000, in days
+- **Default:** 0 days
 - **Read more:** [Browse the media gallery](../using/browse-the-gallery.md)
 
 ## Allowed image extensions {#xfmgImageExtensions}

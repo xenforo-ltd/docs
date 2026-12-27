@@ -6,7 +6,7 @@ covers:
   - feature:XF:online-list
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 14
+sidebar_position: 15
 ---
 
 The **Current visitors** page lists who is on the board now and what each person is looking at. Anyone whose [user group](../../concepts/groups-and-permissions/user-groups.md) has the **View member lists** [permission](../../concepts/groups-and-permissions/permissions.md) can open it. This can include guests (visitors who aren't logged in).
@@ -15,7 +15,7 @@ A visitor is on the list if they opened a page or did something on the board in 
 
 Members can [hide their online status](../settings/hide-your-online-status.md), which keeps them off the list, or hide only what they're viewing. You always see yourself. Staff who can [bypass privacy settings](../../moderating/concepts/bypassing-member-privacy.md) see everyone.
 
-The **Online statistics** block at the side counts members and guests, but not robots. Its total can be higher than the number of people you see, because it includes hidden members.
+The **Online statistics** block at the side counts members and guests, but not robots. XenForo recognizes only robots that identify themselves. It counts any others as guests, and you can't leave those out of the number. If there are a lot, see [If most of your visitors are bots](../../troubleshooting/errors/board-is-slow.md#if-most-of-your-visitors-are-bots). The block's total can be higher than the number of people you see, because it includes hidden members.
 
 ## Steps
 

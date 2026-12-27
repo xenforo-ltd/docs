@@ -20,6 +20,7 @@ Install XenForo to create a new, self-hosted [board](../../concepts/board/index.
 
 - Check that your server meets the [server requirements](./server-requirements.md).
 - [Download XenForo](../../account/licenses/download.md). On the download form, clear **Download the upgrade package only**: the upgrade package leaves out folders that a new board needs.
+- Set up [HTTPS](./server-requirements.md#https) for the board's address, so that you can enter an address that starts with `https://` when the installer asks.
 - Create an empty MySQL database, and a database user with full permissions on it, in your host's control panel. Note the database name, user name and password.
 - Have a way to upload files, such as an FTP program or your host's file manager.
 
@@ -29,8 +30,12 @@ Install XenForo to create a new, self-hosted [board](../../concepts/board/index.
 
 1. On your computer, unzip the package. Inside is a folder called `upload`.
 2. In your website's public folder on the server, create a folder for the board, such as `community` for `https://example.com/community`. To put the board at `https://example.com`, use the public folder itself. The folder mustn't already hold another website.
-3. Upload everything inside `upload`, but not the `upload` folder itself. Include hidden files, whose names start with a dot: on Apache web servers, they keep visitors out of private folders.
+3. Upload everything inside `upload`, but not the `upload` folder itself. Include hidden files, whose names start with a dot: on Apache and LiteSpeed web servers, they keep visitors out of private folders.
 4. Wait for every file to finish. `admin.php` should now be directly inside your board's folder.
+
+:::warning
+Other web servers, such as nginx and IIS, ignore those hidden files, so visitors could open your board's private files. Block the private folders yourself before you go on: see the steps for [nginx](../server/set-up-friendly-urls.md#set-up-nginx) or [IIS](../server/set-up-friendly-urls.md#set-up-iis). If you don't know which web server you have, ask your host.
+:::
 
 ### Connect the database
 
@@ -52,7 +57,7 @@ If the **Verify configuration** page says that XenForo is already installed in y
 3. On the **Setup options** page, fill in the fields. You can change them later in the [basic options](../../reference/options/basic.md):
    - **Board title**: your board's name.
    - **Board URL**: the address visitors use, without a `/` at the end.
-   - **Contact email address**: where messages about the board are sent. It also becomes the address the board sends email from.
+   - **Contact email address**: where messages about the board are sent. It also becomes the address the board sends email from, so use one at your own domain, such as `board@example.com`. Email sent from an address at a free service, such as Gmail, is [likely to go to spam](../../troubleshooting/email/email-goes-to-spam.md).
    - **Home page URL**: your main website, if the board is one part of it. Clear it if you don't have one.
 4. Clear **Send anonymous usage statistics** if you don't want to send XenForo details of your PHP, MySQL and XenForo setup.
 5. Select **Setup options**. The **Installation complete** page opens.

@@ -41,7 +41,7 @@ Installing the add-on copies most of these permissions from the matching forum o
 
 **View unapproved albums** isn't given to anyone. Until you set it, only an album's owner can see the album while it waits for approval.
 
-[Set these permissions](../running/set-up-gallery-permissions.md) for the whole gallery, under **Groups & permissions > Permissions**, not for a single [media category](./categories.md). The gallery's lists of media and albums check only the gallery-wide value. Someone with the permission in one category alone can open a hidden item from a link, but doesn't see it in the lists.
+[Set these permissions](../running/set-up-gallery-permissions.md) for the whole gallery, under **Groups & permissions > Permissions**, not for a single [media category](./categories.md). Set for one category alone, they don't work fully: hidden items are missing from the lists.
 
 Being able to see hidden content doesn't let anyone change it. Restoring, approving and permanently deleting each have [permissions of their own](../reference/permissions/index.md).
 

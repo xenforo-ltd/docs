@@ -29,7 +29,15 @@ A banned member who is logged in sees "You have been banned." in place of almost
 
 A ban doesn't remove anything the member has posted. It takes them out of the member lists, and they stop getting alerts. If the ban is permanent, only staff with the **Bypass user privacy** permission can open their profile. A ban isn't the same as a disabled account: see [User states](../../../concepts/members/user-states.md).
 
-By default, XenForo also holds a new registration for [approval](../../../moderating/approvals/approve-new-members.md) if a banned member used the same IP address in the last 7 days. The setting is with the [spam management options](../../../reference/options/spam-management.md).
+## When someone keeps coming back
+
+A ban stops an account, not the person, and nothing in XenForo can keep out someone who uses a different email address and connection each time. You can make it much harder:
+
+- **Find their other accounts** with [Shared IPs](../../../moderating/members/shared-ip-addresses.md), then [ban each one](./ban-a-member.md). People in one household or office can share an address, so a match isn't proof.
+- **Hold registrations from their connection.** By default, XenForo holds a new registration for [approval](../../../moderating/approvals/approve-new-members.md) if a banned member used the same IP address in the last 7 days. To look back further, change **Manually approve registration if user shares IP used by a banned or rejected user in last:** in the [spam management options](../spam/set-up-spam-checks.md#check-registrations).
+- **Ban what they reuse:** their [email address or its domain](./ban-an-email-address.md), or their [IP address](./ban-an-ip-address.md) if nobody else uses it.
+- **Approve every new member by hand** until they give up, with **Enable manual approval** in [Configure registration](../../members/registration-and-login/configure-registration.md).
+- **Discourage them instead**, as the next section describes, so that they don't know they've been caught.
 
 ## How discouragement works
 

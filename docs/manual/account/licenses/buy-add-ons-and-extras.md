@@ -12,7 +12,7 @@ sidebar_position: 3
 You can add XenForo's paid [add-ons](../../concepts/board/add-ons.md) and services to a [license](./index.md) you already have, at any time. You do this in the [customer area](../customer-area/index.md) on xenforo.com, with the customer account that holds the license. If you don't have a license yet, choose the extras when you [buy one](./buy-a-license.md).
 
 :::note[XenForo Cloud]
-You don't buy these add-ons for a XenForo Cloud board. Every plan includes XenForo's own add-ons.
+You don't buy these extras for a XenForo Cloud board. Every plan includes XenForo's own add-ons. To remove the copyright notice, choose **Branding free** when you [sign up](../../xenforo-cloud/subscription/sign-up.md). The customer area has no setting to add it to a board you already have, so [contact support](../customer-area/contact-support.md).
 :::
 
 These are the extras:
@@ -22,7 +22,7 @@ These are the extras:
 | **XenForo Media Gallery** | [Galleries of images and videos](../../official-add-ons/media-gallery/index.md) that you and your members create |
 | **XenForo Resource Manager** | [Files, downloads and article-like content](../../official-add-ons/resource-manager/index.md) |
 | **XenForo Enhanced Search** | [Better and faster search results](../../official-add-ons/enhanced-search/index.md). It needs Elasticsearch, a separate search program. |
-| **Branding Removal** | Removing the XenForo copyright notice from the pages your visitors see |
+| **Branding Removal** | Removing the XenForo copyright notice, which starts "Community platform by XenForo®", from the bottom of the pages your visitors see |
 | **Installation Service**, **Upgrade Service** | [XenForo staff install or upgrade the software for you](../customer-area/request-a-service.md) |
 
 The list also has **XenForo 1 Year Extension**, which [renews support and updates](./renew-support-and-updates.md).

@@ -29,6 +29,7 @@ XenForo's own text is in US English. For another language, look first for a lang
 - [Create a language](./create-a-language.md): start your own translation, or a variation such as UK English
 - [Translate phrases](./translate-phrases.md): work through many phrases on one page
 - [Export a language](./export-a-language.md): back up your translation or share it
+- [Delete a language](./delete-a-language.md): remove one you no longer need
 
 Translating the board's text doesn't translate its content. [Posts](../../../concepts/content/threads-and-posts.md) and [forum](../../../concepts/forums/index.md) titles stay as they were written.
 

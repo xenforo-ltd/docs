@@ -13,7 +13,7 @@ covers:
   - cli:XF:xf-addon:upgrade-step
   - cli:XF:xf-addon:validate-json
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 

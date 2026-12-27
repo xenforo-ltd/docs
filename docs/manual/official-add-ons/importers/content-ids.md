@@ -13,7 +13,7 @@ Every member, [forum](../../concepts/forums/index.md), [thread and post](../../c
 
 ## What keeping the IDs is good for
 
-The main use is old links. If thread 1520 is still thread 1520, a redirect from the old address to the new one is easier to write.
+The main use is old links. If thread 1520 is still thread 1520, a redirect from the old address to the new one is easier to write. See [Redirect old links from other software](#redirect-old-links-from-other-software).
 
 If the old forum also ran XenForo, links can keep working with no redirect at all, as long as the board's address stays the same. Other software builds its addresses differently, so old links still need a redirect even when the numbers match. For vBulletin, the [vBulletin link redirects](../vbulletin-redirects/index.md) add-on does this whether or not you kept the IDs.
 
@@ -44,6 +44,34 @@ If you weren't member 1 of the old forum, your old account is imported separatel
 ## What gets a new ID anyway
 
 A few things can't keep their numbers, because XenForo stores them differently. Examples are the answers in a poll, and thread [prefixes](../../concepts/content/thread-prefixes.md) and blog posts from vBulletin.
+
+## Redirect old links from other software
+
+XenForo has a redirect add-on only for [vBulletin](../vbulletin-redirects/index.md). For links from MyBB, phpBB and other software, what you can do depends on the IDs:
+
+- **You kept the IDs.** Rules on your web server can turn each old address into the new one, as below.
+- **You didn't keep them.** A rule can't work out the new number. A script or add-on has to look it up in the [import log table](./import-log-table.md), and XenForo doesn't include one. Ask a developer, or [the XenForo community](../../get-started/get-help.md), and keep the table until it's in place.
+
+These rules are for Apache and LiteSpeed. They're for a board that has replaced the old forum at the same address, with no folder in it, and that has [friendly URLs](../../installing/server/set-up-friendly-urls.md) on. If the old forum's files are still in the board's main folder, move them to a folder that visitors can't open, and keep them until you're sure you won't need them. Then add the lines for your software to the `.htaccess` file in the board's main folder, directly below `RewriteEngine On`. Save a copy of the file first.
+
+```apacheconf
+# MyBB threads
+RewriteCond %{QUERY_STRING} (?:^|&)tid=(\d+)
+RewriteRule ^showthread\.php$ /threads/%1/? [R=301,L]
+RewriteRule ^thread-(\d+)(-[^/]*)?\.html$ /threads/$1/? [R=301,L]
+
+# phpBB posts and topics
+RewriteCond %{QUERY_STRING} (?:^|&)p=(\d+)
+RewriteRule ^viewtopic\.php$ /posts/%1/? [R=301,L]
+RewriteCond %{QUERY_STRING} (?:^|&)t=(\d+)
+RewriteRule ^viewtopic\.php$ /threads/%1/? [R=301,L]
+```
+
+Open an old link, such as `<board-url>/showthread.php?tid=12`. The thread it used to show opens, at its new address. Keep a copy of your rules. XenForo's full download has its own `.htaccess` file, which replaces yours if you upload it. To upgrade, use the [upgrade package](../../account/licenses/download.md), which leaves that file out.
+
+For nginx, another folder or domain, or other software, ask your host for rules that do the same. Links to forums and members need rules of their own. XenForo's addresses for them are `/forums/<id>/` and `/members/<id>/`.
+
+On XenForo Cloud, you can't add web server rules. If XenForo moves your forum there for you, it [sets up the redirects](../../xenforo-cloud/subscription/move-a-board-to-cloud.md) for links to threads.
 
 ## Gallery and resource imports
 

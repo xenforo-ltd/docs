@@ -51,6 +51,18 @@ This is the likely cause if the test and password resets arrive, but notificatio
 
 Waiting emails go out once jobs run again.
 
+## If only registration emails are missing
+
+XenForo sends these as soon as someone registers, with the same settings as the test email. If the test arrives, find out whether XenForo sent one at all.
+
+1. Go to **Setup > Options > User registration**. Under **Registration setup**, check that **Enable email confirmation** is selected. Without it, new members don't get a confirmation email. The welcome email is a separate option, **New user welcome**.
+2. [Find a member](../../running/members/users/find-a-member.md) who didn't get the email, and look at **User state**:
+   - **Awaiting email confirmation:** XenForo tried to send it. Look for an entry that starts "Email to" in the server error log. If there isn't one, ask the member to check their spam folder, then [send it again](../../running/members/users/resend-a-confirmation-email.md).
+   - **Awaiting approval:** a moderator has to [approve the member](../../moderating/approvals/approve-new-members.md). If a [spam check](../../running/spam-and-safety/spam/set-up-spam-checks.md) held the registration, XenForo didn't send a confirmation email, and approving the member makes one unnecessary.
+   - **Valid:** the member doesn't need to confirm. For example, they registered with a [connected account](../../running/members/registration-and-login/configure-a-connected-account-provider.md) that had already checked their address.
+
+To check, register a test account with an address of your own.
+
 ## Check one member's account
 
 If only one member has the problem, look at their account.

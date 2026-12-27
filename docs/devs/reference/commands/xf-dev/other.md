@@ -35,7 +35,7 @@ covers:
   - cli:XF:xf-dev:update-version
   - cli:XF:xf-dev:upgrade-step
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -147,7 +147,7 @@ php cmd.php xf-dev:generate-api-docs [options] <ids>...
 | `--target=<value>` | Target location to write the output to |
 | `--generic` | Describe a generic XenForo installation rather than this board, as on docs.xenforo.com (openApi renderer only) |
 | `--force` | Force writing to the target |
-| `--filters=<value>` | List of routes to include e.g. `--filters` 'GET threads/' `--filters` 'GET threads/`{id}`/' (can be used more than once) |
+| `--filters=<value>` | List of routes to include e.g. `--filters 'GET threads/' --filters 'GET threads/{id}/'` (can be used more than once) |
 
 **Read more:** [Document REST API endpoints](../../../guides/api-and-webhooks/document-api-endpoints.md)
 
@@ -198,7 +198,7 @@ php cmd.php xf-dev:generate-options-stub [options] [<path>]
 
 ## `xf-dev:generate-phpstorm-meta` {#xf-dev-generate-phpstorm-meta}
 
-Generates a .phpstorm.meta.php file for dynamic return type hinting
+Generates a `.phpstorm.meta.php` file for dynamic return type hinting
 
 ```bash
 php cmd.php xf-dev:generate-phpstorm-meta [options] [<path>]
@@ -206,7 +206,7 @@ php cmd.php xf-dev:generate-phpstorm-meta [options] [<path>]
 
 | Argument or option | Description |
 | --- | --- |
-| `[<path>]` | Path to save the generated .phpstorm.meta.php file. (default: `.phpstorm.meta.php`) |
+| `[<path>]` | Path to save the generated `.phpstorm.meta.php` file. (default: `.phpstorm.meta.php`) |
 | `--print` | If enabled, prints instead of writing |
 
 **Read more:** [Set up IDE helpers](../../../guides/development-tools/set-up-ide-helpers.md)
@@ -244,7 +244,7 @@ php cmd.php xf-dev:install-ai-agents [options]
 | Option | Description |
 | --- | --- |
 | `-f`, `--force` | Also replace files that were edited and links that point elsewhere |
-| `--no-symlinks` | Copy skills into .claude/skills instead of symlinking them |
+| `--no-symlinks` | Copy skills into `.claude/skills` instead of symlinking them |
 | `--dry-run` | Show what would be written without making changes |
 | `--check` | Make no changes, and fail if the installed files are out of date |
 

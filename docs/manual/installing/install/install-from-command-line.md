@@ -57,7 +57,7 @@ You can install a new, self-hosted [board](../../concepts/board/index.md) by run
 6. Answer each question. To accept a default, press Enter:
    - The name of your administrator account, from 3 to 25 characters. The account is a [super administrator](../../concepts/groups-and-permissions/administrators.md), who can do everything in the admin control panel.
    - Its password, twice. Nothing appears as you type.
-   - Your email address, for this account and for the board's email. The default is only an example, so enter a real one.
+   - Your email address, for this account and for the board's email. The default is only an example, so enter a real one, at your own domain if you can: email sent from an address at a free service is [likely to go to spam](../../troubleshooting/email/email-goes-to-spam.md).
    - The board title.
    - The board URL: the address visitors use, without a `/` at the end. The default, `http://localhost`, works only on your own computer.
 

@@ -12,11 +12,11 @@ covers:
   - permission:XF:conversation.uploadAttachment
   - permission:XF:conversation.uploadVideo
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Direct message permissions** group. Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Direct message permissions** group. Administrators set them in the admin control panel, for a user group at **Groups & permissions > Permissions > User group permissions** and for one member at **Groups & permissions > Permissions > User permissions**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 

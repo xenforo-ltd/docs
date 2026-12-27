@@ -48,7 +48,7 @@ covers:
   - code-event:XF:router_public_setup
   - code-event:XF:session_public_storage_setup
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -170,9 +170,9 @@ Alternatively, a `\XF\Http\Response` object may be returned to directly output a
 | Argument | Type | Description |
 | --- | --- | --- |
 | `$request` | `\XF\Http\Request` | HTTP request object |
-| `$result` | `\XF\Entity\User\|false\|null` | if overriding the behavior, set this to a user entity or false |
-| `$error` | `string` | if setting the result to false, the phrase key of the error to return |
-| `$code` | `int` | if setting the result to false, the HTTP response code to use |
+| `&$result` | `\XF\Entity\User\|false\|null` | if overriding the behavior, set this to a user entity or false |
+| `&$error` | `string` | if setting the result to false, the phrase key of the error to return |
+| `&$code` | `int` | if setting the result to false, the HTTP response code to use |
 
 ## `app_cli_registry_preload`
 

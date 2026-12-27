@@ -45,6 +45,8 @@ Forum permissions aren't copied, so a private forum on the old site can be read 
 - Before you open the board, [analyze an ordinary member's permissions](../../../running/members/groups-and-permissions/analyze-permissions.md) in a forum that should be private. After you open it, look at the board while logged out too.
 - Go to **Groups & permissions > Staff > Administrators**. The old site's administrators can now use your admin control panel, but aren't super administrators. [Change what each one can do](../../../running/members/staff/set-administrator-permissions.md) if you need to.
 
+When you're happy with the result, [redirect the old forum's links](../content-ids.md#redirect-old-links-from-other-software).
+
 ## Undo the change
 
 There's no button that removes an import. [Restore the backup](../../../installing/back-up-and-move/restore.md) you made before you started, which also loses anything posted since. The import only reads the old forum, so you can run it again.

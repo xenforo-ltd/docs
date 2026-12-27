@@ -6,7 +6,7 @@ covers:
   - feature:XF:passkeys
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 8
+sidebar_position: 9
 ---
 
 A passkey lets you log in with your fingerprint, face, screen lock or a hardware security key instead of your password. Any member can add one to their own account. You can also use it when the board asks you to confirm who you are.

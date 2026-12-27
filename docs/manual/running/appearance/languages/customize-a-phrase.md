@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:phrases
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 7
+sidebar_position: 8
 ---
 
 Almost all the text XenForo shows, such as buttons, menus, error messages and emails, is made of [phrases](../../../concepts/styles-and-languages/phrases.md): named pieces of text that you can reword without editing any code. For example, you can change the "Post reply" button to "Send reply". You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).

@@ -22,6 +22,22 @@ If guests can view a forum but you don't want it in search results, ask search e
 - [Control indexing of a forum](./control-search-engine-indexing-for-a-forum.md): anyone can read it, but search engines are asked not to list its threads
 - [Control indexing of a thread](../../../moderating/threads/search-engine-indexing.md): the same, for a single thread
 
+### Keep member profiles out of search results
+
+XenForo has no option that adds `noindex` to member profiles. You can do one of these instead:
+
+- **Stop guests viewing profiles.** Set **View member profiles** to **No** for the **Unregistered / Unconfirmed** group in its [permissions](../../members/groups-and-permissions/set-user-group-permissions.md). This hides profiles from search engines and from everyone who isn't logged in. XenForo also leaves them out of the sitemap.
+
+- **Keep profiles public, and add the tag yourself.** [Edit the template](../../appearance/styles/templates/edit-a-template.md) `member_view` in each style, and add the line below at the top. Then clear **User** under [**Included sitemap content**](./set-up-the-xml-sitemap.md#choose-what-goes-in-the-sitemap).
+
+  ```html
+  <xf:head option="metaNoindex"><meta name="robots" content="noindex" /></xf:head>
+  ```
+
+Profiles that are already in search results stay there until the search engine visits them again.
+
+### The robots.txt file
+
 A `robots.txt` file asks search engines to stay out of parts of a website. XenForo doesn't come with one. If you host the board yourself, you can add your own to the main folder of your website.
 
 :::note[XenForo Cloud]

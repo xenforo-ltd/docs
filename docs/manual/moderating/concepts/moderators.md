@@ -61,5 +61,5 @@ Suppose Sam is a forum moderator of "Support", with **Delete any post** and **Ba
 
 - [Add a super moderator](../../running/members/staff/add-a-super-moderator.md)
 - [Add a forum moderator](../../running/members/staff/add-a-forum-moderator.md)
-- [Moderator tools on the front end](./moderator-tools.md): where the tools are
+- [Where to find moderator tools](./moderator-tools.md)
 - [A moderation option is missing](../basics/moderator-tool-missing.md)

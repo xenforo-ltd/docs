@@ -6,7 +6,7 @@ covers:
   - feature:XF:email-bounce-notice
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 13
+sidebar_position: 14
 ---
 
 If email from the board can't be delivered to you, it bounces: your mail provider sends it back. XenForo then shows you this notice at the top of the page: "Attempts to send emails to `<your address>` have failed. Please update your email." You can fix it yourself, by giving the board an address that works.

@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:install-a-language-pack
 replaces: []
 verified: "2.3.15@0d08fab"
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 A language pack is an XML file that holds a translation of XenForo or of an [add-on](../../../concepts/board/add-ons.md), exported from someone's [board](../../../concepts/board/index.md). Import it to add a [language](../../../concepts/styles-and-languages/languages.md) to your board, or to update one you installed earlier. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
@@ -64,7 +64,7 @@ Open the board and select the language name at the bottom of the page, then choo
 
 ## Undo the change
 
-If you added a language, [delete it](./create-a-language.md#undo-the-change). If you overwrote one, import the file you exported beforehand over it in the same way.
+If you added a language, [delete it](./delete-a-language.md). If you overwrote one, import the file you exported beforehand over it in the same way.
 
 ## Related
 

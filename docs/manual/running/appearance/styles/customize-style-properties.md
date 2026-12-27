@@ -29,6 +29,7 @@ The [logo](./change-the-logo.md) and [colors](./change-the-colors.md) are style 
    | The text size | **Typography** | **Normal font size** and the other sizes |
    | How wide pages get | **Page setup** | **Maximum page width** |
    | How rounded corners are | **Borders and spacing** | **Medium border radius** and the other sizes |
+   | The bars at the top of blocks | **Blocks** | **Block header**. For its color, [change **Major heading background color**](./change-the-colors.md#change-one-color-only) instead. A gradient in its **Extra** field covers the background color set here. |
    | The header behind the logo | **Header and navigation** | **Header/logo row** |
 
    [Style property groups](../../../reference/style-properties.md) lists every group. If you know a property's name, you can also search for it with the search icon at the top of the control panel.

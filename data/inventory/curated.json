@@ -1130,6 +1130,16 @@
     ]
   },
   {
+    "id": "acp-task:XF:delete-a-language",
+    "kind": "acp-task",
+    "addOn": "XF",
+    "title": "Delete a language",
+    "description": "Remove a language you no longer need, and see what happens to the members and languages that used it.",
+    "audience": "manual",
+    "cloud": null,
+    "related": []
+  },
+  {
     "id": "acp-task:XF:delete-a-node",
     "kind": "acp-task",
     "addOn": "XF",
@@ -4310,7 +4320,7 @@
     "kind": "concept",
     "addOn": "XF",
     "title": "The criteria system",
-    "description": "How user and page criteria are stored, rendered in the control panel and matched, as used by notices, trophies, user group promotions and advertising.",
+    "description": "How user and page criteria are stored, rendered in the control panel and matched, as used by notices, trophies and user group promotions.",
     "audience": "devs",
     "cloud": null,
     "related": [
@@ -7207,6 +7217,16 @@
     "related": []
   },
   {
+    "id": "extension-point:XF:check-content-for-spam",
+    "kind": "extension-point",
+    "addOn": "XF",
+    "title": "Check your content for spam",
+    "description": "Run XenForo's spam checks on an add-on's content when it's posted, then accept, hold or refuse it.",
+    "audience": "devs",
+    "cloud": null,
+    "related": []
+  },
+  {
     "id": "extension-point:XF:class-extension",
     "kind": "extension-point",
     "addOn": "XF",
@@ -7267,6 +7287,16 @@
     "audience": "devs",
     "cloud": null,
     "related": ["acp-navigation:XF:connectedAccountProviders"]
+  },
+  {
+    "id": "extension-point:XF:content-pages",
+    "kind": "extension-point",
+    "addOn": "XF",
+    "title": "Build pages for your content",
+    "description": "Build the pages an add-on's content needs: a list with page numbers, a page for one item, and a form to post and edit it.",
+    "audience": "devs",
+    "cloud": null,
+    "related": []
   },
   {
     "id": "extension-point:XF:content-permissions",
@@ -7342,7 +7372,7 @@
     "kind": "extension-point",
     "addOn": "XF",
     "title": "Create a criteria type",
-    "description": "Create a new criteria class for an add-on's own feature and render it with the `helper_criteria` template.",
+    "description": "Create a new criteria class for an add-on's own feature and show it on the add-on's form.",
     "audience": "devs",
     "cloud": null,
     "related": []
@@ -7367,7 +7397,7 @@
     "kind": "extension-point",
     "addOn": "XF",
     "title": "Add CSS and LESS to an add-on",
-    "description": "Write `.less` templates that use style properties, include them with `<xf:css>`, and extend core styling through `extra.less` or template modifications.",
+    "description": "Write `.less` templates that use style properties, include them with `<xf:css>`, and extend core styling through template modifications.",
     "audience": "devs",
     "cloud": null,
     "related": []
@@ -7393,7 +7423,7 @@
     "kind": "extension-point",
     "addOn": "XF",
     "title": "Add a user or page criterion",
-    "description": "Add a user or page criterion that notices, trophies, promotions and advertising can use, with a template modification and a criteria listener.",
+    "description": "Add a user or page criterion that notices, trophies and promotions can use, with a template modification and a criteria listener.",
     "audience": "devs",
     "cloud": null,
     "related": [
@@ -7506,6 +7536,16 @@
     ]
   },
   {
+    "id": "extension-point:XF:entity-structure-settings",
+    "kind": "extension-point",
+    "addOn": "XF",
+    "title": "Entity structure settings",
+    "description": "Every setting an entity's structure can have, for its table, columns, relations, getters and behaviors.",
+    "audience": "devs",
+    "cloud": null,
+    "related": []
+  },
+  {
     "id": "extension-point:XF:extend-entity-structure",
     "kind": "extension-point",
     "addOn": "XF",
@@ -7615,7 +7655,7 @@
     "kind": "extension-point",
     "addOn": "XF",
     "title": "Set up IDE type hinting and static analysis",
-    "description": "Generate type hints for entities, a PhpStorm metadata file and an options stub, and check that classes load with `xf-dev:class-lint`.",
+    "description": "Generate type hints for entities, a PhpStorm metadata file and an options stub, and check that XenForo's own classes load with `xf-dev:class-lint`.",
     "audience": "devs",
     "cloud": null,
     "related": [
@@ -8070,6 +8110,16 @@
     "related": ["cli:XF:xf-make:repository"]
   },
   {
+    "id": "extension-point:XF:save-a-form",
+    "kind": "extension-point",
+    "addOn": "XF",
+    "title": "Save a form from a controller",
+    "description": "Check the input from an add-on's form, save it to an entity, and show errors or redirect the visitor, with a form action.",
+    "audience": "devs",
+    "cloud": null,
+    "related": []
+  },
+  {
     "id": "extension-point:XF:search-handler",
     "kind": "extension-point",
     "addOn": "XF",
@@ -8121,6 +8171,16 @@
     "audience": "devs",
     "cloud": null,
     "related": ["cli:XF:xf-make:service"]
+  },
+  {
+    "id": "extension-point:XF:session-activity-details",
+    "kind": "extension-point",
+    "addOn": "XF",
+    "title": "Describe pages in Current visitors",
+    "description": "Say what visitors to an add-on's pages are doing in the list of current visitors.",
+    "audience": "devs",
+    "cloud": null,
+    "related": []
   },
   {
     "id": "extension-point:XF:setup-class",
@@ -8259,7 +8319,7 @@
     "kind": "extension-point",
     "addOn": "XF",
     "title": "Call PHP from a template",
-    "description": "Use the `<xf:callback>` tag and the `callback` function to call an allowed PHP method from a template.",
+    "description": "Use the `<xf:callback>` tag to call an allowed PHP method from a template.",
     "audience": "devs",
     "cloud": null,
     "related": []
@@ -8361,6 +8421,16 @@
     "related": []
   },
   {
+    "id": "extension-point:XF:watch-content",
+    "kind": "extension-point",
+    "addOn": "XF",
+    "title": "Let users watch your content",
+    "description": "Add a Watch button to an add-on's content, and keep a record of who watches it and how they want to be told.",
+    "audience": "devs",
+    "cloud": null,
+    "related": []
+  },
+  {
     "id": "extension-point:XF:watch-notifier",
     "kind": "extension-point",
     "addOn": "XF",
@@ -8443,7 +8513,7 @@
     "kind": "extension-point",
     "addOn": "XFES",
     "title": "Map search metadata to Elasticsearch",
-    "description": "How Enhanced Search builds its Elasticsearch mapping from a search handler's metadata structure, so an add-on's metadata can be filtered and sorted.",
+    "description": "How Enhanced Search builds its Elasticsearch mapping from a search handler's metadata structure, so an add-on's metadata can be filtered.",
     "audience": "devs",
     "cloud": null,
     "related": []
@@ -8787,6 +8857,16 @@
     "related": ["permission:XF:forum.postThread"]
   },
   {
+    "id": "feature:XF:deal-with-harassment",
+    "kind": "feature",
+    "addOn": "XF",
+    "title": "Deal with harassment",
+    "description": "Stop someone who is bothering you from reaching you, and report them to the people who run the board.",
+    "audience": "manual",
+    "cloud": null,
+    "related": []
+  },
+  {
     "id": "feature:XF:delete-own",
     "kind": "feature",
     "addOn": "XF",
@@ -8798,6 +8878,16 @@
       "permission:XF:forum.deleteOwnPost",
       "permission:XF:forum.deleteOwnThread"
     ]
+  },
+  {
+    "id": "feature:XF:delete-your-account",
+    "kind": "feature",
+    "addOn": "XF",
+    "title": "Delete your account",
+    "description": "Ask the board to delete your account, and know first what happens to your posts and your other content.",
+    "audience": "manual",
+    "cloud": null,
+    "related": []
   },
   {
     "id": "feature:XF:discussion-forum",

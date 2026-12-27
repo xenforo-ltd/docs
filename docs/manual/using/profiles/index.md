@@ -34,6 +34,7 @@ Every member (a person with an account) of a board has a profile: a page showing
 
 - [Follow and unfollow members](./follow-members.md)
 - [Ignore a member](./ignore-a-member.md)
+- [Deal with harassment](./deal-with-harassment.md): stop someone reaching you, and report them
 
 ## Related
 

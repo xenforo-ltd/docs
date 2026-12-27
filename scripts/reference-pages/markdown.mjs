@@ -156,7 +156,9 @@ const CODE = new RegExp(
     String.raw`\b[a-z]+(?:_[a-z]+)+\.[a-z]+(?:_[a-z]+)*\b`, // Phrase names
     String.raw`\\?\b[A-Z]\w*(?:\\\w+)+(?:::\w+(?:\(\))?)?`, // Classes
     String.raw`\b[A-Z]\w+(?:/\w+)?:[A-Z]\w+(?:\\\w+)*`, // Short class names
+    String.raw`(?<![\w-])--[a-z][\w-]* '[^']*'(?: --[a-z][\w-]* '[^']*')*`, // Options with quoted values
     String.raw`(?<![\w-])--[a-z][\w-]*(?:=[\w-]+)?`, // Command line options
+    String.raw`(?<![\w./])\.[a-z][\w-]*(?:[./][\w-]+)+`, // Dot files and folders
     String.raw`(?<![\w./-])/?(?:[\w-]+/)*[\w-]*\.(?:php|jsonl?|xml|txt|html|htaccess)\b`,
     String.raw`(?<!\w)_?[A-Za-z0-9]+(?:_[A-Za-z0-9]+)+\b`,
     String.raw`(?<!\w)_[a-z]+\b`, // Folders such as _output
@@ -174,8 +176,14 @@ export function fromText(value) {
   const nodes = [];
   let end = 0;
   for (const match of value.matchAll(CODE)) {
-    nodes.push(...inline(value.slice(end, match.index)), code(match[0]));
-    end = match.index + match[0].length;
+    const after = match.index + match[0].length;
+    // Quotes around code say the same as the code span
+    const quoted = value[match.index - 1] === "'" && value[after] === "'";
+    nodes.push(
+      ...inline(value.slice(end, match.index - (quoted ? 1 : 0))),
+      code(match[0]),
+    );
+    end = after + (quoted ? 1 : 0);
   }
   return [...nodes, ...inline(value.slice(end))];
 }
