@@ -52,10 +52,18 @@ function item(file, id) {
 }
 
 /**
+ * @param {object} option
+ * @returns {import("./option-form.mjs").Part[]}
+ */
+const readForm = (option) =>
+  /** @type {{ form?: import("./option-form.mjs").Part[] }} */ (option).form ??
+  [];
+
+/**
  * @typedef {object} Written
  * @property {string} generated
  * @property {{ id: string, newSince2314: boolean }[]} items
- * @property {{ name: string, multiple: boolean }[]} options
+ * @property {{ name: string, multiple: boolean, default: string | null }[]} options
  */
 
 /** @type {(json: string) => Written} */
@@ -94,7 +102,11 @@ describe("options", () => {
         "The title of your board. This will be displayed at the top of pages and used in emails.",
       newSince2314: false,
       groups: ["basicBoard", "pwa"],
+      displayOrder: { basicBoard: 10, pwa: 10 },
+      advanced: false,
       editFormat: "textbox",
+      params: {},
+      choices: [],
       dataType: "string",
       default: "XenForo",
       defaultRaw: "XenForo",
@@ -127,6 +139,59 @@ describe("options", () => {
     assert.equal(serialized.default, null);
     assert.equal(item(file, "option:XF:boardUrlCanonical").default, false);
     assert.equal(item(file, "option:XF:pageLimit").default, 20);
+  });
+
+  it("reads what a reader can enter or choose", () => {
+    const file = build(options);
+    const limit = item(file, "option:XF:pageLimit");
+    assert.deepEqual(limit.params, { min: "1", units: "Days" });
+    assert.equal(limit.advanced, true);
+    assert.deepEqual(item(file, "option:XF:visitorCount").choices, [
+      { value: "all", label: "Show all..." },
+      { value: "none", label: "Nothing" },
+    ]);
+  });
+
+  it("reads the labels on an option's own control", () => {
+    const file = build(options);
+    const enabled = [{ key: "enabled" }];
+    assert.deepEqual(readForm(item(file, "option:XF:activitySummaryEmail")), [
+      { key: "enabled", type: "switch", label: "", units: "", within: [] },
+      {
+        key: "last_activity_min_days",
+        type: "value",
+        label: "Inactive for",
+        units: "Days",
+        within: enabled,
+      },
+      {
+        key: "format",
+        type: "choice",
+        label: "",
+        units: "",
+        choices: [
+          { value: "html", label: "HTML (Beta)" },
+          { value: "", label: "Nothing" },
+        ],
+        within: enabled,
+      },
+    ]);
+    assert.deepEqual(
+      readForm(item(file, "option:XF:nameLength")).map(
+        ({ label, units }) => `${label} ${units}`,
+      ),
+      ["Minimum Days", "Maximum Days"],
+    );
+    assert.equal(
+      /** @type {{ editable?: boolean }} */ (
+        item(file, "option:XF:setElsewhere")
+      ).editable,
+      false,
+    );
+  });
+
+  it("lists the groups shown only in debug mode", () => {
+    assert.deepEqual(build(options).debugOnlyGroups, ["debug"]);
   });
 
   it("never reads an add-on that is out of scope", () => {
@@ -209,6 +274,12 @@ describe("other kinds", () => {
       item(build(cron), "cron:XF:cleanUpDaily").title,
       "Daily clean up",
     );
+    assert.deepEqual(item(build(cron), "cron:XF:cleanUpDaily").runRules, {
+      day_type: "dom",
+      dom: [-1],
+      hours: [3],
+      minutes: [0],
+    });
     assert.equal(
       item(build(widgets), "widget:XF:birthdays").description,
       "A block of avatars of users whose birthday is today.",
@@ -224,8 +295,23 @@ describe("other kinds", () => {
   it("reads core and add-on BB codes", () => {
     const file = build(bbCodes);
     assert.equal(item(file, "bb-code:XF:quote").title, "[QUOTE=name]");
-    assert.equal(item(file, "bb-code:XF:b").title, "b");
+    assert.equal(
+      item(file, "bb-code:XF:b").title,
+      "[B], [I] - Bold and italics",
+    );
+    assert.equal(item(file, "bb-code:XF:b").example, "This is [B]bold[/B].");
     assert.equal(item(file, "bb-code:XFMG:gallery").title, "Gallery");
+    assert.deepEqual(
+      /** @type {{ moreHelp?: object[] }} */ (item(file, "bb-code:XF:url"))
+        .moreHelp,
+      [
+        {
+          title: "[URL=link] - Linking (Advanced)",
+          description: null,
+          example: "[URL=https://www.example.com]Example[/URL]",
+        },
+      ],
+    );
     assert.deepEqual(file.missingPhrases, []);
   });
 
@@ -251,6 +337,10 @@ describe("other kinds", () => {
       build(routes).items.map((route) => route.id),
       ["route:XF:admin:activity-summary/definitions", "route:XF:public:forums"],
     );
+    assert.equal(
+      item(build(routes), "route:XF:public:forums").format,
+      ":int<node_id,title>/",
+    );
   });
 });
 
@@ -270,6 +360,8 @@ describe("template syntax", () => {
     const date = item(file, "template-function:XF:date");
     assert.equal(date.method, "XF\\Template\\Templater::fnDate");
     assert.equal(date.description, "Formats a date.");
+    assert.deepEqual(date.arguments, ["$date", "$format = null"]);
+    assert.equal(item(file, "template-function:XF:phrase").arguments, null);
     assert.equal(
       item(file, "template-function:XF:anon_referer").description,
       "@deprecated use a rel attribute instead",
@@ -299,6 +391,9 @@ describe("template syntax", () => {
       item(file, "template-filter:XF:raw").method,
       "XF\\Template\\Templater::filterRaw",
     );
+    assert.deepEqual(item(file, "template-filter:XF:raw").arguments, [
+      "...$args",
+    ]);
   });
 
   it("reads tags and their classes", () => {
@@ -310,6 +405,17 @@ describe("template syntax", () => {
     const tag = item(file, "template-tag:XF:checkbox");
     assert.equal(tag.title, "xf:checkbox");
     assert.equal(tag.class, "XF\\Template\\Compiler\\Tag\\CheckBoxRow");
+    // Not `label`, which is needed only in one case
+    assert.deepEqual(tag.requiredAttributes, ["name", "value"]);
+    assert.equal(tag.empty, true);
+  });
+
+  it("reads the tags that only work inside others", () => {
+    // Not `if`, which is a tag of its own
+    assert.deepEqual(build(templateTags).nestedTags, [
+      { name: "xf:dependent", parents: ["xf:option"] },
+      { name: "xf:option", parents: ["xf:checkbox", "xf:checkboxrow"] },
+    ]);
   });
 });
 
@@ -358,6 +464,7 @@ describe("cli", () => {
         value: "required",
         multiple: false,
         description: "Add-on ID",
+        default: null,
       },
       {
         name: "--force",
@@ -366,11 +473,16 @@ describe("cli", () => {
         value: "none",
         multiple: false,
         description: "Skip checks",
+        default: null,
       },
     ]);
     assert.equal(
       item(file, "cli:XF:xf-dev:export-phrases").description,
       "Exports phrases to development files",
+    );
+    assert.equal(
+      item(file, "cli:XF:xf-rebuild:threads").description,
+      "Rebuilds thread counters. Thread only.",
     );
     assert.deepEqual(optionNames(item(file, "cli:XF:xf-rebuild:threads")), [
       "--batch",
@@ -382,6 +494,11 @@ describe("cli", () => {
         JSON.stringify(item(file, "cli:XF:xf-rebuild:threads")),
       ).options.map((option) => option.multiple),
       [false, false, true],
+    );
+    assert.equal(
+      readJson(JSON.stringify(item(file, "cli:XF:xf-rebuild:threads")))
+        .options[0].default,
+      "500",
     );
     assert.deepEqual(optionNames(item(file, "cli:XF:xf-addon:install-step")), [
       "id",
@@ -463,7 +580,6 @@ describe("generateReference", () => {
     assert.deepEqual(
       { ...source, generated: "" },
       {
-        repo: "xenforo-ltd/xenforo",
         commit: git("rev-parse", "HEAD").trim(),
         version: "2.3.15",
         baseTag: "2314",

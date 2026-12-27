@@ -16,7 +16,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID"
+          "description": "Add-on ID",
+          "default": null
         },
         {
           "name": "--skip-hashes",
@@ -24,7 +25,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Skips generating hashes and including them in the built release."
+          "description": "Skips generating hashes and including them in the built release.",
+          "default": null
         }
       ]
     },
@@ -43,7 +45,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-On ID"
+          "description": "Add-On ID",
+          "default": null
         },
         {
           "name": "--version-id",
@@ -51,7 +54,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "If provided, this will be used as the new version ID"
+          "description": "If provided, this will be used as the new version ID",
+          "default": null
         },
         {
           "name": "--version-string",
@@ -59,7 +63,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "If provided, this will be used as the new version string"
+          "description": "If provided, this will be used as the new version string",
+          "default": null
         },
         {
           "name": "--from-json",
@@ -67,7 +72,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Bump the add-on version in the database from the specified addon.json"
+          "description": "Bump the add-on version in the database from the specified addon.json",
+          "default": null
         },
         {
           "name": "--force",
@@ -75,7 +81,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Skip validation of version ID (ignores downgrades)"
+          "description": "Skip validation of version ID (ignores downgrades)",
+          "default": null
         }
       ]
     },
@@ -104,7 +111,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-On ID"
+          "description": "Add-On ID",
+          "default": null
         }
       ]
     },
@@ -123,7 +131,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID"
+          "description": "Add-on ID",
+          "default": null
         },
         {
           "name": "step",
@@ -131,7 +140,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The step number to run."
+          "description": "The step number to run.",
+          "default": null
         }
       ]
     },
@@ -150,7 +160,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID"
+          "description": "Add-on ID",
+          "default": null
         },
         {
           "name": "--force",
@@ -158,7 +169,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Skip validation of version ID (ignores downgrades)"
+          "description": "Skip validation of version ID (ignores downgrades)",
+          "default": null
         }
       ]
     },
@@ -177,7 +189,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID"
+          "description": "Add-on ID",
+          "default": null
         },
         {
           "name": "step",
@@ -185,7 +198,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The step number to run."
+          "description": "The step number to run.",
+          "default": null
         }
       ]
     },
@@ -204,7 +218,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID"
+          "description": "Add-on ID",
+          "default": null
         },
         {
           "name": "version",
@@ -212,7 +227,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The version number to run."
+          "description": "The version number to run.",
+          "default": null
         },
         {
           "name": "step",
@@ -220,7 +236,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The step number to run."
+          "description": "The step number to run.",
+          "default": null
         }
       ]
     },
@@ -239,7 +256,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID"
+          "description": "Add-on ID",
+          "default": null
         }
       ]
     },
@@ -258,7 +276,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         },
         {
           "name": "--addon-id",
@@ -266,7 +285,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "If specified, only templates and properties of the specified style will be exported."
+          "description": "If specified, only templates and properties of the specified style will be exported.",
+          "default": null
         },
         {
           "name": "--independent",
@@ -274,7 +294,8 @@
           "shortcut": "-i",
           "value": "required",
           "multiple": false,
-          "description": "If selected, any customizations in parent styles will be included as if they were made in this style."
+          "description": "If selected, any customizations in parent styles will be included as if they were made in this style.",
+          "default": null
         },
         {
           "name": "--skip-export",
@@ -282,7 +303,8 @@
           "shortcut": "-s",
           "value": "none",
           "multiple": false,
-          "description": "If specified, exporting style from the database will be skipped."
+          "description": "If specified, exporting style from the database will be skipped.",
+          "default": null
         }
       ]
     },
@@ -301,7 +323,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         },
         {
           "name": "archive",
@@ -309,7 +332,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Path to valid style archive (Zip)."
+          "description": "Path to valid style archive (Zip).",
+          "default": null
         },
         {
           "name": "--force",
@@ -317,7 +341,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Skip import checks."
+          "description": "Skip import checks.",
+          "default": null
         }
       ]
     },
@@ -336,7 +361,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         },
         {
           "name": "--clear",
@@ -344,7 +370,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If set, existing designer mode directory will be deleted."
+          "description": "If set, existing designer mode directory will be deleted.",
+          "default": null
         }
       ]
     },
@@ -363,7 +390,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Style ID"
+          "description": "Style ID",
+          "default": null
         },
         {
           "name": "designer-mode",
@@ -371,7 +399,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -390,7 +419,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -409,7 +439,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -428,7 +459,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -447,7 +479,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -466,7 +499,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -485,7 +519,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -504,7 +539,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         },
         {
           "name": "--to-legacy",
@@ -512,7 +548,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Convert back to the legacy _metadata.json format, for styles still developed on older XenForo versions"
+          "description": "Convert back to the legacy _metadata.json format, for styles still developed on older XenForo versions",
+          "default": null
         }
       ]
     },
@@ -531,7 +568,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -550,7 +588,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         },
         {
           "name": "template",
@@ -558,7 +597,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Template to mark as modified. Must include the type prefix, e.g. 'public:template_name'"
+          "description": "Template to mark as modified. Must include the type prefix, e.g. 'public:template_name'",
+          "default": null
         },
         {
           "name": "--force",
@@ -566,7 +606,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "If specified, no confirmation is required."
+          "description": "If specified, no confirmation is required.",
+          "default": null
         }
       ]
     },
@@ -585,7 +626,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         }
       ]
     },
@@ -604,7 +646,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Designer mode ID"
+          "description": "Designer mode ID",
+          "default": null
         },
         {
           "name": "template",
@@ -612,7 +655,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Template to mark as modified. Must include the type prefix, e.g. 'public:template_name'"
+          "description": "Template to mark as modified. Must include the type prefix, e.g. 'public:template_name'",
+          "default": null
         },
         {
           "name": "--custom",
@@ -620,7 +664,8 @@
           "shortcut": "-c",
           "value": "none",
           "multiple": false,
-          "description": "If specified, allows the creation of a custom template."
+          "description": "If specified, allows the creation of a custom template.",
+          "default": null
         }
       ]
     },
@@ -659,7 +704,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID to generate use function statements for. Note: Existing use function statements will be overwritten."
+          "description": "Add-on ID to generate use function statements for. Note: Existing use function statements will be overwritten.",
+          "default": null
         }
       ]
     },
@@ -678,7 +724,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Database to compare against"
+          "description": "Database to compare against",
+          "default": null
         },
         {
           "name": "db2",
@@ -686,7 +733,8 @@
           "shortcut": null,
           "value": "optional",
           "multiple": false,
-          "description": "Second database to compare against (defaults to database in config.php if not specified)"
+          "description": "Second database to compare against (defaults to database in config.php if not specified)",
+          "default": null
         },
         {
           "name": "--ignore-collation",
@@ -694,7 +742,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If specified, column collations will not be compared"
+          "description": "If specified, column collations will not be compared",
+          "default": null
         },
         {
           "name": "--ignore-default",
@@ -702,7 +751,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If specified, column defaults will not be compared"
+          "description": "If specified, column defaults will not be compared",
+          "default": null
         },
         {
           "name": "--table-prefix",
@@ -710,7 +760,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "If specified, only tables matching this prefix will be compared."
+          "description": "If specified, only tables matching this prefix will be compared.",
+          "default": null
         }
       ]
     },
@@ -729,7 +780,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID or specific Entity short name to generate Entity class properties for. Note: Existing class properties will be overwritten."
+          "description": "Add-on ID or specific Entity short name to generate Entity class properties for. Note: Existing class properties will be overwritten.",
+          "default": null
         }
       ]
     },
@@ -748,7 +800,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -767,7 +820,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -786,7 +840,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -805,7 +860,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -824,7 +880,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -843,7 +900,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -862,7 +920,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -881,7 +940,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -900,7 +960,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -919,7 +980,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -938,7 +1000,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -957,7 +1020,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -976,7 +1040,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -995,7 +1060,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1014,7 +1080,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1033,7 +1100,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1052,7 +1120,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1071,7 +1140,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1090,7 +1160,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1109,7 +1180,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1128,7 +1200,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1147,7 +1220,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1166,7 +1240,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1185,7 +1260,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1204,7 +1280,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to exporting (default: all)"
+          "description": "Add-on to limit to exporting (default: all)",
+          "default": null
         }
       ]
     },
@@ -1223,7 +1300,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID to process"
+          "description": "Add-on ID to process",
+          "default": null
         },
         {
           "name": "--file",
@@ -1231,7 +1309,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Single file path relative to the add-on root"
+          "description": "Single file path relative to the add-on root",
+          "default": null
         },
         {
           "name": "--all",
@@ -1239,7 +1318,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Process all phrasable files for the add-on (default when --file is omitted)"
+          "description": "Process all phrasable files for the add-on (default when --file is omitted)",
+          "default": null
         },
         {
           "name": "--phrase-prefix",
@@ -1247,7 +1327,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Prefix for generated phrase names"
+          "description": "Prefix for generated phrase names",
+          "default": null
         },
         {
           "name": "--dry-run",
@@ -1255,7 +1336,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Analyze and preview only; do not apply changes"
+          "description": "Analyze and preview only; do not apply changes",
+          "default": null
         },
         {
           "name": "--yes",
@@ -1263,7 +1345,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Skip confirmation prompts"
+          "description": "Skip confirmation prompts",
+          "default": null
         },
         {
           "name": "--json",
@@ -1271,7 +1354,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Output as JSON"
+          "description": "Output as JSON",
+          "default": null
         },
         {
           "name": "--preview-lines",
@@ -1279,7 +1363,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Context lines around each change"
+          "description": "Context lines around each change",
+          "default": "2"
         }
       ]
     },
@@ -1298,7 +1383,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The type of renderer to use"
+          "description": "The type of renderer to use",
+          "default": null
         },
         {
           "name": "--target",
@@ -1306,7 +1392,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Target location to write the output to"
+          "description": "Target location to write the output to",
+          "default": null
         },
         {
           "name": "--generic",
@@ -1314,7 +1401,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Describe a generic XenForo installation rather than this board, as on docs.xenforo.com (openApi renderer only)"
+          "description": "Describe a generic XenForo installation rather than this board, as on docs.xenforo.com (openApi renderer only)",
+          "default": null
         },
         {
           "name": "--force",
@@ -1322,7 +1410,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Force writing to the target"
+          "description": "Force writing to the target",
+          "default": null
         },
         {
           "name": "--filters",
@@ -1330,7 +1419,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": true,
-          "description": "List of routes to include e.g. --filters 'GET threads/' --filters 'GET threads/{id}/'"
+          "description": "List of routes to include e.g. --filters 'GET threads/' --filters 'GET threads/{id}/'",
+          "default": null
         },
         {
           "name": "ids",
@@ -1338,7 +1428,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": true,
-          "description": "List of add-on IDs to include (space separated)"
+          "description": "List of add-on IDs to include (space separated)",
+          "default": null
         }
       ]
     },
@@ -1357,7 +1448,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Identifier for the DataWriter and Entity (Prefix:Type format)"
+          "description": "Identifier for the DataWriter and Entity (Prefix:Type format)",
+          "default": null
         },
         {
           "name": "--write",
@@ -1365,7 +1457,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If enabled, writes to the appropriate file"
+          "description": "If enabled, writes to the appropriate file",
+          "default": null
         }
       ]
     },
@@ -1384,7 +1477,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID to generate Finder classes for."
+          "description": "Add-on ID to generate Finder classes for.",
+          "default": null
         }
       ]
     },
@@ -1403,7 +1497,8 @@
           "shortcut": null,
           "value": "optional",
           "multiple": false,
-          "description": "Path to save the generated stub file"
+          "description": "Path to save the generated stub file",
+          "default": "Options.stub"
         },
         {
           "name": "--print",
@@ -1411,7 +1506,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If enabled, the stub is printed instead of written to a file"
+          "description": "If enabled, the stub is printed instead of written to a file",
+          "default": null
         },
         {
           "name": "--addon",
@@ -1419,7 +1515,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": true,
-          "description": "Limit the stub to options owned by the given add-on(s). Defaults to core only."
+          "description": "Limit the stub to options owned by the given add-on(s). Defaults to core only.",
+          "default": null
         }
       ]
     },
@@ -1438,7 +1535,8 @@
           "shortcut": null,
           "value": "optional",
           "multiple": false,
-          "description": "Path to save the generated .phpstorm.meta.php file."
+          "description": "Path to save the generated .phpstorm.meta.php file.",
+          "default": ".phpstorm.meta.php"
         },
         {
           "name": "--print",
@@ -1446,7 +1544,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If enabled, prints instead of writing"
+          "description": "If enabled, prints instead of writing",
+          "default": null
         }
       ]
     },
@@ -1465,7 +1564,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Identifier for the Entity (Prefix:Type format)"
+          "description": "Identifier for the Entity (Prefix:Type format)",
+          "default": null
         }
       ]
     },
@@ -1484,7 +1584,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1503,7 +1604,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1522,7 +1624,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1541,7 +1644,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1560,7 +1664,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1579,7 +1684,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1598,7 +1704,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1617,7 +1724,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1636,7 +1744,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1655,7 +1764,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1674,7 +1784,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1693,7 +1804,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1712,7 +1824,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1731,7 +1844,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1750,7 +1864,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1769,7 +1884,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1788,7 +1904,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1807,7 +1924,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1826,7 +1944,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1845,7 +1964,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1864,7 +1984,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1883,7 +2004,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1902,7 +2024,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1921,7 +2044,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1940,7 +2064,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -1969,7 +2094,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Also replace files that were edited and links that point elsewhere"
+          "description": "Also replace files that were edited and links that point elsewhere",
+          "default": null
         },
         {
           "name": "--no-symlinks",
@@ -1977,7 +2103,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Copy skills into .claude/skills instead of symlinking them"
+          "description": "Copy skills into .claude/skills instead of symlinking them",
+          "default": null
         },
         {
           "name": "--dry-run",
@@ -1985,7 +2112,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Show what would be written without making changes"
+          "description": "Show what would be written without making changes",
+          "default": null
         },
         {
           "name": "--check",
@@ -1993,7 +2121,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Make no changes, and fail if the installed files are out of date"
+          "description": "Make no changes, and fail if the installed files are out of date",
+          "default": null
         }
       ]
     },
@@ -2012,7 +2141,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID to process"
+          "description": "Add-on ID to process",
+          "default": null
         }
       ]
     },
@@ -2041,7 +2171,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Path to XF root to compare against."
+          "description": "Path to XF root to compare against.",
+          "default": null
         }
       ]
     },
@@ -2060,7 +2191,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit conversion to"
+          "description": "Add-on to limit conversion to",
+          "default": null
         },
         {
           "name": "--to-legacy",
@@ -2068,7 +2200,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Convert back to the legacy _metadata.json format, for add-ons still developed on older XenForo versions"
+          "description": "Convert back to the legacy _metadata.json format, for add-ons still developed on older XenForo versions",
+          "default": null
         }
       ]
     },
@@ -2147,7 +2280,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to importing (default: all)"
+          "description": "Add-on to limit to importing (default: all)",
+          "default": null
         }
       ]
     },
@@ -2166,7 +2300,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID to process"
+          "description": "Add-on ID to process",
+          "default": null
         },
         {
           "name": "--modification",
@@ -2174,7 +2309,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Modification id or type:key"
+          "description": "Modification id or type:key",
+          "default": null
         },
         {
           "name": "--all",
@@ -2182,7 +2318,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Process all phrasable template modifications for the add-on (default when --modification is omitted)"
+          "description": "Process all phrasable template modifications for the add-on (default when --modification is omitted)",
+          "default": null
         },
         {
           "name": "--phrase-prefix",
@@ -2190,7 +2327,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Prefix for generated phrase names"
+          "description": "Prefix for generated phrase names",
+          "default": null
         },
         {
           "name": "--dry-run",
@@ -2198,7 +2336,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Analyze and preview only; do not apply changes"
+          "description": "Analyze and preview only; do not apply changes",
+          "default": null
         },
         {
           "name": "--yes",
@@ -2206,7 +2345,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Skip confirmation prompts"
+          "description": "Skip confirmation prompts",
+          "default": null
         },
         {
           "name": "--json",
@@ -2214,7 +2354,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Output as JSON"
+          "description": "Output as JSON",
+          "default": null
         },
         {
           "name": "--preview-lines",
@@ -2222,7 +2363,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Context lines around each change"
+          "description": "Context lines around each change",
+          "default": "2"
         }
       ]
     },
@@ -2241,7 +2383,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID to process"
+          "description": "Add-on ID to process",
+          "default": null
         },
         {
           "name": "--template",
@@ -2249,7 +2392,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Template in type:title format"
+          "description": "Template in type:title format",
+          "default": null
         },
         {
           "name": "--all",
@@ -2257,7 +2401,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Process all phrasable templates for the add-on (default when --template is omitted)"
+          "description": "Process all phrasable templates for the add-on (default when --template is omitted)",
+          "default": null
         },
         {
           "name": "--phrase-prefix",
@@ -2265,7 +2410,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Prefix for generated phrase names"
+          "description": "Prefix for generated phrase names",
+          "default": null
         },
         {
           "name": "--dry-run",
@@ -2273,7 +2419,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Analyze and preview only; do not apply changes"
+          "description": "Analyze and preview only; do not apply changes",
+          "default": null
         },
         {
           "name": "--yes",
@@ -2281,7 +2428,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Skip confirmation prompts"
+          "description": "Skip confirmation prompts",
+          "default": null
         },
         {
           "name": "--json",
@@ -2289,7 +2437,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Output as JSON"
+          "description": "Output as JSON",
+          "default": null
         },
         {
           "name": "--preview-lines",
@@ -2297,7 +2446,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Context lines around each change"
+          "description": "Context lines around each change",
+          "default": "2"
         }
       ]
     },
@@ -2316,7 +2466,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Template name (in type:name format)"
+          "description": "Template name (in type:name format)",
+          "default": null
         }
       ]
     },
@@ -2335,7 +2486,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID to process"
+          "description": "Add-on ID to process",
+          "default": null
         },
         {
           "name": "--json",
@@ -2343,7 +2495,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Output as JSON"
+          "description": "Output as JSON",
+          "default": null
         },
         {
           "name": "--show-unknown",
@@ -2351,7 +2504,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Show unknown used phrase titles in text mode"
+          "description": "Show unknown used phrase titles in text mode",
+          "default": null
         },
         {
           "name": "--delete",
@@ -2359,7 +2513,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Comma-separated phrase IDs or titles to delete (unused only)"
+          "description": "Comma-separated phrase IDs or titles to delete (unused only)",
+          "default": null
         },
         {
           "name": "--delete-all",
@@ -2367,7 +2522,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Delete all currently unused phrases"
+          "description": "Delete all currently unused phrases",
+          "default": null
         },
         {
           "name": "--yes",
@@ -2375,7 +2531,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Skip confirmation prompts"
+          "description": "Skip confirmation prompts",
+          "default": null
         }
       ]
     },
@@ -2404,7 +2561,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The upgrade version to execute, e.g. 2000010"
+          "description": "The upgrade version to execute, e.g. 2000010",
+          "default": null
         },
         {
           "name": "step",
@@ -2412,7 +2570,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The step number to run"
+          "description": "The step number to run",
+          "default": null
         }
       ]
     },
@@ -2431,7 +2590,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -2439,7 +2599,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 1000."
+          "description": "Batch size for this job. Default: 1000.",
+          "default": "1000"
         },
         {
           "name": "--types",
@@ -2447,7 +2608,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types.",
+          "default": null
         },
         {
           "name": "--resume",
@@ -2455,7 +2617,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning.",
+          "default": null
         }
       ]
     },
@@ -2474,7 +2637,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -2482,7 +2646,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 1000."
+          "description": "Batch size for this job. Default: 1000.",
+          "default": "1000"
         },
         {
           "name": "--types",
@@ -2490,7 +2655,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types.",
+          "default": null
         },
         {
           "name": "--resume",
@@ -2498,7 +2664,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning.",
+          "default": null
         }
       ]
     },
@@ -2517,7 +2684,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -2525,7 +2693,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 1000."
+          "description": "Batch size for this job. Default: 1000.",
+          "default": "1000"
         },
         {
           "name": "--types",
@@ -2533,7 +2702,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types.",
+          "default": null
         },
         {
           "name": "--resume",
@@ -2541,7 +2711,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning.",
+          "default": null
         }
       ]
     },
@@ -2560,7 +2731,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -2568,7 +2740,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 1000."
+          "description": "Batch size for this job. Default: 1000.",
+          "default": "1000"
         },
         {
           "name": "--types",
@@ -2576,7 +2749,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types.",
+          "default": null
         },
         {
           "name": "--resume",
@@ -2584,7 +2758,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning.",
+          "default": null
         }
       ]
     },
@@ -2603,7 +2778,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -2611,7 +2787,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -2619,7 +2796,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Definition ID"
+          "description": "Definition ID",
+          "default": null
         },
         {
           "name": "--class",
@@ -2627,7 +2805,8 @@
           "shortcut": "-c",
           "value": "required",
           "multiple": false,
-          "description": "Definition class"
+          "description": "Definition class",
+          "default": null
         },
         {
           "name": "--title",
@@ -2635,7 +2814,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Definition title"
+          "description": "Definition title",
+          "default": null
         },
         {
           "name": "--description",
@@ -2643,7 +2823,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Definition description"
+          "description": "Definition description",
+          "default": null
         }
       ]
     },
@@ -2662,7 +2843,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -2670,7 +2852,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -2678,7 +2861,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The navigation ID (e.g. \"myNavEntry\" or \"Vendor/Addon:myNavEntry\")"
+          "description": "The navigation ID (e.g. \"myNavEntry\" or \"Vendor/Addon:myNavEntry\")",
+          "default": null
         },
         {
           "name": "--parent",
@@ -2686,7 +2870,8 @@
           "shortcut": "-p",
           "value": "required",
           "multiple": false,
-          "description": "Parent navigation ID"
+          "description": "Parent navigation ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -2694,7 +2879,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Navigation title phrase text"
+          "description": "Navigation title phrase text",
+          "default": null
         },
         {
           "name": "--link",
@@ -2702,7 +2888,8 @@
           "shortcut": "-l",
           "value": "required",
           "multiple": false,
-          "description": "Route link"
+          "description": "Route link",
+          "default": null
         },
         {
           "name": "--icon",
@@ -2710,7 +2897,8 @@
           "shortcut": "-i",
           "value": "required",
           "multiple": false,
-          "description": "FontAwesome icon class (e.g. \"fa-cloud\")"
+          "description": "FontAwesome icon class (e.g. \"fa-cloud\")",
+          "default": null
         },
         {
           "name": "--order",
@@ -2718,7 +2906,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "10"
         },
         {
           "name": "--permission",
@@ -2726,7 +2915,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Admin permission ID"
+          "description": "Admin permission ID",
+          "default": null
         },
         {
           "name": "--hide-no-children",
@@ -2734,7 +2924,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Hide this entry if it has no visible children"
+          "description": "Hide this entry if it has no visible children",
+          "default": null
         }
       ]
     },
@@ -2753,7 +2944,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -2761,7 +2953,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -2769,7 +2962,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Admin permission ID"
+          "description": "Admin permission ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -2777,7 +2971,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Permission title"
+          "description": "Permission title",
+          "default": null
         },
         {
           "name": "--order",
@@ -2785,7 +2980,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "0"
         }
       ]
     },
@@ -2804,7 +3000,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -2812,7 +3009,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -2820,7 +3018,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Advertising position ID"
+          "description": "Advertising position ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -2828,7 +3027,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Position title"
+          "description": "Position title",
+          "default": null
         },
         {
           "name": "--description",
@@ -2836,7 +3036,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Position description"
+          "description": "Position description",
+          "default": null
         },
         {
           "name": "--argument",
@@ -2844,7 +3045,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": true,
-          "description": "Repeatable CSV argument definition: name,required"
+          "description": "Repeatable CSV argument definition: name,required",
+          "default": null
         },
         {
           "name": "--inactive",
@@ -2852,7 +3054,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the position as inactive"
+          "description": "Create the position as inactive",
+          "default": null
         }
       ]
     },
@@ -2871,7 +3074,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -2879,7 +3083,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -2887,7 +3092,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "API scope ID, such as resource:read"
+          "description": "API scope ID, such as resource:read",
+          "default": null
         },
         {
           "name": "--description",
@@ -2895,7 +3101,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Scope description"
+          "description": "Scope description",
+          "default": null
         },
         {
           "name": "--no-oauth",
@@ -2903,7 +3110,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Disallow use with OAuth clients"
+          "description": "Disallow use with OAuth clients",
+          "default": null
         }
       ]
     },
@@ -2922,7 +3130,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -2930,7 +3139,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -2938,7 +3148,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "BB code tag"
+          "description": "BB code tag",
+          "default": null
         },
         {
           "name": "--title",
@@ -2946,7 +3157,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "BB code title"
+          "description": "BB code title",
+          "default": null
         },
         {
           "name": "--description",
@@ -2954,7 +3166,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "BB code description"
+          "description": "BB code description",
+          "default": null
         },
         {
           "name": "--example",
@@ -2962,7 +3175,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Example input"
+          "description": "Example input",
+          "default": null
         },
         {
           "name": "--output",
@@ -2970,7 +3184,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Example output"
+          "description": "Example output",
+          "default": null
         },
         {
           "name": "--mode",
@@ -2978,7 +3193,8 @@
           "shortcut": "-m",
           "value": "required",
           "multiple": false,
-          "description": "Mode: replace or callback"
+          "description": "Mode: replace or callback",
+          "default": "replace"
         },
         {
           "name": "--has-option",
@@ -2986,7 +3202,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Option mode: yes, no, or optional"
+          "description": "Option mode: yes, no, or optional",
+          "default": "no"
         },
         {
           "name": "--replace-html",
@@ -2994,7 +3211,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "HTML replacement"
+          "description": "HTML replacement",
+          "default": null
         },
         {
           "name": "--replace-html-file",
@@ -3002,7 +3220,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Read HTML replacement from a file"
+          "description": "Read HTML replacement from a file",
+          "default": null
         },
         {
           "name": "--replace-text",
@@ -3010,7 +3229,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Text replacement"
+          "description": "Text replacement",
+          "default": null
         },
         {
           "name": "--callback-class",
@@ -3018,7 +3238,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Callback class"
+          "description": "Callback class",
+          "default": null
         },
         {
           "name": "--callback-method",
@@ -3026,7 +3247,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Callback method"
+          "description": "Callback method",
+          "default": null
         },
         {
           "name": "--inactive",
@@ -3034,7 +3256,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the BB code as inactive"
+          "description": "Create the BB code as inactive",
+          "default": null
         }
       ]
     },
@@ -3053,7 +3276,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3061,7 +3285,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -3069,7 +3294,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Media site ID"
+          "description": "Media site ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -3077,7 +3303,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Site title"
+          "description": "Site title",
+          "default": null
         },
         {
           "name": "--site-url",
@@ -3085,7 +3312,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Site URL"
+          "description": "Site URL",
+          "default": null
         },
         {
           "name": "--match-urls",
@@ -3093,7 +3321,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Line-separated URL match patterns"
+          "description": "Line-separated URL match patterns",
+          "default": null
         },
         {
           "name": "--match-regex",
@@ -3101,7 +3330,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Treat match URLs as regular expressions"
+          "description": "Treat match URLs as regular expressions",
+          "default": null
         },
         {
           "name": "--embed-html",
@@ -3109,7 +3339,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Embed template content"
+          "description": "Embed template content",
+          "default": null
         },
         {
           "name": "--embed-html-file",
@@ -3117,7 +3348,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Read embed template content from a file"
+          "description": "Read embed template content from a file",
+          "default": null
         },
         {
           "name": "--cookie-third-parties",
@@ -3125,7 +3357,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Third parties setting cookies"
+          "description": "Third parties setting cookies",
+          "default": null
         },
         {
           "name": "--unsupported",
@@ -3133,7 +3366,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Mark the site as unsupported"
+          "description": "Mark the site as unsupported",
+          "default": null
         },
         {
           "name": "--inactive",
@@ -3141,7 +3375,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the site as inactive"
+          "description": "Create the site as inactive",
+          "default": null
         }
       ]
     },
@@ -3160,7 +3395,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3168,7 +3404,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "name",
@@ -3176,7 +3413,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The command class name (e.g. \"MyCommand\" or \"Import/Users\")"
+          "description": "The command class name (e.g. \"MyCommand\" or \"Import/Users\")",
+          "default": null
         },
         {
           "name": "--command-name",
@@ -3184,7 +3422,8 @@
           "shortcut": "-c",
           "value": "required",
           "multiple": false,
-          "description": "CLI command name (e.g. \"demo:my-task\"). Auto-generated if not specified."
+          "description": "CLI command name (e.g. \"demo:my-task\"). Auto-generated if not specified.",
+          "default": null
         },
         {
           "name": "--description",
@@ -3192,7 +3431,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Command description"
+          "description": "Command description",
+          "default": null
         }
       ]
     },
@@ -3211,7 +3451,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3219,7 +3460,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -3227,7 +3469,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Code event ID"
+          "description": "Code event ID",
+          "default": null
         },
         {
           "name": "--description",
@@ -3235,7 +3478,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Event description"
+          "description": "Event description",
+          "default": null
         },
         {
           "name": "--hint-description",
@@ -3243,7 +3487,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Listener hint description"
+          "description": "Listener hint description",
+          "default": null
         },
         {
           "name": "--argument",
@@ -3251,7 +3496,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": true,
-          "description": "Repeatable CSV callback argument: name,type,description"
+          "description": "Repeatable CSV callback argument: name,type,description",
+          "default": null
         }
       ]
     },
@@ -3270,7 +3516,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3278,7 +3525,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "content-type",
@@ -3286,7 +3534,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Content type ID"
+          "description": "Content type ID",
+          "default": null
         },
         {
           "name": "field",
@@ -3294,7 +3543,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Field name"
+          "description": "Field name",
+          "default": null
         },
         {
           "name": "value",
@@ -3302,7 +3552,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Field value"
+          "description": "Field value",
+          "default": null
         }
       ]
     },
@@ -3321,7 +3572,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3329,7 +3581,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "name",
@@ -3337,7 +3590,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the controller (e.g. \"Demo/Thing:ControllerName\" or \"ControllerName\" with --addon)",
+          "default": null
         },
         {
           "name": "--type",
@@ -3345,7 +3599,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "The type of controller: pub, admin, or api"
+          "description": "The type of controller: pub, admin, or api",
+          "default": "pub"
         },
         {
           "name": "--admin-permission",
@@ -3353,7 +3608,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Admin permission to assert and create when missing"
+          "description": "Admin permission to assert and create when missing",
+          "default": null
         },
         {
           "name": "--admin-permission-title",
@@ -3361,7 +3617,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Title for a created admin permission"
+          "description": "Title for a created admin permission",
+          "default": null
         },
         {
           "name": "--api-scope",
@@ -3369,7 +3626,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Base API scope to assert; the read scope is created when missing"
+          "description": "Base API scope to assert; the read scope is created when missing",
+          "default": null
         },
         {
           "name": "--api-scope-description",
@@ -3377,7 +3635,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Description for the created read API scope"
+          "description": "Description for the created read API scope",
+          "default": null
         }
       ]
     },
@@ -3396,7 +3655,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3404,7 +3664,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "entry",
@@ -3412,7 +3673,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The cron entry ID (e.g. \"Demo/Thing:myCleanUp\" or \"myCleanUp\" with --addon)"
+          "description": "The cron entry ID (e.g. \"Demo/Thing:myCleanUp\" or \"myCleanUp\" with --addon)",
+          "default": null
         },
         {
           "name": "--class",
@@ -3420,7 +3682,8 @@
           "shortcut": "-c",
           "value": "required",
           "multiple": false,
-          "description": "Callback class name relative to add-on namespace"
+          "description": "Callback class name relative to add-on namespace",
+          "default": "Cron"
         },
         {
           "name": "--method",
@@ -3428,7 +3691,8 @@
           "shortcut": "-m",
           "value": "required",
           "multiple": false,
-          "description": "Callback method name (default: same as entry_id)"
+          "description": "Callback method name (default: same as entry_id)",
+          "default": null
         },
         {
           "name": "--title",
@@ -3436,7 +3700,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Title phrase text (default: humanized entry_id)"
+          "description": "Title phrase text (default: humanized entry_id)",
+          "default": null
         },
         {
           "name": "--schedule",
@@ -3444,7 +3709,8 @@
           "shortcut": "-s",
           "value": "required",
           "multiple": false,
-          "description": "Schedule preset: hourly, daily, weekly, monthly"
+          "description": "Schedule preset: hourly, daily, weekly, monthly",
+          "default": null
         },
         {
           "name": "--hours",
@@ -3452,7 +3718,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Hours to run (comma-separated, 0-23, or -1 for any)"
+          "description": "Hours to run (comma-separated, 0-23, or -1 for any)",
+          "default": null
         },
         {
           "name": "--minutes",
@@ -3460,7 +3727,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Minutes to run (comma-separated, 0-59, or -1 for any)"
+          "description": "Minutes to run (comma-separated, 0-59, or -1 for any)",
+          "default": null
         },
         {
           "name": "--dom",
@@ -3468,7 +3736,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Days of month to run (comma-separated, 1-31, or -1 for any)"
+          "description": "Days of month to run (comma-separated, 1-31, or -1 for any)",
+          "default": null
         },
         {
           "name": "--dow",
@@ -3476,7 +3745,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Days of week to run (comma-separated, 0-6 where 0=Sunday, or -1 for any)"
+          "description": "Days of week to run (comma-separated, 0-6 where 0=Sunday, or -1 for any)",
+          "default": null
         },
         {
           "name": "--inactive",
@@ -3484,7 +3754,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the cron entry as inactive"
+          "description": "Create the cron entry as inactive",
+          "default": null
         }
       ]
     },
@@ -3503,7 +3774,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3511,7 +3783,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "name",
@@ -3519,7 +3792,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the entity (e.g. \"Demo/Thing:EntityName\" or \"EntityName\" with --addon)",
+          "default": null
         },
         {
           "name": "--finder",
@@ -3527,7 +3801,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Also create a Finder class"
+          "description": "Also create a Finder class",
+          "default": null
         },
         {
           "name": "--repository",
@@ -3535,7 +3810,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Also create a Repository class"
+          "description": "Also create a Repository class",
+          "default": null
         },
         {
           "name": "--all",
@@ -3543,7 +3819,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create Entity, Finder, and Repository"
+          "description": "Create Entity, Finder, and Repository",
+          "default": null
         },
         {
           "name": "--table",
@@ -3551,7 +3828,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "The database table name"
+          "description": "The database table name",
+          "default": null
         }
       ]
     },
@@ -3570,7 +3848,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The class to extend (e.g. \"Demo/Thing:XF/Entity/Thread\" or \"XF/Entity/Thread\" with --addon)"
+          "description": "The class to extend (e.g. \"Demo/Thing:XF/Entity/Thread\" or \"XF/Entity/Thread\" with --addon)",
+          "default": null
         },
         {
           "name": "--addon",
@@ -3578,7 +3857,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3586,7 +3866,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "--execute-order",
@@ -3594,7 +3875,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Execution priority order"
+          "description": "Execution priority order",
+          "default": "10"
         },
         {
           "name": "--inactive",
@@ -3602,7 +3884,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the extension as inactive"
+          "description": "Create the extension as inactive",
+          "default": null
         }
       ]
     },
@@ -3621,7 +3904,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3629,7 +3913,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "name",
@@ -3637,7 +3922,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the finder (e.g. \"Demo/Thing:FinderName\" or \"FinderName\" with --addon)",
+          "default": null
         },
         {
           "name": "--entity",
@@ -3645,7 +3931,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The entity class name (short name, e.g., \"Thing\")"
+          "description": "The entity class name (short name, e.g., \"Thing\")",
+          "default": null
         }
       ]
     },
@@ -3664,7 +3951,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3672,7 +3960,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -3680,7 +3969,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Help page ID"
+          "description": "Help page ID",
+          "default": null
         },
         {
           "name": "--page-name",
@@ -3688,7 +3978,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "URL portion"
+          "description": "URL portion",
+          "default": null
         },
         {
           "name": "--title",
@@ -3696,7 +3987,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Page title"
+          "description": "Page title",
+          "default": null
         },
         {
           "name": "--description",
@@ -3704,7 +3996,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Page description"
+          "description": "Page description",
+          "default": null
         },
         {
           "name": "--content",
@@ -3712,7 +4005,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Template content"
+          "description": "Template content",
+          "default": null
         },
         {
           "name": "--content-file",
@@ -3720,7 +4014,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Read template content from a file"
+          "description": "Read template content from a file",
+          "default": null
         },
         {
           "name": "--order",
@@ -3728,7 +4023,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "1"
         },
         {
           "name": "--advanced",
@@ -3736,7 +4032,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Enable advanced mode"
+          "description": "Enable advanced mode",
+          "default": null
         },
         {
           "name": "--inactive",
@@ -3744,7 +4041,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the page as inactive"
+          "description": "Create the page as inactive",
+          "default": null
         }
       ]
     },
@@ -3763,7 +4061,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3771,7 +4070,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "name",
@@ -3779,7 +4079,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the job (e.g. \"Demo/Thing:JobName\" or \"JobName\" with --addon)",
+          "default": null
         }
       ]
     },
@@ -3798,7 +4099,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3806,7 +4108,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "event",
@@ -3814,7 +4117,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The event to listen for (e.g. \"Demo/Thing:app_setup\" or \"app_setup\" with --addon)"
+          "description": "The event to listen for (e.g. \"Demo/Thing:app_setup\" or \"app_setup\" with --addon)",
+          "default": null
         },
         {
           "name": "--class",
@@ -3822,7 +4126,8 @@
           "shortcut": "-c",
           "value": "required",
           "multiple": false,
-          "description": "Callback class name relative to add-on namespace"
+          "description": "Callback class name relative to add-on namespace",
+          "default": "Listener"
         },
         {
           "name": "--method",
@@ -3830,7 +4135,8 @@
           "shortcut": "-m",
           "value": "required",
           "multiple": false,
-          "description": "Callback method name (default: camelCase of event_id)"
+          "description": "Callback method name (default: camelCase of event_id)",
+          "default": null
         },
         {
           "name": "--description",
@@ -3838,7 +4144,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Description of the listener"
+          "description": "Description of the listener",
+          "default": null
         },
         {
           "name": "--hint",
@@ -3846,7 +4153,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Hint for the listener (e.g. class name for entity_structure event)"
+          "description": "Hint for the listener (e.g. class name for entity_structure event)",
+          "default": null
         },
         {
           "name": "--execute-order",
@@ -3854,7 +4162,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Execution priority order"
+          "description": "Execution priority order",
+          "default": "10"
         },
         {
           "name": "--inactive",
@@ -3862,7 +4171,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the listener as inactive"
+          "description": "Create the listener as inactive",
+          "default": null
         },
         {
           "name": "--event-description",
@@ -3870,7 +4180,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Create a missing code event with this description"
+          "description": "Create a missing code event with this description",
+          "default": null
         },
         {
           "name": "--event-argument",
@@ -3878,7 +4189,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": true,
-          "description": "Repeatable CSV argument for a missing event: name,type,description"
+          "description": "Repeatable CSV argument for a missing event: name,type,description",
+          "default": null
         }
       ]
     },
@@ -3897,7 +4209,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -3905,7 +4218,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "key",
@@ -3913,7 +4227,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Member statistic key"
+          "description": "Member statistic key",
+          "default": null
         },
         {
           "name": "--title",
@@ -3921,7 +4236,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Statistic title"
+          "description": "Statistic title",
+          "default": null
         },
         {
           "name": "--sort",
@@ -3929,7 +4245,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Sort field"
+          "description": "Sort field",
+          "default": "message_count"
         },
         {
           "name": "--direction",
@@ -3937,7 +4254,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Sort direction: asc or desc"
+          "description": "Sort direction: asc or desc",
+          "default": "desc"
         },
         {
           "name": "--limit",
@@ -3945,7 +4263,8 @@
           "shortcut": "-l",
           "value": "required",
           "multiple": false,
-          "description": "User limit"
+          "description": "User limit",
+          "default": "20"
         },
         {
           "name": "--order",
@@ -3953,7 +4272,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "10"
         },
         {
           "name": "--cache-lifetime",
@@ -3961,7 +4281,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Cache lifetime in minutes"
+          "description": "Cache lifetime in minutes",
+          "default": "60"
         },
         {
           "name": "--hide-value",
@@ -3969,7 +4290,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Hide the statistic value"
+          "description": "Hide the statistic value",
+          "default": null
         },
         {
           "name": "--hide-overview",
@@ -3977,7 +4299,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Hide from the member overview"
+          "description": "Hide from the member overview",
+          "default": null
         },
         {
           "name": "--inactive",
@@ -3985,7 +4308,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the statistic as inactive"
+          "description": "Create the statistic as inactive",
+          "default": null
         }
       ]
     },
@@ -4004,7 +4328,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4012,7 +4337,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -4020,7 +4346,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Navigation ID"
+          "description": "Navigation ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -4028,7 +4355,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Navigation title"
+          "description": "Navigation title",
+          "default": null
         },
         {
           "name": "--parent",
@@ -4036,7 +4364,8 @@
           "shortcut": "-p",
           "value": "required",
           "multiple": false,
-          "description": "Parent navigation ID"
+          "description": "Parent navigation ID",
+          "default": null
         },
         {
           "name": "--order",
@@ -4044,7 +4373,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "1"
         },
         {
           "name": "--type",
@@ -4052,7 +4382,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Navigation type: basic, callback, or node"
+          "description": "Navigation type: basic, callback, or node",
+          "default": "basic"
         },
         {
           "name": "--link",
@@ -4060,7 +4391,8 @@
           "shortcut": "-l",
           "value": "required",
           "multiple": false,
-          "description": "Basic navigation link"
+          "description": "Basic navigation link",
+          "default": null
         },
         {
           "name": "--display-condition",
@@ -4068,7 +4400,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Basic navigation display condition"
+          "description": "Basic navigation display condition",
+          "default": null
         },
         {
           "name": "--callback",
@@ -4076,7 +4409,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Callback navigation Class::method"
+          "description": "Callback navigation Class::method",
+          "default": null
         },
         {
           "name": "--context",
@@ -4084,7 +4418,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Callback navigation context"
+          "description": "Callback navigation context",
+          "default": null
         },
         {
           "name": "--node-id",
@@ -4092,7 +4427,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Node ID for node navigation"
+          "description": "Node ID for node navigation",
+          "default": null
         },
         {
           "name": "--with-children",
@@ -4100,7 +4436,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Include child nodes"
+          "description": "Include child nodes",
+          "default": null
         },
         {
           "name": "--node-title",
@@ -4108,7 +4445,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Use the node title"
+          "description": "Use the node title",
+          "default": null
         },
         {
           "name": "--attribute",
@@ -4116,7 +4454,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": true,
-          "description": "Repeatable CSV HTML attribute: name,value"
+          "description": "Repeatable CSV HTML attribute: name,value",
+          "default": null
         },
         {
           "name": "--disabled",
@@ -4124,7 +4463,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the entry as disabled"
+          "description": "Create the entry as disabled",
+          "default": null
         }
       ]
     },
@@ -4143,7 +4483,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4151,7 +4492,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -4159,7 +4501,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The option ID (e.g. \"myFeatureEnabled\" or \"Demo/Blog:featureEnabled\")"
+          "description": "The option ID (e.g. \"myFeatureEnabled\" or \"Demo/Blog:featureEnabled\")",
+          "default": null
         },
         {
           "name": "--title",
@@ -4167,7 +4510,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Option title text (default: humanized from ID)"
+          "description": "Option title text (default: humanized from ID)",
+          "default": null
         },
         {
           "name": "--explain",
@@ -4175,7 +4519,8 @@
           "shortcut": "-e",
           "value": "required",
           "multiple": false,
-          "description": "Option explanation/description text"
+          "description": "Option explanation/description text",
+          "default": null
         },
         {
           "name": "--type",
@@ -4183,7 +4528,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Data type: string, integer, boolean, array, positive_integer, unsigned_integer, numeric, unsigned_numeric"
+          "description": "Data type: string, integer, boolean, array, positive_integer, unsigned_integer, numeric, unsigned_numeric",
+          "default": "string"
         },
         {
           "name": "--format",
@@ -4191,7 +4537,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Edit format: textbox, textarea, spinbox, onoff, radio, select, checkbox, template, callback, username"
+          "description": "Edit format: textbox, textarea, spinbox, onoff, radio, select, checkbox, template, callback, username",
+          "default": null
         },
         {
           "name": "--format-params",
@@ -4199,7 +4546,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Edit format parameters (e.g. key=value pairs for select, or template name)"
+          "description": "Edit format parameters (e.g. key=value pairs for select, or template name)",
+          "default": null
         },
         {
           "name": "--default",
@@ -4207,7 +4555,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Default value (type-appropriate)"
+          "description": "Default value (type-appropriate)",
+          "default": null
         },
         {
           "name": "--group",
@@ -4215,7 +4564,8 @@
           "shortcut": "-g",
           "value": "required",
           "multiple": false,
-          "description": "Option group ID to add this option to"
+          "description": "Option group ID to add this option to",
+          "default": null
         },
         {
           "name": "--group-order",
@@ -4223,7 +4573,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Display order within the group"
+          "description": "Display order within the group",
+          "default": "100"
         },
         {
           "name": "--group-title",
@@ -4231,7 +4582,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Create a missing option group with this title"
+          "description": "Create a missing option group with this title",
+          "default": null
         },
         {
           "name": "--validation",
@@ -4239,7 +4591,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Validation callback (Class::method format)"
+          "description": "Validation callback (Class::method format)",
+          "default": null
         },
         {
           "name": "--sub-options",
@@ -4247,7 +4600,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Sub-options for array type (comma-separated, or * for any)"
+          "description": "Sub-options for array type (comma-separated, or * for any)",
+          "default": null
         },
         {
           "name": "--advanced",
@@ -4255,7 +4609,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Mark as an advanced option"
+          "description": "Mark as an advanced option",
+          "default": null
         }
       ]
     },
@@ -4274,7 +4629,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4282,7 +4638,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -4290,7 +4647,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Option group ID"
+          "description": "Option group ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -4298,7 +4656,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Group title"
+          "description": "Group title",
+          "default": null
         },
         {
           "name": "--description",
@@ -4306,7 +4665,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Group description"
+          "description": "Group description",
+          "default": null
         },
         {
           "name": "--icon",
@@ -4314,7 +4674,8 @@
           "shortcut": "-i",
           "value": "required",
           "multiple": false,
-          "description": "Font Awesome 5 Pro icon class"
+          "description": "Font Awesome 5 Pro icon class",
+          "default": null
         },
         {
           "name": "--order",
@@ -4322,7 +4683,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "1"
         },
         {
           "name": "--advanced",
@@ -4330,7 +4692,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Mark the group as advanced"
+          "description": "Mark the group as advanced",
+          "default": null
         },
         {
           "name": "--debug-only",
@@ -4338,7 +4701,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Show the group only in debug mode"
+          "description": "Show the group only in debug mode",
+          "default": null
         }
       ]
     },
@@ -4357,7 +4721,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4365,7 +4730,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "group",
@@ -4373,7 +4739,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Permission group ID"
+          "description": "Permission group ID",
+          "default": null
         },
         {
           "name": "id",
@@ -4381,7 +4748,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Permission ID"
+          "description": "Permission ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -4389,7 +4757,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Permission title"
+          "description": "Permission title",
+          "default": null
         },
         {
           "name": "--type",
@@ -4397,7 +4766,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Permission type: flag or integer"
+          "description": "Permission type: flag or integer",
+          "default": "flag"
         },
         {
           "name": "--interface-group",
@@ -4405,7 +4775,8 @@
           "shortcut": "-i",
           "value": "required",
           "multiple": false,
-          "description": "Permission interface group ID"
+          "description": "Permission interface group ID",
+          "default": null
         },
         {
           "name": "--order",
@@ -4413,7 +4784,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "1"
         },
         {
           "name": "--depends-on",
@@ -4421,7 +4793,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Permission ID this permission depends on"
+          "description": "Permission ID this permission depends on",
+          "default": null
         },
         {
           "name": "--create-interface-group",
@@ -4429,7 +4802,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the interface group if missing"
+          "description": "Create the interface group if missing",
+          "default": null
         },
         {
           "name": "--interface-group-title",
@@ -4437,7 +4811,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Title for a created interface group"
+          "description": "Title for a created interface group",
+          "default": null
         },
         {
           "name": "--interface-group-order",
@@ -4445,7 +4820,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Order for a created interface group"
+          "description": "Order for a created interface group",
+          "default": "1"
         },
         {
           "name": "--interface-group-moderator",
@@ -4453,7 +4829,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create a moderator interface group"
+          "description": "Create a moderator interface group",
+          "default": null
         }
       ]
     },
@@ -4472,7 +4849,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4480,7 +4858,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -4488,7 +4867,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Interface group ID"
+          "description": "Interface group ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -4496,7 +4876,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Group title"
+          "description": "Group title",
+          "default": null
         },
         {
           "name": "--order",
@@ -4504,7 +4885,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "1"
         },
         {
           "name": "--moderator",
@@ -4512,7 +4894,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Mark as a moderator permission group"
+          "description": "Mark as a moderator permission group",
+          "default": null
         }
       ]
     },
@@ -4531,7 +4914,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4539,7 +4923,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "title",
@@ -4547,7 +4932,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The phrase title (e.g. \"my_addon_welcome\" or \"my_group.welcome_message\")"
+          "description": "The phrase title (e.g. \"my_addon_welcome\" or \"my_group.welcome_message\")",
+          "default": null
         },
         {
           "name": "--text",
@@ -4555,7 +4941,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "The phrase text content"
+          "description": "The phrase text content",
+          "default": null
         },
         {
           "name": "--text-file",
@@ -4563,7 +4950,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Read phrase text from a file"
+          "description": "Read phrase text from a file",
+          "default": null
         },
         {
           "name": "--global-cache",
@@ -4571,7 +4959,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Mark the phrase as globally cached"
+          "description": "Mark the phrase as globally cached",
+          "default": null
         }
       ]
     },
@@ -4590,7 +4979,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4598,7 +4988,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "name",
@@ -4606,7 +4997,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the repository (e.g. \"Demo/Thing:RepositoryName\" or \"RepositoryName\" with --addon)",
+          "default": null
         }
       ]
     },
@@ -4625,7 +5017,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4633,7 +5026,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "prefix",
@@ -4641,7 +5035,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Route prefix (e.g. \"articles\" or \"Demo/Blog:articles\")"
+          "description": "Route prefix (e.g. \"articles\" or \"Demo/Blog:articles\")",
+          "default": null
         },
         {
           "name": "--type",
@@ -4649,7 +5044,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Route type: public, admin, or api"
+          "description": "Route type: public, admin, or api",
+          "default": "public"
         },
         {
           "name": "--sub-name",
@@ -4657,7 +5053,8 @@
           "shortcut": "-s",
           "value": "required",
           "multiple": false,
-          "description": "Sub-route name"
+          "description": "Sub-route name",
+          "default": null
         },
         {
           "name": "--format",
@@ -4665,7 +5062,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "URL format pattern (e.g. \":int<article_id>/\")"
+          "description": "URL format pattern (e.g. \":int<article_id>/\")",
+          "default": null
         },
         {
           "name": "--controller",
@@ -4673,7 +5071,8 @@
           "shortcut": "-c",
           "value": "required",
           "multiple": false,
-          "description": "Controller class name (relative to type namespace)"
+          "description": "Controller class name (relative to type namespace)",
+          "default": null
         },
         {
           "name": "--context",
@@ -4681,7 +5080,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Route context"
+          "description": "Route context",
+          "default": null
         },
         {
           "name": "--action-prefix",
@@ -4689,7 +5089,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Action prefix"
+          "description": "Action prefix",
+          "default": null
         },
         {
           "name": "--no-controller",
@@ -4697,7 +5098,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Skip controller creation"
+          "description": "Skip controller creation",
+          "default": null
         },
         {
           "name": "--navigation-title",
@@ -4705,7 +5107,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Create a public or admin navigation entry with this title"
+          "description": "Create a public or admin navigation entry with this title",
+          "default": null
         },
         {
           "name": "--navigation-id",
@@ -4713,7 +5116,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "ID for the created navigation entry"
+          "description": "ID for the created navigation entry",
+          "default": null
         },
         {
           "name": "--navigation-parent",
@@ -4721,7 +5125,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Parent ID for the created navigation entry"
+          "description": "Parent ID for the created navigation entry",
+          "default": null
         },
         {
           "name": "--admin-permission",
@@ -4729,7 +5134,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Admin permission asserted by an admin controller"
+          "description": "Admin permission asserted by an admin controller",
+          "default": null
         },
         {
           "name": "--admin-permission-title",
@@ -4737,7 +5143,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Title for a created admin permission"
+          "description": "Title for a created admin permission",
+          "default": null
         },
         {
           "name": "--api-scope",
@@ -4745,7 +5152,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Base scope asserted by an API controller"
+          "description": "Base scope asserted by an API controller",
+          "default": null
         },
         {
           "name": "--api-scope-description",
@@ -4753,7 +5161,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Description for the created read API scope"
+          "description": "Description for the created read API scope",
+          "default": null
         },
         {
           "name": "--force-related",
@@ -4761,7 +5170,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Overwrite existing related code and data artifacts"
+          "description": "Overwrite existing related code and data artifacts",
+          "default": null
         }
       ]
     },
@@ -4780,7 +5190,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4788,7 +5199,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "name",
@@ -4796,7 +5208,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the service (e.g. \"Demo/Thing:ServiceName\" or \"ServiceName\" with --addon)",
+          "default": null
         }
       ]
     },
@@ -4815,7 +5228,8 @@
           "shortcut": null,
           "value": "optional",
           "multiple": false,
-          "description": "Specific stub to publish (e.g. \"entity\", \"controller.pub\")"
+          "description": "Specific stub to publish (e.g. \"entity\", \"controller.pub\")",
+          "default": null
         },
         {
           "name": "--addon",
@@ -4823,7 +5237,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Target add-on ID"
+          "description": "Target add-on ID",
+          "default": null
         },
         {
           "name": "--all",
@@ -4831,7 +5246,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Publish all stubs"
+          "description": "Publish all stubs",
+          "default": null
         },
         {
           "name": "--force",
@@ -4839,7 +5255,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Overwrite existing stubs"
+          "description": "Overwrite existing stubs",
+          "default": null
         },
         {
           "name": "--list",
@@ -4847,7 +5264,8 @@
           "shortcut": "-l",
           "value": "none",
           "multiple": false,
-          "description": "List available stubs and their placeholders"
+          "description": "List available stubs and their placeholders",
+          "default": null
         }
       ]
     },
@@ -4866,7 +5284,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4874,7 +5293,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "name",
@@ -4882,7 +5302,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Property name"
+          "description": "Property name",
+          "default": null
         },
         {
           "name": "--group",
@@ -4890,7 +5311,8 @@
           "shortcut": "-g",
           "value": "required",
           "multiple": false,
-          "description": "Style property group"
+          "description": "Style property group",
+          "default": null
         },
         {
           "name": "--group-title",
@@ -4898,7 +5320,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Create a missing group with this title"
+          "description": "Create a missing group with this title",
+          "default": null
         },
         {
           "name": "--title",
@@ -4906,7 +5329,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Property title"
+          "description": "Property title",
+          "default": null
         },
         {
           "name": "--description",
@@ -4914,7 +5338,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Property description"
+          "description": "Property description",
+          "default": null
         },
         {
           "name": "--type",
@@ -4922,7 +5347,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Property type: value or css"
+          "description": "Property type: value or css",
+          "default": "value"
         },
         {
           "name": "--value-type",
@@ -4930,7 +5356,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Value editor type"
+          "description": "Value editor type",
+          "default": "string"
         },
         {
           "name": "--value",
@@ -4938,7 +5365,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Default value"
+          "description": "Default value",
+          "default": null
         },
         {
           "name": "--css-components",
@@ -4946,7 +5374,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Comma-separated CSS components"
+          "description": "Comma-separated CSS components",
+          "default": null
         },
         {
           "name": "--order",
@@ -4954,7 +5383,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "0"
         },
         {
           "name": "--variations",
@@ -4962,7 +5392,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Enable style variations"
+          "description": "Enable style variations",
+          "default": null
         }
       ]
     },
@@ -4981,7 +5412,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -4989,7 +5421,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -4997,7 +5430,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Style-property group name"
+          "description": "Style-property group name",
+          "default": null
         },
         {
           "name": "--title",
@@ -5005,7 +5439,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Group title"
+          "description": "Group title",
+          "default": null
         },
         {
           "name": "--description",
@@ -5013,7 +5448,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Group description"
+          "description": "Group description",
+          "default": null
         },
         {
           "name": "--order",
@@ -5021,7 +5457,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Display order"
+          "description": "Display order",
+          "default": "0"
         }
       ]
     },
@@ -5040,7 +5477,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -5048,7 +5486,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "title",
@@ -5056,7 +5495,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The template title (e.g. \"my_addon_page\" or \"widget_sidebar\")"
+          "description": "The template title (e.g. \"my_addon_page\" or \"widget_sidebar\")",
+          "default": null
         },
         {
           "name": "--type",
@@ -5064,7 +5504,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Template type: public, admin, email"
+          "description": "Template type: public, admin, email",
+          "default": "public"
         },
         {
           "name": "--content",
@@ -5072,7 +5513,8 @@
           "shortcut": "-c",
           "value": "required",
           "multiple": false,
-          "description": "Template content (optional)"
+          "description": "Template content (optional)",
+          "default": null
         },
         {
           "name": "--content-file",
@@ -5080,7 +5522,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Read template content from a file"
+          "description": "Read template content from a file",
+          "default": null
         }
       ]
     },
@@ -5099,7 +5542,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -5107,7 +5551,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "key",
@@ -5115,7 +5560,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Modification key"
+          "description": "Modification key",
+          "default": null
         },
         {
           "name": "--type",
@@ -5123,7 +5569,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Template type: public, admin, or email"
+          "description": "Template type: public, admin, or email",
+          "default": "public"
         },
         {
           "name": "--template",
@@ -5131,7 +5578,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Target template title"
+          "description": "Target template title",
+          "default": null
         },
         {
           "name": "--description",
@@ -5139,7 +5587,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Modification description"
+          "description": "Modification description",
+          "default": null
         },
         {
           "name": "--action",
@@ -5147,7 +5596,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Action: str_replace, preg_replace, or callback"
+          "description": "Action: str_replace, preg_replace, or callback",
+          "default": "str_replace"
         },
         {
           "name": "--find",
@@ -5155,7 +5605,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Find expression"
+          "description": "Find expression",
+          "default": null
         },
         {
           "name": "--find-file",
@@ -5163,7 +5614,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Read the find expression from a file"
+          "description": "Read the find expression from a file",
+          "default": null
         },
         {
           "name": "--replace",
@@ -5171,7 +5623,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Replacement text or callback"
+          "description": "Replacement text or callback",
+          "default": null
         },
         {
           "name": "--replace-file",
@@ -5179,7 +5632,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Read replacement text from a file"
+          "description": "Read replacement text from a file",
+          "default": null
         },
         {
           "name": "--order",
@@ -5187,7 +5641,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Execution order"
+          "description": "Execution order",
+          "default": "10"
         },
         {
           "name": "--disabled",
@@ -5195,7 +5650,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the modification as disabled"
+          "description": "Create the modification as disabled",
+          "default": null
         }
       ]
     },
@@ -5214,7 +5670,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -5222,7 +5679,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -5230,7 +5688,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Definition ID"
+          "description": "Definition ID",
+          "default": null
         },
         {
           "name": "--class",
@@ -5238,7 +5697,8 @@
           "shortcut": "-c",
           "value": "required",
           "multiple": false,
-          "description": "Widget class"
+          "description": "Widget class",
+          "default": null
         },
         {
           "name": "--title",
@@ -5246,7 +5706,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Definition title"
+          "description": "Definition title",
+          "default": null
         },
         {
           "name": "--description",
@@ -5254,7 +5715,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Definition description"
+          "description": "Definition description",
+          "default": null
         }
       ]
     },
@@ -5273,7 +5735,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID (not required if using AddOn:Name format)"
+          "description": "Add-on ID (not required if using AddOn:Name format)",
+          "default": null
         },
         {
           "name": "--force",
@@ -5281,7 +5744,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Force operation even if target exists"
+          "description": "Force operation even if target exists",
+          "default": null
         },
         {
           "name": "id",
@@ -5289,7 +5753,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Widget position ID"
+          "description": "Widget position ID",
+          "default": null
         },
         {
           "name": "--title",
@@ -5297,7 +5762,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Position title"
+          "description": "Position title",
+          "default": null
         },
         {
           "name": "--description",
@@ -5305,7 +5771,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Position description"
+          "description": "Position description",
+          "default": null
         },
         {
           "name": "--inactive",
@@ -5313,7 +5780,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Create the position as inactive"
+          "description": "Create the position as inactive",
+          "default": null
         }
       ]
     },
@@ -5332,7 +5800,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5340,7 +5809,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5348,7 +5818,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5367,7 +5838,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5375,7 +5847,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5383,7 +5856,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5402,7 +5876,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5410,7 +5885,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5418,7 +5894,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5437,7 +5914,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5445,7 +5923,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5453,7 +5932,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5472,7 +5952,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5480,7 +5961,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5488,7 +5970,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5507,7 +5990,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5515,7 +5999,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5523,7 +6008,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5542,7 +6028,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5550,7 +6037,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5558,7 +6046,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5577,7 +6066,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5585,7 +6075,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5593,7 +6084,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5612,7 +6104,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5620,7 +6113,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5628,7 +6122,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         },
         {
           "name": "--type",
@@ -5636,7 +6131,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": true,
-          "description": "Content type to rebuild search index for. Default: all"
+          "description": "Content type to rebuild search index for. Default: all",
+          "default": null
         },
         {
           "name": "--truncate",
@@ -5644,7 +6140,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Delete the existing index before rebuilding. Default: false"
+          "description": "Delete the existing index before rebuilding. Default: false",
+          "default": null
         }
       ]
     },
@@ -5663,7 +6160,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5671,7 +6169,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5679,7 +6178,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5698,7 +6198,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5706,7 +6207,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5714,7 +6216,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         },
         {
           "name": "--delete",
@@ -5722,7 +6225,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Delete existing cached data. Default: false"
+          "description": "Delete existing cached data. Default: false",
+          "default": null
         }
       ]
     },
@@ -5741,7 +6245,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5749,7 +6254,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5757,7 +6263,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         },
         {
           "name": "--position_rebuild",
@@ -5765,7 +6272,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Rebuild position and post counters. This will slow the process down and is only needed if posts are shown in an incorrect order or to show users when they have posted in a thread. Default: false"
+          "description": "Rebuild position and post counters. This will slow the process down and is only needed if posts are shown in an incorrect order or to show users when they have posted in a thread. Default: false",
+          "default": null
         }
       ]
     },
@@ -5784,7 +6292,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -5792,7 +6301,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -5800,7 +6310,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -5819,7 +6330,8 @@
           "shortcut": null,
           "value": "optional",
           "multiple": false,
-          "description": "Add-On ID"
+          "description": "Add-On ID",
+          "default": null
         }
       ]
     },
@@ -5838,7 +6350,8 @@
           "shortcut": null,
           "value": "optional",
           "multiple": false,
-          "description": "Add-On ID"
+          "description": "Add-On ID",
+          "default": null
         }
       ]
     },
@@ -5857,7 +6370,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-On ID or path to add-on zip file"
+          "description": "Add-On ID or path to add-on zip file",
+          "default": null
         },
         {
           "name": "--force",
@@ -5865,7 +6379,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Skip verifying that the add-on is installable"
+          "description": "Skip verifying that the add-on is installable",
+          "default": null
         }
       ]
     },
@@ -5884,7 +6399,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Only show active add-ons"
+          "description": "Only show active add-ons",
+          "default": null
         },
         {
           "name": "--inactive",
@@ -5892,7 +6408,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Only show inactive add-ons"
+          "description": "Only show inactive add-ons",
+          "default": null
         },
         {
           "name": "--json",
@@ -5900,7 +6417,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Output as JSON"
+          "description": "Output as JSON",
+          "default": null
         }
       ]
     },
@@ -5919,7 +6437,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-On ID"
+          "description": "Add-On ID",
+          "default": null
         },
         {
           "name": "--force",
@@ -5927,7 +6446,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Skip verifying that the add-on is rebuildable"
+          "description": "Skip verifying that the add-on is rebuildable",
+          "default": null
         }
       ]
     },
@@ -5946,7 +6466,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-On ID"
+          "description": "Add-On ID",
+          "default": null
         },
         {
           "name": "--force",
@@ -5954,7 +6475,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Skip verifying that the add-on is uninstallable"
+          "description": "Skip verifying that the add-on is uninstallable",
+          "default": null
         }
       ]
     },
@@ -5973,7 +6495,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-On ID or path to add-on zip file"
+          "description": "Add-On ID or path to add-on zip file",
+          "default": null
         },
         {
           "name": "--force",
@@ -5981,7 +6504,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Skip verifying that the add-on is upgradeable"
+          "description": "Skip verifying that the add-on is upgradeable",
+          "default": null
         },
         {
           "name": "--skip-unavailable",
@@ -5989,7 +6513,8 @@
           "shortcut": "-s",
           "value": "none",
           "multiple": false,
-          "description": "Skip add-on if not installed, cannot be upgraded, or is disabled."
+          "description": "Skip add-on if not installed, cannot be upgraded, or is disabled.",
+          "default": null
         }
       ]
     },
@@ -6028,7 +6553,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "Add-on to limit to checking (default: all)"
+          "description": "Add-on to limit to checking (default: all)",
+          "default": null
         },
         {
           "name": "--log-results",
@@ -6036,7 +6562,8 @@
           "shortcut": "-l",
           "value": "none",
           "multiple": false,
-          "description": "Log file health check results. This produces no command output and cannot be used with --addon option."
+          "description": "Log file health check results. This produces no command output and cannot be used with --addon option.",
+          "default": null
         }
       ]
     },
@@ -6055,7 +6582,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Add-on ID to clean up for"
+          "description": "Add-on ID to clean up for",
+          "default": null
         },
         {
           "name": "--dry-run",
@@ -6063,7 +6591,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "List files to be deleted without taking any action."
+          "description": "List files to be deleted without taking any action.",
+          "default": null
         }
       ]
     },
@@ -6082,7 +6611,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "If provided and set to a value more than 1, the importer will execute in parallel with this many processes."
+          "description": "If provided and set to a value more than 1, the importer will execute in parallel with this many processes.",
+          "default": null
         },
         {
           "name": "--finalize",
@@ -6090,7 +6620,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If set, the import will be automatically finalized when the data import step completes."
+          "description": "If set, the import will be automatically finalized when the data import step completes.",
+          "default": null
         }
       ]
     },
@@ -6119,7 +6650,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Name of the administrator user (default: Admin)"
+          "description": "Name of the administrator user (default: Admin)",
+          "default": null
         },
         {
           "name": "--password",
@@ -6127,7 +6659,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Password of the administrator user"
+          "description": "Password of the administrator user",
+          "default": null
         },
         {
           "name": "--email",
@@ -6135,7 +6668,8 @@
           "shortcut": null,
           "value": "optional",
           "multiple": false,
-          "description": "Primary board email and email for administrator user (default: (empty))"
+          "description": "Primary board email and email for administrator user (default: (empty))",
+          "default": null
         },
         {
           "name": "--title",
@@ -6143,7 +6677,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Board title (default: XenForo)"
+          "description": "Board title (default: XenForo)",
+          "default": null
         },
         {
           "name": "--url",
@@ -6151,7 +6686,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Board URL (default: http://localhost)"
+          "description": "Board URL (default: http://localhost)",
+          "default": null
         },
         {
           "name": "--skip-statistics",
@@ -6159,7 +6695,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If set, the question to opt into anonymous server statistics collection will be skipped."
+          "description": "If set, the question to opt into anonymous server statistics collection will be skipped.",
+          "default": null
         },
         {
           "name": "--clear",
@@ -6167,7 +6704,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If set, existing application tables will be cleared before installing. If not set and tables are found, an error will be triggered."
+          "description": "If set, existing application tables will be cleared before installing. If not set and tables are found, an error will be triggered.",
+          "default": null
         }
       ]
     },
@@ -6196,7 +6734,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If set, any missing tables will be created. Without this, missing tables will just be listed."
+          "description": "If set, any missing tables will be created. Without this, missing tables will just be listed.",
+          "default": null
         }
       ]
     },
@@ -6215,7 +6754,8 @@
           "shortcut": null,
           "value": "optional",
           "multiple": false,
-          "description": "Sets a max execution time in seconds. Use 0 to run until all jobs have completed."
+          "description": "Sets a max execution time in seconds. Use 0 to run until all jobs have completed.",
+          "default": "55"
         },
         {
           "name": "--wait",
@@ -6223,7 +6763,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Waits for more jobs until the max execution time has been reached. This option has no effect if the max execution time is 0."
+          "description": "Waits for more jobs until the max execution time has been reached. This option has no effect if the max execution time is 0.",
+          "default": null
         },
         {
           "name": "--manual-only",
@@ -6231,7 +6772,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Ensures that only manually triggered jobs are run"
+          "description": "Ensures that only manually triggered jobs are run",
+          "default": null
         }
       ]
     },
@@ -6250,7 +6792,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Style ID"
+          "description": "Style ID",
+          "default": null
         },
         {
           "name": "--destination",
@@ -6258,7 +6801,8 @@
           "shortcut": "-d",
           "value": "required",
           "multiple": false,
-          "description": "Destination to store the exported archive. Default: current working directory."
+          "description": "Destination to store the exported archive. Default: current working directory.",
+          "default": null
         },
         {
           "name": "--addon-id",
@@ -6266,7 +6810,8 @@
           "shortcut": "-a",
           "value": "required",
           "multiple": false,
-          "description": "If specified, only templates and properties of the specified style will be exported."
+          "description": "If specified, only templates and properties of the specified style will be exported.",
+          "default": null
         },
         {
           "name": "--independent",
@@ -6274,7 +6819,8 @@
           "shortcut": "-i",
           "value": "required",
           "multiple": false,
-          "description": "If selected, any customizations in parent styles will be included as if they were made in this style."
+          "description": "If selected, any customizations in parent styles will be included as if they were made in this style.",
+          "default": null
         }
       ]
     },
@@ -6293,7 +6839,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Path to valid style archive (Zip)."
+          "description": "Path to valid style archive (Zip).",
+          "default": null
         },
         {
           "name": "--target",
@@ -6301,7 +6848,8 @@
           "shortcut": "-t",
           "value": "required",
           "multiple": false,
-          "description": "Import the style as a child or overwrite an existing style."
+          "description": "Import the style as a child or overwrite an existing style.",
+          "default": "child"
         },
         {
           "name": "--parent-style-id",
@@ -6309,7 +6857,8 @@
           "shortcut": "-p",
           "value": "required",
           "multiple": false,
-          "description": "Import as a child of the specified style. Set to 0 for \"No parent\"."
+          "description": "Import as a child of the specified style. Set to 0 for \"No parent\".",
+          "default": "0"
         },
         {
           "name": "--overwrite-style-id",
@@ -6317,7 +6866,8 @@
           "shortcut": "-o",
           "value": "required",
           "multiple": false,
-          "description": "Import and overwrite the specified style."
+          "description": "Import and overwrite the specified style.",
+          "default": null
         },
         {
           "name": "--force",
@@ -6325,7 +6875,8 @@
           "shortcut": "-f",
           "value": "none",
           "multiple": false,
-          "description": "Skip import checks."
+          "description": "Skip import checks.",
+          "default": null
         }
       ]
     },
@@ -6344,7 +6895,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "If set (and not already configured), the question to opt into anonymous server statistics collection will be skipped."
+          "description": "If set (and not already configured), the question to opt into anonymous server statistics collection will be skipped.",
+          "default": null
         }
       ]
     },
@@ -6363,7 +6915,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6371,7 +6924,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -6379,7 +6933,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -6398,7 +6953,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6406,7 +6962,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -6414,7 +6971,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -6433,7 +6991,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6441,7 +7000,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -6449,7 +7009,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -6468,7 +7029,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6476,7 +7038,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -6484,7 +7047,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -6503,7 +7067,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6511,7 +7076,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -6519,7 +7085,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -6538,7 +7105,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6546,7 +7114,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 1000."
+          "description": "Batch size for this job. Default: 1000.",
+          "default": "1000"
         },
         {
           "name": "--types",
@@ -6554,7 +7123,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types."
+          "description": "Comma-separated list of metadata types to rebuild. Supported: quotes, attachments, embeds, images, unfurls. Default: all supported types.",
+          "default": null
         },
         {
           "name": "--resume",
@@ -6562,7 +7132,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning."
+          "description": "Resume an existing pending job instead of starting a new one. Without this flag, re-running the command discards any prior progress and restarts from the beginning.",
+          "default": null
         }
       ]
     },
@@ -6581,7 +7152,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6589,7 +7161,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -6597,7 +7170,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -6616,7 +7190,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6624,7 +7199,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -6632,7 +7208,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     },
@@ -6651,7 +7228,8 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "Enable query logger for this job. true / false Default: false"
+          "description": "Enable query logger for this job. true / false Default: false",
+          "default": "false"
         },
         {
           "name": "--batch",
@@ -6659,7 +7237,8 @@
           "shortcut": "-b",
           "value": "required",
           "multiple": false,
-          "description": "Batch size for this job. Default: 500."
+          "description": "Batch size for this job. Default: 500.",
+          "default": "500"
         },
         {
           "name": "--resume",
@@ -6667,7 +7246,8 @@
           "shortcut": null,
           "value": "none",
           "multiple": false,
-          "description": null
+          "description": null,
+          "default": null
         }
       ]
     }

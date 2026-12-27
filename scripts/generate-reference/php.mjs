@@ -65,12 +65,57 @@ export function splitTopLevel(code, separator) {
 }
 
 /**
+ * @param {string} body A method's body, without comments.
+ * @returns {string} The body without the contents of its blocks: what runs
+ * whatever its conditions are.
+ */
+export function withoutBlocks(body) {
+  const token = new RegExp(`${STRING}|\\{`, "g");
+  let result = "";
+  let start = 0;
+
+  for (let match = token.exec(body); match; match = token.exec(body)) {
+    if (match[0] === "{") {
+      result += `${body.slice(start, match.index)};`;
+      start = closing(body, match.index) + 1;
+      token.lastIndex = start;
+    }
+  }
+  return result + body.slice(start);
+}
+
+/**
+ * @param {string} source The contents of a PHP file.
+ * @param {string} method
+ * @returns {string[] | null} The method's parameters as written, or `null` if
+ * the file doesn't declare it. A last `...` stands for the arguments a method
+ * reads with `func_get_args()`. PHP ignores the case of method names.
+ */
+export function methodParameters(source, method) {
+  const code = stripComments(source);
+  const found = new RegExp(`\\bfunction\\s+${method}\\s*\\(`, "i").exec(code);
+  if (!found) {
+    return null;
+  }
+  const open = found.index + found[0].length - 1;
+  const close = closing(code, open);
+  const parameters = splitTopLevel(code.slice(open + 1, close), ",");
+  const start = close + code.slice(close).search(/[{;]/);
+  const body =
+    code[start] === "{" ? code.slice(start, closing(code, start)) : "";
+
+  return body.includes("func_get_args(") ? [...parameters, "..."] : parameters;
+}
+
+/**
  * @typedef {object} PhpClass
  * @property {string} name Fully qualified.
  * @property {string | null} parent Fully qualified.
  * @property {boolean} isAbstract
  * @property {Map<string, string>} methods Bodies by method name.
  * @property {Map<string, string>} constants Expressions by constant name.
+ * @property {Map<string, string>} properties Default expressions by property
+ * name, without the `$`.
  */
 
 /**
@@ -121,8 +166,20 @@ export function parseClass(source) {
     ].map(([, name, value]) => [name, value]),
   );
 
+  const properties = new Map(
+    [
+      ...code.matchAll(
+        new RegExp(
+          `\\b(?:public|protected|private)\\s+(?:static\\s+)?(?:[?\\w\\\\|]+\\s+)?\\$(\\w+)\\s*=\\s*((?:${STRING}|[^;'"])+);`,
+          "g",
+        ),
+      ),
+    ].map(([, name, value]) => [name, value]),
+  );
+
   return {
     constants,
+    properties,
     name: `${namespace}\\${shortName}`,
     parent: parent ? qualify(parent) : null,
     isAbstract: Boolean(abstract),

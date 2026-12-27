@@ -16,6 +16,8 @@ export function extract(source, addOns) {
         nativeId: `${text(row.route_type)}:${path}`,
         title: path,
         description: null,
+        // What follows the prefix, such as `:int<node_id,title>/`
+        format: text(row.format) || null,
       };
     }),
   );

@@ -4,6 +4,7 @@ description: Search the payment provider log to see what your board received fro
 type: how-to
 covers:
   - acp-task:XF:look-up-a-payment
+  - acp-navigation:XF:paymentProviderLog
   - route:XF:admin:logs/payment-provider
 replaces: []
 verified: "2.3.15@0d08fab"

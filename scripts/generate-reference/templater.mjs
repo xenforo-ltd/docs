@@ -1,9 +1,20 @@
 // The functions and filters a template can call: those the templater and the
 // compiler define, and those add-ons register as the templater is set up.
-import { methodDescription, parseClass, propertyPairs } from "./php.mjs";
+import {
+  methodDescription,
+  methodParameters,
+  parseClass,
+  propertyPairs,
+} from "./php.mjs";
 import { readRows, text } from "./xml.mjs";
 
 const TEMPLATE = "XF\\Template";
+
+/**
+ * How many of a handler's parameters XenForo fills in: the templater and the
+ * escape flag, and a filter's value.
+ */
+const FILLED_IN = { Function: 2, Filter: 3 };
 
 /**
  * @param {string} name A fully qualified class name.
@@ -55,6 +66,7 @@ function handler(source, addOn, nativeId, owner, method) {
     title: nativeId,
     description: methodDescription(source.read(classFile(owner)) ?? "", method),
     method: `${owner}::${method}`,
+    parameters: methodParameters(source.read(classFile(owner)) ?? "", method),
     callable: hasMethod(source, owner, method),
   };
 }
@@ -122,12 +134,17 @@ export function templaterHandlers(source, addOns, type) {
   return {
     items: all
       .filter((item) => item.callable)
-      .map(({ addOn, nativeId, title, description, method }) => ({
+      .map(({ addOn, nativeId, title, description, method, parameters }) => ({
         addOn,
         nativeId,
         title,
         description,
         method,
+        // What a template passes, after the parameters XenForo fills in. A
+        // compiled function reads its arguments itself.
+        arguments: method.startsWith(`${TEMPLATE}\\Compiler\\`)
+          ? null
+          : (parameters?.slice(FILLED_IN[type]) ?? null),
       })),
     // Registrations XenForo could not call: there is no such method.
     unresolved: all

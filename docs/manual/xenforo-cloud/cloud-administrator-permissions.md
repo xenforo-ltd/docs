@@ -4,7 +4,6 @@ description: "The permissions Cloud: Access file manager and Cloud: Manage backu
 type: explanation
 covers:
   - concept:XF:cloud-admin-permissions
-  - acp-navigation:XF:admins
 replaces: []
 verified: "2.3.15@0d08fab"
 sidebar_position: 6

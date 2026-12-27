@@ -10,6 +10,7 @@ covers:
   - acp-navigation:XF:content
   - acp-navigation:XF:groupsAndPermissions
   - acp-navigation:XF:logs
+  - acp-navigation:XF:setup
   - acp-navigation:XF:tools
   - acp-navigation:XF:users
 replaces:

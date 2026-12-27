@@ -4,7 +4,6 @@ description: Label a resource with one of its category's prefixes and read the p
 type: how-to
 covers:
   - feature:XFRM:prefix-resource
-  - acp-navigation:XFRM:xfrmPrefixes
 replaces: []
 sidebar_position: 6
 ---

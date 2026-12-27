@@ -10,7 +10,8 @@
       "newSince2314": false,
       "group": "avatar",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 485
     },
     {
       "id": "permission:XF:bookmark.create",
@@ -21,7 +22,8 @@
       "newSince2314": false,
       "group": "bookmark",
       "interfaceGroup": "bookmarkPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:bookmark.view",
@@ -32,7 +34,8 @@
       "newSince2314": false,
       "group": "bookmark",
       "interfaceGroup": "bookmarkPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:conversation.alwaysInvite",
@@ -43,7 +46,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:conversation.editAnyMessage",
@@ -54,7 +58,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:conversation.editOwnMessage",
@@ -65,7 +70,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XF:conversation.editOwnMessageTimeLimit",
@@ -76,7 +82,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationPermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 50
     },
     {
       "id": "permission:XF:conversation.maxRecipients",
@@ -87,7 +94,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationPermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 100
     },
     {
       "id": "permission:XF:conversation.react",
@@ -98,7 +106,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:conversation.receive",
@@ -109,7 +118,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 12
     },
     {
       "id": "permission:XF:conversation.start",
@@ -120,7 +130,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:conversation.uploadAttachment",
@@ -131,7 +142,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XF:conversation.uploadVideo",
@@ -142,7 +154,8 @@
       "newSince2314": false,
       "group": "conversation",
       "interfaceGroup": "conversationPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 31
     },
     {
       "id": "permission:XF:forum.approveUnapprove",
@@ -153,7 +166,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 330
     },
     {
       "id": "permission:XF:forum.contentVote",
@@ -164,7 +178,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 6
     },
     {
       "id": "permission:XF:forum.deleteAnyPost",
@@ -175,7 +190,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 210
     },
     {
       "id": "permission:XF:forum.deleteAnyThread",
@@ -186,7 +202,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XF:forum.deleteOwnPost",
@@ -197,7 +214,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:forum.deleteOwnThread",
@@ -208,7 +226,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 28
     },
     {
       "id": "permission:XF:forum.editAnyPost",
@@ -219,7 +238,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 200
     },
     {
       "id": "permission:XF:forum.editOwnPost",
@@ -230,7 +250,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:forum.editOwnPostTimeLimit",
@@ -241,7 +262,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 21
     },
     {
       "id": "permission:XF:forum.editOwnThreadTitle",
@@ -252,7 +274,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 25
     },
     {
       "id": "permission:XF:forum.featureUnfeatureThread",
@@ -263,7 +286,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 22
     },
     {
       "id": "permission:XF:forum.hardDeleteAnyPost",
@@ -274,7 +298,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 215
     },
     {
       "id": "permission:XF:forum.hardDeleteAnyThread",
@@ -285,7 +310,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 55
     },
     {
       "id": "permission:XF:forum.inlineMod",
@@ -296,7 +322,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 1
     },
     {
       "id": "permission:XF:forum.lockUnlockThread",
@@ -307,7 +334,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:forum.manageAnyTag",
@@ -318,7 +346,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 225
     },
     {
       "id": "permission:XF:forum.manageAnyThread",
@@ -329,7 +358,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XF:forum.manageIndexing",
@@ -340,7 +370,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 350
     },
     {
       "id": "permission:XF:forum.manageOthersTagsOwnThread",
@@ -351,7 +382,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 42
     },
     {
       "id": "permission:XF:forum.markSolution",
@@ -362,7 +394,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 7
     },
     {
       "id": "permission:XF:forum.markSolutionAnyThread",
@@ -373,7 +406,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 340
     },
     {
       "id": "permission:XF:forum.postReply",
@@ -384,7 +418,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:forum.postThread",
@@ -395,7 +430,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 9
     },
     {
       "id": "permission:XF:forum.react",
@@ -406,7 +442,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 5
     },
     {
       "id": "permission:XF:forum.stickUnstickThread",
@@ -417,7 +454,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:forum.tagAnyThread",
@@ -428,7 +466,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 41
     },
     {
       "id": "permission:XF:forum.tagOwnThread",
@@ -439,7 +478,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XF:forum.threadReplyBan",
@@ -450,7 +490,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XF:forum.undelete",
@@ -461,7 +502,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 320
     },
     {
       "id": "permission:XF:forum.uploadAttachment",
@@ -472,7 +514,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 31
     },
     {
       "id": "permission:XF:forum.uploadVideo",
@@ -483,7 +526,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 32
     },
     {
       "id": "permission:XF:forum.viewAttachment",
@@ -494,7 +538,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XF:forum.viewContent",
@@ -505,7 +550,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 2
     },
     {
       "id": "permission:XF:forum.viewDeleted",
@@ -516,7 +562,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 300
     },
     {
       "id": "permission:XF:forum.viewModerated",
@@ -527,7 +574,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 310
     },
     {
       "id": "permission:XF:forum.viewOthers",
@@ -538,7 +586,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 1
     },
     {
       "id": "permission:XF:forum.votePoll",
@@ -549,7 +598,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XF:forum.warn",
@@ -560,7 +610,8 @@
       "newSince2314": false,
       "group": "forum",
       "interfaceGroup": "forumModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 220
     },
     {
       "id": "permission:XF:general.approveRejectUser",
@@ -571,7 +622,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 140
     },
     {
       "id": "permission:XF:general.approveUsernameChange",
@@ -582,7 +634,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 141
     },
     {
       "id": "permission:XF:general.banUser",
@@ -593,7 +646,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 150
     },
     {
       "id": "permission:XF:general.bypassFloodCheck",
@@ -604,7 +658,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10000
     },
     {
       "id": "permission:XF:general.bypassNofollowLinks",
@@ -615,7 +670,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 11100
     },
     {
       "id": "permission:XF:general.bypassSpamCheck",
@@ -626,7 +682,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 11000
     },
     {
       "id": "permission:XF:general.bypassUserPrivacy",
@@ -637,7 +694,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XF:general.bypassUserTagLimit",
@@ -648,7 +706,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 106
     },
     {
       "id": "permission:XF:general.changeUsername",
@@ -659,7 +718,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 600
     },
     {
       "id": "permission:XF:general.changeUsernameNoApproval",
@@ -670,7 +730,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 620
     },
     {
       "id": "permission:XF:general.cleanSpam",
@@ -681,7 +742,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XF:general.createTag",
@@ -692,7 +754,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 105
     },
     {
       "id": "permission:XF:general.editBasicProfile",
@@ -703,7 +766,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 130
     },
     {
       "id": "permission:XF:general.editCustomTitle",
@@ -714,7 +778,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 500
     },
     {
       "id": "permission:XF:general.editProfile",
@@ -725,7 +790,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 495
     },
     {
       "id": "permission:XF:general.editSignature",
@@ -736,7 +802,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 1
     },
     {
       "id": "permission:XF:general.manageWarning",
@@ -747,7 +814,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 125
     },
     {
       "id": "permission:XF:general.maxMentionedUsers",
@@ -758,7 +826,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 100
     },
     {
       "id": "permission:XF:general.report",
@@ -769,7 +838,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 12000
     },
     {
       "id": "permission:XF:general.requireTfa",
@@ -780,7 +850,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 510
     },
     {
       "id": "permission:XF:general.search",
@@ -791,7 +862,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XF:general.submitWithoutApproval",
@@ -802,7 +874,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 9000
     },
     {
       "id": "permission:XF:general.useContactForm",
@@ -813,7 +886,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 13000
     },
     {
       "id": "permission:XF:general.usePush",
@@ -824,7 +898,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XF:general.view",
@@ -835,7 +910,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 1
     },
     {
       "id": "permission:XF:general.viewIps",
@@ -846,7 +922,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:general.viewMemberList",
@@ -857,7 +934,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 45
     },
     {
       "id": "permission:XF:general.viewNode",
@@ -868,7 +946,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 2
     },
     {
       "id": "permission:XF:general.viewProfile",
@@ -879,7 +958,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XF:general.viewWarning",
@@ -890,7 +970,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 110
     },
     {
       "id": "permission:XF:general.warn",
@@ -901,7 +982,8 @@
       "newSince2314": false,
       "group": "general",
       "interfaceGroup": "generalModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 120
     },
     {
       "id": "permission:XF:profileBanner.allowed",
@@ -912,7 +994,8 @@
       "newSince2314": false,
       "group": "profileBanner",
       "interfaceGroup": "generalPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 490
     },
     {
       "id": "permission:XF:profilePost.approveUnapprove",
@@ -923,7 +1006,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 130
     },
     {
       "id": "permission:XF:profilePost.comment",
@@ -934,7 +1018,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 32
     },
     {
       "id": "permission:XF:profilePost.deleteAny",
@@ -945,7 +1030,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:profilePost.deleteOwn",
@@ -956,7 +1042,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 35
     },
     {
       "id": "permission:XF:profilePost.editAny",
@@ -967,7 +1054,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:profilePost.editOwn",
@@ -978,7 +1066,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XF:profilePost.hardDeleteAny",
@@ -989,7 +1078,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 25
     },
     {
       "id": "permission:XF:profilePost.inlineMod",
@@ -1000,7 +1090,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 1
     },
     {
       "id": "permission:XF:profilePost.manageOwn",
@@ -1011,7 +1102,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:profilePost.post",
@@ -1022,7 +1114,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XF:profilePost.react",
@@ -1033,7 +1126,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 15
     },
     {
       "id": "permission:XF:profilePost.undelete",
@@ -1044,7 +1138,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 120
     },
     {
       "id": "permission:XF:profilePost.uploadAttachment",
@@ -1055,7 +1150,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 51
     },
     {
       "id": "permission:XF:profilePost.uploadVideo",
@@ -1066,7 +1162,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 52
     },
     {
       "id": "permission:XF:profilePost.view",
@@ -1077,7 +1174,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:profilePost.viewAttachment",
@@ -1088,7 +1186,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XF:profilePost.viewDeleted",
@@ -1099,7 +1198,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XF:profilePost.viewModerated",
@@ -1110,7 +1210,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 110
     },
     {
       "id": "permission:XF:profilePost.warn",
@@ -1121,7 +1222,8 @@
       "newSince2314": false,
       "group": "profilePost",
       "interfaceGroup": "profilePostModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XF:signature.align",
@@ -1132,7 +1234,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XF:signature.basicText",
@@ -1143,7 +1246,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XF:signature.block",
@@ -1154,7 +1258,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 70
     },
     {
       "id": "permission:XF:signature.extendedText",
@@ -1165,7 +1270,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XF:signature.image",
@@ -1176,7 +1282,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XF:signature.link",
@@ -1187,7 +1294,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XF:signature.list",
@@ -1198,7 +1306,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XF:signature.maxImages",
@@ -1209,7 +1318,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 110
     },
     {
       "id": "permission:XF:signature.maxLines",
@@ -1220,7 +1330,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 105
     },
     {
       "id": "permission:XF:signature.maxLinks",
@@ -1231,7 +1342,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 105
     },
     {
       "id": "permission:XF:signature.maxPrintable",
@@ -1242,7 +1354,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 100
     },
     {
       "id": "permission:XF:signature.maxSmilies",
@@ -1253,7 +1366,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 120
     },
     {
       "id": "permission:XF:signature.maxTextSize",
@@ -1264,7 +1378,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 130
     },
     {
       "id": "permission:XF:signature.media",
@@ -1275,7 +1390,8 @@
       "newSince2314": false,
       "group": "signature",
       "interfaceGroup": "signaturePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFMG:xfmg.add",
@@ -1286,7 +1402,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.addAudio",
@@ -1297,7 +1414,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.addComment",
@@ -1308,7 +1426,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgComment",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.addEmbed",
@@ -1319,7 +1438,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFMG:xfmg.addImage",
@@ -1330,7 +1450,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.addNoteAny",
@@ -1341,7 +1462,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNote",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.addNoteOwn",
@@ -1352,7 +1474,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNote",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.addVideo",
@@ -1363,7 +1486,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.addWithoutApproval",
@@ -1374,7 +1498,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.addWithoutWatermark",
@@ -1385,7 +1510,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 130
     },
     {
       "id": "permission:XFMG:xfmg.approveUnapprove",
@@ -1396,7 +1522,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.approveUnapproveAlbum",
@@ -1407,7 +1534,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.approveUnapproveComment",
@@ -1418,7 +1546,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.bypassPrivacy",
@@ -1429,7 +1558,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 1
     },
     {
       "id": "permission:XFMG:xfmg.changePrivacyAnyAlbum",
@@ -1440,7 +1570,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 90
     },
     {
       "id": "permission:XFMG:xfmg.changePrivacyOwnAlbum",
@@ -1451,7 +1582,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XFMG:xfmg.createAlbum",
@@ -1462,7 +1594,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFMG:xfmg.deleteAny",
@@ -1473,7 +1606,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFMG:xfmg.deleteAnyAlbum",
@@ -1484,7 +1618,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFMG:xfmg.deleteAnyComment",
@@ -1495,7 +1630,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFMG:xfmg.deleteAnyNote",
@@ -1506,7 +1642,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNoteModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.deleteComment",
@@ -1517,7 +1654,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgComment",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.deleteOwn",
@@ -1528,7 +1666,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.deleteOwnAlbum",
@@ -1539,7 +1678,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFMG:xfmg.deleteOwnNote",
@@ -1550,7 +1690,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNote",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFMG:xfmg.deleteTagSelf",
@@ -1561,7 +1702,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNote",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFMG:xfmg.editAny",
@@ -1572,7 +1714,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 70
     },
     {
       "id": "permission:XFMG:xfmg.editAnyAlbum",
@@ -1583,7 +1726,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 70
     },
     {
       "id": "permission:XFMG:xfmg.editAnyComment",
@@ -1594,7 +1738,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 70
     },
     {
       "id": "permission:XFMG:xfmg.editComment",
@@ -1605,7 +1750,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgComment",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.editNoteAny",
@@ -1616,7 +1762,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNoteModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.editOwn",
@@ -1627,7 +1774,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFMG:xfmg.editOwnAlbum",
@@ -1638,7 +1786,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 70
     },
     {
       "id": "permission:XFMG:xfmg.editOwnAlbumTimeLimit",
@@ -1649,7 +1798,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 80
     },
     {
       "id": "permission:XFMG:xfmg.editOwnCommentTimeLimit",
@@ -1660,7 +1810,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgComment",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFMG:xfmg.editOwnMediaTimeLimit",
@@ -1671,7 +1822,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFMG:xfmg.featureUnfeature",
@@ -1682,7 +1834,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 21
     },
     {
       "id": "permission:XFMG:xfmg.hardDeleteAny",
@@ -1693,7 +1846,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFMG:xfmg.hardDeleteAnyAlbum",
@@ -1704,7 +1858,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFMG:xfmg.hardDeleteAnyComment",
@@ -1715,7 +1870,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFMG:xfmg.inlineMod",
@@ -1726,7 +1882,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 5
     },
     {
       "id": "permission:XFMG:xfmg.inlineModAlbum",
@@ -1737,7 +1894,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 5
     },
     {
       "id": "permission:XFMG:xfmg.inlineModComment",
@@ -1748,7 +1906,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 5
     },
     {
       "id": "permission:XFMG:xfmg.manageAnyTag",
@@ -1759,7 +1918,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 90
     },
     {
       "id": "permission:XFMG:xfmg.manageOthersTagsOwnMedia",
@@ -1770,7 +1930,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 120
     },
     {
       "id": "permission:XFMG:xfmg.maxFileSize",
@@ -1781,7 +1942,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgUploadQuotas",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.maxImageHeight",
@@ -1792,7 +1954,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgUploadQuotas",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.maxImageWidth",
@@ -1803,7 +1966,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgUploadQuotas",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.moveAny",
@@ -1814,7 +1978,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 80
     },
     {
       "id": "permission:XFMG:xfmg.moveAnyAlbum",
@@ -1825,7 +1990,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 80
     },
     {
       "id": "permission:XFMG:xfmg.moveOwn",
@@ -1836,7 +2002,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 70
     },
     {
       "id": "permission:XFMG:xfmg.moveOwnAlbum",
@@ -1847,7 +2014,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 90
     },
     {
       "id": "permission:XFMG:xfmg.rate",
@@ -1858,7 +2026,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 90
     },
     {
       "id": "permission:XFMG:xfmg.rateAlbum",
@@ -1869,7 +2038,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 120
     },
     {
       "id": "permission:XFMG:xfmg.react",
@@ -1880,7 +2050,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 80
     },
     {
       "id": "permission:XFMG:xfmg.reactAlbum",
@@ -1891,7 +2062,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbum",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 110
     },
     {
       "id": "permission:XFMG:xfmg.reactComment",
@@ -1902,7 +2074,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgComment",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFMG:xfmg.tagAnyMedia",
@@ -1913,7 +2086,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 110
     },
     {
       "id": "permission:XFMG:xfmg.tagOwnMedia",
@@ -1924,7 +2098,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XFMG:xfmg.tagSelf",
@@ -1935,7 +2110,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNote",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.tagWithoutApproval",
@@ -1946,7 +2122,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNoteModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFMG:xfmg.undelete",
@@ -1957,7 +2134,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.undeleteAlbum",
@@ -1968,7 +2146,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.undeleteComment",
@@ -1979,7 +2158,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFMG:xfmg.view",
@@ -1990,7 +2170,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFMG:xfmg.viewComments",
@@ -2001,7 +2182,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgComment",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFMG:xfmg.viewDeleted",
@@ -2012,7 +2194,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFMG:xfmg.viewDeletedAlbums",
@@ -2023,7 +2206,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFMG:xfmg.viewDeletedComments",
@@ -2034,7 +2218,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFMG:xfmg.viewModerated",
@@ -2045,7 +2230,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.viewModeratedAlbums",
@@ -2056,7 +2242,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.viewModeratedComments",
@@ -2067,7 +2254,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFMG:xfmg.viewNote",
@@ -2078,7 +2266,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNote",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFMG:xfmg.viewPendingNote",
@@ -2089,7 +2278,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgNoteModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFMG:xfmg.warn",
@@ -2100,7 +2290,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XFMG:xfmg.warnAlbum",
@@ -2111,7 +2302,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgAlbumModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XFMG:xfmg.warnComment",
@@ -2122,7 +2314,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgCommentModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 80
     },
     {
       "id": "permission:XFMG:xfmg.watermarkAny",
@@ -2133,7 +2326,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMediaModerator",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 110
     },
     {
       "id": "permission:XFMG:xfmg.watermarkOwn",
@@ -2144,7 +2338,8 @@
       "newSince2314": false,
       "group": "xfmg",
       "interfaceGroup": "xfmgMedia",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 140
     },
     {
       "id": "permission:XFMG:xfmgStorage.maxAllowedStorage",
@@ -2155,7 +2350,8 @@
       "newSince2314": false,
       "group": "xfmgStorage",
       "interfaceGroup": "xfmgUploadQuotas",
-      "type": "integer"
+      "type": "integer",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFRM:resource.add",
@@ -2166,7 +2362,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFRM:resource.approveUnapprove",
@@ -2177,7 +2374,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 70
     },
     {
       "id": "permission:XFRM:resource.contentVote",
@@ -2188,7 +2386,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 55
     },
     {
       "id": "permission:XFRM:resource.deleteAny",
@@ -2199,7 +2398,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFRM:resource.deleteAnyReview",
@@ -2210,7 +2410,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFRM:resource.deleteOwn",
@@ -2221,7 +2422,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 100
     },
     {
       "id": "permission:XFRM:resource.download",
@@ -2232,7 +2434,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 30
     },
     {
       "id": "permission:XFRM:resource.editAny",
@@ -2243,7 +2446,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFRM:resource.featureUnfeature",
@@ -2254,7 +2458,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 80
     },
     {
       "id": "permission:XFRM:resource.hardDeleteAny",
@@ -2265,7 +2470,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFRM:resource.inlineMod",
@@ -2276,7 +2482,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 1
     },
     {
       "id": "permission:XFRM:resource.manageAnyTag",
@@ -2287,7 +2494,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFRM:resource.manageOthersTagsOwnRes",
@@ -2298,7 +2506,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 87
     },
     {
       "id": "permission:XFRM:resource.manageOwnTeam",
@@ -2309,7 +2518,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 110
     },
     {
       "id": "permission:XFRM:resource.rate",
@@ -2320,7 +2530,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 50
     },
     {
       "id": "permission:XFRM:resource.react",
@@ -2331,7 +2542,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 40
     },
     {
       "id": "permission:XFRM:resource.reassign",
@@ -2342,7 +2554,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 45
     },
     {
       "id": "permission:XFRM:resource.reviewReply",
@@ -2353,7 +2566,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 90
     },
     {
       "id": "permission:XFRM:resource.tagAnyResource",
@@ -2364,7 +2578,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 86
     },
     {
       "id": "permission:XFRM:resource.tagOwnResource",
@@ -2375,7 +2590,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 85
     },
     {
       "id": "permission:XFRM:resource.undelete",
@@ -2386,7 +2602,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 15
     },
     {
       "id": "permission:XFRM:resource.updateOwn",
@@ -2397,7 +2614,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 80
     },
     {
       "id": "permission:XFRM:resource.uploadUpdateAttach",
@@ -2408,7 +2626,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 70
     },
     {
       "id": "permission:XFRM:resource.uploadUpdateVideo",
@@ -2419,7 +2638,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 71
     },
     {
       "id": "permission:XFRM:resource.view",
@@ -2430,7 +2650,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 10
     },
     {
       "id": "permission:XFRM:resource.viewDeleted",
@@ -2441,7 +2662,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 5
     },
     {
       "id": "permission:XFRM:resource.viewModerated",
@@ -2452,7 +2674,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 60
     },
     {
       "id": "permission:XFRM:resource.viewUpdateAttach",
@@ -2463,7 +2686,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourcePermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 20
     },
     {
       "id": "permission:XFRM:resource.warn",
@@ -2474,7 +2698,8 @@
       "newSince2314": false,
       "group": "resource",
       "interfaceGroup": "resourceModeratorPermissions",
-      "type": "flag"
+      "type": "flag",
+      "displayOrder": 90
     }
   ],
   "missingPhrases": [],

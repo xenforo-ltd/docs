@@ -4,7 +4,6 @@ description: Let XenForo read bounce and unsubscribe mailboxes, so it stops emai
 type: how-to
 covers:
   - acp-task:XF:setup-bounce-handling
-  - acp-navigation:XF:emailBounceLog
 replaces: []
 verified: "2.3.15@0d08fab"
 sidebar_position: 5

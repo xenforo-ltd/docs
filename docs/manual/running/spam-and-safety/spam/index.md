@@ -5,8 +5,6 @@ type: explanation
 covers:
   - concept:XF:spam-management
   - concept:XF:spam-cleaner-limits
-  - acp-navigation:XF:spamCleanerLog
-  - acp-navigation:XF:spamTriggerLog
 replaces:
   - /manual/configuration/spam
 sidebar_position: 1

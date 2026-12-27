@@ -4,6 +4,7 @@ description: See what changed, download older versions and compare download coun
 type: how-to
 covers:
   - feature:XFRM:read-updates-and-history
+  - route:XFRM:public:resources/update
 replaces: []
 sidebar_position: 9
 ---

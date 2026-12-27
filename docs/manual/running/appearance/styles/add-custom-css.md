@@ -4,7 +4,6 @@ description: Put your own CSS and LESS in the extra.less template so it survives
 type: how-to
 covers:
   - acp-task:XF:add-custom-css
-  - acp-navigation:XF:templates
 replaces: []
 sidebar_position: 7
 ---

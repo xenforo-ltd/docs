@@ -110,7 +110,7 @@
       "path": "docs/manual/installing/install/server-requirements.md",
       "url": "/manual/installing/install/server-requirements",
       "title": "Server requirements",
-      "description": "The PHP version, PHP extensions, database and file permissions XenForo 2.3 needs, and the optional extras that add features.",
+      "description": "The PHP version, PHP extensions, database and folder permissions XenForo 2.3 needs, and the optional extras that add features.",
       "type": "reference",
       "section": "installing/install",
       "covers": [
@@ -147,7 +147,7 @@
       "path": "docs/manual/installing/install/check-server-environment.md",
       "url": "/manual/installing/install/check-server-environment",
       "title": "Check your server environment",
-      "description": "Read the server environment report and PHP information.",
+      "description": "Read the server environment report on the dashboard to see your PHP and database versions, PHP limits and optional extensions.",
       "type": "how-to",
       "section": "installing/install",
       "covers": [
@@ -160,7 +160,7 @@
       "path": "docs/manual/installing/install/install-in-browser.md",
       "url": "/manual/installing/install/install-in-browser",
       "title": "Install XenForo in your browser",
-      "description": "Upload the files, create config.php and run the web installer.",
+      "description": "Upload XenForo to your server, connect it to a database and create your administrator account with the web installer.",
       "type": "how-to",
       "section": "installing/install",
       "covers": [
@@ -175,7 +175,7 @@
       "path": "docs/manual/installing/install/install-from-command-line.md",
       "url": "/manual/installing/install/install-from-command-line",
       "title": "Install XenForo from the command line",
-      "description": "Run the installer with xf:install.",
+      "description": "Create config.php and run the xf:install command to install a new XenForo board from a terminal on your server.",
       "type": "how-to",
       "section": "installing/install",
       "covers": [
@@ -216,7 +216,7 @@
       "path": "docs/manual/installing/upgrade/upgrade-with-one-click.md",
       "url": "/manual/installing/upgrade/upgrade-with-one-click",
       "title": "Upgrade XenForo with one click",
-      "description": "Download and install a new version from the control panel.",
+      "description": "Have XenForo download a new version, replace its files and update your database from the admin control panel.",
       "type": "how-to",
       "section": "installing/upgrade",
       "covers": [
@@ -229,7 +229,7 @@
       "path": "docs/manual/installing/upgrade/upgrade-in-browser.md",
       "url": "/manual/installing/upgrade/upgrade-in-browser",
       "title": "Upgrade XenForo in your browser",
-      "description": "Upload the new files and run the upgrader at /install/.",
+      "description": "Upload a new version's files to your server, then update the database with the upgrader in your browser.",
       "type": "how-to",
       "section": "installing/upgrade",
       "covers": [
@@ -255,7 +255,7 @@
       "path": "docs/manual/installing/upgrade/clean-up-unused-files.md",
       "url": "/manual/installing/upgrade/clean-up-unused-files",
       "title": "Clean up unused files",
-      "description": "Delete files left over from older versions.",
+      "description": "Find and delete files on your server that your version of XenForo or an add-on no longer uses.",
       "type": "how-to",
       "section": "installing/upgrade",
       "covers": [
@@ -268,7 +268,7 @@
       "path": "docs/manual/installing/back-up-and-move/index.md",
       "url": "/manual/installing/back-up-and-move",
       "title": "Backups and moving your board",
-      "description": "Back up and restore a self-hosted board, move it to a new server or address, and make a test copy.",
+      "description": "Back up and restore a self-hosted board, move it to a new server or address, make a test copy, or switch from other forum software.",
       "type": "explanation",
       "section": "installing/back-up-and-move",
       "covers": [],
@@ -279,7 +279,7 @@
       "path": "docs/manual/installing/back-up-and-move/back-up.md",
       "url": "/manual/installing/back-up-and-move/back-up",
       "title": "Back up your board",
-      "description": "Save the database, data, internal_data and configuration so the board can be restored.",
+      "description": "Save your board's database and files, so that you can restore the board or move it to another server.",
       "type": "how-to",
       "section": "installing/back-up-and-move",
       "covers": [
@@ -292,7 +292,7 @@
       "path": "docs/manual/installing/back-up-and-move/restore.md",
       "url": "/manual/installing/back-up-and-move/restore",
       "title": "Restore your board from a backup",
-      "description": "Put back the database and files from a backup.",
+      "description": "Put back your board's database and files from a backup, and keep the current ones until you've checked the result.",
       "type": "how-to",
       "section": "installing/back-up-and-move",
       "covers": [
@@ -305,7 +305,7 @@
       "path": "docs/manual/installing/back-up-and-move/move-server.md",
       "url": "/manual/installing/back-up-and-move/move-server",
       "title": "Move your board to a new server",
-      "description": "Copy the files and database to a new server and point config.php at them.",
+      "description": "Copy the database and files to a new server, test the board there, then point your domain at it.",
       "type": "how-to",
       "section": "installing/back-up-and-move",
       "covers": [
@@ -317,7 +317,7 @@
     {
       "path": "docs/manual/installing/back-up-and-move/move-off-cloud.md",
       "url": "/manual/installing/back-up-and-move/move-off-cloud",
-      "title": "Move from Cloud to your own server",
+      "title": "Move off XenForo Cloud",
       "description": "Move a XenForo Cloud board, with its content and members, to a server you run yourself.",
       "type": "how-to",
       "section": "installing/back-up-and-move",
@@ -340,7 +340,7 @@
       "path": "docs/manual/installing/back-up-and-move/change-url.md",
       "url": "/manual/installing/back-up-and-move/change-url",
       "title": "Change your board's domain or folder",
-      "description": "Move the board to a new address and update the settings that depend on it.",
+      "description": "Move your board to a new address, update the settings that depend on it, and redirect visitors from the old one.",
       "type": "how-to",
       "section": "installing/back-up-and-move",
       "covers": [
@@ -353,7 +353,7 @@
       "path": "docs/manual/installing/back-up-and-move/create-a-test-copy.md",
       "url": "/manual/installing/back-up-and-move/create-a-test-copy",
       "title": "Create a test copy of your board",
-      "description": "Run a private copy of your board to rehearse upgrades and changes.",
+      "description": "Make a private copy of your board where you can rehearse upgrades and changes without affecting members.",
       "type": "how-to",
       "section": "installing/back-up-and-move",
       "covers": [
@@ -423,7 +423,7 @@
       "path": "docs/manual/installing/server/set-up-guest-page-caching.md",
       "url": "/manual/installing/server/set-up-guest-page-caching",
       "title": "Set up guest page caching",
-      "description": "Cache whole pages for guests.",
+      "description": "Show visitors who aren't logged in a stored copy of each page, so your server builds fewer pages.",
       "type": "how-to",
       "section": "installing/server",
       "covers": [
@@ -449,7 +449,7 @@
       "path": "docs/manual/installing/server/move-data-directories.md",
       "url": "/manual/installing/server/move-data-directories",
       "title": "Move the data and internal_data folders",
-      "description": "Keep public and private files in different locations on the server.",
+      "description": "Put your board's uploaded files on another disk, or keep private files out of reach of any web address.",
       "type": "how-to",
       "section": "installing/server",
       "covers": [
@@ -477,8 +477,7 @@
       "type": "how-to",
       "section": "installing/email",
       "covers": [
-        "acp-task:XF:setup-email",
-        "acp-navigation:XF:testOutboundEmail"
+        "acp-task:XF:setup-email"
       ],
       "replaces": [
         "/manual/configuration/email",
@@ -490,11 +489,12 @@
       "path": "docs/manual/installing/email/test-outbound-email.md",
       "url": "/manual/installing/email/test-outbound-email",
       "title": "Test outbound email",
-      "description": "Send a test message to check that outgoing email works, and see the transport's error if it doesn't.",
+      "description": "Send a test message from your board, and find the reason in the server error log if it fails.",
       "type": "how-to",
       "section": "installing/email",
       "covers": [
-        "acp-task:XF:test-outbound-email"
+        "acp-task:XF:test-outbound-email",
+        "acp-navigation:XF:testOutboundEmail"
       ],
       "replaces": [],
       "batch": "installing-05"
@@ -503,7 +503,7 @@
       "path": "docs/manual/installing/email/set-up-dkim.md",
       "url": "/manual/installing/email/set-up-dkim",
       "title": "Set up DKIM email authentication",
-      "description": "Sign outgoing email and add the DNS record.",
+      "description": "Sign your board's email so that receiving servers can check it came from your domain, and add the DNS record this needs.",
       "type": "how-to",
       "section": "installing/email",
       "covers": [
@@ -516,12 +516,11 @@
       "path": "docs/manual/installing/email/handle-bounced-email.md",
       "url": "/manual/installing/email/handle-bounced-email",
       "title": "Handle bounced and unsubscribe emails",
-      "description": "Set up the mailboxes for bounced and unsubscribe emails so that XenForo can process them.",
+      "description": "Let XenForo read bounce and unsubscribe mailboxes, so it stops emailing addresses that don't work and members who opt out.",
       "type": "how-to",
       "section": "installing/email",
       "covers": [
-        "acp-task:XF:setup-bounce-handling",
-        "acp-navigation:XF:emailBounceLog"
+        "acp-task:XF:setup-bounce-handling"
       ],
       "replaces": [],
       "batch": "installing-05"
@@ -530,7 +529,7 @@
       "path": "docs/manual/installing/maintenance/index.md",
       "url": "/manual/installing/maintenance",
       "title": "Server maintenance",
-      "description": "Convert the database to utf8mb4 or the search tables to InnoDB, and check the board's files against the release.",
+      "description": "Check that XenForo's files are intact, and convert older database tables so members can use emoji and sort searches by relevance.",
       "type": "explanation",
       "section": "installing/maintenance",
       "covers": [],
@@ -541,7 +540,7 @@
       "path": "docs/manual/installing/maintenance/check-file-health.md",
       "url": "/manual/installing/maintenance/check-file-health",
       "title": "Run a file health check",
-      "description": "Find files that are missing or have been changed.",
+      "description": "Compare the files of XenForo and its add-ons with the originals to find any that are missing or changed.",
       "type": "how-to",
       "section": "installing/maintenance",
       "covers": [
@@ -555,7 +554,7 @@
       "path": "docs/manual/installing/maintenance/convert-to-utf8mb4.md",
       "url": "/manual/installing/maintenance/convert-to-utf8mb4",
       "title": "Convert the database to utf8mb4",
-      "description": "Convert an existing board so it can store emoji and other four-byte characters.",
+      "description": "Convert an older board's database with xf:convert-utf8mb4, so members can use emoji and other four-byte characters.",
       "type": "how-to",
       "section": "installing/maintenance",
       "covers": [
@@ -570,7 +569,7 @@
       "path": "docs/manual/installing/maintenance/convert-search-to-innodb.md",
       "url": "/manual/installing/maintenance/convert-search-to-innodb",
       "title": "Convert the search tables to InnoDB",
-      "description": "Change the search tables to the InnoDB engine.",
+      "description": "Convert an older board's search table with xf:convert-search-innodb, so members can sort search results by relevance.",
       "type": "how-to",
       "section": "installing/maintenance",
       "covers": [
@@ -583,7 +582,7 @@
       "path": "docs/manual/installing/command-line/index.md",
       "url": "/manual/installing/command-line",
       "title": "The command line",
-      "description": "Run XenForo's command line tools to manage add-ons, run jobs and repair the database.",
+      "description": "What XenForo's command line tool is for, when to use it instead of the admin control panel, and guides to its main tasks.",
       "type": "explanation",
       "section": "installing/command-line",
       "covers": [],
@@ -594,7 +593,7 @@
       "path": "docs/manual/installing/command-line/use-the-command-line.md",
       "url": "/manual/installing/command-line/use-the-command-line",
       "title": "Use the command line tools",
-      "description": "Run cmd.php to administer XenForo from a terminal.",
+      "description": "Open a terminal on your server, run a XenForo command with cmd.php, and find other commands and their options.",
       "type": "how-to",
       "section": "installing/command-line",
       "covers": [
@@ -607,7 +606,7 @@
       "path": "docs/manual/installing/command-line/manage-add-ons.md",
       "url": "/manual/installing/command-line/manage-add-ons",
       "title": "Manage add-ons from the command line",
-      "description": "Install, upgrade, disable, rebuild and uninstall add-ons with cmd.php.",
+      "description": "List, install, upgrade, disable, enable, rebuild and uninstall add-ons from a terminal with cmd.php.",
       "type": "how-to",
       "section": "installing/command-line",
       "covers": [
@@ -620,7 +619,7 @@
       "path": "docs/manual/installing/command-line/repair-database.md",
       "url": "/manual/installing/command-line/repair-database",
       "title": "Repair missing database tables",
-      "description": "Recreate missing tables with xf:repair-db.",
+      "description": "Find database tables that are missing from your board, and recreate them empty with xf:repair-db.",
       "type": "how-to",
       "section": "installing/command-line",
       "covers": [
@@ -717,8 +716,7 @@
         "config:XF:fsadapters",
         "config:XF:chmodwritablevalue",
         "config:XF:javascripturl",
-        "config:XF:serviceworkerpath",
-        "acp-navigation:XF:pwa"
+        "config:XF:serviceworkerpath"
       ],
       "replaces": [],
       "batch": "installing-07"
@@ -745,7 +743,7 @@
       "url": "/manual/installing/config/security",
       "title": "Security settings in config.php",
       "sidebarLabel": "Security",
-      "description": "The config.php settings for cookies, password hashing, request forgery protection, framing and two-step verification.",
+      "description": "Change how XenForo handles cookies, passwords, framing by other sites and two-step verification, with the default for each setting.",
       "type": "reference",
       "section": "installing/config",
       "covers": [
@@ -767,7 +765,7 @@
       "url": "/manual/installing/config/outgoing-requests",
       "title": "Outgoing request settings in config.php",
       "sidebarLabel": "Outgoing requests",
-      "description": "The config.php settings for sending outgoing requests through a proxy, checking SSL certificates, and the image proxy URL.",
+      "description": "Send XenForo's outgoing requests through a proxy, control SSL certificate checks, and change the image and link proxy's URLs.",
       "type": "reference",
       "section": "installing/config",
       "covers": [
@@ -783,7 +781,7 @@
       "url": "/manual/installing/config/images-and-uploads",
       "title": "Image and upload settings in config.php",
       "sidebarLabel": "Images and uploads",
-      "description": "The config.php settings for the largest images XenForo processes, resize quality, and unposted attachments.",
+      "description": "Set the largest image XenForo processes, the quality of resized images, and how many unposted attachments a member can have.",
       "type": "reference",
       "section": "installing/config",
       "covers": [
@@ -800,7 +798,7 @@
       "url": "/manual/installing/config/add-ons-and-upgrades",
       "title": "Add-on and upgrade settings in config.php",
       "sidebarLabel": "Add-ons and upgrades",
-      "description": "The config.php settings for installing add-ons from archives, one-click upgrades, disabling add-ons and the command line user.",
+      "description": "Allow add-on uploads, turn off one-click upgrades or all add-on code, and choose the system user that command line tools run as.",
       "type": "reference",
       "section": "installing/config",
       "covers": [
@@ -818,7 +816,7 @@
       "url": "/manual/installing/config/performance",
       "title": "Performance settings in config.php",
       "sidebarLabel": "Performance",
-      "description": "The config.php settings for response compression, CSS loading, job run time, session activity and the upgrade status code.",
+      "description": "Adjust response compression, CSS loading, Cloudflare Rocket Loader, job run time, activity records and the \"unavailable\" status code.",
       "type": "reference",
       "section": "installing/config",
       "covers": [
@@ -839,17 +837,14 @@
       "url": "/manual/installing/config/admin-api-and-payments",
       "title": "Admin, API and payment settings in config.php",
       "sidebarLabel": "Admin, API and payments",
-      "description": "The config.php settings for the admin control panel's color, admin log length, the REST API and test payments.",
+      "description": "Recolor the admin control panel, choose how long the admin log is kept, turn off the REST API, and use test payments.",
       "type": "reference",
       "section": "installing/config",
       "covers": [
         "config:XF:admincolorhueshift",
         "config:XF:adminloglength",
         "config:XF:enableapi",
-        "config:XF:enablelivepayments",
-        "acp-navigation:XF:adminLog",
-        "acp-navigation:XF:apiKeys",
-        "acp-navigation:XF:paymentProfiles"
+        "config:XF:enablelivepayments"
       ],
       "replaces": [],
       "batch": "installing-08"
@@ -880,7 +875,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/sign-up.md",
       "url": "/manual/xenforo-cloud/subscription/sign-up",
       "title": "Sign up for XenForo Cloud",
-      "description": "Choose a plan, region and address and create a Cloud board.",
+      "description": "Choose a plan, location and address on xenforo.com, pay for the subscription and log in to your new Cloud board.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [
@@ -893,7 +888,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/move-a-board-to-cloud.md",
       "url": "/manual/xenforo-cloud/subscription/move-a-board-to-cloud",
       "title": "Move your board to XenForo Cloud",
-      "description": "Bring an existing self-hosted board, with its content and members, onto a XenForo Cloud subscription.",
+      "description": "Ask XenForo to move the board you already run, with its content and members, to its hosted service.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [],
@@ -904,7 +899,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/manage-your-subscription.md",
       "url": "/manual/xenforo-cloud/subscription/manage-your-subscription",
       "title": "Manage your Cloud subscription",
-      "description": "See your Cloud site, its usage, price and next renewal.",
+      "description": "See your Cloud board's plan, price, next renewal and usage, and find the settings for its domain, upgrades and payments.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [
@@ -917,7 +912,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/schedule-upgrades.md",
       "url": "/manual/xenforo-cloud/subscription/schedule-upgrades",
       "title": "Schedule Cloud upgrades",
-      "description": "Choose a maintenance hour and when new versions are installed, or upgrade now.",
+      "description": "Choose the maintenance hour for your Cloud board and when new versions are installed, move an upgrade, or upgrade now.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [
@@ -930,7 +925,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/connect-your-own-domain.md",
       "url": "/manual/xenforo-cloud/subscription/connect-your-own-domain",
       "title": "Connect your own domain to a Cloud site",
-      "description": "Add DNS records, check status, change or disconnect the domain.",
+      "description": "Use an address you own for your XenForo Cloud board, check why it isn't connected yet, or change or disconnect it.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [
@@ -943,7 +938,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/read-status-alerts.md",
       "url": "/manual/xenforo-cloud/subscription/read-status-alerts",
       "title": "Read Cloud status alerts",
-      "description": "See and dismiss notices about your Cloud sites.",
+      "description": "See notices from the data center that may affect your XenForo Cloud boards, and dismiss the ones you've read.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [
@@ -956,7 +951,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/view-invoices.md",
       "url": "/manual/xenforo-cloud/subscription/view-invoices",
       "title": "View your Cloud invoices",
-      "description": "List and open Cloud invoices.",
+      "description": "Find, read and save the invoice for each XenForo Cloud payment, for one board or for all of them.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [
@@ -969,7 +964,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/update-payment-details.md",
       "url": "/manual/xenforo-cloud/subscription/update-payment-details",
       "title": "Update your Cloud payment details",
-      "description": "Change the card, retry a failed payment or confirm it with your bank.",
+      "description": "Change the card that pays for your XenForo Cloud board, retry a payment that failed, or confirm a payment with your bank.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [
@@ -982,7 +977,7 @@
       "path": "docs/manual/xenforo-cloud/subscription/cancel-or-reactivate.md",
       "url": "/manual/xenforo-cloud/subscription/cancel-or-reactivate",
       "title": "Cancel your Cloud subscription",
-      "description": "Stop renewal, or reverse it before the period ends; data is deleted afterwards.",
+      "description": "Stop your XenForo Cloud subscription from renewing, save your data before it's deleted, or reverse a cancellation in time.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
       "covers": [
@@ -999,8 +994,7 @@
       "type": "explanation",
       "section": "xenforo-cloud",
       "covers": [
-        "concept:XF:xenforo-cloud-differences",
-        "acp-navigation:XF:setup"
+        "concept:XF:xenforo-cloud-differences"
       ],
       "replaces": [],
       "batch": "cloud-01"
@@ -1013,8 +1007,7 @@
       "type": "explanation",
       "section": "xenforo-cloud",
       "covers": [
-        "concept:XF:cloud-managed-software",
-        "acp-navigation:XF:listAddOns"
+        "concept:XF:cloud-managed-software"
       ],
       "replaces": [],
       "batch": "cloud-01"
@@ -1040,8 +1033,7 @@
       "type": "explanation",
       "section": "xenforo-cloud",
       "covers": [
-        "concept:XF:cloud-admin-permissions",
-        "acp-navigation:XF:admins"
+        "concept:XF:cloud-admin-permissions"
       ],
       "replaces": [],
       "batch": "cloud-01"
@@ -1050,7 +1042,7 @@
       "path": "docs/manual/xenforo-cloud/email-on-xenforo-cloud.md",
       "url": "/manual/xenforo-cloud/email-on-xenforo-cloud",
       "title": "Email on XenForo Cloud",
-      "description": "With the default email transport method, bounce, unsubscribe and DKIM settings are handled for you, and you can contact support for more information.",
+      "description": "Which email settings XenForo Cloud manages for you, which ones you still control, and what changes if you send email another way.",
       "type": "explanation",
       "section": "xenforo-cloud",
       "covers": [
@@ -1063,7 +1055,7 @@
       "path": "docs/manual/xenforo-cloud/add-on-approval.md",
       "url": "/manual/xenforo-cloud/add-on-approval",
       "title": "Add-on approval on XenForo Cloud",
-      "description": "An uploaded add-on is allowed, not compatible or awaiting approval, and you receive an email at your XenForo customer account when approval is complete.",
+      "description": "Why XenForo Cloud checks each add-on you upload, what the possible results mean, and how you hear about a review.",
       "type": "explanation",
       "section": "xenforo-cloud",
       "covers": [
@@ -1076,7 +1068,7 @@
       "path": "docs/manual/xenforo-cloud/add-on-upload-refused.md",
       "url": "/manual/xenforo-cloud/add-on-upload-refused",
       "title": "An add-on upload is refused",
-      "description": "The upload reports that the add-on is not compatible, must be approved, is managed by XenForo Cloud or couldn't be checked.",
+      "description": "What to do when XenForo Cloud says an add-on must be approved, isn't compatible, is managed for you or couldn't be checked.",
       "type": "troubleshooting",
       "section": "xenforo-cloud",
       "covers": [
@@ -1089,7 +1081,7 @@
       "path": "docs/manual/xenforo-cloud/php-information-permission-error.md",
       "url": "/manual/xenforo-cloud/php-information-permission-error",
       "title": "The PHP information page shows a permission error",
-      "description": "The PHP version link on the admin control panel home page doesn't open PHP information on XenForo Cloud.",
+      "description": "Why the PHP version link in the admin control panel doesn't open on XenForo Cloud, and where to find server details instead.",
       "type": "troubleshooting",
       "section": "xenforo-cloud",
       "covers": [
@@ -1102,7 +1094,7 @@
       "path": "docs/manual/xenforo-cloud/backups/index.md",
       "url": "/manual/xenforo-cloud/backups",
       "title": "XenForo Cloud backups",
-      "description": "Your site is backed up twice a day, and recent backups are listed on the admin control panel home page and on the Backups page.",
+      "description": "When your board on XenForo Cloud is backed up, where the backups are listed, and what you can do with them.",
       "type": "explanation",
       "section": "xenforo-cloud/backups",
       "covers": [
@@ -1115,7 +1107,7 @@
       "path": "docs/manual/xenforo-cloud/backups/check-your-backups.md",
       "url": "/manual/xenforo-cloud/backups/check-your-backups",
       "title": "Check your backups",
-      "description": "Review each backup's status, start and completion dates and size, and open a backup to see its details and any error message.",
+      "description": "See when your XenForo Cloud board was last backed up, whether each backup finished, and why one failed.",
       "type": "how-to",
       "section": "xenforo-cloud/backups",
       "covers": [
@@ -1129,7 +1121,7 @@
       "path": "docs/manual/xenforo-cloud/backups/back-up-now.md",
       "url": "/manual/xenforo-cloud/backups/back-up-now",
       "title": "Back up now",
-      "description": "Start a new backup outside the schedule from the Backups page or the admin control panel home page.",
+      "description": "Start an extra backup of your XenForo Cloud board, for example before you install an add-on or make a large change.",
       "type": "how-to",
       "section": "xenforo-cloud/backups",
       "covers": [
@@ -1142,7 +1134,7 @@
       "path": "docs/manual/xenforo-cloud/backups/download-a-backup.md",
       "url": "/manual/xenforo-cloud/backups/download-a-backup",
       "title": "Download a backup",
-      "description": "Request a download of a completed backup, and the XenForo Cloud account owner receives an email when it is ready.",
+      "description": "Request a copy of a XenForo Cloud backup to keep yourself. The download link is emailed to the subscription holder.",
       "type": "how-to",
       "section": "xenforo-cloud/backups",
       "covers": [
@@ -1155,7 +1147,7 @@
       "path": "docs/manual/xenforo-cloud/backups/set-the-backup-time.md",
       "url": "/manual/xenforo-cloud/backups/set-the-backup-time",
       "title": "Set the time of your daily backups",
-      "description": "Choose the UTC hour of the two daily backups, which run 12 hours apart.",
+      "description": "Choose the hour, in UTC, when XenForo Cloud makes its two daily backups of your board.",
       "type": "how-to",
       "section": "xenforo-cloud/backups",
       "covers": [
@@ -1168,7 +1160,7 @@
       "path": "docs/manual/xenforo-cloud/backups/backup-download-unavailable.md",
       "url": "/manual/xenforo-cloud/backups/backup-download-unavailable",
       "title": "A backup can't be downloaded",
-      "description": "A backup can only be downloaded while it is complete and still available, and you should contact XenForo if no download link arrives within 24 hours.",
+      "description": "What to do when a XenForo Cloud backup has no Download button, the request fails, or the download email doesn't arrive.",
       "type": "troubleshooting",
       "section": "xenforo-cloud/backups",
       "covers": [
@@ -1181,7 +1173,7 @@
       "path": "docs/manual/xenforo-cloud/files/index.md",
       "url": "/manual/xenforo-cloud/files",
       "title": "Files and the file manager",
-      "description": "Upload images and SVG files to your site and get links to use them in templates, pages and styles.",
+      "description": "What the XenForo Cloud file manager is for, which files it accepts, and where to change your board's robots.txt and ads.txt.",
       "type": "explanation",
       "section": "xenforo-cloud/files",
       "covers": [
@@ -1194,7 +1186,7 @@
       "path": "docs/manual/xenforo-cloud/files/upload-files.md",
       "url": "/manual/xenforo-cloud/files/upload-files",
       "title": "Upload files with the file manager",
-      "description": "Upload image or SVG files into a folder; existing files aren't overwritten, and long names or unsupported characters are changed.",
+      "description": "Add images to your XenForo Cloud board, and see which files are accepted and how XenForo changes their names.",
       "type": "how-to",
       "section": "xenforo-cloud/files",
       "covers": [
@@ -1207,7 +1199,7 @@
       "path": "docs/manual/xenforo-cloud/files/organize-file-folders.md",
       "url": "/manual/xenforo-cloud/files/organize-file-folders",
       "title": "Organize files into folders",
-      "description": "Create folders, up to a limit on nesting and name length, and move between them.",
+      "description": "Create folders in the XenForo Cloud file manager, move between them, and see the limits on names and nesting.",
       "type": "how-to",
       "section": "xenforo-cloud/files",
       "covers": [
@@ -1220,7 +1212,7 @@
       "path": "docs/manual/xenforo-cloud/files/get-a-file-url.md",
       "url": "/manual/xenforo-cloud/files/get-a-file-url",
       "title": "Get the URL of an uploaded file",
-      "description": "View a file and copy its full URL for sharing or its relative URL for use in HTML.",
+      "description": "Copy a file's full URL to share it, or its relative URL to use it in your board's own HTML.",
       "type": "how-to",
       "section": "xenforo-cloud/files",
       "covers": [
@@ -1233,7 +1225,7 @@
       "path": "docs/manual/xenforo-cloud/files/delete-files.md",
       "url": "/manual/xenforo-cloud/files/delete-files",
       "title": "Delete files and folders",
-      "description": "Permanently delete a file, or a folder and everything in it.",
+      "description": "Permanently delete a file, or a folder and everything in it, from the XenForo Cloud file manager.",
       "type": "how-to",
       "section": "xenforo-cloud/files",
       "covers": [
@@ -1246,7 +1238,7 @@
       "path": "docs/manual/xenforo-cloud/files/customize-robots-txt.md",
       "url": "/manual/xenforo-cloud/files/customize-robots-txt",
       "title": "Customize robots.txt",
-      "description": "Keep the default robots.txt or enter your own, using {sitemap_url} where the sitemap address should appear.",
+      "description": "Change which parts of your XenForo Cloud board search engines and other crawlers are asked to leave alone.",
       "type": "how-to",
       "section": "xenforo-cloud/files",
       "covers": [
@@ -1259,12 +1251,11 @@
       "path": "docs/manual/xenforo-cloud/files/customize-ads-txt.md",
       "url": "/manual/xenforo-cloud/files/customize-ads-txt",
       "title": "Customize ads.txt",
-      "description": "Choose no ads.txt, the contents of a file at your ad provider's URL, or contents you enter yourself.",
+      "description": "Publish an ads.txt file on your XenForo Cloud board, from your ad provider's URL or with contents you enter yourself.",
       "type": "how-to",
       "section": "xenforo-cloud/files",
       "covers": [
-        "acp-task:XF:cloud-set-ads-txt",
-        "acp-navigation:XF:advertising"
+        "acp-task:XF:cloud-set-ads-txt"
       ],
       "replaces": [],
       "batch": "cloud-06"
@@ -1569,8 +1560,7 @@
       "type": "how-to",
       "section": "running/forums-and-content/threads",
       "covers": [
-        "acp-task:XF:apply-prefixes-to-forums",
-        "acp-navigation:XF:threadPrompts"
+        "acp-task:XF:apply-prefixes-to-forums"
       ],
       "replaces": [],
       "batch": "running-04"
@@ -1597,6 +1587,7 @@
       "section": "running/forums-and-content/threads",
       "covers": [
         "acp-task:XF:create-a-thread-prompt",
+        "acp-navigation:XF:threadPrompts",
         "route:XF:admin:thread-prompts",
         "route:XF:admin:thread-prompts/group"
       ],
@@ -1718,8 +1709,7 @@
       "type": "how-to",
       "section": "running/forums-and-content/attachments",
       "covers": [
-        "acp-task:XF:optimize-images",
-        "acp-navigation:XF:rebuildCaches"
+        "acp-task:XF:optimize-images"
       ],
       "replaces": [],
       "batch": "running-06"
@@ -2127,8 +2117,7 @@
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
-        "acp-task:XF:revoke-a-users-authorized-applications",
-        "acp-navigation:XF:oAuthClients"
+        "acp-task:XF:revoke-a-users-authorized-applications"
       ],
       "replaces": [],
       "batch": "running-12"
@@ -2576,7 +2565,7 @@
     {
       "path": "docs/manual/running/members/groups-and-permissions/promote-or-demote-a-member.md",
       "url": "/manual/running/members/groups-and-permissions/promote-or-demote-a-member",
-      "title": "Change a member's user groups",
+      "title": "Promote or demote a member",
       "description": "Apply a promotion to one user, take it away, or see the promotion history.",
       "type": "how-to",
       "section": "running/members/groups-and-permissions",
@@ -2608,6 +2597,7 @@
       "section": "running/members/staff",
       "covers": [
         "acp-task:XF:add-an-administrator",
+        "acp-navigation:XF:admins",
         "route:XF:admin:admins"
       ],
       "replaces": [],
@@ -2692,6 +2682,7 @@
       "section": "running/members/user-upgrades",
       "covers": [
         "acp-task:XF:configure-a-payment-profile",
+        "acp-navigation:XF:paymentProfiles",
         "route:XF:admin:payment-profiles"
       ],
       "replaces": [
@@ -2707,8 +2698,7 @@
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
-        "acp-task:XF:set-up-stripe-payments",
-        "acp-navigation:XF:paymentProviderLog"
+        "acp-task:XF:set-up-stripe-payments"
       ],
       "replaces": [],
       "batch": "running-19"
@@ -2756,7 +2746,7 @@
       "path": "docs/manual/running/members/user-upgrades/take-payments-with-2checkout.md",
       "url": "/manual/running/members/user-upgrades/take-payments-with-2checkout",
       "title": "Take payments with 2Checkout",
-      "description": "Create the 2Checkout payment profile: get the keys from 2Checkout, enter them, and set up any webhook the provider needs.",
+      "description": "Add a 2Checkout payment profile and send 2Checkout's payment notifications to your board, so you can sell user upgrades.",
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
@@ -2816,11 +2806,12 @@
       "path": "docs/manual/running/members/user-upgrades/look-up-a-payment.md",
       "url": "/manual/running/members/user-upgrades/look-up-a-payment",
       "title": "Look up a payment",
-      "description": "Search the payment provider log for a payment, subscription or callback from a payment provider, to check why an upgrade didn't apply.",
+      "description": "Search the payment provider log to see what your board received from a payment provider, and why an upgrade didn't apply.",
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
         "acp-task:XF:look-up-a-payment",
+        "acp-navigation:XF:paymentProviderLog",
         "route:XF:admin:logs/payment-provider"
       ],
       "replaces": [],
@@ -2846,9 +2837,7 @@
       "section": "running/spam-and-safety/spam",
       "covers": [
         "concept:XF:spam-management",
-        "concept:XF:spam-cleaner-limits",
-        "acp-navigation:XF:spamCleanerLog",
-        "acp-navigation:XF:spamTriggerLog"
+        "concept:XF:spam-cleaner-limits"
       ],
       "replaces": [
         "/manual/configuration/spam"
@@ -2876,8 +2865,7 @@
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
       "covers": [
-        "acp-task:XF:set-up-captcha",
-        "acp-navigation:XF:qAndACaptcha"
+        "acp-task:XF:set-up-captcha"
       ],
       "replaces": [
         "/manual/configuration/captcha",
@@ -2894,6 +2882,7 @@
       "section": "running/spam-and-safety/spam",
       "covers": [
         "acp-task:XF:add-a-qa-captcha-question",
+        "acp-navigation:XF:qAndACaptcha",
         "route:XF:admin:captcha-questions"
       ],
       "replaces": [],
@@ -2923,6 +2912,7 @@
       "section": "running/spam-and-safety/spam",
       "covers": [
         "acp-task:XF:undo-a-spam-cleaner-action",
+        "acp-navigation:XF:spamCleanerLog",
         "route:XF:admin:logs/spam-cleaner"
       ],
       "replaces": [],
@@ -2937,6 +2927,7 @@
       "section": "running/spam-and-safety/spam",
       "covers": [
         "acp-task:XF:view-the-spam-trigger-log",
+        "acp-navigation:XF:spamTriggerLog",
         "route:XF:admin:logs/spam-trigger"
       ],
       "replaces": [],
@@ -2966,11 +2957,7 @@
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
         "concept:XF:banning",
-        "concept:XF:discouragement",
-        "acp-navigation:XF:bannedEmails",
-        "acp-navigation:XF:bannedIps",
-        "acp-navigation:XF:bannedUsers",
-        "acp-navigation:XF:discouragedIps"
+        "concept:XF:discouragement"
       ],
       "replaces": [
         "/manual/users/discipline",
@@ -2988,6 +2975,7 @@
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
         "acp-task:XF:ban-a-user",
+        "acp-navigation:XF:bannedUsers",
         "route:XF:admin:banning/users"
       ],
       "replaces": [
@@ -3005,6 +2993,7 @@
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
         "acp-task:XF:ban-an-email-address",
+        "acp-navigation:XF:bannedEmails",
         "route:XF:admin:banning"
       ],
       "replaces": [],
@@ -3018,7 +3007,8 @@
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
-        "acp-task:XF:ban-an-ip-address"
+        "acp-task:XF:ban-an-ip-address",
+        "acp-navigation:XF:bannedIps"
       ],
       "replaces": [],
       "batch": "running-23"
@@ -3044,7 +3034,8 @@
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
-        "acp-task:XF:discourage-an-ip-address"
+        "acp-task:XF:discourage-an-ip-address",
+        "acp-navigation:XF:discouragedIps"
       ],
       "replaces": [],
       "batch": "running-23"
@@ -3096,8 +3087,7 @@
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
-        "acp-task:XF:set-terms-and-privacy-policy",
-        "acp-navigation:XF:helpPages"
+        "acp-task:XF:set-terms-and-privacy-policy"
       ],
       "replaces": [
         "/manual/configuration/terms",
@@ -3142,8 +3132,7 @@
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
-        "acp-task:XF:set-up-cookie-consent",
-        "acp-navigation:XF:cookieConsentLog"
+        "acp-task:XF:set-up-cookie-consent"
       ],
       "replaces": [],
       "batch": "running-24"
@@ -3157,6 +3146,7 @@
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
         "acp-task:XF:view-the-cookie-consent-log",
+        "acp-navigation:XF:cookieConsentLog",
         "route:XF:admin:logs/cookie-consent"
       ],
       "replaces": [],
@@ -3223,8 +3213,7 @@
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
-        "acp-task:XF:change-the-logo",
-        "acp-navigation:XF:styleProperties"
+        "acp-task:XF:change-the-logo"
       ],
       "replaces": [],
       "batch": "running-26"
@@ -3251,6 +3240,7 @@
       "section": "running/appearance/styles",
       "covers": [
         "acp-task:XF:customize-style-properties",
+        "acp-navigation:XF:styleProperties",
         "route:XF:admin:style-properties"
       ],
       "replaces": [],
@@ -3277,8 +3267,7 @@
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
-        "acp-task:XF:turn-on-style-variations",
-        "acp-navigation:XF:styles"
+        "acp-task:XF:turn-on-style-variations"
       ],
       "replaces": [],
       "batch": "running-26"
@@ -3291,8 +3280,7 @@
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
-        "acp-task:XF:add-custom-css",
-        "acp-navigation:XF:templates"
+        "acp-task:XF:add-custom-css"
       ],
       "replaces": [],
       "batch": "running-27"
@@ -3332,6 +3320,7 @@
       "section": "running/appearance/styles",
       "covers": [
         "acp-task:XF:create-a-style",
+        "acp-navigation:XF:styles",
         "route:XF:admin:styles"
       ],
       "replaces": [],
@@ -3461,8 +3450,7 @@
       "section": "running/appearance/styles/templates",
       "covers": [
         "acp-task:XF:search-templates",
-        "acp-navigation:XF:searchTemplates",
-        "route:XF:admin:templates"
+        "acp-navigation:XF:searchTemplates"
       ],
       "replaces": [],
       "batch": "running-29"
@@ -3475,7 +3463,9 @@
       "type": "how-to",
       "section": "running/appearance/styles/templates",
       "covers": [
-        "acp-task:XF:edit-a-template"
+        "acp-task:XF:edit-a-template",
+        "acp-navigation:XF:templates",
+        "route:XF:admin:templates"
       ],
       "replaces": [],
       "batch": "running-29"
@@ -3799,6 +3789,7 @@
       "section": "running/appearance/navigation-and-widgets",
       "covers": [
         "acp-task:XF:create-an-advertisement",
+        "acp-navigation:XF:advertising",
         "route:XF:admin:advertising"
       ],
       "replaces": [
@@ -3956,8 +3947,7 @@
       "type": "how-to",
       "section": "running/communication-and-seo/search-engines",
       "covers": [
-        "acp-task:XF:set-up-the-xml-sitemap",
-        "acp-navigation:XF:sitemapLog"
+        "acp-task:XF:set-up-the-xml-sitemap"
       ],
       "replaces": [
         "/manual/configuration/sitemap"
@@ -3973,6 +3963,7 @@
       "section": "running/communication-and-seo/search-engines",
       "covers": [
         "acp-task:XF:view-the-sitemap-log",
+        "acp-navigation:XF:sitemapLog",
         "route:XF:admin:logs/sitemap"
       ],
       "replaces": [],
@@ -4018,9 +4009,7 @@
       "covers": [
         "concept:XF:api-keys-and-the-rest-api",
         "concept:XF:oauth2",
-        "concept:XF:webhooks",
-        "acp-navigation:XF:webhooks",
-        "route:XF:public:account/applications"
+        "concept:XF:webhooks"
       ],
       "replaces": [
         "/manual/reference/rest-api"
@@ -4036,6 +4025,7 @@
       "section": "running/communication-and-seo/integrations",
       "covers": [
         "acp-task:XF:create-an-api-key",
+        "acp-navigation:XF:apiKeys",
         "route:XF:admin:api-keys"
       ],
       "replaces": [
@@ -4052,6 +4042,7 @@
       "section": "running/communication-and-seo/integrations",
       "covers": [
         "acp-task:XF:create-an-oauth2-client",
+        "acp-navigation:XF:oAuthClients",
         "route:XF:admin:oauth2/clients"
       ],
       "replaces": [],
@@ -4066,6 +4057,7 @@
       "section": "running/communication-and-seo/integrations",
       "covers": [
         "acp-task:XF:create-a-webhook",
+        "acp-navigation:XF:webhooks",
         "route:XF:admin:webhooks"
       ],
       "replaces": [],
@@ -4110,6 +4102,7 @@
         "acp-navigation:XF:content",
         "acp-navigation:XF:groupsAndPermissions",
         "acp-navigation:XF:logs",
+        "acp-navigation:XF:setup",
         "acp-navigation:XF:tools",
         "acp-navigation:XF:users"
       ],
@@ -4251,6 +4244,7 @@
       "section": "running/system/board-settings",
       "covers": [
         "acp-task:XF:create-a-help-page",
+        "acp-navigation:XF:helpPages",
         "route:XF:admin:help-pages"
       ],
       "replaces": [
@@ -4267,6 +4261,7 @@
       "section": "running/system/board-settings",
       "covers": [
         "acp-task:XF:set-up-the-pwa",
+        "acp-navigation:XF:pwa",
         "route:XF:admin:pwa"
       ],
       "replaces": [
@@ -4295,10 +4290,7 @@
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
-        "acp-task:XF:turn-on-the-image-and-link-proxy",
-        "acp-navigation:XF:imageProxyLog",
-        "acp-navigation:XF:linkProxyLog",
-        "acp-navigation:XF:testImageProxy"
+        "acp-task:XF:turn-on-the-image-and-link-proxy"
       ],
       "replaces": [
         "/manual/configuration/options-list/proxy",
@@ -4317,6 +4309,8 @@
       "section": "running/system/board-settings",
       "covers": [
         "acp-task:XF:view-the-image-and-link-proxy-logs",
+        "acp-navigation:XF:imageProxyLog",
+        "acp-navigation:XF:linkProxyLog",
         "route:XF:admin:logs/image-proxy",
         "route:XF:admin:logs/link-proxy"
       ],
@@ -4346,6 +4340,7 @@
       "covers": [
         "acp-task:XF:install-an-add-on",
         "acp-task:XF:install-an-add-on-from-an-archive",
+        "acp-navigation:XF:listAddOns",
         "route:XF:admin:add-ons"
       ],
       "replaces": [],
@@ -4506,6 +4501,7 @@
       "section": "running/system/logs-and-maintenance",
       "covers": [
         "acp-task:XF:view-the-admin-log",
+        "acp-navigation:XF:adminLog",
         "route:XF:admin:logs/admin"
       ],
       "replaces": [],
@@ -4564,7 +4560,8 @@
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
-        "acp-task:XF:view-the-email-bounce-log"
+        "acp-task:XF:view-the-email-bounce-log",
+        "acp-navigation:XF:emailBounceLog"
       ],
       "replaces": [],
       "batch": "running-42"
@@ -4663,7 +4660,8 @@
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
-        "acp-task:XF:rebuild-caches"
+        "acp-task:XF:rebuild-caches",
+        "acp-navigation:XF:rebuildCaches"
       ],
       "replaces": [
         "/manual/maintenance/rebuild-caches"
@@ -4733,7 +4731,8 @@
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
-        "acp-task:XF:test-image-proxy"
+        "acp-task:XF:test-image-proxy",
+        "acp-navigation:XF:testImageProxy"
       ],
       "replaces": [],
       "batch": "running-44"
@@ -6051,7 +6050,8 @@
       "type": "how-to",
       "section": "using/account",
       "covers": [
-        "feature:XF:authorized-applications"
+        "feature:XF:authorized-applications",
+        "route:XF:public:account/applications"
       ],
       "replaces": [],
       "batch": "using-06"
@@ -6162,7 +6162,7 @@
       "path": "docs/manual/using/profiles/reaction-score-trophies-and-points.md",
       "url": "/manual/using/profiles/reaction-score-trophies-and-points",
       "title": "Reaction score, trophies and points",
-      "description": "See the scores, trophies and titles shown on profiles and posts and how to view your own.",
+      "description": "What the scores, trophies and titles on profiles and posts mean, and where to see your own.",
       "type": "explanation",
       "section": "using/profiles",
       "covers": [
@@ -7356,7 +7356,7 @@
       "path": "docs/manual/concepts/board/index.md",
       "url": "/manual/concepts/board",
       "title": "The board and the admin control panel",
-      "description": "What the board and the admin control panel are, and the ideas the admin control panel uses throughout.",
+      "description": "What the board and the admin control panel are, which tasks you do in each, and the ideas you meet throughout the admin control panel.",
       "type": "explanation",
       "section": "concepts/board",
       "covers": [
@@ -7387,7 +7387,7 @@
       "path": "docs/manual/concepts/board/display-order.md",
       "url": "/manual/concepts/board/display-order",
       "title": "Display order",
-      "description": "How the display order number controls where items such as nodes, options, notices and navigation entries appear relative to each other.",
+      "description": "How the display order number decides where nodes, navigation entries, notices, widgets and other items appear in relation to each other.",
       "type": "explanation",
       "section": "concepts/board",
       "covers": [
@@ -7402,7 +7402,7 @@
       "path": "docs/manual/concepts/board/criteria.md",
       "url": "/manual/concepts/board/criteria",
       "title": "User and page criteria",
-      "description": "How criteria limit notices, advertisements, trophies, promotions and other features to the users and pages that match.",
+      "description": "How criteria decide which members a notice, trophy or user group promotion applies to, and which pages a notice appears on.",
       "type": "explanation",
       "section": "concepts/board",
       "covers": [
@@ -7574,7 +7574,7 @@
       "path": "docs/manual/concepts/content/index.md",
       "url": "/manual/concepts/content",
       "title": "Threads, posts and content",
-      "description": "Threads, posts and the other content members create, and the features attached to it.",
+      "description": "What members write and upload on your board, and the features attached to it.",
       "type": "explanation",
       "section": "concepts/content",
       "covers": [],
@@ -7628,7 +7628,7 @@
       "path": "docs/manual/concepts/content/reactions.md",
       "url": "/manual/concepts/content/reactions",
       "title": "Reactions and reaction score",
-      "description": "How reactions work, how each reaction's score adds up to a user's reaction score, and where the score is used.",
+      "description": "How reactions work, how each reaction's score adds up to a member's reaction score, and where the score is used.",
       "type": "explanation",
       "section": "concepts/content",
       "covers": [
@@ -7687,7 +7687,7 @@
       "path": "docs/manual/concepts/content/content-types.md",
       "url": "/manual/concepts/content/content-types",
       "title": "Content types",
-      "description": "What a content type is (thread, post, user and so on) and where admins see them, such as in search, attachments and reports.",
+      "description": "What a content type is (thread, post, user and so on) and where administrators see them, such as in search, attachments and reports.",
       "type": "explanation",
       "section": "concepts/content",
       "covers": [
@@ -7700,7 +7700,7 @@
       "path": "docs/manual/concepts/content/content-states.md",
       "url": "/manual/concepts/content/content-states",
       "title": "Visible, moderated and deleted content",
-      "description": "The states content can be in (visible, awaiting approval, soft deleted) and how soft deletion differs from permanent deletion.",
+      "description": "The states content can be in (visible, awaiting approval, deleted), who can see it in each one and how it moves between them.",
       "type": "explanation",
       "section": "concepts/content",
       "covers": [
@@ -7740,7 +7740,7 @@
       "path": "docs/manual/concepts/groups-and-permissions/user-groups.md",
       "url": "/manual/concepts/groups-and-permissions/user-groups",
       "title": "User groups",
-      "description": "What user groups are, how a user's primary group and secondary groups work together, and how groups decide permissions and display styling.",
+      "description": "What user groups are, how a member's primary group and secondary groups work together, and how groups decide permissions and display styling.",
       "type": "explanation",
       "section": "concepts/groups-and-permissions",
       "covers": [
@@ -7755,7 +7755,7 @@
       "path": "docs/manual/concepts/groups-and-permissions/built-in-user-groups.md",
       "url": "/manual/concepts/groups-and-permissions/built-in-user-groups",
       "title": "The built-in user groups",
-      "description": "The four user groups every forum starts with (Unregistered / Unconfirmed, Registered, Administrative and Moderating) and what each is for.",
+      "description": "The four user groups every board starts with (Unregistered / Unconfirmed, Registered, Administrative and Moderating) and what each is for.",
       "type": "explanation",
       "section": "concepts/groups-and-permissions",
       "covers": [
@@ -7768,7 +7768,7 @@
       "path": "docs/manual/concepts/groups-and-permissions/permissions.md",
       "url": "/manual/concepts/groups-and-permissions/permissions",
       "title": "Permissions",
-      "description": "How permissions decide what users can do, and how values from all of a user's groups and their own settings combine into one result.",
+      "description": "How permissions decide what each person can do, and how values from all of a member's groups and their own settings combine into one result.",
       "type": "explanation",
       "section": "concepts/groups-and-permissions",
       "covers": [
@@ -7822,7 +7822,7 @@
       "path": "docs/manual/concepts/groups-and-permissions/user-group-promotions.md",
       "url": "/manual/concepts/groups-and-permissions/user-group-promotions",
       "title": "User group promotions",
-      "description": "How promotions move users into user groups automatically when they meet criteria, and how often they're checked.",
+      "description": "How promotions move members into user groups automatically when they meet criteria, and how often they're checked.",
       "type": "explanation",
       "section": "concepts/groups-and-permissions",
       "covers": [
@@ -7837,7 +7837,7 @@
       "path": "docs/manual/concepts/members/index.md",
       "url": "/manual/concepts/members",
       "title": "Members and accounts",
-      "description": "Member accounts and their states, security, titles, trophies, upgrades and privacy tools.",
+      "description": "How member accounts work, what keeps them secure, and what members earn, buy and control.",
       "type": "explanation",
       "section": "concepts/members",
       "covers": [],
@@ -7848,7 +7848,7 @@
       "path": "docs/manual/concepts/members/user-states.md",
       "url": "/manual/concepts/members/user-states",
       "title": "User states",
-      "description": "The states an account can be in (valid, awaiting email confirmation, email bounced, awaiting approval, rejected, disabled) and how a banned user differs.",
+      "description": "What each account state means, from Valid to Disabled, what it stops a member doing, and how a ban differs.",
       "type": "explanation",
       "section": "concepts/members",
       "covers": [
@@ -7861,7 +7861,7 @@
       "path": "docs/manual/concepts/members/security-locks.md",
       "url": "/manual/concepts/members/security-locks",
       "title": "Account security locks",
-      "description": "What it means when a user must change or reset their password, and when XenForo sets this.",
+      "description": "What it means when a member must change or reset their password, and how to choose between the two locks.",
       "type": "explanation",
       "section": "concepts/members",
       "covers": [
@@ -7876,7 +7876,7 @@
       "path": "docs/manual/concepts/members/two-step-verification.md",
       "url": "/manual/concepts/members/two-step-verification",
       "title": "Two-step verification",
-      "description": "How two-step verification protects accounts, the methods available, and what happens when a member loses access.",
+      "description": "How two-step verification protects accounts, the methods members can use, and what happens when one is lost.",
       "type": "explanation",
       "section": "concepts/members",
       "covers": [
@@ -7889,7 +7889,7 @@
       "path": "docs/manual/concepts/members/connected-accounts.md",
       "url": "/manual/concepts/members/connected-accounts",
       "title": "Connected accounts",
-      "description": "How members link accounts from other sites to register and log in, and what XenForo stores about them.",
+      "description": "How members register and log in with an account from another site, and what XenForo stores about it.",
       "type": "explanation",
       "section": "concepts/members",
       "covers": [
@@ -7970,7 +7970,7 @@
       "path": "docs/manual/concepts/styles-and-languages/styles.md",
       "url": "/manual/concepts/styles-and-languages/styles",
       "title": "Styles",
-      "description": "What a style is, what it contains (templates, style properties, assets), and how members and nodes choose one.",
+      "description": "What a style contains (templates, style properties and assets), and how XenForo decides which style each visitor sees.",
       "type": "explanation",
       "section": "concepts/styles-and-languages",
       "covers": [
@@ -7986,7 +7986,7 @@
       "path": "docs/manual/concepts/styles-and-languages/style-inheritance.md",
       "url": "/manual/concepts/styles-and-languages/style-inheritance",
       "title": "Parent and child styles",
-      "description": "How child styles inherit templates and style properties from their parent and the master style, and why you customize a child style rather than the default.",
+      "description": "How child styles inherit templates and style properties from their parent and the master style, and why to make your changes in a child style.",
       "type": "explanation",
       "section": "concepts/styles-and-languages",
       "covers": [
@@ -8044,7 +8044,7 @@
       "path": "docs/manual/concepts/styles-and-languages/template-syntax.md",
       "url": "/manual/concepts/styles-and-languages/template-syntax",
       "title": "Template syntax",
-      "description": "The XenForo template language: variables, xf: tags such as if, foreach and include, and functions and filters.",
+      "description": "How to read and write the code in XenForo templates: HTML plus variables, xf: tags, functions, filters and phrases.",
       "type": "explanation",
       "section": "concepts/styles-and-languages",
       "covers": [
@@ -8059,7 +8059,7 @@
       "path": "docs/manual/concepts/styles-and-languages/css-and-less.md",
       "url": "/manual/concepts/styles-and-languages/css-and-less",
       "title": "CSS and LESS in styles",
-      "description": "How XenForo builds CSS from .less templates, how LESS variables and style property references work, and where to put custom CSS.",
+      "description": "How XenForo builds your board's CSS from templates, how LESS reads your style properties, and where your own CSS belongs.",
       "type": "explanation",
       "section": "concepts/styles-and-languages",
       "covers": [
@@ -8072,7 +8072,7 @@
       "path": "docs/manual/concepts/styles-and-languages/template-modifications.md",
       "url": "/manual/concepts/styles-and-languages/template-modifications",
       "title": "Template modifications",
-      "description": "How template modifications let add-ons and admins change templates without editing them, and how they differ from customizing a template.",
+      "description": "How a template modification finds text in a template and changes it as the template is built, and when to use one instead of editing the template.",
       "type": "explanation",
       "section": "concepts/styles-and-languages",
       "covers": [
@@ -8088,7 +8088,7 @@
       "path": "docs/manual/concepts/styles-and-languages/outdated-templates-and-phrases.md",
       "url": "/manual/concepts/styles-and-languages/outdated-templates-and-phrases",
       "title": "Outdated templates and phrases",
-      "description": "Why customized templates and translated phrases become outdated after an upgrade, and what happens if you leave them.",
+      "description": "Why your customized templates and translated phrases become outdated after an upgrade, and what happens if you leave them.",
       "type": "explanation",
       "section": "concepts/styles-and-languages",
       "covers": [
@@ -8101,7 +8101,7 @@
       "path": "docs/manual/concepts/styles-and-languages/languages.md",
       "url": "/manual/concepts/styles-and-languages/languages",
       "title": "Languages",
-      "description": "How languages hold translated phrases, inherit from a parent language, and set date, time and number formats.",
+      "description": "How a language holds your board's translated text, inherits it from a parent language, and sets how dates, times and numbers look.",
       "type": "explanation",
       "section": "concepts/styles-and-languages",
       "covers": [
@@ -8117,7 +8117,7 @@
       "path": "docs/manual/concepts/styles-and-languages/phrases.md",
       "url": "/manual/concepts/styles-and-languages/phrases",
       "title": "Phrases",
-      "description": "What phrases are, how all text in XenForo comes from them, and how a language can override a phrase.",
+      "description": "What phrases are, how XenForo builds the text on your board and in its emails from them, and how a language can change one.",
       "type": "explanation",
       "section": "concepts/styles-and-languages",
       "covers": [
@@ -8378,7 +8378,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/no-upgrade-permission.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/no-upgrade-permission",
       "title": "You don't have permission to upgrade",
-      "description": "Only super administrators can upgrade.",
+      "description": "Give an administrator access to upgrade checks and one-click upgrades, or log in to the browser upgrader with an administrator account.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8391,7 +8391,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/one-click-upgrade-unavailable.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/one-click-upgrade-unavailable",
       "title": "A one-click upgrade isn't possible",
-      "description": "The control panel says to upgrade manually.",
+      "description": "Find out why XenForo asks you to upgrade manually, and fix file ownership, PHP or configuration problems that block a one-click upgrade.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8404,7 +8404,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/upgrade-check-fails.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/upgrade-check-fails",
       "title": "The upgrade check fails",
-      "description": "The board cannot check for new versions, or the license or board URL does not match.",
+      "description": "Fix a board that can't check for new XenForo versions, or that reports a license or Board URL problem.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8417,7 +8417,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/pages-broken-after-upgrade.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/pages-broken-after-upgrade",
       "title": "Pages look broken after an upgrade",
-      "description": "Customized templates are outdated and need merging.",
+      "description": "Fix missing or misplaced parts of pages by updating outdated templates, styles and add-ons after upgrading XenForo.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8430,7 +8430,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/old-config-file.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/old-config-file",
       "title": "The dashboard warns about an old config file",
-      "description": "library/config.php from XenForo 1 is still on the server.",
+      "description": "Remove the XenForo 1 configuration file that's left in library/config.php, without touching the file your board uses.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8443,7 +8443,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/requirements-no-longer-met.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/requirements-no-longer-met",
       "title": "The server no longer meets requirements",
-      "description": "The dashboard lists requirement errors, often after a PHP change.",
+      "description": "Fix the requirement errors on the dashboard, such as a missing PHP extension after a PHP change or a folder XenForo can't write to.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8456,7 +8456,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/file-health-check-problems.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/file-health-check-problems",
       "title": "The file health check reports problems",
-      "description": "Files are missing or have unexpected contents.",
+      "description": "Work out why files are missing or have unexpected contents, and replace them safely.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -10178,7 +10178,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/permissions/index.md",
       "url": "/manual/official-add-ons/media-gallery/reference/permissions",
       "title": "Media Gallery permissions",
-      "description": "The permissions the Media Gallery add-on adds, and what each one lets a member do.",
+      "description": "The permissions the Media Gallery add-on adds, with the values and ID of each one.",
       "type": "explanation",
       "section": "official-add-ons/media-gallery/reference/permissions",
       "covers": [],
@@ -10189,7 +10189,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/permissions/album.md",
       "url": "/manual/official-add-ons/media-gallery/reference/permissions/album",
       "title": "Media Gallery album permissions",
-      "description": "The Media Gallery album permissions, and what each one controls.",
+      "description": "The Media Gallery album permissions, with the values and ID of each one.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference/permissions",
       "covers": [
@@ -10225,7 +10225,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/permissions/comment-and-note.md",
       "url": "/manual/official-add-ons/media-gallery/reference/permissions/comment-and-note",
       "title": "Media Gallery comment and note permissions",
-      "description": "The Media Gallery comment and note permissions, and what each one controls.",
+      "description": "The Media Gallery comment and note permissions, with the values and ID of each one.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference/permissions",
       "covers": [
@@ -10262,7 +10262,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/permissions/media-and-upload-quota.md",
       "url": "/manual/official-add-ons/media-gallery/reference/permissions/media-and-upload-quota",
       "title": "Media Gallery media and upload quota permissions",
-      "description": "The Media Gallery media and upload quota permissions, and what each one controls.",
+      "description": "The Media Gallery media and upload quota permissions, with the values and ID of each one.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference/permissions",
       "covers": [
@@ -10305,7 +10305,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/criteria.md",
       "url": "/manual/official-add-ons/media-gallery/reference/criteria",
       "title": "Media Gallery criteria",
-      "description": "The user and page criteria the Media Gallery add-on adds, and what each one matches.",
+      "description": "The user and page criteria the Media Gallery add-on adds, with the rule name of each one.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference",
       "covers": [
@@ -10320,7 +10320,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/bb-codes.md",
       "url": "/manual/official-add-ons/media-gallery/reference/bb-codes",
       "title": "Media Gallery BB codes",
-      "description": "The BB codes the Media Gallery add-on adds, with what each one does and how to write it.",
+      "description": "The BB codes the Media Gallery add-on adds, with what each one does and an example.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference",
       "covers": [
@@ -10333,7 +10333,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/cron-entries.md",
       "url": "/manual/official-add-ons/media-gallery/reference/cron-entries",
       "title": "Media Gallery cron entries",
-      "description": "The cron entries the Media Gallery add-on adds, with what each one does and when it runs.",
+      "description": "The cron entries the Media Gallery add-on adds, and when each one runs.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference",
       "covers": [
@@ -10380,7 +10380,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/template-functions.md",
       "url": "/manual/official-add-ons/media-gallery/reference/template-functions",
       "title": "Media Gallery template functions",
-      "description": "The template syntax the Media Gallery add-on adds, and what each part does.",
+      "description": "The template syntax the Media Gallery add-on adds, with its arguments.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference",
       "covers": [
@@ -10539,7 +10539,8 @@
       "type": "how-to",
       "section": "official-add-ons/resource-manager/using",
       "covers": [
-        "feature:XFRM:read-updates-and-history"
+        "feature:XFRM:read-updates-and-history",
+        "route:XFRM:public:resources/update"
       ],
       "replaces": [],
       "batch": "addons-18"
@@ -10645,8 +10646,7 @@
       "type": "how-to",
       "section": "official-add-ons/resource-manager/using",
       "covers": [
-        "feature:XFRM:report",
-        "route:XFRM:public:resources/update"
+        "feature:XFRM:report"
       ],
       "replaces": [],
       "batch": "addons-19"
@@ -10737,8 +10737,7 @@
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
-        "feature:XFRM:prefix-resource",
-        "acp-navigation:XFRM:xfrmPrefixes"
+        "feature:XFRM:prefix-resource"
       ],
       "replaces": [],
       "batch": "addons-20"
@@ -11207,6 +11206,7 @@
       "section": "official-add-ons/resource-manager/running",
       "covers": [
         "acp-task:XFRM:prefixes",
+        "acp-navigation:XFRM:xfrmPrefixes",
         "route:XFRM:admin:resource-manager/prefixes"
       ],
       "replaces": [],
@@ -11497,7 +11497,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/reference/permissions.md",
       "url": "/manual/official-add-ons/resource-manager/reference/permissions",
       "title": "Resource Manager permissions",
-      "description": "The permissions the Resource Manager add-on adds, and what each one lets a member do.",
+      "description": "The permissions the Resource Manager add-on adds, with the values and ID of each one.",
       "type": "reference",
       "section": "official-add-ons/resource-manager/reference",
       "covers": [
@@ -11538,7 +11538,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/reference/criteria.md",
       "url": "/manual/official-add-ons/resource-manager/reference/criteria",
       "title": "Resource Manager criteria",
-      "description": "The user and page criteria the Resource Manager add-on adds, and what each one matches.",
+      "description": "The user and page criteria the Resource Manager add-on adds, with the rule name of each one.",
       "type": "reference",
       "section": "official-add-ons/resource-manager/reference",
       "covers": [
@@ -11552,7 +11552,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/reference/cron-entries.md",
       "url": "/manual/official-add-ons/resource-manager/reference/cron-entries",
       "title": "Resource Manager cron entries",
-      "description": "The cron entries the Resource Manager add-on adds, with what each one does and when it runs.",
+      "description": "The cron entries the Resource Manager add-on adds, and when each one runs.",
       "type": "reference",
       "section": "official-add-ons/resource-manager/reference",
       "covers": [
@@ -11582,7 +11582,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/reference/template-functions.md",
       "url": "/manual/official-add-ons/resource-manager/reference/template-functions",
       "title": "Resource Manager template functions",
-      "description": "The template syntax the Resource Manager add-on adds, and what each part does.",
+      "description": "The template syntax the Resource Manager add-on adds, with its arguments.",
       "type": "reference",
       "section": "official-add-ons/resource-manager/reference",
       "covers": [
@@ -11925,7 +11925,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/reference/cron-entries.md",
       "url": "/manual/official-add-ons/enhanced-search/reference/cron-entries",
       "title": "Enhanced Search cron entries",
-      "description": "The cron entries the Enhanced Search add-on adds, with what each one does and when it runs.",
+      "description": "The cron entries the Enhanced Search add-on adds, and when each one runs.",
       "type": "reference",
       "section": "official-add-ons/enhanced-search/reference",
       "covers": [
@@ -12422,7 +12422,7 @@
       "path": "docs/manual/account/customer-area/create-an-account.md",
       "url": "/manual/account/customer-area/create-an-account",
       "title": "Create your customer account",
-      "description": "Get into the xenforo.com customer area, which is created when you sign up or buy.",
+      "description": "Create a free xenforo.com customer account, on its own or while you're buying, and log in to the customer area.",
       "type": "how-to",
       "section": "account/customer-area",
       "covers": [
@@ -12435,7 +12435,7 @@
       "path": "docs/manual/account/customer-area/confirm-your-email.md",
       "url": "/manual/account/customer-area/confirm-your-email",
       "title": "Confirm your customer account email",
-      "description": "Confirm your address so you can buy and sign up for Cloud.",
+      "description": "Open the link XenForo emails you, so you can buy, create a demo or sign up for XenForo Cloud.",
       "type": "how-to",
       "section": "account/customer-area",
       "covers": [
@@ -12474,7 +12474,7 @@
       "path": "docs/manual/account/customer-area/turn-on-two-step-verification.md",
       "url": "/manual/account/customer-area/turn-on-two-step-verification",
       "title": "Secure your customer account",
-      "description": "Turn on two-step verification and keep your backup codes.",
+      "description": "Turn on two-step verification for the customer area, keep your backup codes safe and move to a new phone.",
       "type": "how-to",
       "section": "account/customer-area",
       "covers": [
@@ -12487,7 +12487,7 @@
       "path": "docs/manual/account/customer-area/contact-support.md",
       "url": "/manual/account/customer-area/contact-support",
       "title": "Contact support",
-      "description": "Submit a support ticket, keeping passwords in the sensitive data box.",
+      "description": "Submit a support ticket to XenForo, with passwords kept out of the message.",
       "type": "how-to",
       "section": "account/customer-area",
       "covers": [
@@ -12500,7 +12500,7 @@
       "path": "docs/manual/account/customer-area/view-support-tickets.md",
       "url": "/manual/account/customer-area/view-support-tickets",
       "title": "View and reply to support tickets",
-      "description": "Follow your tickets and add replies.",
+      "description": "Read the replies to your XenForo support tickets, and answer them in the customer area or by email.",
       "type": "how-to",
       "section": "account/customer-area",
       "covers": [
@@ -12513,7 +12513,7 @@
       "path": "docs/manual/account/customer-area/add-support-users.md",
       "url": "/manual/account/customer-area/add-support-users",
       "title": "Let other people open tickets for you",
-      "description": "Invite and remove support users.",
+      "description": "Invite someone as a support user so they can contact XenForo support about your board, and remove their access.",
       "type": "how-to",
       "section": "account/customer-area",
       "covers": [
@@ -12526,7 +12526,7 @@
       "path": "docs/manual/account/customer-area/request-a-service.md",
       "url": "/manual/account/customer-area/request-a-service",
       "title": "Request an install or upgrade service",
-      "description": "Submit the server details for a service you have bought.",
+      "description": "Send XenForo the server details it needs to carry out an installation or upgrade service you have bought.",
       "type": "how-to",
       "section": "account/customer-area",
       "covers": [
@@ -12628,7 +12628,7 @@
       "path": "docs/manual/account/licenses/update-license-urls-in-bulk.md",
       "url": "/manual/account/licenses/update-license-urls-in-bulk",
       "title": "Update the URLs of many licenses",
-      "description": "Edit site URLs in bulk, including with a CSV report.",
+      "description": "Change the site URL of several XenForo licenses at once, on the customer area page or with a CSV file.",
       "type": "how-to",
       "section": "account/licenses",
       "covers": [
@@ -12641,7 +12641,7 @@
       "path": "docs/manual/account/licenses/get-a-validation-token.md",
       "url": "/manual/account/licenses/get-a-validation-token",
       "title": "Get a license validation token",
-      "description": "Give a third party a token to check your license without sharing personal data.",
+      "description": "Give a third party a token that proves your license is genuine, without sharing personal data.",
       "type": "how-to",
       "section": "account/licenses",
       "covers": [
@@ -12654,7 +12654,7 @@
       "path": "docs/manual/account/licenses/transfer-a-license.md",
       "url": "/manual/account/licenses/transfer-a-license",
       "title": "Transfer a license to someone else",
-      "description": "Ask support to transfer a license, then confirm it by email while the new owner accepts it.",
+      "description": "Ask support to transfer a license, confirm it by email, and have the new owner accept it.",
       "type": "how-to",
       "section": "account/licenses",
       "covers": [
@@ -12667,7 +12667,7 @@
       "path": "docs/manual/account/licenses/view-purchase-invoices.md",
       "url": "/manual/account/licenses/view-purchase-invoices",
       "title": "View your purchase invoices",
-      "description": "Open the invoice for a license purchase.",
+      "description": "Find the invoice for a XenForo license, add-on or renewal in your purchase email.",
       "type": "how-to",
       "section": "account/licenses",
       "covers": [
@@ -12680,7 +12680,7 @@
       "path": "docs/manual/account/licenses/link-community-forum-accounts.md",
       "url": "/manual/account/licenses/link-community-forum-accounts",
       "title": "Link community forum accounts",
-      "description": "Give people access to the customer-only forums.",
+      "description": "Link XenForo community accounts to your customer account so they can use the customer-only forums.",
       "type": "how-to",
       "section": "account/licenses",
       "covers": [
@@ -12693,7 +12693,7 @@
       "path": "docs/manual/account/licenses/submit-to-the-showcase.md",
       "url": "/manual/account/licenses/submit-to-the-showcase",
       "title": "Submit your site to the showcase",
-      "description": "Send your site details and a screenshot for review.",
+      "description": "Ask XenForo to list your board in its public showcase, with a description and a screenshot.",
       "type": "how-to",
       "section": "account/licenses",
       "covers": [
@@ -12706,7 +12706,7 @@
       "path": "docs/manual/account/licenses/report-a-pirated-site.md",
       "url": "/manual/account/licenses/report-a-pirated-site",
       "title": "Report a pirated site",
-      "description": "Send an anonymous piracy report.",
+      "description": "Tell XenForo about a site that seems to run its software without a license.",
       "type": "how-to",
       "section": "account/licenses",
       "covers": [
@@ -13321,7 +13321,7 @@
       "path": "docs/manual/reference/permissions/bookmark.md",
       "url": "/manual/reference/permissions/bookmark",
       "title": "Bookmark permissions",
-      "description": "The permissions in the Bookmark permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Bookmark permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13335,7 +13335,7 @@
       "path": "docs/manual/reference/permissions/direct-message-moderator.md",
       "url": "/manual/reference/permissions/direct-message-moderator",
       "title": "Direct message moderator permissions",
-      "description": "The permissions in the Direct message moderator permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Direct message moderator permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13349,7 +13349,7 @@
       "path": "docs/manual/reference/permissions/direct-message.md",
       "url": "/manual/reference/permissions/direct-message",
       "title": "Direct message permissions",
-      "description": "The permissions in the Direct message permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Direct message permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13369,7 +13369,7 @@
       "path": "docs/manual/reference/permissions/forum-moderator.md",
       "url": "/manual/reference/permissions/forum-moderator",
       "title": "Forum moderator permissions",
-      "description": "The permissions in the Forum moderator permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Forum moderator permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13400,7 +13400,7 @@
       "path": "docs/manual/reference/permissions/forum.md",
       "url": "/manual/reference/permissions/forum",
       "title": "Forum permissions",
-      "description": "The permissions in the Forum permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Forum permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13431,7 +13431,7 @@
       "path": "docs/manual/reference/permissions/general-moderator.md",
       "url": "/manual/reference/permissions/general-moderator",
       "title": "General moderator permissions",
-      "description": "The permissions in the General moderator permissions group, and what each one lets a member do.",
+      "description": "The permissions in the General moderator permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13453,7 +13453,7 @@
       "path": "docs/manual/reference/permissions/general.md",
       "url": "/manual/reference/permissions/general",
       "title": "General permissions",
-      "description": "The permissions in the General permissions group, and what each one lets a member do.",
+      "description": "The permissions in the General permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13487,7 +13487,7 @@
       "path": "docs/manual/reference/permissions/profile-post-moderator.md",
       "url": "/manual/reference/permissions/profile-post-moderator",
       "title": "Profile post moderator permissions",
-      "description": "The permissions in the Profile post moderator permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Profile post moderator permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13508,7 +13508,7 @@
       "path": "docs/manual/reference/permissions/profile-post.md",
       "url": "/manual/reference/permissions/profile-post",
       "title": "Profile post permissions",
-      "description": "The permissions in the Profile post permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Profile post permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13530,7 +13530,7 @@
       "path": "docs/manual/reference/permissions/signature.md",
       "url": "/manual/reference/permissions/signature",
       "title": "Signature permissions",
-      "description": "The permissions in the Signature permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Signature permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13609,7 +13609,7 @@
       "path": "docs/manual/reference/bb-codes.md",
       "url": "/manual/reference/bb-codes",
       "title": "Built-in BB codes",
-      "description": "The BB codes XenForo includes, with what each one does and how to write it.",
+      "description": "The BB codes XenForo includes, with what each one does and an example.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -13655,7 +13655,7 @@
       "path": "docs/manual/reference/cron-entries.md",
       "url": "/manual/reference/cron-entries",
       "title": "Cron entries",
-      "description": "The cron entries XenForo includes, with what each one does and when it runs.",
+      "description": "The cron entries XenForo includes, and when each one runs.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -13768,7 +13768,7 @@
       "path": "docs/manual/reference/templates/functions/index.md",
       "url": "/manual/reference/templates/functions",
       "title": "Template functions",
-      "description": "The functions you can call in XenForo templates, with their arguments and what they return.",
+      "description": "The functions you can call in XenForo templates, with their arguments.",
       "type": "explanation",
       "section": "reference/templates/functions",
       "covers": [],
@@ -13779,7 +13779,7 @@
       "path": "docs/manual/reference/templates/functions/functions-a-to-d.md",
       "url": "/manual/reference/templates/functions/functions-a-to-d",
       "title": "Template functions A to D",
-      "description": "The template functions from A to D, with their arguments and what they return.",
+      "description": "The template functions from A to D, with their arguments.",
       "type": "reference",
       "section": "reference/templates/functions",
       "covers": [
@@ -13835,7 +13835,7 @@
       "path": "docs/manual/reference/templates/functions/functions-e-to-o.md",
       "url": "/manual/reference/templates/functions/functions-e-to-o",
       "title": "Template functions E to O",
-      "description": "The template functions from E to O, with their arguments and what they return.",
+      "description": "The template functions from E to O, with their arguments.",
       "type": "reference",
       "section": "reference/templates/functions",
       "covers": [
@@ -13882,7 +13882,7 @@
       "path": "docs/manual/reference/templates/functions/functions-p-to-z.md",
       "url": "/manual/reference/templates/functions/functions-p-to-z",
       "title": "Template functions P to Z",
-      "description": "The template functions from P to Z, with their arguments and what they return.",
+      "description": "The template functions from P to Z, with their arguments.",
       "type": "reference",
       "section": "reference/templates/functions",
       "covers": [
@@ -13944,7 +13944,7 @@
       "path": "docs/manual/reference/templates/filters.md",
       "url": "/manual/reference/templates/filters",
       "title": "Template filters",
-      "description": "The filters you can apply to values in XenForo templates, and what each one does.",
+      "description": "The filters you can apply to values in XenForo templates, with their arguments.",
       "type": "reference",
       "section": "reference/templates",
       "covers": [
@@ -13997,7 +13997,7 @@
       "path": "docs/manual/reference/templates/tags/index.md",
       "url": "/manual/reference/templates/tags",
       "title": "Template tags",
-      "description": "The xf: tags you can use in XenForo templates, with their attributes and what they output.",
+      "description": "The xf: tags you can use in XenForo templates, with the attributes each one requires.",
       "type": "explanation",
       "section": "reference/templates/tags",
       "covers": [],
@@ -14008,7 +14008,7 @@
       "path": "docs/manual/reference/templates/tags/tags-a-to-m.md",
       "url": "/manual/reference/templates/tags/tags-a-to-m",
       "title": "Template tags A to M",
-      "description": "The xf: template tags from A to M, with their attributes and what they output.",
+      "description": "The xf: template tags from A to M, with the attributes each one requires.",
       "type": "reference",
       "section": "reference/templates/tags",
       "covers": [
@@ -14065,7 +14065,7 @@
       "path": "docs/manual/reference/templates/tags/tags-n-to-z.md",
       "url": "/manual/reference/templates/tags/tags-n-to-z",
       "title": "Template tags N to Z",
-      "description": "The xf: template tags from N to Z, with their attributes and what they output.",
+      "description": "The xf: template tags from N to Z, with the attributes each one requires.",
       "type": "reference",
       "section": "reference/templates/tags",
       "covers": [
@@ -14236,7 +14236,7 @@
       "path": "docs/manual/reference/admin-control-panel-pages.md",
       "url": "/manual/reference/admin-control-panel-pages",
       "title": "Admin control panel pages",
-      "description": "Admin control panel pages and what each one opens.",
+      "description": "Every entry in the admin control panel's menu, by menu and section.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -14271,7 +14271,7 @@
       "path": "docs/manual/reference/board-urls/index.md",
       "url": "/manual/reference/board-urls",
       "title": "Board URLs",
-      "description": "The URLs of your board's pages and what each one shows.",
+      "description": "The URLs of your board's pages and of its admin control panel pages.",
       "type": "explanation",
       "section": "reference/board-urls",
       "covers": [],
@@ -14282,7 +14282,7 @@
       "path": "docs/manual/reference/board-urls/members-and-accounts.md",
       "url": "/manual/reference/board-urls/members-and-accounts",
       "title": "Member and account URLs",
-      "description": "The URLs of the board's account, login, profile and message pages, and what each one shows.",
+      "description": "The URLs of the board's account, login, profile and message pages.",
       "type": "reference",
       "section": "reference/board-urls",
       "covers": [
@@ -14321,7 +14321,7 @@
       "path": "docs/manual/reference/board-urls/forums-and-content.md",
       "url": "/manual/reference/board-urls/forums-and-content",
       "title": "Forum and content URLs",
-      "description": "The URLs of the board's forum, thread, search and other content pages, and what each one shows.",
+      "description": "The URLs of the board's forum, thread, search and other content pages.",
       "type": "reference",
       "section": "reference/board-urls",
       "covers": [
@@ -14367,7 +14367,7 @@
       "path": "docs/manual/reference/board-urls/admin-control-panel.md",
       "url": "/manual/reference/board-urls/admin-control-panel",
       "title": "Admin control panel URLs",
-      "description": "The URLs of admin control panel pages and what each one opens.",
+      "description": "The URLs of admin control panel pages.",
       "type": "reference",
       "section": "reference/board-urls",
       "covers": [
@@ -14990,7 +14990,7 @@
       "path": "docs/devs/guides/options-and-permissions/add-an-option.md",
       "url": "/devs/guides/options-and-permissions/add-an-option",
       "title": "Add an option",
-      "description": "Add an option with a data type, edit format and default value, and read it in code with `\\XF::options()`.",
+      "description": "Define a board-wide setting with a data type, edit format and default value, and read it in code with `\\XF::options()`.",
       "type": "how-to",
       "section": "guides/options-and-permissions",
       "covers": [
@@ -15003,7 +15003,7 @@
       "path": "docs/devs/guides/options-and-permissions/add-an-option-group.md",
       "url": "/devs/guides/options-and-permissions/add-an-option-group",
       "title": "Add an option group",
-      "description": "Add an option group so an add-on's options appear on their own page in the control panel.",
+      "description": "Give your add-on's options their own page in the admin control panel.",
       "type": "how-to",
       "section": "guides/options-and-permissions",
       "covers": [
@@ -15030,7 +15030,7 @@
       "path": "docs/devs/guides/options-and-permissions/add-a-permission.md",
       "url": "/devs/guides/options-and-permissions/add-a-permission",
       "title": "Add a permission",
-      "description": "Add a flag or integer permission to a permission group, and check it in code.",
+      "description": "Define a yes or no permission, or a numeric limit, that administrators grant to members, and check it in code.",
       "type": "how-to",
       "section": "guides/options-and-permissions",
       "covers": [
@@ -15046,7 +15046,7 @@
       "path": "docs/devs/guides/options-and-permissions/add-a-permission-interface-group.md",
       "url": "/devs/guides/options-and-permissions/add-a-permission-interface-group",
       "title": "Add a permission interface group",
-      "description": "Add a permission interface group to control where an add-on's permissions appear on permission editing pages.",
+      "description": "Choose the heading that your add-on's permissions are listed under when administrators edit them.",
       "type": "how-to",
       "section": "guides/options-and-permissions",
       "covers": [
@@ -15060,7 +15060,7 @@
       "path": "docs/devs/guides/options-and-permissions/add-an-admin-permission.md",
       "url": "/devs/guides/options-and-permissions/add-an-admin-permission",
       "title": "Add an admin permission",
-      "description": "Add an administrator permission and require it in admin controllers and navigation entries.",
+      "description": "Limit your add-on's admin control panel pages to chosen administrators, in the controller and the navigation.",
       "type": "how-to",
       "section": "guides/options-and-permissions",
       "covers": [
@@ -17473,7 +17473,7 @@
       "path": "docs/devs/reference/entity-column-types.md",
       "url": "/devs/reference/entity-column-types",
       "title": "Entity column types",
-      "description": "The column types an entity structure can use, and the kind of value each one holds.",
+      "description": "The column types an entity structure can use, with the value of each constant.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -17498,7 +17498,7 @@
       "path": "docs/devs/reference/admin-control-panel-pages.md",
       "url": "/devs/reference/admin-control-panel-pages",
       "title": "Development pages in the admin control panel",
-      "description": "The admin control panel pages for add-on development, such as code events, routes and class extensions.",
+      "description": "Every entry in the admin control panel's Development menu, by section.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -17513,7 +17513,7 @@
       "path": "docs/devs/reference/routes.md",
       "url": "/devs/reference/routes",
       "title": "Development routes",
-      "description": "The admin control panel routes of the development pages, and what each one opens.",
+      "description": "The admin control panel routes of the development pages.",
       "type": "reference",
       "section": "reference",
       "covers": [

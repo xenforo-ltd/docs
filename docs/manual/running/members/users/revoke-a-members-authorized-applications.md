@@ -4,7 +4,6 @@ description: See the OAuth2 applications and connected accounts linked to a user
 type: how-to
 covers:
   - acp-task:XF:revoke-a-users-authorized-applications
-  - acp-navigation:XF:oAuthClients
 replaces: []
 sidebar_position: 18
 ---

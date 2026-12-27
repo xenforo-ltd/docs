@@ -7,23 +7,26 @@
       "nativeId": "attach",
       "title": "[ATTACH] - Attachment insertion",
       "description": "Inserts an attachment at the specified point. If the attachment is an image, a thumbnail or full size version will be inserted. This will generally be inserted by clicking the appropriate button.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": null
     },
     {
       "id": "bb-code:XF:b",
       "addOn": "XF",
       "nativeId": "b",
-      "title": "b",
-      "description": null,
-      "newSince2314": false
+      "title": "[B], [I], [U], [S] - Bold, italics, underline, and strike-through",
+      "description": "Makes the wrapped text bold, italic, underlined, or struck-through.",
+      "newSince2314": false,
+      "example": "This is [B]bold[/B] text.\nThis is [I]italic[/I] text.\nThis is [U]underlined[/U] text.\nThis is [S]struck-through[/S] text."
     },
     {
       "id": "bb-code:XF:center",
       "addOn": "XF",
       "nativeId": "center",
-      "title": "center",
-      "description": null,
-      "newSince2314": false
+      "title": "[LEFT], [CENTER], [RIGHT] - Text alignment",
+      "description": "Changes the alignment of the wrapped text.",
+      "newSince2314": false,
+      "example": "[LEFT]Left-aligned[/LEFT]\n[CENTER]Center-aligned[/CENTER]\n[RIGHT]Right-aligned[/RIGHT]"
     },
     {
       "id": "bb-code:XF:code",
@@ -31,23 +34,33 @@
       "nativeId": "code",
       "title": "[CODE] - Programming code display",
       "description": "Displays text in one of several programming languages, highlighting the syntax where possible.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "General code:\n[CODE]General\ncode[/CODE]\n\nRich code:\n[CODE=rich][COLOR=red]Rich[/COLOR]\ncode[/CODE]\n\nPHP code:\n[CODE=php]echo $hello . ' world';[/CODE]\n\nJS code:\n[CODE=javascript]var hello = 'world';[/CODE]"
     },
     {
       "id": "bb-code:XF:color",
       "addOn": "XF",
       "nativeId": "color",
-      "title": "color",
-      "description": null,
-      "newSince2314": false
+      "title": "[COLOR=color], [FONT=name], [SIZE=size] - Text Color, Font, and Size",
+      "description": "Changes the color, font, or size of the wrapped text.",
+      "newSince2314": false,
+      "example": "This is [COLOR=red]red[/COLOR] and [COLOR=#0000cc]blue[/COLOR] text.\nThis is [FONT=Courier New]Courier New[/FONT] text.\nThis is [SIZE=1]small[/SIZE] and [SIZE=7]big[/SIZE] text."
     },
     {
       "id": "bb-code:XF:email",
       "addOn": "XF",
       "nativeId": "email",
-      "title": "email",
-      "description": null,
-      "newSince2314": false
+      "title": "[URL], [EMAIL] - Linking",
+      "description": "Creates a link using the wrapped text as the target.",
+      "newSince2314": false,
+      "example": "[URL]https://www.example.com[/URL]\n[EMAIL]example@example.com[/EMAIL]",
+      "moreHelp": [
+        {
+          "title": "[URL=link], [EMAIL=address] - Linking (Advanced)",
+          "description": "Links the wrapped text to the specified web page or email address.",
+          "example": "[URL=https://www.example.com]Go to example.com[/URL]\n[EMAIL=example@example.com]Email me[/EMAIL]"
+        }
+      ]
     },
     {
       "id": "bb-code:XF:embed",
@@ -55,15 +68,17 @@
       "nativeId": "embed",
       "title": "embed",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "example": null
     },
     {
       "id": "bb-code:XF:font",
       "addOn": "XF",
       "nativeId": "font",
-      "title": "font",
-      "description": null,
-      "newSince2314": false
+      "title": "[COLOR=color], [FONT=name], [SIZE=size] - Text Color, Font, and Size",
+      "description": "Changes the color, font, or size of the wrapped text.",
+      "newSince2314": false,
+      "example": "This is [COLOR=red]red[/COLOR] and [COLOR=#0000cc]blue[/COLOR] text.\nThis is [FONT=Courier New]Courier New[/FONT] text.\nThis is [SIZE=1]small[/SIZE] and [SIZE=7]big[/SIZE] text."
     },
     {
       "id": "bb-code:XF:heading",
@@ -71,7 +86,8 @@
       "nativeId": "heading",
       "title": "[HEADING=level] - Headings levels 1 to 3",
       "description": "Marks text as a structured heading to facilitate machine readability.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[HEADING=1]Major heading[/HEADING]\nThis text comes under a major heading, used to separate the primary sections of an article.\n\n[HEADING=2]Minor heading[/HEADING]\nWhen you need to subdivide the primary sections of an article, use a level 2 minor heading.\n\n[HEADING=3]Subheading[/HEADING]\nIf you require additional subdivision, you may drop to level 3."
     },
     {
       "id": "bb-code:XF:hr",
@@ -79,7 +95,8 @@
       "nativeId": "hr",
       "title": "hr",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "example": null
     },
     {
       "id": "bb-code:XF:html",
@@ -87,15 +104,17 @@
       "nativeId": "html",
       "title": "html",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "example": null
     },
     {
       "id": "bb-code:XF:i",
       "addOn": "XF",
       "nativeId": "i",
-      "title": "i",
-      "description": null,
-      "newSince2314": false
+      "title": "[B], [I], [U], [S] - Bold, italics, underline, and strike-through",
+      "description": "Makes the wrapped text bold, italic, underlined, or struck-through.",
+      "newSince2314": false,
+      "example": "This is [B]bold[/B] text.\nThis is [I]italic[/I] text.\nThis is [U]underlined[/U] text.\nThis is [S]struck-through[/S] text."
     },
     {
       "id": "bb-code:XF:icode",
@@ -103,7 +122,8 @@
       "nativeId": "icode",
       "title": "[ICODE] - Inline programming code display",
       "description": "Allows you to display code inline among normal post content. Syntax will not be highlighted.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "Inline code sections [ICODE]are a convenient way[/ICODE] of displaying code inline.\n\nRich formatting within inline code sections [ICODE=rich]is [COLOR=red]also[/COLOR] [U]supported[/U][/ICODE]."
     },
     {
       "id": "bb-code:XF:img",
@@ -111,7 +131,8 @@
       "nativeId": "img",
       "title": "[IMG] - Image",
       "description": "Display an image, using the wrapped text as the URL.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[IMG]{url}[/IMG]"
     },
     {
       "id": "bb-code:XF:indent",
@@ -119,7 +140,8 @@
       "nativeId": "indent",
       "title": "[INDENT] - Text indent",
       "description": "Indents the wrapped text. This can be nested for larger indentings.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "Regular text\n[INDENT]Indented text[/INDENT]\n[INDENT=2]More indented[/INDENT]"
     },
     {
       "id": "bb-code:XF:ispoiler",
@@ -127,7 +149,8 @@
       "nativeId": "ispoiler",
       "title": "[ISPOILER] - Inline text containing spoilers",
       "description": "Allows you to display text inline among normal content which hides text that may contain spoilers and must be clicked by the viewer to be seen.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "You have to click the following [ISPOILER]word[/ISPOILER] to see the content."
     },
     {
       "id": "bb-code:XF:justify",
@@ -135,15 +158,17 @@
       "nativeId": "justify",
       "title": "justify",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "example": null
     },
     {
       "id": "bb-code:XF:left",
       "addOn": "XF",
       "nativeId": "left",
-      "title": "left",
-      "description": null,
-      "newSince2314": false
+      "title": "[LEFT], [CENTER], [RIGHT] - Text alignment",
+      "description": "Changes the alignment of the wrapped text.",
+      "newSince2314": false,
+      "example": "[LEFT]Left-aligned[/LEFT]\n[CENTER]Center-aligned[/CENTER]\n[RIGHT]Right-aligned[/RIGHT]"
     },
     {
       "id": "bb-code:XF:list",
@@ -151,7 +176,8 @@
       "nativeId": "list",
       "title": "[LIST] - Lists",
       "description": "Displays a bulleted or numbered list.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[LIST]\n[*]Bullet 1\n[*]Bullet 2\n[/LIST]\n[LIST=1]\n[*]Entry 1\n[*]Entry 2\n[/LIST]"
     },
     {
       "id": "bb-code:XF:media",
@@ -159,7 +185,8 @@
       "nativeId": "media",
       "title": "[MEDIA=site] - Embedded Media",
       "description": "Embeds media from approved sites into your message. It is recommended that you use the media button in the editor tool bar.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": null
     },
     {
       "id": "bb-code:XF:php",
@@ -167,7 +194,8 @@
       "nativeId": "php",
       "title": "php",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "example": null
     },
     {
       "id": "bb-code:XF:plain",
@@ -175,7 +203,8 @@
       "nativeId": "plain",
       "title": "[PLAIN] - Plain text",
       "description": "Disables BB code translation on the wrapped text.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[PLAIN]This is not [B]bold[/B] text.[/PLAIN]"
     },
     {
       "id": "bb-code:XF:quote",
@@ -183,31 +212,35 @@
       "nativeId": "quote",
       "title": "[QUOTE] - Quoted text",
       "description": "Displays text that has been quoted from another source. You may also attribute the name of the source.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[QUOTE]Quoted text[/QUOTE]\n[QUOTE=A person]Something they said[/QUOTE]"
     },
     {
       "id": "bb-code:XF:right",
       "addOn": "XF",
       "nativeId": "right",
-      "title": "right",
-      "description": null,
-      "newSince2314": false
+      "title": "[LEFT], [CENTER], [RIGHT] - Text alignment",
+      "description": "Changes the alignment of the wrapped text.",
+      "newSince2314": false,
+      "example": "[LEFT]Left-aligned[/LEFT]\n[CENTER]Center-aligned[/CENTER]\n[RIGHT]Right-aligned[/RIGHT]"
     },
     {
       "id": "bb-code:XF:s",
       "addOn": "XF",
       "nativeId": "s",
-      "title": "s",
-      "description": null,
-      "newSince2314": false
+      "title": "[B], [I], [U], [S] - Bold, italics, underline, and strike-through",
+      "description": "Makes the wrapped text bold, italic, underlined, or struck-through.",
+      "newSince2314": false,
+      "example": "This is [B]bold[/B] text.\nThis is [I]italic[/I] text.\nThis is [U]underlined[/U] text.\nThis is [S]struck-through[/S] text."
     },
     {
       "id": "bb-code:XF:size",
       "addOn": "XF",
       "nativeId": "size",
-      "title": "size",
-      "description": null,
-      "newSince2314": false
+      "title": "[COLOR=color], [FONT=name], [SIZE=size] - Text Color, Font, and Size",
+      "description": "Changes the color, font, or size of the wrapped text.",
+      "newSince2314": false,
+      "example": "This is [COLOR=red]red[/COLOR] and [COLOR=#0000cc]blue[/COLOR] text.\nThis is [FONT=Courier New]Courier New[/FONT] text.\nThis is [SIZE=1]small[/SIZE] and [SIZE=7]big[/SIZE] text."
     },
     {
       "id": "bb-code:XF:spoiler",
@@ -215,7 +248,8 @@
       "nativeId": "spoiler",
       "title": "[SPOILER] - Text containing spoilers",
       "description": "Hides text that may contain spoilers so that it must be clicked by the viewer to be seen.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[SPOILER]Simple spoiler[/SPOILER]\n[SPOILER=Spoiler Title]Spoiler with a title[/SPOILER]"
     },
     {
       "id": "bb-code:XF:table",
@@ -223,47 +257,60 @@
       "nativeId": "table",
       "title": "[TABLE] - Tables",
       "description": "Special markup to display tables in your content.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[TABLE]\n[TR]\n[TH]Header 1[/TH]\n[TH]Header 2[/TH]\n[/TR]\n[TR]\n[TD]Content 1[/TD]\n[TD]Content 2[/TD]\n[/TR]\n[/TABLE]"
     },
     {
       "id": "bb-code:XF:td",
       "addOn": "XF",
       "nativeId": "td",
-      "title": "td",
-      "description": null,
-      "newSince2314": false
+      "title": "[TABLE] - Tables",
+      "description": "Special markup to display tables in your content.",
+      "newSince2314": false,
+      "example": "[TABLE]\n[TR]\n[TH]Header 1[/TH]\n[TH]Header 2[/TH]\n[/TR]\n[TR]\n[TD]Content 1[/TD]\n[TD]Content 2[/TD]\n[/TR]\n[/TABLE]"
     },
     {
       "id": "bb-code:XF:th",
       "addOn": "XF",
       "nativeId": "th",
-      "title": "th",
-      "description": null,
-      "newSince2314": false
+      "title": "[TABLE] - Tables",
+      "description": "Special markup to display tables in your content.",
+      "newSince2314": false,
+      "example": "[TABLE]\n[TR]\n[TH]Header 1[/TH]\n[TH]Header 2[/TH]\n[/TR]\n[TR]\n[TD]Content 1[/TD]\n[TD]Content 2[/TD]\n[/TR]\n[/TABLE]"
     },
     {
       "id": "bb-code:XF:tr",
       "addOn": "XF",
       "nativeId": "tr",
-      "title": "tr",
-      "description": null,
-      "newSince2314": false
+      "title": "[TABLE] - Tables",
+      "description": "Special markup to display tables in your content.",
+      "newSince2314": false,
+      "example": "[TABLE]\n[TR]\n[TH]Header 1[/TH]\n[TH]Header 2[/TH]\n[/TR]\n[TR]\n[TD]Content 1[/TD]\n[TD]Content 2[/TD]\n[/TR]\n[/TABLE]"
     },
     {
       "id": "bb-code:XF:u",
       "addOn": "XF",
       "nativeId": "u",
-      "title": "u",
-      "description": null,
-      "newSince2314": false
+      "title": "[B], [I], [U], [S] - Bold, italics, underline, and strike-through",
+      "description": "Makes the wrapped text bold, italic, underlined, or struck-through.",
+      "newSince2314": false,
+      "example": "This is [B]bold[/B] text.\nThis is [I]italic[/I] text.\nThis is [U]underlined[/U] text.\nThis is [S]struck-through[/S] text."
     },
     {
       "id": "bb-code:XF:url",
       "addOn": "XF",
       "nativeId": "url",
-      "title": "url",
-      "description": null,
-      "newSince2314": false
+      "title": "[URL], [EMAIL] - Linking",
+      "description": "Creates a link using the wrapped text as the target.",
+      "newSince2314": false,
+      "example": "[URL]https://www.example.com[/URL]\n[EMAIL]example@example.com[/EMAIL]",
+      "moreHelp": [
+        {
+          "title": "[URL=link], [EMAIL=address] - Linking (Advanced)",
+          "description": "Links the wrapped text to the specified web page or email address.",
+          "example": "[URL=https://www.example.com]Go to example.com[/URL]\n[EMAIL=example@example.com]Email me[/EMAIL]"
+        }
+      ]
     },
     {
       "id": "bb-code:XF:user",
@@ -271,7 +318,8 @@
       "nativeId": "user",
       "title": "[USER=ID] - Profile Linking",
       "description": "Links to a user's profile. This is generally inserted automatically when mentioning a user.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[USER={id}]{name}[/USER]"
     },
     {
       "id": "bb-code:XFMG:gallery",
@@ -279,7 +327,8 @@
       "nativeId": "gallery",
       "title": "Gallery embed",
       "description": "BB code for displaying gallery media items and albums.",
-      "newSince2314": false
+      "newSince2314": false,
+      "example": "[GALLERY=media, X]Gallery BB Code[/GALLERY]"
     }
   ],
   "missingPhrases": []

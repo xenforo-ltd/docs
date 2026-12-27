@@ -14,6 +14,8 @@ export function extract(source, addOns, lookup) {
         nativeId,
         title: lookup.title(`cron_entry.${nativeId}`, nativeId),
         description: null,
+        active: text(row.active) === "1",
+        runRules: /** @type {unknown} */ (JSON.parse(text(row) || "{}")),
       };
     }),
   );

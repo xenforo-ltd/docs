@@ -1,5 +1,5 @@
 ---
-title: Change a member's user groups
+title: Promote or demote a member
 description: Apply a promotion to one user, take it away, or see the promotion history.
 type: how-to
 covers:

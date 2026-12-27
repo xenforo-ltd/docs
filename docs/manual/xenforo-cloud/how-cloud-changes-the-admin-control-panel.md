@@ -4,7 +4,6 @@ description: What XenForo Cloud manages for you, which settings are hidden and w
 type: explanation
 covers:
   - concept:XF:xenforo-cloud-differences
-  - acp-navigation:XF:setup
 replaces: []
 verified: "2.3.15@0d08fab"
 sidebar_position: 3

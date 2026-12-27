@@ -11,7 +11,13 @@
       "groups": [
         "xf301vb"
       ],
+      "displayOrder": {
+        "xf301vb": 100
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "import_table_name",
       "defaultRaw": "import_table_name"
@@ -26,7 +32,13 @@
       "groups": [
         "acp"
       ],
+      "displayOrder": {
+        "acp": 10100
+      },
+      "advanced": true,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "array",
       "default": [],
       "defaultRaw": "[]"
@@ -41,7 +53,17 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 12
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "max": "365",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "integer",
       "default": 30,
       "defaultRaw": "30"
@@ -56,7 +78,55 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 510
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "last_activity_min_days",
+          "type": "value",
+          "label": "Start sending summary email when user has been inactive for",
+          "units": "Days",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "email_frequency_days",
+          "type": "value",
+          "label": "Send summary email while user is inactive every",
+          "units": "Days",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "last_activity_max_days",
+          "type": "value",
+          "label": "Stop sending summary email when user has been inactive for",
+          "units": "Days",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": true,
@@ -76,7 +146,15 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 520
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "10"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 100,
       "defaultRaw": "100"
@@ -91,7 +169,13 @@
       "groups": [
         "discourager"
       ],
+      "displayOrder": {
+        "discourager": 410
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "integer",
       "default": 0,
       "defaultRaw": "0"
@@ -106,7 +190,13 @@
       "groups": [
         "acp"
       ],
+      "displayOrder": {
+        "acp": 300
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -121,7 +211,15 @@
       "groups": [
         "appearance"
       ],
+      "displayOrder": {
+        "appearance": 300
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {
+        "rows": "3"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "error\nlogin\nlogin_password_confirm\nlogin_two_step\nmessage_page\nregister_complete\nregister_connected_account\nregister_confirm\nregister_form",
       "defaultRaw": "error\nlogin\nlogin_password_confirm\nlogin_two_step\nmessage_page\nregister_complete\nregister_connected_account\nregister_confirm\nregister_form"
@@ -136,7 +234,13 @@
       "groups": [
         "spam"
       ],
+      "displayOrder": {
+        "spam": 150
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -151,7 +255,16 @@
       "groups": [
         "alerts"
       ],
+      "displayOrder": {
+        "alerts": 20
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 4,
       "defaultRaw": "4"
@@ -166,7 +279,15 @@
       "groups": [
         "alerts"
       ],
+      "displayOrder": {
+        "alerts": 30
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 30,
       "defaultRaw": "30"
@@ -181,7 +302,16 @@
       "groups": [
         "alerts"
       ],
+      "displayOrder": {
+        "alerts": 210
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 7,
       "defaultRaw": "7"
@@ -197,7 +327,14 @@
         "mediaEmbedding",
         "sharing"
       ],
+      "displayOrder": {
+        "mediaEmbedding": 250,
+        "sharing": 110
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -213,7 +350,14 @@
         "performance",
         "users"
       ],
+      "displayOrder": {
+        "performance": 310,
+        "users": 640
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -228,7 +372,33 @@
       "groups": [
         "attachments"
       ],
+      "displayOrder": {
+        "attachments": 20
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "size",
+          "type": "value",
+          "label": "",
+          "units": "KB",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "0",
@@ -246,7 +416,15 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 810
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {
+        "rows": "5"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "apacheconf\napplescript\naspnet\nbash\nc\nclike\ncoffeescript\ncpp\ncsharp\ncss\ndiff\ngit\nhtml\nhttp\nini\njava\njavascript\njson\njsx\nless\nmakefile\nmarkdown\nnginx\nobjectivec\nperl\nphp\npython\nruby\nsass\nscss\nsql\nsvg\nswift\nwiki\nxml\nyaml",
       "defaultRaw": "apacheconf\napplescript\naspnet\nbash\nc\nclike\ncoffeescript\ncpp\ncsharp\ncss\ndiff\ngit\nhtml\nhttp\nini\njava\njavascript\njson\njsx\nless\nmakefile\nmarkdown\nnginx\nobjectivec\nperl\nphp\npython\nruby\nsass\nscss\nsql\nsvg\nswift\nwiki\nxml\nyaml"
@@ -262,7 +440,21 @@
         "spam",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "spam": 25,
+        "usersAndRegistration": 920
+      },
+      "advanced": true,
       "editFormat": "onofftextbox",
+      "params": {
+        "onoff": "enabled",
+        "value": "days",
+        "type": "spinbox",
+        "min": "1",
+        "default": "7",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -280,7 +472,15 @@
       "groups": [
         "attachments"
       ],
+      "displayOrder": {
+        "attachments": 40
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "rows": "6"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "zip\ntxt\npdf\npng\njpg\njpeg\njpe\ngif\nwebp",
       "defaultRaw": "zip\ntxt\npdf\npng\njpg\njpeg\njpe\ngif\nwebp"
@@ -295,7 +495,29 @@
       "groups": [
         "attachments"
       ],
+      "displayOrder": {
+        "attachments": 110
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "width",
+          "type": "value",
+          "label": "Width",
+          "units": "Pixels",
+          "within": []
+        },
+        {
+          "key": "height",
+          "type": "value",
+          "label": "Height",
+          "units": "Pixels",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "width": "",
@@ -313,7 +535,13 @@
       "groups": [
         "attachments"
       ],
+      "displayOrder": {
+        "attachments": 10
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 1024,
       "defaultRaw": "1024"
@@ -328,7 +556,15 @@
       "groups": [
         "attachments"
       ],
+      "displayOrder": {
+        "attachments": 30
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 10,
       "defaultRaw": "10"
@@ -343,7 +579,16 @@
       "groups": [
         "attachments"
       ],
+      "displayOrder": {
+        "attachments": 120
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "25",
+        "units": "Pixels"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 150,
       "defaultRaw": "150"
@@ -358,7 +603,13 @@
       "groups": [
         "attachments"
       ],
+      "displayOrder": {
+        "attachments": 130
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -374,7 +625,49 @@
         "mediaEmbedding",
         "messageOptions"
       ],
+      "displayOrder": {
+        "mediaEmbedding": 10,
+        "messageOptions": 720
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "embedType",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "0",
+              "label": "Do not auto-embed media links"
+            },
+            {
+              "value": "1",
+              "label": "Auto-embed media links"
+            },
+            {
+              "value": "2",
+              "label": "Auto-embed media, and add a link to the content within this BB code"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "linkBbCode",
+          "type": "value",
+          "label": "Auto-embed media, and add a link to the content within this BB code",
+          "units": "",
+          "within": [
+            {
+              "key": "embedType",
+              "value": "2"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "embedType": "1",
@@ -392,7 +685,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 25
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -407,7 +706,13 @@
       "groups": [
         "boardActive"
       ],
+      "displayOrder": {
+        "boardActive": 1
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -423,7 +728,14 @@
         "basicBoard",
         "pwa"
       ],
+      "displayOrder": {
+        "basicBoard": 20,
+        "pwa": 20
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "Community platform by XenForo®",
       "defaultRaw": "Community platform by XenForo®"
@@ -438,7 +750,15 @@
       "groups": [
         "boardActive"
       ],
+      "displayOrder": {
+        "boardActive": 1
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "rows": "3"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "Sorry, we're currently unavailable. Please check back later.",
       "defaultRaw": "Sorry, we're currently unavailable. Please check back later."
@@ -454,7 +774,14 @@
         "basicBoard",
         "pwa"
       ],
+      "displayOrder": {
+        "basicBoard": 15,
+        "pwa": 15
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -470,7 +797,14 @@
         "basicBoard",
         "pwa"
       ],
+      "displayOrder": {
+        "basicBoard": 10,
+        "pwa": 10
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "XenForo",
       "defaultRaw": "XenForo"
@@ -485,7 +819,13 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 30
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -500,7 +840,13 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 31
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -515,7 +861,15 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 310
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "type": "email"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -532,7 +886,54 @@
         "spam",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "basicBoard": 320,
+        "spam": 610,
+        "usersAndRegistration": 610
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "None"
+            },
+            {
+              "value": "HCaptcha",
+              "label": "Use hCaptcha"
+            },
+            {
+              "value": "Turnstile",
+              "label": "Use Cloudflare Turnstile"
+            },
+            {
+              "value": "ReCaptcha",
+              "label": "Use reCAPTCHA v2"
+            },
+            {
+              "value": "Question",
+              "label": "Use question & answer CAPTCHA"
+            },
+            {
+              "value": "TextCaptcha",
+              "label": "Use textCAPTCHA"
+            },
+            {
+              "value": "KeyCaptcha",
+              "label": "Use KeyCAPTCHA"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "HCaptcha",
       "defaultRaw": "HCaptcha"
@@ -547,7 +948,13 @@
       "groups": [
         "nodeList"
       ],
+      "displayOrder": {
+        "nodeList": 200
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -562,7 +969,13 @@
       "groups": [
         "censoringOptions"
       ],
+      "displayOrder": {
+        "censoringOptions": 10
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "*",
       "defaultRaw": "*"
@@ -577,7 +990,13 @@
       "groups": [
         "censoringOptions"
       ],
+      "displayOrder": {
+        "censoringOptions": 110
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "array",
       "default": [],
       "defaultRaw": "[]"
@@ -592,7 +1011,16 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 10
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 60,
       "defaultRaw": "60"
@@ -607,7 +1035,22 @@
       "groups": [
         "stats"
       ],
+      "displayOrder": {
+        "stats": 100
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "configured": "0",
@@ -628,7 +1071,16 @@
         "basicBoard",
         "emailOptions"
       ],
+      "displayOrder": {
+        "basicBoard": 40,
+        "emailOptions": 20
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "type": "email"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -643,7 +1095,13 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 25
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -658,7 +1116,60 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 230
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "type",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "No contact URL"
+            },
+            {
+              "value": "default",
+              "label": "Default URL"
+            },
+            {
+              "value": "custom",
+              "label": "Custom URL"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "custom",
+          "type": "value",
+          "label": "Custom URL",
+          "units": "",
+          "within": [
+            {
+              "key": "type",
+              "value": "custom"
+            }
+          ]
+        },
+        {
+          "key": "overlay",
+          "type": "switch",
+          "label": "Open this link in an overlay",
+          "units": "",
+          "within": [
+            {
+              "key": "type",
+              "value": "custom"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "type": "default",
@@ -677,7 +1188,16 @@
       "groups": [
         "alerts"
       ],
+      "displayOrder": {
+        "alerts": 220
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1",
+        "units": "Hours"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 72,
       "defaultRaw": "72"
@@ -692,7 +1212,13 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 60
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -707,7 +1233,36 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 240
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "type",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "disabled",
+              "label": "Disabled"
+            },
+            {
+              "value": "simple",
+              "label": "Simple"
+            },
+            {
+              "value": "advanced",
+              "label": "Advanced (Beta)"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "type": "disabled"
@@ -724,7 +1279,16 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 30
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "integer",
       "default": 90,
       "defaultRaw": "90"
@@ -739,7 +1303,13 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 0
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "positive_integer",
       "default": 1000011,
       "defaultRaw": "1000011"
@@ -755,7 +1325,16 @@
         "basicBoard",
         "emailOptions"
       ],
+      "displayOrder": {
+        "basicBoard": 35,
+        "emailOptions": 10
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "type": "email"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -771,7 +1350,14 @@
         "appearance",
         "emailOptions"
       ],
+      "displayOrder": {
+        "appearance": 120,
+        "emailOptions": 610
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -786,7 +1372,13 @@
       "groups": [
         "appearance"
       ],
+      "displayOrder": {
+        "appearance": 210
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "positive_integer",
       "default": 1,
       "defaultRaw": "1"
@@ -801,7 +1393,13 @@
       "groups": [
         "appearance"
       ],
+      "displayOrder": {
+        "appearance": 110
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "positive_integer",
       "default": 1,
       "defaultRaw": "1"
@@ -817,7 +1415,16 @@
         "users",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "users": 580,
+        "usersAndRegistration": 400
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {
+        "rows": "2"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "admin\nmoderator",
       "defaultRaw": "admin\nmoderator"
@@ -832,7 +1439,17 @@
       "groups": [
         "discourager"
       ],
+      "displayOrder": {
+        "discourager": 50
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "max": "100",
+        "units": "%"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "15",
       "defaultRaw": "15"
@@ -847,7 +1464,29 @@
       "groups": [
         "discourager"
       ],
+      "displayOrder": {
+        "discourager": 10
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "min",
+          "type": "value",
+          "label": "Minimum",
+          "units": "Seconds",
+          "within": []
+        },
+        {
+          "key": "max",
+          "type": "value",
+          "label": "Maximum",
+          "units": "Seconds",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "min": "5",
@@ -865,7 +1504,15 @@
       "groups": [
         "discourager"
       ],
+      "displayOrder": {
+        "discourager": 60
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 10,
       "defaultRaw": "10"
@@ -880,7 +1527,17 @@
       "groups": [
         "discourager"
       ],
+      "displayOrder": {
+        "discourager": 210
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "max": "100",
+        "units": "%"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 15,
       "defaultRaw": "15"
@@ -895,7 +1552,13 @@
       "groups": [
         "discourager"
       ],
+      "displayOrder": {
+        "discourager": 220
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -910,7 +1573,17 @@
       "groups": [
         "discourager"
       ],
+      "displayOrder": {
+        "discourager": 110
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "max": "100",
+        "units": "%"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 40,
       "defaultRaw": "40"
@@ -925,7 +1598,13 @@
       "groups": [
         "discussionOptions"
       ],
+      "displayOrder": {
+        "discussionOptions": 30
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -940,7 +1619,15 @@
       "groups": [
         "discussionOptions"
       ],
+      "displayOrder": {
+        "discussionOptions": 40
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 500,
       "defaultRaw": "500"
@@ -955,7 +1642,16 @@
       "groups": [
         "discussionOptions"
       ],
+      "displayOrder": {
+        "discussionOptions": 10
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "5",
+        "max": "100"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 20,
       "defaultRaw": "20"
@@ -970,7 +1666,30 @@
       "groups": [
         "alerts"
       ],
+      "displayOrder": {
+        "alerts": 250
+      },
+      "advanced": false,
       "editFormat": "radio",
+      "params": {},
+      "choices": [
+        {
+          "value": "",
+          "label": "Disable"
+        },
+        {
+          "value": "title_count",
+          "label": "Count in title"
+        },
+        {
+          "value": "icon_indicator",
+          "label": "Indicator on icon"
+        },
+        {
+          "value": "title_and_icon",
+          "label": "Count in title and indicator on icon"
+        }
+      ],
       "dataType": "string",
       "default": "title_and_icon",
       "defaultRaw": "title_and_icon"
@@ -986,7 +1705,14 @@
         "users",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "users": 415,
+        "usersAndRegistration": 220
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1001,7 +1727,20 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 110
+      },
+      "advanced": true,
       "editFormat": "onofftextbox",
+      "params": {
+        "min": "0",
+        "onoff": "enabled",
+        "value": "length",
+        "default": "60",
+        "type": "spinbox",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -1019,7 +1758,20 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 100
+      },
+      "advanced": true,
       "editFormat": "onofftextbox",
+      "params": {
+        "onoff": "enabled",
+        "value": "delay",
+        "type": "spinbox",
+        "min": "0",
+        "default": "5",
+        "units": "Minutes"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -1037,7 +1789,14 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 710
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "xfList": {
@@ -1063,7 +1822,14 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 700
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "toolbarButtons": {
@@ -1290,7 +2056,33 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 320
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "type",
+          "type": "value",
+          "label": "Connection type",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -1315,7 +2107,14 @@
         "discussionOptions",
         "emailOptions"
       ],
+      "displayOrder": {
+        "discussionOptions": 520,
+        "emailOptions": 420
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1330,7 +2129,22 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 215
+      },
+      "advanced": true,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -1352,7 +2166,16 @@
       "groups": [
         "acp"
       ],
+      "displayOrder": {
+        "acp": 40
+      },
+      "advanced": false,
       "editFormat": "onofftextbox",
+      "params": {
+        "onoff": "enabled",
+        "value": "email"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -1370,7 +2193,13 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 110
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -1385,7 +2214,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 70
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1400,7 +2235,36 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 330
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "bounce_total",
+          "type": "value",
+          "label": "Minimum number of bounces",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "unique_days",
+          "type": "value",
+          "label": "Minimum number of days with bounces",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "days_between",
+          "type": "value",
+          "label": "Min. days between oldest and newest bounce",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "bounce_total": "3",
@@ -1419,7 +2283,32 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 210
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "emailTransport",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "sendmail",
+              "label": "PHP built-in mail system"
+            },
+            {
+              "value": "smtp",
+              "label": "SMTP"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "emailTransport": "sendmail"
@@ -1436,7 +2325,33 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 321
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "type",
+          "type": "value",
+          "label": "Connection type",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -1461,7 +2376,14 @@
         "discussionOptions",
         "emailOptions"
       ],
+      "displayOrder": {
+        "discussionOptions": 510,
+        "emailOptions": 410
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1476,7 +2398,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 5
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1491,7 +2419,13 @@
       "groups": [
         "appearance"
       ],
+      "displayOrder": {
+        "appearance": 410
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1506,7 +2440,44 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 220
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "source",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "cdn",
+              "label": "Serve from preferred CDN"
+            },
+            {
+              "value": "local",
+              "label": "Host from following location"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "path",
+          "type": "value",
+          "label": "Host from following location",
+          "units": "",
+          "within": [
+            {
+              "key": "source",
+              "value": "local"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "source": "cdn",
@@ -1524,7 +2495,36 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 210
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "emojione",
+              "label": "Emoji by JoyPixels"
+            },
+            {
+              "value": "twemoji",
+              "label": "Twemoji by Twitter"
+            },
+            {
+              "value": "native",
+              "label": "Native device emoji (where supported)"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "emojione",
       "defaultRaw": "emojione"
@@ -1539,7 +2539,13 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 100
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -1555,7 +2561,14 @@
         "newsfeed",
         "performance"
       ],
+      "displayOrder": {
+        "newsfeed": 10,
+        "performance": 220
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1570,7 +2583,13 @@
       "groups": [
         "performance"
       ],
+      "displayOrder": {
+        "performance": 230
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1586,7 +2605,23 @@
         "alerts",
         "pwa"
       ],
+      "displayOrder": {
+        "alerts": 10,
+        "pwa": 110
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -1602,7 +2637,14 @@
         "performance",
         "searchOptions"
       ],
+      "displayOrder": {
+        "performance": 210,
+        "searchOptions": 10
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1617,7 +2659,13 @@
       "groups": [
         "tagging"
       ],
+      "displayOrder": {
+        "tagging": 10
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -1632,7 +2680,22 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 420
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1647,7 +2710,13 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 315
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -1662,7 +2731,16 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 22
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 30,
       "defaultRaw": "30"
@@ -1677,7 +2755,14 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 500
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": [],
       "defaultRaw": "[]"
@@ -1692,7 +2777,15 @@
       "groups": [
         "appearance"
       ],
+      "displayOrder": {
+        "appearance": 310
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {
+        "rows": "3"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -1707,7 +2800,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 10
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -1723,7 +2822,17 @@
         "messageOptions",
         "performance"
       ],
+      "displayOrder": {
+        "messageOptions": 540,
+        "performance": 810
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Seconds"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 30,
       "defaultRaw": "30"
@@ -1739,7 +2848,17 @@
         "messageOptions",
         "performance"
       ],
+      "displayOrder": {
+        "messageOptions": 550,
+        "performance": 820
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Seconds"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 180,
       "defaultRaw": "180"
@@ -1755,7 +2874,33 @@
         "basicBoard",
         "nodeList"
       ],
+      "displayOrder": {
+        "basicBoard": 110,
+        "nodeList": 100
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "forums",
+              "label": "Forums"
+            },
+            {
+              "value": "new_posts",
+              "label": "New posts"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "forums",
       "defaultRaw": "forums"
@@ -1770,7 +2915,13 @@
       "groups": [
         "serviceProviders"
       ],
+      "displayOrder": {
+        "serviceProviders": 210
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "https://maps.google.com/maps?q={location}",
       "defaultRaw": "https://maps.google.com/maps?q={location}"
@@ -1785,7 +2936,62 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 310
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "api_key",
+          "type": "value",
+          "label": "API key",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "rating",
+          "type": "choice",
+          "label": "Only show GIFs up to and including the following rating",
+          "units": "",
+          "choices": [
+            {
+              "value": "g",
+              "label": "G - General audiences"
+            },
+            {
+              "value": "pg",
+              "label": "PG - Parental guidance suggested"
+            },
+            {
+              "value": "pg-13",
+              "label": "PG-13 - Parents strongly cautioned"
+            },
+            {
+              "value": "r",
+              "label": "R - Restricted"
+            }
+          ],
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -1805,7 +3011,14 @@
         "seo",
         "stats"
       ],
+      "displayOrder": {
+        "seo": 220,
+        "stats": 20
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -1821,7 +3034,14 @@
         "seo",
         "stats"
       ],
+      "displayOrder": {
+        "seo": 210,
+        "stats": 10
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -1837,7 +3057,14 @@
         "users",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "users": 410,
+        "usersAndRegistration": 230
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -1853,7 +3080,14 @@
         "messageOptions",
         "seo"
       ],
+      "displayOrder": {
+        "messageOptions": 130,
+        "seo": 110
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -1869,7 +3103,14 @@
         "basicBoard",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "basicBoard": 310,
+        "usersAndRegistration": 240
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "Europe/London",
       "defaultRaw": "Europe/London"
@@ -1884,7 +3125,13 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 150
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -1899,7 +3146,13 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 2020
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -1914,7 +3167,16 @@
       "groups": [
         "imageLinkProxy"
       ],
+      "displayOrder": {
+        "imageLinkProxy": 130
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -1929,7 +3191,16 @@
       "groups": [
         "imageLinkProxy"
       ],
+      "displayOrder": {
+        "imageLinkProxy": 125
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 7,
       "defaultRaw": "7"
@@ -1944,7 +3215,32 @@
       "groups": [
         "attachments"
       ],
+      "displayOrder": {
+        "attachments": 210
+      },
+      "advanced": true,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "gd",
+              "label": "PHP built-in GD image library"
+            },
+            {
+              "value": "imPecl",
+              "label": "ImageMagick (via PIE)"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "gd",
       "defaultRaw": "gd"
@@ -1960,7 +3256,23 @@
         "imageLinkProxy",
         "messageOptions"
       ],
+      "displayOrder": {
+        "imageLinkProxy": 1,
+        "messageOptions": 620
+      },
+      "advanced": false,
       "editFormat": "checkbox",
+      "params": {},
+      "choices": [
+        {
+          "value": "images",
+          "label": "Proxy images"
+        },
+        {
+          "value": "links",
+          "label": "Proxy links"
+        }
+      ],
       "dataType": "array",
       "default": {
         "images": false,
@@ -1978,7 +3290,13 @@
       "groups": [
         "imageLinkProxy"
       ],
+      "displayOrder": {
+        "imageLinkProxy": 110
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -1994,7 +3312,16 @@
         "imageLinkProxy",
         "logging"
       ],
+      "displayOrder": {
+        "imageLinkProxy": 160,
+        "logging": 310
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 90,
       "defaultRaw": "90"
@@ -2010,7 +3337,20 @@
         "imageLinkProxy",
         "logging"
       ],
+      "displayOrder": {
+        "imageLinkProxy": 150,
+        "logging": 320
+      },
+      "advanced": true,
       "editFormat": "onofftextbox",
+      "params": {
+        "min": "0",
+        "onoff": "enabled",
+        "value": "length",
+        "default": "60",
+        "type": "spinbox"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -2029,7 +3369,23 @@
         "attachments",
         "users"
       ],
+      "displayOrder": {
+        "attachments": 310,
+        "users": 405
+      },
+      "advanced": false,
       "editFormat": "radio",
+      "params": {},
+      "choices": [
+        {
+          "value": "0",
+          "label": "Do not optimize images"
+        },
+        {
+          "value": "optimize",
+          "label": "Optimize images"
+        }
+      ],
       "dataType": "string",
       "default": "0",
       "defaultRaw": "0"
@@ -2044,7 +3400,48 @@
       "groups": [
         "imageLinkProxy"
       ],
+      "displayOrder": {
+        "imageLinkProxy": 120
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "bypassType",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "Do not bypass image proxy"
+            },
+            {
+              "value": "https",
+              "label": "Bypass all HTTPS requests"
+            },
+            {
+              "value": "domains",
+              "label": "Bypass only the domains listed below"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "bypassDomains",
+          "type": "value",
+          "label": "Bypass only the domains listed below",
+          "units": "",
+          "within": [
+            {
+              "key": "bypassType",
+              "value": "domains"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "bypassType": "",
@@ -2062,7 +3459,16 @@
       "groups": [
         "imageLinkProxy"
       ],
+      "displayOrder": {
+        "imageLinkProxy": 140
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "KB"
+      },
+      "choices": [],
       "dataType": "integer",
       "default": 5120,
       "defaultRaw": "5120"
@@ -2077,7 +3483,13 @@
       "groups": [
         "spam"
       ],
+      "displayOrder": {
+        "spam": 615
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2093,7 +3505,37 @@
         "basicBoard",
         "seo"
       ],
+      "displayOrder": {
+        "basicBoard": 440,
+        "seo": 25
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "convert",
+              "label": "Convert emoji to text"
+            },
+            {
+              "value": "include",
+              "label": "Keep emoji in title"
+            },
+            {
+              "value": "remove",
+              "label": "Remove emoji from title"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "convert",
       "defaultRaw": "convert"
@@ -2109,7 +3551,14 @@
         "basicBoard",
         "seo"
       ],
+      "displayOrder": {
+        "basicBoard": 430,
+        "seo": 20
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2124,7 +3573,22 @@
       "groups": [
         "seo"
       ],
+      "displayOrder": {
+        "seo": 310
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -2142,7 +3606,13 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 100
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "forums/",
       "defaultRaw": "forums/"
@@ -2158,7 +3628,14 @@
         "serviceProviders",
         "spam"
       ],
+      "displayOrder": {
+        "serviceProviders": 110,
+        "spam": 520
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "https://whatismyipaddress.com/ip/{ip}",
       "defaultRaw": "https://whatismyipaddress.com/ip/{ip}"
@@ -2173,7 +3650,20 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 210
+      },
+      "advanced": true,
       "editFormat": "onofftextbox",
+      "params": {
+        "onoff": "enabled",
+        "value": "delay",
+        "type": "spinbox",
+        "min": "1",
+        "default": "365",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -2191,7 +3681,22 @@
       "groups": [
         "performance"
       ],
+      "displayOrder": {
+        "performance": 110
+      },
+      "advanced": true,
       "editFormat": "radio",
+      "params": {},
+      "choices": [
+        {
+          "value": "activity",
+          "label": "Activity based trigger"
+        },
+        {
+          "value": "server",
+          "label": "Server based trigger"
+        }
+      ],
       "dataType": "string",
       "default": "activity",
       "defaultRaw": "activity"
@@ -2206,7 +3711,13 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 2010
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -2221,7 +3732,15 @@
       "groups": [
         "discussionOptions"
       ],
+      "displayOrder": {
+        "discussionOptions": 20
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 3,
       "defaultRaw": "3"
@@ -2237,7 +3756,14 @@
         "attachments",
         "messageOptions"
       ],
+      "displayOrder": {
+        "attachments": 130,
+        "messageOptions": 110
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -2252,7 +3778,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 90
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2267,7 +3799,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 30
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2282,7 +3820,22 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 630
+      },
+      "advanced": true,
       "editFormat": "radio",
+      "params": {},
+      "choices": [
+        {
+          "value": "captcha",
+          "label": "CAPTCHA"
+        },
+        {
+          "value": "block",
+          "label": "Lock out"
+        }
+      ],
       "dataType": "string",
       "default": "block",
       "defaultRaw": "block"
@@ -2297,7 +3850,13 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 160
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2312,7 +3871,13 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 620
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2328,7 +3893,17 @@
         "performance",
         "users"
       ],
+      "displayOrder": {
+        "performance": 820,
+        "users": 610
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Seconds"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 180,
       "defaultRaw": "180"
@@ -2343,7 +3918,15 @@
       "groups": [
         "spam"
       ],
+      "displayOrder": {
+        "spam": 110
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 5,
       "defaultRaw": "5"
@@ -2358,7 +3941,15 @@
       "groups": [
         "tagging"
       ],
+      "displayOrder": {
+        "tagging": 120
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 20,
       "defaultRaw": "20"
@@ -2373,7 +3964,15 @@
       "groups": [
         "tagging"
       ],
+      "displayOrder": {
+        "tagging": 130
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 10,
       "defaultRaw": "10"
@@ -2388,7 +3987,15 @@
       "groups": [
         "searchOptions"
       ],
+      "displayOrder": {
+        "searchOptions": 120
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "20"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 200,
       "defaultRaw": "200"
@@ -2403,7 +4010,15 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 110
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "5"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 20,
       "defaultRaw": "20"
@@ -2418,7 +4033,15 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 610
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 20,
       "defaultRaw": "20"
@@ -2433,7 +4056,15 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 510
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 10000,
       "defaultRaw": "10000"
@@ -2449,7 +4080,16 @@
         "mediaEmbedding",
         "messageOptions"
       ],
+      "displayOrder": {
+        "mediaEmbedding": 110,
+        "messageOptions": 710
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 5,
       "defaultRaw": "5"
@@ -2464,7 +4104,16 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 530
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "5",
+        "max": "100"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 20,
       "defaultRaw": "20"
@@ -2479,7 +4128,16 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 1
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "integer",
       "default": 0,
       "defaultRaw": "0"
@@ -2494,7 +4152,13 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 10
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -2509,7 +4173,16 @@
       "groups": [
         "newsfeed"
       ],
+      "displayOrder": {
+        "newsfeed": 110
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1",
+        "max": "50"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 15,
       "defaultRaw": "15"
@@ -2524,7 +4197,17 @@
       "groups": [
         "newsfeed"
       ],
+      "displayOrder": {
+        "newsfeed": 210
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "10",
+        "max": "250",
+        "units": "Characters"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 140,
       "defaultRaw": "140"
@@ -2539,7 +4222,16 @@
       "groups": [
         "mediaEmbedding"
       ],
+      "displayOrder": {
+        "mediaEmbedding": 220
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -2554,7 +4246,16 @@
       "groups": [
         "mediaEmbedding"
       ],
+      "displayOrder": {
+        "mediaEmbedding": 210
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 7,
       "defaultRaw": "7"
@@ -2570,7 +4271,16 @@
         "logging",
         "mediaEmbedding"
       ],
+      "displayOrder": {
+        "logging": 410,
+        "mediaEmbedding": 230
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 90,
       "defaultRaw": "90"
@@ -2586,7 +4296,20 @@
         "logging",
         "mediaEmbedding"
       ],
+      "displayOrder": {
+        "logging": 420,
+        "mediaEmbedding": 240
+      },
+      "advanced": true,
       "editFormat": "onofftextbox",
+      "params": {
+        "min": "0",
+        "onoff": "enabled",
+        "value": "length",
+        "default": "60",
+        "type": "spinbox"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -2604,7 +4327,17 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 310
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1",
+        "max": "60",
+        "units": "Minutes"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 15,
       "defaultRaw": "15"
@@ -2619,7 +4352,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 50
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2634,7 +4373,15 @@
       "groups": [
         "discussionOptions"
       ],
+      "displayOrder": {
+        "discussionOptions": 110
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 10,
       "defaultRaw": "10"
@@ -2649,7 +4396,22 @@
       "groups": [
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "usersAndRegistration": 20
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "Enable writing before registering",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -2671,7 +4433,23 @@
         "discourager",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "discourager": 310,
+        "usersAndRegistration": 930
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2686,7 +4464,15 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 211
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {
+        "rows": "2"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -2701,7 +4487,13 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 2100
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -2716,7 +4508,48 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 210
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "type",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "No privacy policy"
+            },
+            {
+              "value": "default",
+              "label": "Default URL"
+            },
+            {
+              "value": "custom",
+              "label": "Custom URL"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "custom",
+          "type": "value",
+          "label": "Custom URL",
+          "units": "",
+          "within": [
+            {
+              "key": "type",
+              "value": "custom"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "type": "default",
@@ -2734,7 +4567,15 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 520
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 420,
       "defaultRaw": "420"
@@ -2749,7 +4590,14 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 600
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "publicKey": "",
@@ -2767,7 +4615,17 @@
       "groups": [
         "discussionOptions"
       ],
+      "displayOrder": {
+        "discussionOptions": 210
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1",
+        "max": "365",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 30,
       "defaultRaw": "30"
@@ -2782,7 +4640,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 40
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2798,7 +4662,55 @@
         "spam",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "spam": 20,
+        "usersAndRegistration": 810
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "check",
+          "type": "switch",
+          "label": "Check DNSBL on registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "projectHoneyPotKey",
+          "type": "value",
+          "label": "Project Honey Pot key",
+          "units": "",
+          "within": [
+            {
+              "key": "check"
+            }
+          ]
+        },
+        {
+          "key": "action",
+          "type": "choice",
+          "label": "Action",
+          "units": "",
+          "choices": [
+            {
+              "value": "moderate",
+              "label": "Require the registration to be manually approved by an admin"
+            },
+            {
+              "value": "block",
+              "label": "Block this registration"
+            }
+          ],
+          "within": [
+            {
+              "key": "check"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "check": "1",
@@ -2817,7 +4729,230 @@
       "groups": [
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "usersAndRegistration": 210
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "visible",
+          "type": "switch",
+          "label": "Show online status",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "activity_visible",
+          "type": "switch",
+          "label": "Show current activity",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "content_show_signature",
+          "type": "switch",
+          "label": "Show signatures with messages",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "show_dob_date",
+          "type": "switch",
+          "label": "Show day and month of birth",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "show_dob_year",
+          "type": "switch",
+          "label": "Show year of birth",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "receive_admin_email",
+          "type": "switch",
+          "label": "Receive news and update emails",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "email_on_conversation",
+          "type": "switch",
+          "label": "Receive email when a new direct message is received",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "push_on_conversation",
+          "type": "switch",
+          "label": "Receive push notification when a new direct message is received",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "creation_watch_state",
+          "type": "choice",
+          "label": "Watch content on creation",
+          "units": "",
+          "choices": [
+            {
+              "value": "watch_no_email",
+              "label": "Yes"
+            },
+            {
+              "value": "watch_email",
+              "label": "Yes, with email"
+            },
+            {
+              "value": "",
+              "label": "No"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "interaction_watch_state",
+          "type": "choice",
+          "label": "Watch content on interaction",
+          "units": "",
+          "choices": [
+            {
+              "value": "watch_no_email",
+              "label": "Yes"
+            },
+            {
+              "value": "watch_email",
+              "label": "Yes, with email"
+            },
+            {
+              "value": "",
+              "label": "No"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_view_profile",
+          "type": "choice",
+          "label": "View this user's profile page details",
+          "units": "",
+          "choices": [
+            {
+              "value": "everyone",
+              "label": "All visitors"
+            },
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_post_profile",
+          "type": "choice",
+          "label": "Post messages on this user's profile page",
+          "units": "",
+          "choices": [
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_receive_news_feed",
+          "type": "choice",
+          "label": "Receive this user's news feed",
+          "units": "",
+          "choices": [
+            {
+              "value": "everyone",
+              "label": "All visitors"
+            },
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_send_personal_conversation",
+          "type": "choice",
+          "label": "Send direct messages to this user",
+          "units": "",
+          "choices": [
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_view_identities",
+          "type": "choice",
+          "label": "View this user's identities",
+          "units": "",
+          "choices": [
+            {
+              "value": "everyone",
+              "label": "All visitors"
+            },
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "visible": "1",
@@ -2848,7 +4983,64 @@
       "groups": [
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "usersAndRegistration": 10
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "Enable registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "emailConfirmation",
+          "type": "switch",
+          "label": "Enable email confirmation",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "moderation",
+          "type": "switch",
+          "label": "Enable manual approval",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "requireDob",
+          "type": "switch",
+          "label": "Require date of birth",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "minimumAge",
+          "type": "value",
+          "label": "Minimum age",
+          "units": "Years",
+          "within": []
+        },
+        {
+          "key": "requireEmailChoice",
+          "type": "switch",
+          "label": "Require site email preference",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "requireLocation",
+          "type": "switch",
+          "label": "Require location",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -2872,7 +5064,17 @@
         "spam",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "spam": 40,
+        "usersAndRegistration": 910
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Seconds"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 10,
       "defaultRaw": "10"
@@ -2887,7 +5089,174 @@
       "groups": [
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "usersAndRegistration": 110
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "messageEnabled",
+          "type": "switch",
+          "label": "Send welcome direct message on registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "messageParticipants",
+          "type": "value",
+          "label": "Other participants",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageTitle",
+          "type": "value",
+          "label": "Direct message title",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageBody",
+          "type": "value",
+          "label": "Direct message body",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageOpenInvite",
+          "type": "switch",
+          "label": "Allow anyone in the direct message to invite others",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageLocked",
+          "type": "switch",
+          "label": "Lock direct message (no responses will be allowed)",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageDelete",
+          "type": "choice",
+          "label": "Future message handling",
+          "units": "",
+          "choices": [
+            {
+              "value": "delete",
+              "label": "Leave direct message and accept future responses"
+            },
+            {
+              "value": "delete_ignore",
+              "label": "Leave direct message and ignore future responses"
+            },
+            {
+              "value": "no_delete",
+              "label": "Do not leave direct message"
+            }
+          ],
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailEnabled",
+          "type": "switch",
+          "label": "Send welcome email on registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "emailFromName",
+          "type": "value",
+          "label": "From name",
+          "units": "",
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailFromEmail",
+          "type": "value",
+          "label": "From email",
+          "units": "",
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailTitle",
+          "type": "value",
+          "label": "Email title",
+          "units": "",
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailFormat",
+          "type": "choice",
+          "label": "Email format",
+          "units": "",
+          "choices": [
+            {
+              "value": "plain",
+              "label": "Plain text"
+            },
+            {
+              "value": "html",
+              "label": "HTML"
+            }
+          ],
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailBody",
+          "type": "value",
+          "label": "Email body",
+          "units": "",
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "messageEnabled": false,
@@ -2916,7 +5285,13 @@
       "groups": [
         "discourager"
       ],
+      "displayOrder": {
+        "discourager": 520
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -2931,7 +5306,13 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 420
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2946,7 +5327,13 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 110
+      },
+      "advanced": true,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "home",
       "defaultRaw": "home"
@@ -2961,7 +5348,44 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 30
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "lifetime",
+          "type": "value",
+          "label": "Store drafts for X hours",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "saveFrequency",
+          "type": "value",
+          "label": "Save drafts every X seconds",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -2980,7 +5404,15 @@
       "groups": [
         "searchOptions"
       ],
+      "displayOrder": {
+        "searchOptions": 130
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 3,
       "defaultRaw": "3"
@@ -2995,7 +5427,15 @@
       "groups": [
         "searchOptions"
       ],
+      "displayOrder": {
+        "searchOptions": 110
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "5"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 20,
       "defaultRaw": "20"
@@ -3010,7 +5450,22 @@
       "groups": [
         "searchOptions"
       ],
+      "displayOrder": {
+        "searchOptions": 140
+      },
+      "advanced": true,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false
@@ -3027,7 +5482,13 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 20
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3042,7 +5503,13 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 313
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3058,7 +5525,16 @@
         "spam",
         "users"
       ],
+      "displayOrder": {
+        "spam": 510,
+        "users": 200
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 28,
       "defaultRaw": "28"
@@ -3073,7 +5549,13 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 230
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3088,7 +5570,13 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 240
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3103,7 +5591,13 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 120
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3118,7 +5612,13 @@
       "groups": [
         "sitemap"
       ],
+      "displayOrder": {
+        "sitemap": 10
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3133,7 +5633,18 @@
       "groups": [
         "sitemap"
       ],
+      "displayOrder": {
+        "sitemap": 20
+      },
+      "advanced": true,
       "editFormat": "onofftextbox",
+      "params": {
+        "onoff": "enabled",
+        "value": "urls",
+        "type": "textarea",
+        "rows": "3"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "0",
@@ -3151,7 +5662,13 @@
       "groups": [
         "sitemap"
       ],
+      "displayOrder": {
+        "sitemap": 30
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "array",
       "default": [],
       "defaultRaw": "[]"
@@ -3166,7 +5683,15 @@
       "groups": [
         "sitemap"
       ],
+      "displayOrder": {
+        "sitemap": 40
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {
+        "rows": "5"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -3181,7 +5706,34 @@
       "groups": [
         "spam"
       ],
+      "displayOrder": {
+        "spam": 220
+      },
+      "advanced": false,
       "editFormat": "checkbox",
+      "params": {},
+      "choices": [
+        {
+          "value": "action_threads",
+          "label": "Move / delete spammer's threads"
+        },
+        {
+          "value": "delete_messages",
+          "label": "Delete spammer's messages"
+        },
+        {
+          "value": "delete_conversations",
+          "label": "Delete direct messages by spammer"
+        },
+        {
+          "value": "ban_user",
+          "label": "Ban spammer"
+        },
+        {
+          "value": "check_ips",
+          "label": "Check spammer's IPs"
+        }
+      ],
       "dataType": "array",
       "default": {
         "ban_user": "1",
@@ -3202,7 +5754,22 @@
       "groups": [
         "spam"
       ],
+      "displayOrder": {
+        "spam": 240
+      },
+      "advanced": false,
       "editFormat": "radio",
+      "params": {},
+      "choices": [
+        {
+          "value": "delete",
+          "label": "Permanently delete"
+        },
+        {
+          "value": "soft-delete",
+          "label": "Remove from public view"
+        }
+      ],
       "dataType": "string",
       "default": "soft-delete",
       "defaultRaw": "soft-delete"
@@ -3217,7 +5784,39 @@
       "groups": [
         "spam"
       ],
+      "displayOrder": {
+        "spam": 120
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "phrases",
+          "type": "value",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "action",
+          "type": "choice",
+          "label": "Action",
+          "units": "",
+          "choices": [
+            {
+              "value": "moderate",
+              "label": "Manually approve"
+            },
+            {
+              "value": "reject",
+              "label": "Reject"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "phrases": "",
@@ -3235,7 +5834,54 @@
       "groups": [
         "spam"
       ],
+      "displayOrder": {
+        "spam": 230
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "action",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "delete",
+              "label": "Permanently delete"
+            },
+            {
+              "value": "soft-delete",
+              "label": "Remove from public view"
+            },
+            {
+              "value": "move",
+              "label": "Move to forum"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "node_id",
+          "type": "choice",
+          "label": "Move to forum",
+          "units": "",
+          "choices": [
+            {
+              "value": "0",
+              "label": "&nbsp;"
+            }
+          ],
+          "within": [
+            {
+              "key": "action",
+              "value": "move"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "action": "soft-delete",
@@ -3253,7 +5899,36 @@
       "groups": [
         "spam"
       ],
+      "displayOrder": {
+        "spam": 210
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "message_count",
+          "type": "value",
+          "label": "Maximum message count",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "register_date",
+          "type": "value",
+          "label": "Maximum days since registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "reaction_score",
+          "type": "value",
+          "label": "Maximum reaction score received",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "message_count": "30",
@@ -3273,7 +5948,96 @@
         "spam",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "spam": 10,
+        "usersAndRegistration": 710
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "Check new registrations against the StopForumSpam database",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "moderateThreshold",
+          "type": "value",
+          "label": "Moderate registrations when this many warning flags are detected",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "denyThreshold",
+          "type": "value",
+          "label": "Reject registrations when this many warning flags are detected",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "lastSeenCutOff",
+          "type": "value",
+          "label": "Only count flags recorded within the last",
+          "units": "Days",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "frequencyCutOff",
+          "type": "value",
+          "label": "Only count flags recorded at least this many times",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "hashEmail",
+          "type": "switch",
+          "label": "Hash emails before submission",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "submitRejections",
+          "type": "switch",
+          "label": "Submit spammer information to StopForumSpam using API key",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "apiKey",
+          "type": "value",
+          "label": "Submit spammer information to StopForumSpam using API key",
+          "units": "",
+          "within": [
+            {
+              "key": "submitRejections"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -3297,7 +6061,19 @@
       "groups": [
         "tagging"
       ],
+      "displayOrder": {
+        "tagging": 200
+      },
+      "advanced": false,
       "editFormat": "onofftextbox",
+      "params": {
+        "onoff": "enabled",
+        "value": "count",
+        "type": "spinbox",
+        "min": "1",
+        "default": "100"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -3315,7 +6091,15 @@
       "groups": [
         "tagging"
       ],
+      "displayOrder": {
+        "tagging": 210
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 1,
       "defaultRaw": "1"
@@ -3330,7 +6114,29 @@
       "groups": [
         "tagging"
       ],
+      "displayOrder": {
+        "tagging": 140
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "min",
+          "type": "value",
+          "label": "Minimum",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "max",
+          "type": "value",
+          "label": "Maximum",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "min": "3",
@@ -3348,7 +6154,29 @@
       "groups": [
         "tagging"
       ],
+      "displayOrder": {
+        "tagging": 150
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "disallowedWords",
+          "type": "value",
+          "label": "Disallowed words in tags",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "matchRegex",
+          "type": "value",
+          "label": "Tag match regular expression",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "disallowedWords": "",
@@ -3366,7 +6194,16 @@
       "groups": [
         "acp"
       ],
+      "displayOrder": {
+        "acp": 200
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 30,
       "defaultRaw": "30"
@@ -3381,7 +6218,13 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 2110
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -3396,7 +6239,15 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 221
+      },
+      "advanced": true,
       "editFormat": "textbox",
+      "params": {
+        "rows": "2"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -3411,7 +6262,48 @@
       "groups": [
         "basicBoard"
       ],
+      "displayOrder": {
+        "basicBoard": 220
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "type",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "No terms and rules"
+            },
+            {
+              "value": "default",
+              "label": "Default URL"
+            },
+            {
+              "value": "custom",
+              "label": "Custom URL"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "custom",
+          "type": "value",
+          "label": "Custom URL",
+          "units": "",
+          "within": [
+            {
+              "key": "type",
+              "value": "custom"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "type": "default",
@@ -3429,7 +6321,16 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 16
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "integer",
       "default": 14,
       "defaultRaw": "14"
@@ -3444,7 +6345,57 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 14
+      },
+      "advanced": true,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "view_count",
+          "type": "value",
+          "label": "View count",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "reply_count",
+          "type": "value",
+          "label": "Reply count",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "reaction_count",
+          "type": "value",
+          "label": "Reaction count",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "reaction_score",
+          "type": "value",
+          "label": "Reaction score",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "vote_count",
+          "type": "value",
+          "label": "Vote count",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "vote_score",
+          "type": "value",
+          "label": "Vote score",
+          "units": "Points",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "view_count": 1,
@@ -3466,7 +6417,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 60
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3481,7 +6438,44 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 20
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "via",
+          "type": "value",
+          "label": "Via account",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "related",
+          "type": "value",
+          "label": "Related account",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -3500,7 +6494,15 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 312
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "type": "email"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "",
       "defaultRaw": ""
@@ -3515,7 +6517,22 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 311
+      },
+      "advanced": false,
       "editFormat": "checkbox",
+      "params": {},
+      "choices": [
+        {
+          "value": "http",
+          "label": "Send unsubscribe requests via HTTP"
+        },
+        {
+          "value": "email",
+          "label": "Send unsubscribe requests via email"
+        }
+      ],
       "dataType": "array",
       "default": {
         "http": true,
@@ -3534,7 +6551,14 @@
         "basicBoard",
         "performance"
       ],
+      "displayOrder": {
+        "basicBoard": 510,
+        "performance": 10
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3549,7 +6573,13 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 55
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3565,7 +6595,19 @@
         "messageOptions",
         "seo"
       ],
+      "displayOrder": {
+        "messageOptions": 40,
+        "seo": 30
+      },
+      "advanced": false,
       "editFormat": "onofftextbox",
+      "params": {
+        "onoff": "enabled",
+        "value": "format",
+        "type": "textbox",
+        "placeholder": "Enter page title format..."
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "0",
@@ -3583,7 +6625,13 @@
       "groups": [
         "messageOptions"
       ],
+      "displayOrder": {
+        "messageOptions": 50
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3599,7 +6647,14 @@
         "basicBoard",
         "seo"
       ],
+      "displayOrder": {
+        "basicBoard": 410,
+        "seo": 10
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -3614,7 +6669,43 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 710
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "showStaff",
+          "type": "switch",
+          "label": "Show staff banner",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "displayMultiple",
+          "type": "switch",
+          "label": "Allow banner stacking",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "showStaffAndOther",
+          "type": "switch",
+          "label": "Show staff and group banner",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "hideUserTitle",
+          "type": "switch",
+          "label": "Hide standard user title",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "showStaff": "1",
@@ -3634,7 +6725,13 @@
       "groups": [
         "alerts"
       ],
+      "displayOrder": {
+        "alerts": 300
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3649,7 +6746,36 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 421
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "trophy_points",
+              "label": "Trophy points"
+            },
+            {
+              "value": "message_count",
+              "label": "Messages"
+            },
+            {
+              "value": "reaction_score",
+              "label": "Reaction score"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "trophy_points",
       "defaultRaw": "trophy_points"
@@ -3665,7 +6791,18 @@
         "logging",
         "users"
       ],
+      "displayOrder": {
+        "logging": 20,
+        "users": 530
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "max": "36500",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 30,
       "defaultRaw": "30"
@@ -3680,7 +6817,13 @@
       "groups": [
         "users"
       ],
+      "displayOrder": {
+        "users": 505
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -3696,7 +6839,18 @@
         "users",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "users": 510,
+        "usersAndRegistration": 330
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "max": "36500",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 30,
       "defaultRaw": "30"
@@ -3711,7 +6865,29 @@
       "groups": [
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "usersAndRegistration": 310
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "min",
+          "type": "value",
+          "label": "Minimum",
+          "units": "Characters",
+          "within": []
+        },
+        {
+          "key": "max",
+          "type": "value",
+          "label": "Maximum",
+          "units": "Characters",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "min": "3",
@@ -3730,7 +6906,18 @@
         "users",
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "users": 520,
+        "usersAndRegistration": 340
+      },
+      "advanced": true,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "max": "36500",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "integer",
       "default": 0,
       "defaultRaw": "0"
@@ -3745,7 +6932,29 @@
       "groups": [
         "usersAndRegistration"
       ],
+      "displayOrder": {
+        "usersAndRegistration": 320
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "disallowedNames",
+          "type": "value",
+          "label": "Disallowed text in usernames",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "matchRegex",
+          "type": "value",
+          "label": "Username match regular expression",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "disallowedNames": "",
@@ -3763,7 +6972,33 @@
       "groups": [
         "logging"
       ],
+      "displayOrder": {
+        "logging": 18
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "guest",
+          "type": "switch",
+          "label": "Count views by guests",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "robot",
+          "type": "switch",
+          "label": "Count views by robots",
+          "units": "",
+          "within": [
+            {
+              "key": "guest"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "guest": "1",
@@ -3781,7 +7016,20 @@
       "groups": [
         "emailOptions"
       ],
+      "displayOrder": {
+        "emailOptions": 430
+      },
+      "advanced": false,
       "editFormat": "onofftextbox",
+      "params": {
+        "onoff": "enabled",
+        "value": "days",
+        "type": "spinbox",
+        "min": "1",
+        "default": "180",
+        "units": "Days"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -3799,7 +7047,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 80
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3814,7 +7068,13 @@
       "groups": [
         "sharing"
       ],
+      "displayOrder": {
+        "sharing": 70
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3829,7 +7089,14 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 110
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "host": "",
@@ -3854,7 +7121,13 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 100
+      },
+      "advanced": true,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -3869,7 +7142,14 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 120
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "enabled": true,
@@ -3887,7 +7167,14 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 140
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "suggestionsEnabled": true,
@@ -3907,7 +7194,14 @@
       "groups": [
         "debug"
       ],
+      "displayOrder": {
+        "debug": 150
+      },
+      "advanced": true,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": [],
       "defaultRaw": "[]"
@@ -3922,7 +7216,16 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 620
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "5",
+        "max": "100"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 12,
       "defaultRaw": "12"
@@ -3937,7 +7240,13 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 140
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3952,7 +7261,15 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 410
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "rows": "3"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "wav\nmp3\nflac",
       "defaultRaw": "wav\nmp3\nflac"
@@ -3967,7 +7284,16 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 630
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "5",
+        "max": "100"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 10,
       "defaultRaw": "10"
@@ -3982,7 +7308,26 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 150
+      },
+      "advanced": false,
       "editFormat": "radio",
+      "params": {},
+      "choices": [
+        {
+          "value": "private",
+          "label": "Album owner only"
+        },
+        {
+          "value": "members",
+          "label": "Registered members"
+        },
+        {
+          "value": "public",
+          "label": "Everyone"
+        }
+      ],
       "dataType": "string",
       "default": "public",
       "defaultRaw": "public"
@@ -3997,7 +7342,108 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 510
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "ffmpegPath",
+          "type": "value",
+          "label": "FFmpeg binary path",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "thumbnail",
+          "type": "switch",
+          "label": "Generate thumbnails",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "poster",
+          "type": "switch",
+          "label": "Generate posters",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "transcode",
+          "type": "switch",
+          "label": "Transcode media",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "phpPath",
+          "type": "value",
+          "label": "PHP binary path",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            },
+            {
+              "key": "transcode"
+            }
+          ]
+        },
+        {
+          "key": "limit",
+          "type": "value",
+          "label": "Transcode limit",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            },
+            {
+              "key": "transcode"
+            }
+          ]
+        },
+        {
+          "key": "forceTranscode",
+          "type": "switch",
+          "label": "Force transcoding of all videos",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            },
+            {
+              "key": "transcode"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -4021,7 +7467,15 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 210
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "rows": "3"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "png\njpg\njpeg\njpe\ngif\nwebp",
       "defaultRaw": "png\njpg\njpeg\njpe\ngif\nwebp"
@@ -4036,7 +7490,13 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 10
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -4051,7 +7511,17 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 121
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "max": "65535",
+        "min": "30",
+        "step": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 300,
       "defaultRaw": "300"
@@ -4066,7 +7536,17 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 120
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "max": "65535",
+        "min": "30",
+        "step": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 150,
       "defaultRaw": "150"
@@ -4081,7 +7561,17 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 190
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "step": "1",
+        "min": "0",
+        "max": "11000"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -4096,7 +7586,16 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 610
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "5",
+        "max": "100"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 24,
       "defaultRaw": "24"
@@ -4111,7 +7610,15 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 160
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -4126,7 +7633,13 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 180
+      },
+      "advanced": false,
       "editFormat": "callback",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -4141,7 +7654,13 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 130
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -4156,7 +7675,29 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 110
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "width",
+          "type": "value",
+          "label": "Width",
+          "units": "Pixels",
+          "within": []
+        },
+        {
+          "key": "height",
+          "type": "value",
+          "label": "Height",
+          "units": "Pixels",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "width": 300,
@@ -4174,7 +7715,13 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 170
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -4189,7 +7736,15 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 310
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "rows": "3"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "avi\nm4v\nmov\nmp4\nogg\nwebm\nwmv",
       "defaultRaw": "avi\nm4v\nmov\nmp4\nogg\nwebm\nwmv"
@@ -4204,7 +7759,22 @@
       "groups": [
         "xfmg"
       ],
+      "displayOrder": {
+        "xfmg": 220
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -4222,7 +7792,13 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 32
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -4237,7 +7813,13 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 50
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -4252,7 +7834,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 310
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 5,
       "defaultRaw": "5"
@@ -4267,7 +7857,13 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 1000
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -4282,7 +7878,20 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 60
+      },
+      "advanced": false,
       "editFormat": "onofftextbox",
+      "params": {
+        "min": "1",
+        "onoff": "limit",
+        "value": "length",
+        "default": "250",
+        "type": "spinbox",
+        "units": "Characters"
+      },
+      "choices": [],
       "dataType": "array",
       "default": {
         "limit": "1",
@@ -4300,7 +7909,34 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 80
+      },
+      "advanced": false,
       "editFormat": "select",
+      "params": {},
+      "choices": [
+        {
+          "value": "last_update",
+          "label": "Last update"
+        },
+        {
+          "value": "resource_date",
+          "label": "Submission date"
+        },
+        {
+          "value": "rating_weighted",
+          "label": "Rating"
+        },
+        {
+          "value": "download_count",
+          "label": "Downloads"
+        },
+        {
+          "value": "title",
+          "label": "Title"
+        }
+      ],
       "dataType": "string",
       "default": "last_update",
       "defaultRaw": "last_update"
@@ -4315,7 +7951,13 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 31
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {},
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 0,
       "defaultRaw": "0"
@@ -4330,7 +7972,13 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 10
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {},
+      "choices": [],
       "dataType": "string",
       "default": "{title} [Paid]",
       "defaultRaw": "{title} [Paid]"
@@ -4345,7 +7993,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 330
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 10,
       "defaultRaw": "10"
@@ -4360,7 +8016,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 320
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 3,
       "defaultRaw": "3"
@@ -4375,7 +8039,13 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 20
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -4390,7 +8060,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 400
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "rows": "2"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "usd\ncad\naud\ngbp\neur",
       "defaultRaw": "usd\ncad\naud\ngbp\neur"
@@ -4405,7 +8083,61 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 70
+      },
+      "advanced": false,
       "editFormat": "template",
+      "params": {},
+      "choices": [],
+      "form": [
+        {
+          "key": "action",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "No change"
+            },
+            {
+              "value": "delete",
+              "label": "Delete thread"
+            },
+            {
+              "value": "close",
+              "label": "Close thread"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "update_title",
+          "type": "switch",
+          "label": "Update thread title on resource deletion",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "title_template",
+          "type": "value",
+          "label": "Update thread title on resource deletion",
+          "units": "",
+          "within": [
+            {
+              "key": "update_title"
+            }
+          ]
+        },
+        {
+          "key": "add_post",
+          "type": "switch",
+          "label": "Automatically post in the resource thread on resource deletion",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "action": "close",
@@ -4425,7 +8157,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 120
+      },
+      "advanced": false,
       "editFormat": "textbox",
+      "params": {
+        "rows": "6"
+      },
+      "choices": [],
       "dataType": "string",
       "default": "zip\ntxt\npdf\npng\njpg\njpeg\njpe\ngif\npsd\ntif\nwebp",
       "defaultRaw": "zip\ntxt\npdf\npng\njpg\njpeg\njpe\ngif\npsd\ntif\nwebp"
@@ -4440,7 +8180,17 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 100
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0",
+        "step": "1",
+        "units": "KB"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 2048,
       "defaultRaw": "2048"
@@ -4455,7 +8205,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 110
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 5,
       "defaultRaw": "5"
@@ -4470,7 +8228,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 200
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 20,
       "defaultRaw": "20"
@@ -4485,7 +8251,13 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 30
+      },
+      "advanced": false,
       "editFormat": "onoff",
+      "params": {},
+      "choices": [],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -4500,7 +8272,26 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 35
+      },
+      "advanced": false,
       "editFormat": "radio",
+      "params": {},
+      "choices": [
+        {
+          "value": "yes",
+          "label": "Yes, upvoting and downvoting"
+        },
+        {
+          "value": "upvote",
+          "label": "Yes, upvoting only"
+        },
+        {
+          "value": "",
+          "label": "No"
+        }
+      ],
       "dataType": "string",
       "default": "yes",
       "defaultRaw": "yes"
@@ -4515,7 +8306,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 210
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 20,
       "defaultRaw": "20"
@@ -4530,7 +8329,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 180
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "0"
+      },
+      "choices": [],
       "dataType": "unsigned_integer",
       "default": 50000,
       "defaultRaw": "50000"
@@ -4545,7 +8352,15 @@
       "groups": [
         "xfrm"
       ],
+      "displayOrder": {
+        "xfrm": 220
+      },
+      "advanced": false,
       "editFormat": "spinbox",
+      "params": {
+        "min": "1"
+      },
+      "choices": [],
       "dataType": "positive_integer",
       "default": 10,
       "defaultRaw": "10"
@@ -4585,5 +8400,9 @@
     "xf301vb": "vBulletin import",
     "xfmg": "XenForo Media Gallery",
     "xfrm": "XenForo Resource Manager"
-  }
+  },
+  "debugOnlyGroups": [
+    "debug",
+    "pwa"
+  ]
 }

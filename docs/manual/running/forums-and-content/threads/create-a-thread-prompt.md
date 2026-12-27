@@ -4,6 +4,7 @@ description: Replace the default "Thread title" placeholder with your own prompt
 type: how-to
 covers:
   - acp-task:XF:create-a-thread-prompt
+  - acp-navigation:XF:threadPrompts
   - route:XF:admin:thread-prompts
   - route:XF:admin:thread-prompts/group
 replaces:

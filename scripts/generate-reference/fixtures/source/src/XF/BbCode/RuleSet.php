@@ -8,5 +8,6 @@ class RuleSet
 	{
 		$this->addTag('b', ['hasOption' => false]);
 		$this->addTag('quote', []);
+		$this->addTag('url', []);
 	}
 }

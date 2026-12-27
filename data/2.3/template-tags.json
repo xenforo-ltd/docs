@@ -8,7 +8,11 @@
       "title": "xf:ad",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Ad"
+      "class": "XF\\Template\\Compiler\\Tag\\Ad",
+      "requiredAttributes": [
+        "position"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:assetupload",
@@ -17,7 +21,11 @@
       "title": "xf:assetupload",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\AssetUploadRow"
+      "class": "XF\\Template\\Compiler\\Tag\\AssetUploadRow",
+      "requiredAttributes": [
+        "asset"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:assetuploadrow",
@@ -26,7 +34,11 @@
       "title": "xf:assetuploadrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\AssetUploadRow"
+      "class": "XF\\Template\\Compiler\\Tag\\AssetUploadRow",
+      "requiredAttributes": [
+        "asset"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:avatar",
@@ -35,7 +47,12 @@
       "title": "xf:avatar",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Avatar"
+      "class": "XF\\Template\\Compiler\\Tag\\Avatar",
+      "requiredAttributes": [
+        "user",
+        "size"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:breadcrumb",
@@ -44,7 +61,11 @@
       "title": "xf:breadcrumb",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Breadcrumb"
+      "class": "XF\\Template\\Compiler\\Tag\\Breadcrumb",
+      "requiredAttributes": [
+        "href"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:button",
@@ -53,7 +74,9 @@
       "title": "xf:button",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Button"
+      "class": "XF\\Template\\Compiler\\Tag\\Button",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:callback",
@@ -62,7 +85,12 @@
       "title": "xf:callback",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Callback"
+      "class": "XF\\Template\\Compiler\\Tag\\Callback",
+      "requiredAttributes": [
+        "class",
+        "method"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:captcha",
@@ -71,7 +99,9 @@
       "title": "xf:captcha",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Captcha"
+      "class": "XF\\Template\\Compiler\\Tag\\Captcha",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:captcharow",
@@ -80,7 +110,9 @@
       "title": "xf:captcharow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\CaptchaRow"
+      "class": "XF\\Template\\Compiler\\Tag\\CaptchaRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:checkbox",
@@ -89,7 +121,9 @@
       "title": "xf:checkbox",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\CheckBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\CheckBoxRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:checkboxrow",
@@ -98,7 +132,9 @@
       "title": "xf:checkboxrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\CheckBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\CheckBoxRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:codeeditor",
@@ -107,7 +143,9 @@
       "title": "xf:codeeditor",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\CodeEditorRow"
+      "class": "XF\\Template\\Compiler\\Tag\\CodeEditorRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:codeeditorrow",
@@ -116,7 +154,9 @@
       "title": "xf:codeeditorrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\CodeEditorRow"
+      "class": "XF\\Template\\Compiler\\Tag\\CodeEditorRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:copyright",
@@ -125,7 +165,9 @@
       "title": "xf:copyright",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Copyright"
+      "class": "XF\\Template\\Compiler\\Tag\\Copyright",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:corejs",
@@ -134,7 +176,9 @@
       "title": "xf:corejs",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\CoreJs"
+      "class": "XF\\Template\\Compiler\\Tag\\CoreJs",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:csrf",
@@ -143,7 +187,9 @@
       "title": "xf:csrf",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Csrf"
+      "class": "XF\\Template\\Compiler\\Tag\\Csrf",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:css",
@@ -152,7 +198,9 @@
       "title": "xf:css",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Css"
+      "class": "XF\\Template\\Compiler\\Tag\\Css",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:datalist",
@@ -161,7 +209,9 @@
       "title": "xf:datalist",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\DataList"
+      "class": "XF\\Template\\Compiler\\Tag\\DataList",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:datarow",
@@ -170,7 +220,9 @@
       "title": "xf:datarow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\DataRow"
+      "class": "XF\\Template\\Compiler\\Tag\\DataRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:date",
@@ -179,7 +231,11 @@
       "title": "xf:date",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Date"
+      "class": "XF\\Template\\Compiler\\Tag\\Date",
+      "requiredAttributes": [
+        "time"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:dateinput",
@@ -188,7 +244,9 @@
       "title": "xf:dateinput",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\DateInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\DateInputRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:dateinputrow",
@@ -197,7 +255,9 @@
       "title": "xf:dateinputrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\DateInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\DateInputRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:datetimeinput",
@@ -206,7 +266,9 @@
       "title": "xf:datetimeinput",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\DateTimeInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\DateTimeInputRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:datetimeinputrow",
@@ -215,7 +277,9 @@
       "title": "xf:datetimeinputrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\DateTimeInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\DateTimeInputRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:description",
@@ -224,7 +288,9 @@
       "title": "xf:description",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Description"
+      "class": "XF\\Template\\Compiler\\Tag\\Description",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:editor",
@@ -233,7 +299,9 @@
       "title": "xf:editor",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\EditorRow"
+      "class": "XF\\Template\\Compiler\\Tag\\EditorRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:editorrow",
@@ -242,7 +310,9 @@
       "title": "xf:editorrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\EditorRow"
+      "class": "XF\\Template\\Compiler\\Tag\\EditorRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:extends",
@@ -251,7 +321,11 @@
       "title": "xf:extends",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\ExtendsTag"
+      "class": "XF\\Template\\Compiler\\Tag\\ExtendsTag",
+      "requiredAttributes": [
+        "template"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:extension",
@@ -260,7 +334,11 @@
       "title": "xf:extension",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Extension"
+      "class": "XF\\Template\\Compiler\\Tag\\Extension",
+      "requiredAttributes": [
+        "id"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:extensionparent",
@@ -269,7 +347,9 @@
       "title": "xf:extensionparent",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\ExtensionParent"
+      "class": "XF\\Template\\Compiler\\Tag\\ExtensionParent",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:extensionvalue",
@@ -278,7 +358,11 @@
       "title": "xf:extensionvalue",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\ExtensionValue"
+      "class": "XF\\Template\\Compiler\\Tag\\ExtensionValue",
+      "requiredAttributes": [
+        "id"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:fa",
@@ -287,7 +371,11 @@
       "title": "xf:fa",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\FontAwesome"
+      "class": "XF\\Template\\Compiler\\Tag\\FontAwesome",
+      "requiredAttributes": [
+        "icon"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:foreach",
@@ -296,7 +384,12 @@
       "title": "xf:foreach",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\ForeachTag"
+      "class": "XF\\Template\\Compiler\\Tag\\ForeachTag",
+      "requiredAttributes": [
+        "loop",
+        "value"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:form",
@@ -305,7 +398,9 @@
       "title": "xf:form",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Form"
+      "class": "XF\\Template\\Compiler\\Tag\\Form",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:formrow",
@@ -314,7 +409,9 @@
       "title": "xf:formrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\FormRow"
+      "class": "XF\\Template\\Compiler\\Tag\\FormRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:h1",
@@ -323,7 +420,9 @@
       "title": "xf:h1",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\H1"
+      "class": "XF\\Template\\Compiler\\Tag\\H1",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:head",
@@ -332,7 +431,11 @@
       "title": "xf:head",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Head"
+      "class": "XF\\Template\\Compiler\\Tag\\Head",
+      "requiredAttributes": [
+        "option"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:hiddenval",
@@ -341,7 +444,11 @@
       "title": "xf:hiddenval",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\HiddenVal"
+      "class": "XF\\Template\\Compiler\\Tag\\HiddenVal",
+      "requiredAttributes": [
+        "name"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:if",
@@ -350,7 +457,9 @@
       "title": "xf:if",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\IfTag"
+      "class": "XF\\Template\\Compiler\\Tag\\IfTag",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:include",
@@ -359,7 +468,11 @@
       "title": "xf:include",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\IncludeTag"
+      "class": "XF\\Template\\Compiler\\Tag\\IncludeTag",
+      "requiredAttributes": [
+        "template"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:inforow",
@@ -368,7 +481,9 @@
       "title": "xf:inforow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\InfoRow"
+      "class": "XF\\Template\\Compiler\\Tag\\InfoRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:js",
@@ -377,7 +492,9 @@
       "title": "xf:js",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Js"
+      "class": "XF\\Template\\Compiler\\Tag\\Js",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:likes",
@@ -386,7 +503,11 @@
       "title": "xf:likes",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Likes"
+      "class": "XF\\Template\\Compiler\\Tag\\Likes",
+      "requiredAttributes": [
+        "url"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:macro",
@@ -395,7 +516,11 @@
       "title": "xf:macro",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Macro"
+      "class": "XF\\Template\\Compiler\\Tag\\Macro",
+      "requiredAttributes": [
+        "id"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:mustache",
@@ -404,7 +529,11 @@
       "title": "xf:mustache",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Mustache"
+      "class": "XF\\Template\\Compiler\\Tag\\Mustache",
+      "requiredAttributes": [
+        "name"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:numberbox",
@@ -413,7 +542,9 @@
       "title": "xf:numberbox",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\NumberBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\NumberBoxRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:numberboxrow",
@@ -422,7 +553,9 @@
       "title": "xf:numberboxrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\NumberBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\NumberBoxRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:page",
@@ -431,7 +564,11 @@
       "title": "xf:page",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Page"
+      "class": "XF\\Template\\Compiler\\Tag\\Page",
+      "requiredAttributes": [
+        "option"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:pageaction",
@@ -440,7 +577,9 @@
       "title": "xf:pageaction",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\PageAction"
+      "class": "XF\\Template\\Compiler\\Tag\\PageAction",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:pagenav",
@@ -449,7 +588,14 @@
       "title": "xf:pagenav",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\PageNav"
+      "class": "XF\\Template\\Compiler\\Tag\\PageNav",
+      "requiredAttributes": [
+        "page",
+        "perpage",
+        "total",
+        "link"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:passwordbox",
@@ -458,7 +604,9 @@
       "title": "xf:passwordbox",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\PasswordBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\PasswordBoxRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:passwordboxrow",
@@ -467,7 +615,9 @@
       "title": "xf:passwordboxrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\PasswordBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\PasswordBoxRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:prefixinput",
@@ -476,7 +626,12 @@
       "title": "xf:prefixinput",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\PrefixInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\PrefixInputRow",
+      "requiredAttributes": [
+        "prefixes",
+        "type"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:prefixinputrow",
@@ -485,7 +640,12 @@
       "title": "xf:prefixinputrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\PrefixInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\PrefixInputRow",
+      "requiredAttributes": [
+        "prefixes",
+        "type"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:profilebanner",
@@ -494,7 +654,12 @@
       "title": "xf:profilebanner",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\ProfileBanner"
+      "class": "XF\\Template\\Compiler\\Tag\\ProfileBanner",
+      "requiredAttributes": [
+        "user",
+        "size"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:radio",
@@ -503,7 +668,9 @@
       "title": "xf:radio",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\RadioRow"
+      "class": "XF\\Template\\Compiler\\Tag\\RadioRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:radiorow",
@@ -512,7 +679,9 @@
       "title": "xf:radiorow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\RadioRow"
+      "class": "XF\\Template\\Compiler\\Tag\\RadioRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:radiotabs",
@@ -521,7 +690,9 @@
       "title": "xf:radiotabs",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\RadioTabs"
+      "class": "XF\\Template\\Compiler\\Tag\\RadioTabs",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:react",
@@ -530,7 +701,12 @@
       "title": "xf:react",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\React"
+      "class": "XF\\Template\\Compiler\\Tag\\React",
+      "requiredAttributes": [
+        "link",
+        "content"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:reaction",
@@ -539,7 +715,11 @@
       "title": "xf:reaction",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Reaction"
+      "class": "XF\\Template\\Compiler\\Tag\\Reaction",
+      "requiredAttributes": [
+        "id"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:reactions",
@@ -548,7 +728,9 @@
       "title": "xf:reactions",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Reactions"
+      "class": "XF\\Template\\Compiler\\Tag\\Reactions",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:redirect",
@@ -557,7 +739,9 @@
       "title": "xf:redirect",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\RedirectInput"
+      "class": "XF\\Template\\Compiler\\Tag\\RedirectInput",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:select",
@@ -566,7 +750,9 @@
       "title": "xf:select",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\SelectRow"
+      "class": "XF\\Template\\Compiler\\Tag\\SelectRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:selectrow",
@@ -575,7 +761,9 @@
       "title": "xf:selectrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\SelectRow"
+      "class": "XF\\Template\\Compiler\\Tag\\SelectRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:set",
@@ -584,7 +772,11 @@
       "title": "xf:set",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Set"
+      "class": "XF\\Template\\Compiler\\Tag\\Set",
+      "requiredAttributes": [
+        "var"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:showignored",
@@ -593,7 +785,9 @@
       "title": "xf:showignored",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\ShowIgnored"
+      "class": "XF\\Template\\Compiler\\Tag\\ShowIgnored",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:sidebar",
@@ -602,7 +796,9 @@
       "title": "xf:sidebar",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Sidebar"
+      "class": "XF\\Template\\Compiler\\Tag\\Sidebar",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:sidenav",
@@ -611,7 +807,9 @@
       "title": "xf:sidenav",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\SideNav"
+      "class": "XF\\Template\\Compiler\\Tag\\SideNav",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:submitrow",
@@ -620,7 +818,9 @@
       "title": "xf:submitrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\SubmitRow"
+      "class": "XF\\Template\\Compiler\\Tag\\SubmitRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:telbox",
@@ -629,7 +829,12 @@
       "title": "xf:telbox",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TelBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TelBoxRow",
+      "requiredAttributes": [
+        "dialcodename",
+        "intlnumbername"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:telboxrow",
@@ -638,7 +843,12 @@
       "title": "xf:telboxrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TelBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TelBoxRow",
+      "requiredAttributes": [
+        "dialcodename",
+        "intlnumbername"
+      ],
+      "empty": false
     },
     {
       "id": "template-tag:XF:textarea",
@@ -647,7 +857,9 @@
       "title": "xf:textarea",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TextAreaRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TextAreaRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:textarearow",
@@ -656,7 +868,9 @@
       "title": "xf:textarearow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TextAreaRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TextAreaRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:textbox",
@@ -665,7 +879,9 @@
       "title": "xf:textbox",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TextBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TextBoxRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:textboxrow",
@@ -674,7 +890,9 @@
       "title": "xf:textboxrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TextBoxRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TextBoxRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:timeinput",
@@ -683,7 +901,9 @@
       "title": "xf:timeinput",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TimeInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TimeInputRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:timeinputrow",
@@ -692,7 +912,9 @@
       "title": "xf:timeinputrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TimeInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TimeInputRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:title",
@@ -701,7 +923,9 @@
       "title": "xf:title",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Title"
+      "class": "XF\\Template\\Compiler\\Tag\\Title",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:tokeninput",
@@ -710,7 +934,9 @@
       "title": "xf:tokeninput",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TokenInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TokenInputRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:tokeninputrow",
@@ -719,7 +945,9 @@
       "title": "xf:tokeninputrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\TokenInputRow"
+      "class": "XF\\Template\\Compiler\\Tag\\TokenInputRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:trim",
@@ -728,7 +956,9 @@
       "title": "xf:trim",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Trim"
+      "class": "XF\\Template\\Compiler\\Tag\\Trim",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:upload",
@@ -737,7 +967,9 @@
       "title": "xf:upload",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\UploadRow"
+      "class": "XF\\Template\\Compiler\\Tag\\UploadRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:uploadrow",
@@ -746,7 +978,9 @@
       "title": "xf:uploadrow",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\UploadRow"
+      "class": "XF\\Template\\Compiler\\Tag\\UploadRow",
+      "requiredAttributes": [],
+      "empty": false
     },
     {
       "id": "template-tag:XF:useractivity",
@@ -755,7 +989,11 @@
       "title": "xf:useractivity",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\UserActivity"
+      "class": "XF\\Template\\Compiler\\Tag\\UserActivity",
+      "requiredAttributes": [
+        "user"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:userbanners",
@@ -764,7 +1002,11 @@
       "title": "xf:userbanners",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\UserBanners"
+      "class": "XF\\Template\\Compiler\\Tag\\UserBanners",
+      "requiredAttributes": [
+        "user"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:userblurb",
@@ -773,7 +1015,11 @@
       "title": "xf:userblurb",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\UserBlurb"
+      "class": "XF\\Template\\Compiler\\Tag\\UserBlurb",
+      "requiredAttributes": [
+        "user"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:username",
@@ -782,7 +1028,11 @@
       "title": "xf:username",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Username"
+      "class": "XF\\Template\\Compiler\\Tag\\Username",
+      "requiredAttributes": [
+        "user"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:usertitle",
@@ -791,7 +1041,11 @@
       "title": "xf:usertitle",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\UserTitle"
+      "class": "XF\\Template\\Compiler\\Tag\\UserTitle",
+      "requiredAttributes": [
+        "user"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:widget",
@@ -800,7 +1054,9 @@
       "title": "xf:widget",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Widget"
+      "class": "XF\\Template\\Compiler\\Tag\\Widget",
+      "requiredAttributes": [],
+      "empty": true
     },
     {
       "id": "template-tag:XF:widgetpos",
@@ -809,7 +1065,11 @@
       "title": "xf:widgetpos",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\WidgetPos"
+      "class": "XF\\Template\\Compiler\\Tag\\WidgetPos",
+      "requiredAttributes": [
+        "id"
+      ],
+      "empty": true
     },
     {
       "id": "template-tag:XF:wrap",
@@ -818,8 +1078,385 @@
       "title": "xf:wrap",
       "description": null,
       "newSince2314": false,
-      "class": "XF\\Template\\Compiler\\Tag\\Wrap"
+      "class": "XF\\Template\\Compiler\\Tag\\Wrap",
+      "requiredAttributes": [
+        "template"
+      ],
+      "empty": false
     }
   ],
-  "missingPhrases": []
+  "missingPhrases": [],
+  "nestedTags": [
+    {
+      "name": "xf:action",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:afterhint",
+      "parents": [
+        "xf:option"
+      ]
+    },
+    {
+      "name": "xf:afterhtml",
+      "parents": [
+        "xf:option"
+      ]
+    },
+    {
+      "name": "xf:cell",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:contentcheck",
+      "parents": [
+        "xf:if"
+      ]
+    },
+    {
+      "name": "xf:delete",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:dependent",
+      "parents": [
+        "xf:option"
+      ]
+    },
+    {
+      "name": "xf:else",
+      "parents": [
+        "xf:foreach",
+        "xf:if"
+      ]
+    },
+    {
+      "name": "xf:elseif",
+      "parents": [
+        "xf:if"
+      ]
+    },
+    {
+      "name": "xf:explain",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:datarow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:main",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:extract",
+      "parents": [
+        "xf:wrap"
+      ]
+    },
+    {
+      "name": "xf:finalhtml",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:hint",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:datarow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:main",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:option",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:html",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:option",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:initialhtml",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:label",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:datarow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:main",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:option",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:main",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:map",
+      "parents": [
+        "xf:include",
+        "xf:wrap"
+      ]
+    },
+    {
+      "name": "xf:menu",
+      "parents": [
+        "xf:button"
+      ]
+    },
+    {
+      "name": "xf:optgroup",
+      "parents": [
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow"
+      ]
+    },
+    {
+      "name": "xf:option",
+      "parents": [
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow"
+      ]
+    },
+    {
+      "name": "xf:options",
+      "parents": [
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow"
+      ]
+    },
+    {
+      "name": "xf:popup",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:toggle",
+      "parents": [
+        "xf:datarow"
+      ]
+    }
+  ]
 }

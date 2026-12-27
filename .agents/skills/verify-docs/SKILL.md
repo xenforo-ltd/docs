@@ -37,8 +37,7 @@ reply, never in a pull request or the repository.
    and "When admonitions meet" sections.
 2. Check the pin: `git -C <source> rev-parse HEAD` must equal `commit` in
    `data/2.3/source.json`, a file shaped
-   `{repo, commit, version, baseTag, generated}`. If it doesn't, stop and say
-   so.
+   `{commit, version, baseTag, generated}`. If it doesn't, stop and say so.
 3. Read the batch's review report, `reports/<batch>-review.md` in the private
    folder. Its "Needs verification" and "Gaps" lists are where you start. The
    write report, `reports/<batch>-write.md`, has the writer's fact ledger: use

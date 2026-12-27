@@ -4,6 +4,7 @@ description: Register an application that can ask members for access to their ac
 type: how-to
 covers:
   - acp-task:XF:create-an-oauth2-client
+  - acp-navigation:XF:oAuthClients
   - route:XF:admin:oauth2/clients
 replaces: []
 sidebar_position: 3

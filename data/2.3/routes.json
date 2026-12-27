@@ -7,7 +7,8 @@
       "nativeId": "admin:account",
       "title": "account",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:activity-summary",
@@ -15,7 +16,8 @@
       "nativeId": "admin:activity-summary",
       "title": "activity-summary",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<section_id,title>/"
     },
     {
       "id": "route:XF:admin:activity-summary/definitions",
@@ -23,7 +25,8 @@
       "nativeId": "admin:activity-summary/definitions",
       "title": "activity-summary/definitions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "definitions/:str<definition_id>/"
     },
     {
       "id": "route:XF:admin:add-ons",
@@ -31,7 +34,8 @@
       "nativeId": "admin:add-ons",
       "title": "add-ons",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<addon_id_url>/"
     },
     {
       "id": "route:XF:admin:admin-navigation",
@@ -39,7 +43,8 @@
       "nativeId": "admin:admin-navigation",
       "title": "admin-navigation",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<navigation_id>/"
     },
     {
       "id": "route:XF:admin:admin-permissions",
@@ -47,7 +52,8 @@
       "nativeId": "admin:admin-permissions",
       "title": "admin-permissions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<admin_permission_id>/"
     },
     {
       "id": "route:XF:admin:admins",
@@ -55,7 +61,8 @@
       "nativeId": "admin:admins",
       "title": "admins",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id,username>/"
     },
     {
       "id": "route:XF:admin:advertising",
@@ -63,7 +70,8 @@
       "nativeId": "admin:advertising",
       "title": "advertising",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<ad_id,title>/"
     },
     {
       "id": "route:XF:admin:advertising/positions",
@@ -71,7 +79,8 @@
       "nativeId": "admin:advertising/positions",
       "title": "advertising/positions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "positions/:str<position_id>/"
     },
     {
       "id": "route:XF:admin:api-keys",
@@ -79,7 +88,8 @@
       "nativeId": "admin:api-keys",
       "title": "api-keys",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<api_key_id>/"
     },
     {
       "id": "route:XF:admin:api-scopes",
@@ -87,7 +97,8 @@
       "nativeId": "admin:api-scopes",
       "title": "api-scopes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<api_scope_id_url>/"
     },
     {
       "id": "route:XF:admin:appearance",
@@ -95,7 +106,8 @@
       "nativeId": "admin:appearance",
       "title": "appearance",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:assets",
@@ -103,7 +115,8 @@
       "nativeId": "admin:assets",
       "title": "assets",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:attachments",
@@ -111,7 +124,8 @@
       "nativeId": "admin:attachments",
       "title": "attachments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<attachment_id,filename>/"
     },
     {
       "id": "route:XF:admin:banning",
@@ -119,7 +133,8 @@
       "nativeId": "admin:banning",
       "title": "banning",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:banning/users",
@@ -127,7 +142,8 @@
       "nativeId": "admin:banning/users",
       "title": "banning/users",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "users/:int<user_id,username>/"
     },
     {
       "id": "route:XF:admin:bb-code-media-sites",
@@ -135,7 +151,8 @@
       "nativeId": "admin:bb-code-media-sites",
       "title": "bb-code-media-sites",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<media_site_id>/"
     },
     {
       "id": "route:XF:admin:bb-codes",
@@ -143,7 +160,8 @@
       "nativeId": "admin:bb-codes",
       "title": "bb-codes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<bb_code_id>/"
     },
     {
       "id": "route:XF:admin:button-manager",
@@ -151,7 +169,8 @@
       "nativeId": "admin:button-manager",
       "title": "button-manager",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:button-manager/dropdown",
@@ -159,7 +178,8 @@
       "nativeId": "admin:button-manager/dropdown",
       "title": "button-manager/dropdown",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "dropdown/:str<cmd>/"
     },
     {
       "id": "route:XF:admin:captcha-questions",
@@ -167,7 +187,8 @@
       "nativeId": "admin:captcha-questions",
       "title": "captcha-questions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<captcha_question_id,question>/"
     },
     {
       "id": "route:XF:admin:categories",
@@ -175,7 +196,8 @@
       "nativeId": "admin:categories",
       "title": "categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<node_id,title>/"
     },
     {
       "id": "route:XF:admin:class-extensions",
@@ -183,7 +205,8 @@
       "nativeId": "admin:class-extensions",
       "title": "class-extensions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<extension_id,to_class>/"
     },
     {
       "id": "route:XF:admin:code-events",
@@ -191,7 +214,8 @@
       "nativeId": "admin:code-events",
       "title": "code-events",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<event_id>/"
     },
     {
       "id": "route:XF:admin:code-events/listeners",
@@ -199,7 +223,8 @@
       "nativeId": "admin:code-events/listeners",
       "title": "code-events/listeners",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "listeners/:int<event_listener_id,event_id>/"
     },
     {
       "id": "route:XF:admin:communication",
@@ -207,7 +232,8 @@
       "nativeId": "admin:communication",
       "title": "communication",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:connected-accounts",
@@ -215,7 +241,8 @@
       "nativeId": "admin:connected-accounts",
       "title": "connected-accounts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<provider_id>/"
     },
     {
       "id": "route:XF:admin:content",
@@ -223,7 +250,8 @@
       "nativeId": "admin:content",
       "title": "content",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:content-types",
@@ -231,7 +259,8 @@
       "nativeId": "admin:content-types",
       "title": "content-types",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<content_type>/:str<field_name>/"
     },
     {
       "id": "route:XF:admin:cron",
@@ -239,7 +268,8 @@
       "nativeId": "admin:cron",
       "title": "cron",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<entry_id>/"
     },
     {
       "id": "route:XF:admin:custom-thread-fields",
@@ -247,7 +277,8 @@
       "nativeId": "admin:custom-thread-fields",
       "title": "custom-thread-fields",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<field_id>/"
     },
     {
       "id": "route:XF:admin:custom-user-fields",
@@ -255,7 +286,8 @@
       "nativeId": "admin:custom-user-fields",
       "title": "custom-user-fields",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<field_id>/"
     },
     {
       "id": "route:XF:admin:data-portability",
@@ -263,7 +295,8 @@
       "nativeId": "admin:data-portability",
       "title": "data-portability",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:development",
@@ -271,7 +304,8 @@
       "nativeId": "admin:development",
       "title": "development",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:feeds",
@@ -279,7 +313,8 @@
       "nativeId": "admin:feeds",
       "title": "feeds",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<feed_id,title>/"
     },
     {
       "id": "route:XF:admin:force-agreement",
@@ -287,7 +322,8 @@
       "nativeId": "admin:force-agreement",
       "title": "force-agreement",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:forums",
@@ -295,7 +331,8 @@
       "nativeId": "admin:forums",
       "title": "forums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<node_id,title>/"
     },
     {
       "id": "route:XF:admin:groups-permissions",
@@ -303,7 +340,8 @@
       "nativeId": "admin:groups-permissions",
       "title": "groups-permissions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:help-pages",
@@ -311,7 +349,8 @@
       "nativeId": "admin:help-pages",
       "title": "help-pages",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<page_id>/"
     },
     {
       "id": "route:XF:admin:import",
@@ -319,7 +358,8 @@
       "nativeId": "admin:import",
       "title": "import",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:index",
@@ -327,7 +367,8 @@
       "nativeId": "admin:index",
       "title": "index",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:languages",
@@ -335,7 +376,8 @@
       "nativeId": "admin:languages",
       "title": "languages",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<language_id,title>/"
     },
     {
       "id": "route:XF:admin:link-forums",
@@ -343,7 +385,8 @@
       "nativeId": "admin:link-forums",
       "title": "link-forums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<node_id,title>/"
     },
     {
       "id": "route:XF:admin:login",
@@ -351,7 +394,8 @@
       "nativeId": "admin:login",
       "title": "login",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:logs",
@@ -359,7 +403,8 @@
       "nativeId": "admin:logs",
       "title": "logs",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:logs/admin",
@@ -367,7 +412,8 @@
       "nativeId": "admin:logs/admin",
       "title": "logs/admin",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "admin/:int<admin_log_id>/"
     },
     {
       "id": "route:XF:admin:logs/cookie-consent",
@@ -375,7 +421,8 @@
       "nativeId": "admin:logs/cookie-consent",
       "title": "logs/cookie-consent",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "cookie-consent/:int<cookie_consent_log_id>/"
     },
     {
       "id": "route:XF:admin:logs/image-proxy",
@@ -383,7 +430,8 @@
       "nativeId": "admin:logs/image-proxy",
       "title": "logs/image-proxy",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "image-proxy/:int<image_id>/"
     },
     {
       "id": "route:XF:admin:logs/link-proxy",
@@ -391,7 +439,8 @@
       "nativeId": "admin:logs/link-proxy",
       "title": "logs/link-proxy",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "link-proxy/:int<link_id>/"
     },
     {
       "id": "route:XF:admin:logs/moderator",
@@ -399,7 +448,8 @@
       "nativeId": "admin:logs/moderator",
       "title": "logs/moderator",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "moderator/:int<moderator_log_id>/"
     },
     {
       "id": "route:XF:admin:logs/oembed",
@@ -407,7 +457,8 @@
       "nativeId": "admin:logs/oembed",
       "title": "logs/oembed",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "oembed/:int<oembed_id>"
     },
     {
       "id": "route:XF:admin:logs/payment-provider",
@@ -415,7 +466,8 @@
       "nativeId": "admin:logs/payment-provider",
       "title": "logs/payment-provider",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "payment-provider/:int<provider_log_id>/"
     },
     {
       "id": "route:XF:admin:logs/rejected-users",
@@ -423,7 +475,8 @@
       "nativeId": "admin:logs/rejected-users",
       "title": "logs/rejected-users",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "rejected-users/:int<user_id,username>/"
     },
     {
       "id": "route:XF:admin:logs/server-errors",
@@ -431,7 +484,8 @@
       "nativeId": "admin:logs/server-errors",
       "title": "logs/server-errors",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "server-errors/:int<error_id>/"
     },
     {
       "id": "route:XF:admin:logs/sitemap",
@@ -439,7 +493,8 @@
       "nativeId": "admin:logs/sitemap",
       "title": "logs/sitemap",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "sitemap/:int<sitemap_id>/"
     },
     {
       "id": "route:XF:admin:logs/spam-cleaner",
@@ -447,7 +502,8 @@
       "nativeId": "admin:logs/spam-cleaner",
       "title": "logs/spam-cleaner",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "spam-cleaner/:int<spam_cleaner_log_id>/"
     },
     {
       "id": "route:XF:admin:logs/spam-trigger",
@@ -455,7 +511,8 @@
       "nativeId": "admin:logs/spam-trigger",
       "title": "logs/spam-trigger",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "spam-trigger/:int<trigger_log_id>/"
     },
     {
       "id": "route:XF:admin:logs/username-change",
@@ -463,7 +520,8 @@
       "nativeId": "admin:logs/username-change",
       "title": "logs/username-change",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "username-change/:int<change_id>/"
     },
     {
       "id": "route:XF:admin:member-stats",
@@ -471,7 +529,8 @@
       "nativeId": "admin:member-stats",
       "title": "member-stats",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<member_stat_id,title>/"
     },
     {
       "id": "route:XF:admin:misc",
@@ -479,7 +538,8 @@
       "nativeId": "admin:misc",
       "title": "misc",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:moderators",
@@ -487,7 +547,8 @@
       "nativeId": "admin:moderators",
       "title": "moderators",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:moderators/content",
@@ -495,7 +556,8 @@
       "nativeId": "admin:moderators/content",
       "title": "moderators/content",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "content/:int<moderator_id,username>/"
     },
     {
       "id": "route:XF:admin:moderators/super",
@@ -503,7 +565,8 @@
       "nativeId": "admin:moderators/super",
       "title": "moderators/super",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "super/:int<user_id,username>/"
     },
     {
       "id": "route:XF:admin:navigation",
@@ -511,7 +574,8 @@
       "nativeId": "admin:navigation",
       "title": "navigation",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<navigation_id>/"
     },
     {
       "id": "route:XF:admin:nodes",
@@ -519,7 +583,8 @@
       "nativeId": "admin:nodes",
       "title": "nodes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<node_id,title>/"
     },
     {
       "id": "route:XF:admin:notices",
@@ -527,7 +592,8 @@
       "nativeId": "admin:notices",
       "title": "notices",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<notice_id,title>/"
     },
     {
       "id": "route:XF:admin:oauth2/clients",
@@ -535,7 +601,8 @@
       "nativeId": "admin:oauth2/clients",
       "title": "oauth2/clients",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "clients/:str<client_id>/"
     },
     {
       "id": "route:XF:admin:options",
@@ -543,7 +610,8 @@
       "nativeId": "admin:options",
       "title": "options",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<option_id>/"
     },
     {
       "id": "route:XF:admin:options/groups",
@@ -551,7 +619,8 @@
       "nativeId": "admin:options/groups",
       "title": "options/groups",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "groups/:str<group_id>/"
     },
     {
       "id": "route:XF:admin:pages",
@@ -559,7 +628,8 @@
       "nativeId": "admin:pages",
       "title": "pages",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<node_id,title>/"
     },
     {
       "id": "route:XF:admin:payment-profiles",
@@ -567,7 +637,8 @@
       "nativeId": "admin:payment-profiles",
       "title": "payment-profiles",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<payment_profile_id,title>/"
     },
     {
       "id": "route:XF:admin:permission-definitions",
@@ -575,7 +646,8 @@
       "nativeId": "admin:permission-definitions",
       "title": "permission-definitions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:permission-definitions/interface-groups",
@@ -583,7 +655,8 @@
       "nativeId": "admin:permission-definitions/interface-groups",
       "title": "permission-definitions/interface-groups",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "interface-groups/:str<interface_group_id>/"
     },
     {
       "id": "route:XF:admin:permission-definitions/permissions",
@@ -591,7 +664,8 @@
       "nativeId": "admin:permission-definitions/permissions",
       "title": "permission-definitions/permissions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "permissions/:str<permission_group_id>/:str<permission_id>/"
     },
     {
       "id": "route:XF:admin:permissions",
@@ -599,7 +673,8 @@
       "nativeId": "admin:permissions",
       "title": "permissions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:permissions/nodes",
@@ -607,7 +682,8 @@
       "nativeId": "admin:permissions/nodes",
       "title": "permissions/nodes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "nodes/:int<node_id,title>/"
     },
     {
       "id": "route:XF:admin:permissions/user-groups",
@@ -615,7 +691,8 @@
       "nativeId": "admin:permissions/user-groups",
       "title": "permissions/user-groups",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "user-groups/:int<user_group_id,title>/"
     },
     {
       "id": "route:XF:admin:permissions/users",
@@ -623,7 +700,8 @@
       "nativeId": "admin:permissions/users",
       "title": "permissions/users",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "users/:int<user_id,username>/"
     },
     {
       "id": "route:XF:admin:phrases",
@@ -631,7 +709,8 @@
       "nativeId": "admin:phrases",
       "title": "phrases",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<phrase_id,title>/"
     },
     {
       "id": "route:XF:admin:pwa",
@@ -639,7 +718,8 @@
       "nativeId": "admin:pwa",
       "title": "pwa",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:reactions",
@@ -647,7 +727,8 @@
       "nativeId": "admin:reactions",
       "title": "reactions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<reaction_id,title>/"
     },
     {
       "id": "route:XF:admin:route-filters",
@@ -655,7 +736,8 @@
       "nativeId": "admin:route-filters",
       "title": "route-filters",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<route_filter_id>/"
     },
     {
       "id": "route:XF:admin:routes",
@@ -663,7 +745,8 @@
       "nativeId": "admin:routes",
       "title": "routes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<route_id>/"
     },
     {
       "id": "route:XF:admin:search",
@@ -671,7 +754,8 @@
       "nativeId": "admin:search",
       "title": "search",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:search-forums",
@@ -679,7 +763,8 @@
       "nativeId": "admin:search-forums",
       "title": "search-forums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<node_id,title>/"
     },
     {
       "id": "route:XF:admin:setup",
@@ -687,7 +772,8 @@
       "nativeId": "admin:setup",
       "title": "setup",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:smilie-categories",
@@ -695,7 +781,8 @@
       "nativeId": "admin:smilie-categories",
       "title": "smilie-categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<smilie_category_id>/"
     },
     {
       "id": "route:XF:admin:smilies",
@@ -703,7 +790,8 @@
       "nativeId": "admin:smilies",
       "title": "smilies",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<smilie_id,title>/"
     },
     {
       "id": "route:XF:admin:stats",
@@ -711,7 +799,8 @@
       "nativeId": "admin:stats",
       "title": "stats",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:style-properties",
@@ -719,7 +808,8 @@
       "nativeId": "admin:style-properties",
       "title": "style-properties",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<property_id,property_name>/"
     },
     {
       "id": "route:XF:admin:style-properties/groups",
@@ -727,7 +817,8 @@
       "nativeId": "admin:style-properties/groups",
       "title": "style-properties/groups",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "groups/:int<property_group_id,group_name>/"
     },
     {
       "id": "route:XF:admin:styles",
@@ -735,7 +826,8 @@
       "nativeId": "admin:styles",
       "title": "styles",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<style_id,title>/"
     },
     {
       "id": "route:XF:admin:tags",
@@ -743,7 +835,8 @@
       "nativeId": "admin:tags",
       "title": "tags",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<tag_id,tag>/"
     },
     {
       "id": "route:XF:admin:template-modifications",
@@ -751,7 +844,8 @@
       "nativeId": "admin:template-modifications",
       "title": "template-modifications",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<modification_id>/"
     },
     {
       "id": "route:XF:admin:templates",
@@ -759,7 +853,8 @@
       "nativeId": "admin:templates",
       "title": "templates",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<template_id,title>/"
     },
     {
       "id": "route:XF:admin:thread-prefixes",
@@ -767,7 +862,8 @@
       "nativeId": "admin:thread-prefixes",
       "title": "thread-prefixes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<prefix_id,title>/"
     },
     {
       "id": "route:XF:admin:thread-prefixes/group",
@@ -775,7 +871,8 @@
       "nativeId": "admin:thread-prefixes/group",
       "title": "thread-prefixes/group",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "group/:int<prefix_group_id,title>/"
     },
     {
       "id": "route:XF:admin:thread-prompts",
@@ -783,7 +880,8 @@
       "nativeId": "admin:thread-prompts",
       "title": "thread-prompts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<prompt_id,title>/"
     },
     {
       "id": "route:XF:admin:thread-prompts/group",
@@ -791,7 +889,8 @@
       "nativeId": "admin:thread-prompts/group",
       "title": "thread-prompts/group",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "group/:int<prompt_group_id,title>/"
     },
     {
       "id": "route:XF:admin:threads",
@@ -799,7 +898,8 @@
       "nativeId": "admin:threads",
       "title": "threads",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:threads/reply-bans",
@@ -807,7 +907,8 @@
       "nativeId": "admin:threads/reply-bans",
       "title": "threads/reply-bans",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "reply-bans/:int<thread_reply_ban_id>/"
     },
     {
       "id": "route:XF:admin:tools",
@@ -815,7 +916,8 @@
       "nativeId": "admin:tools",
       "title": "tools",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:tools/file-check",
@@ -823,7 +925,8 @@
       "nativeId": "admin:tools/file-check",
       "title": "tools/file-check",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "file-check/:int<check_id>/"
     },
     {
       "id": "route:XF:admin:trophies",
@@ -831,7 +934,8 @@
       "nativeId": "admin:trophies",
       "title": "trophies",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<trophy_id>/"
     },
     {
       "id": "route:XF:admin:two-step",
@@ -839,7 +943,8 @@
       "nativeId": "admin:two-step",
       "title": "two-step",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<provider_id>/"
     },
     {
       "id": "route:XF:admin:user-group-promotions",
@@ -847,7 +952,8 @@
       "nativeId": "admin:user-group-promotions",
       "title": "user-group-promotions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<promotion_id,title>/"
     },
     {
       "id": "route:XF:admin:user-groups",
@@ -855,7 +961,8 @@
       "nativeId": "admin:user-groups",
       "title": "user-groups",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_group_id,title>/"
     },
     {
       "id": "route:XF:admin:user-title-ladder",
@@ -863,7 +970,8 @@
       "nativeId": "admin:user-title-ladder",
       "title": "user-title-ladder",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:admin:user-upgrades",
@@ -871,7 +979,8 @@
       "nativeId": "admin:user-upgrades",
       "title": "user-upgrades",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_upgrade_id,title>/"
     },
     {
       "id": "route:XF:admin:users",
@@ -879,7 +988,8 @@
       "nativeId": "admin:users",
       "title": "users",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id,username>/"
     },
     {
       "id": "route:XF:admin:warnings",
@@ -887,7 +997,8 @@
       "nativeId": "admin:warnings",
       "title": "warnings",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<warning_definition_id>/"
     },
     {
       "id": "route:XF:admin:warnings/actions",
@@ -895,7 +1006,8 @@
       "nativeId": "admin:warnings/actions",
       "title": "warnings/actions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "actions/:int<warning_action_id>/"
     },
     {
       "id": "route:XF:admin:webhooks",
@@ -903,7 +1015,8 @@
       "nativeId": "admin:webhooks",
       "title": "webhooks",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<webhook_id,title>/"
     },
     {
       "id": "route:XF:admin:widgets",
@@ -911,7 +1024,8 @@
       "nativeId": "admin:widgets",
       "title": "widgets",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<widget_id,title>/"
     },
     {
       "id": "route:XF:admin:widgets/definitions",
@@ -919,7 +1033,8 @@
       "nativeId": "admin:widgets/definitions",
       "title": "widgets/definitions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "definitions/:str<definition_id>/"
     },
     {
       "id": "route:XF:admin:widgets/positions",
@@ -927,7 +1042,8 @@
       "nativeId": "admin:widgets/positions",
       "title": "widgets/positions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "positions/:str<position_id>/"
     },
     {
       "id": "route:XF:api:alerts",
@@ -935,7 +1051,8 @@
       "nativeId": "api:alerts",
       "title": "alerts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:alerts/-",
@@ -943,7 +1060,8 @@
       "nativeId": "api:alerts/-",
       "title": "alerts/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<alert_id>/"
     },
     {
       "id": "route:XF:api:attachments",
@@ -951,7 +1069,8 @@
       "nativeId": "api:attachments",
       "title": "attachments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:attachments/-",
@@ -959,7 +1078,8 @@
       "nativeId": "api:attachments/-",
       "title": "attachments/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<attachment_id>/"
     },
     {
       "id": "route:XF:api:auth",
@@ -967,7 +1087,8 @@
       "nativeId": "api:auth",
       "title": "auth",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:conversation-messages",
@@ -975,7 +1096,8 @@
       "nativeId": "api:conversation-messages",
       "title": "conversation-messages",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:conversation-messages/-",
@@ -983,7 +1105,8 @@
       "nativeId": "api:conversation-messages/-",
       "title": "conversation-messages/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<message_id>/"
     },
     {
       "id": "route:XF:api:conversations",
@@ -991,7 +1114,8 @@
       "nativeId": "api:conversations",
       "title": "conversations",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:conversations/-",
@@ -999,7 +1123,8 @@
       "nativeId": "api:conversations/-",
       "title": "conversations/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<conversation_id>/"
     },
     {
       "id": "route:XF:api:forums/-",
@@ -1007,7 +1132,8 @@
       "nativeId": "api:forums/-",
       "title": "forums/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<node_id>/"
     },
     {
       "id": "route:XF:api:index",
@@ -1015,7 +1141,8 @@
       "nativeId": "api:index",
       "title": "index",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:me",
@@ -1023,7 +1150,8 @@
       "nativeId": "api:me",
       "title": "me",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:nodes",
@@ -1031,7 +1159,8 @@
       "nativeId": "api:nodes",
       "title": "nodes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:nodes/-",
@@ -1039,7 +1168,8 @@
       "nativeId": "api:nodes/-",
       "title": "nodes/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<node_id>/"
     },
     {
       "id": "route:XF:api:oauth2",
@@ -1047,7 +1177,8 @@
       "nativeId": "api:oauth2",
       "title": "oauth2",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:oembed",
@@ -1055,7 +1186,8 @@
       "nativeId": "api:oembed",
       "title": "oembed",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:posts",
@@ -1063,7 +1195,8 @@
       "nativeId": "api:posts",
       "title": "posts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:posts/-",
@@ -1071,7 +1204,8 @@
       "nativeId": "api:posts/-",
       "title": "posts/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<post_id>/"
     },
     {
       "id": "route:XF:api:profile-post-comments",
@@ -1079,7 +1213,8 @@
       "nativeId": "api:profile-post-comments",
       "title": "profile-post-comments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:profile-post-comments/-",
@@ -1087,7 +1222,8 @@
       "nativeId": "api:profile-post-comments/-",
       "title": "profile-post-comments/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<profile_post_comment_id>/"
     },
     {
       "id": "route:XF:api:profile-posts",
@@ -1095,7 +1231,8 @@
       "nativeId": "api:profile-posts",
       "title": "profile-posts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:profile-posts/-",
@@ -1103,7 +1240,8 @@
       "nativeId": "api:profile-posts/-",
       "title": "profile-posts/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<profile_post_id>/"
     },
     {
       "id": "route:XF:api:search",
@@ -1111,7 +1249,8 @@
       "nativeId": "api:search",
       "title": "search",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:search-forums/-",
@@ -1119,7 +1258,8 @@
       "nativeId": "api:search-forums/-",
       "title": "search-forums/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<node_id>/"
     },
     {
       "id": "route:XF:api:search/-",
@@ -1127,7 +1267,8 @@
       "nativeId": "api:search/-",
       "title": "search/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<search_id>/"
     },
     {
       "id": "route:XF:api:stats",
@@ -1135,7 +1276,8 @@
       "nativeId": "api:stats",
       "title": "stats",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:threads",
@@ -1143,7 +1285,8 @@
       "nativeId": "api:threads",
       "title": "threads",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:threads/-",
@@ -1151,7 +1294,8 @@
       "nativeId": "api:threads/-",
       "title": "threads/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<thread_id>/"
     },
     {
       "id": "route:XF:api:users",
@@ -1159,7 +1303,8 @@
       "nativeId": "api:users",
       "title": "users",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:api:users/-",
@@ -1167,7 +1312,8 @@
       "nativeId": "api:users/-",
       "title": "users/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<user_id>/"
     },
     {
       "id": "route:XF:public:account",
@@ -1175,7 +1321,8 @@
       "nativeId": "public:account",
       "title": "account",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:account-confirmation",
@@ -1183,7 +1330,8 @@
       "nativeId": "public:account-confirmation",
       "title": "account-confirmation",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id,username>/"
     },
     {
       "id": "route:XF:public:account/applications",
@@ -1191,7 +1339,8 @@
       "nativeId": "public:account/applications",
       "title": "account/applications",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "applications/:str<client_id>/"
     },
     {
       "id": "route:XF:public:account/connected-accounts",
@@ -1199,7 +1348,8 @@
       "nativeId": "public:account/connected-accounts",
       "title": "account/connected-accounts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "connected-accounts/:str<provider_id>/"
     },
     {
       "id": "route:XF:public:account/passkeys",
@@ -1207,7 +1357,8 @@
       "nativeId": "public:account/passkeys",
       "title": "account/passkeys",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "passkeys/:int<passkey_id>/"
     },
     {
       "id": "route:XF:public:account/two-step",
@@ -1215,7 +1366,8 @@
       "nativeId": "public:account/two-step",
       "title": "account/two-step",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "two-step/:str<provider_id>/"
     },
     {
       "id": "route:XF:public:approval-queue",
@@ -1223,7 +1375,8 @@
       "nativeId": "public:approval-queue",
       "title": "approval-queue",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:attachments",
@@ -1231,7 +1384,8 @@
       "nativeId": "public:attachments",
       "title": "attachments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<attachment_id,filename>/"
     },
     {
       "id": "route:XF:public:categories",
@@ -1239,7 +1393,8 @@
       "nativeId": "public:categories",
       "title": "categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str_int<node_name,node_id,title>/"
     },
     {
       "id": "route:XF:public:conversations",
@@ -1247,7 +1402,8 @@
       "nativeId": "public:conversations",
       "title": "conversations",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<conversation_id,title>/:page"
     },
     {
       "id": "route:XF:public:conversations/messages",
@@ -1255,7 +1411,8 @@
       "nativeId": "public:conversations/messages",
       "title": "conversations/messages",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "messages/:int<message_id>/"
     },
     {
       "id": "route:XF:public:direct-messages",
@@ -1263,7 +1420,8 @@
       "nativeId": "public:direct-messages",
       "title": "direct-messages",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<conversation_id,title>/:page"
     },
     {
       "id": "route:XF:public:direct-messages/replies",
@@ -1271,7 +1429,8 @@
       "nativeId": "public:direct-messages/replies",
       "title": "direct-messages/replies",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "replies/:int<message_id>/"
     },
     {
       "id": "route:XF:public:edit-history",
@@ -1279,7 +1438,8 @@
       "nativeId": "public:edit-history",
       "title": "edit-history",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<edit_history_id>/"
     },
     {
       "id": "route:XF:public:editor",
@@ -1287,7 +1447,8 @@
       "nativeId": "public:editor",
       "title": "editor",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:email-stop",
@@ -1295,7 +1456,8 @@
       "nativeId": "public:email-stop",
       "title": "email-stop",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<user_id>/"
     },
     {
       "id": "route:XF:public:featured",
@@ -1303,7 +1465,8 @@
       "nativeId": "public:featured",
       "title": "featured",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":page"
     },
     {
       "id": "route:XF:public:find-new",
@@ -1311,7 +1474,8 @@
       "nativeId": "public:find-new",
       "title": "find-new",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":any<path>"
     },
     {
       "id": "route:XF:public:find-threads",
@@ -1319,7 +1483,8 @@
       "nativeId": "public:find-threads",
       "title": "find-threads",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:forums",
@@ -1327,7 +1492,8 @@
       "nativeId": "public:forums",
       "title": "forums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str_int<node_name,node_id,title>/:page"
     },
     {
       "id": "route:XF:public:forums/new-posts",
@@ -1335,7 +1501,8 @@
       "nativeId": "public:forums/new-posts",
       "title": "forums/new-posts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "-/new-posts"
     },
     {
       "id": "route:XF:public:goto",
@@ -1343,7 +1510,8 @@
       "nativeId": "public:goto",
       "title": "goto",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:help",
@@ -1351,7 +1519,8 @@
       "nativeId": "public:help",
       "title": "help",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":any<page_name>/"
     },
     {
       "id": "route:XF:public:index",
@@ -1359,7 +1528,8 @@
       "nativeId": "public:index",
       "title": "index",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:inline-mod",
@@ -1367,7 +1537,8 @@
       "nativeId": "public:inline-mod",
       "title": "inline-mod",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:link-forums",
@@ -1375,7 +1546,8 @@
       "nativeId": "public:link-forums",
       "title": "link-forums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str_int<node_name,node_id,title>/"
     },
     {
       "id": "route:XF:public:login",
@@ -1383,7 +1555,8 @@
       "nativeId": "public:login",
       "title": "login",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:logout",
@@ -1391,7 +1564,8 @@
       "nativeId": "public:logout",
       "title": "logout",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:lost-password",
@@ -1399,7 +1573,8 @@
       "nativeId": "public:lost-password",
       "title": "lost-password",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id,username>/"
     },
     {
       "id": "route:XF:public:members",
@@ -1407,7 +1582,8 @@
       "nativeId": "public:members",
       "title": "members",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id,username>/:page"
     },
     {
       "id": "route:XF:public:members/followers",
@@ -1415,7 +1591,8 @@
       "nativeId": "public:members/followers",
       "title": "members/followers",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id,username>/followers/:page"
     },
     {
       "id": "route:XF:public:members/following",
@@ -1423,7 +1600,8 @@
       "nativeId": "public:members/following",
       "title": "members/following",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id,username>/following/:page"
     },
     {
       "id": "route:XF:public:members/list",
@@ -1431,7 +1609,8 @@
       "nativeId": "public:members/list",
       "title": "members/list",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "list/"
     },
     {
       "id": "route:XF:public:misc",
@@ -1439,7 +1618,8 @@
       "nativeId": "public:misc",
       "title": "misc",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:oauth2",
@@ -1447,7 +1627,8 @@
       "nativeId": "public:oauth2",
       "title": "oauth2",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:online",
@@ -1455,7 +1636,8 @@
       "nativeId": "public:online",
       "title": "online",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:pages",
@@ -1463,7 +1645,8 @@
       "nativeId": "public:pages",
       "title": "pages",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<node_name>/"
     },
     {
       "id": "route:XF:public:posts",
@@ -1471,7 +1654,8 @@
       "nativeId": "public:posts",
       "title": "posts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<post_id>/"
     },
     {
       "id": "route:XF:public:profile-posts",
@@ -1479,7 +1663,8 @@
       "nativeId": "public:profile-posts",
       "title": "profile-posts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<profile_post_id>/"
     },
     {
       "id": "route:XF:public:profile-posts/comments",
@@ -1487,7 +1672,8 @@
       "nativeId": "public:profile-posts/comments",
       "title": "profile-posts/comments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "comments/:int<profile_post_comment_id>/"
     },
     {
       "id": "route:XF:public:purchase",
@@ -1495,7 +1681,8 @@
       "nativeId": "public:purchase",
       "title": "purchase",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<purchasable_type_id>/"
     },
     {
       "id": "route:XF:public:recent-activity",
@@ -1503,7 +1690,8 @@
       "nativeId": "public:recent-activity",
       "title": "recent-activity",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:register",
@@ -1511,7 +1699,8 @@
       "nativeId": "public:register",
       "title": "register",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:register/connected-accounts",
@@ -1519,7 +1708,8 @@
       "nativeId": "public:register/connected-accounts",
       "title": "register/connected-accounts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "connected-accounts/:str<provider_id>/"
     },
     {
       "id": "route:XF:public:reports",
@@ -1527,7 +1717,8 @@
       "nativeId": "public:reports",
       "title": "reports",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<report_id>/"
     },
     {
       "id": "route:XF:public:search",
@@ -1535,7 +1726,8 @@
       "nativeId": "public:search",
       "title": "search",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<search_id>/"
     },
     {
       "id": "route:XF:public:search-forums",
@@ -1543,7 +1735,8 @@
       "nativeId": "public:search-forums",
       "title": "search-forums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str_int<node_name,node_id,title>/:page"
     },
     {
       "id": "route:XF:public:security-lock",
@@ -1551,7 +1744,8 @@
       "nativeId": "public:security-lock",
       "title": "security-lock",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id>/"
     },
     {
       "id": "route:XF:public:spam-cleaner",
@@ -1559,7 +1753,8 @@
       "nativeId": "public:spam-cleaner",
       "title": "spam-cleaner",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<user_id,username>/"
     },
     {
       "id": "route:XF:public:sw",
@@ -1567,7 +1762,8 @@
       "nativeId": "public:sw",
       "title": "sw",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:tags",
@@ -1575,7 +1771,8 @@
       "nativeId": "public:tags",
       "title": "tags",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":str<tag_url>/:page"
     },
     {
       "id": "route:XF:public:threads",
@@ -1583,7 +1780,8 @@
       "nativeId": "public:threads",
       "title": "threads",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<thread_id,title>/:page"
     },
     {
       "id": "route:XF:public:threads/post",
@@ -1591,7 +1789,8 @@
       "nativeId": "public:threads/post",
       "title": "threads/post",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<thread_id,title>/post-:+int_p<post_id>"
     },
     {
       "id": "route:XF:public:warnings",
@@ -1599,7 +1798,8 @@
       "nativeId": "public:warnings",
       "title": "warnings",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<warning_id>/"
     },
     {
       "id": "route:XF:public:watched",
@@ -1607,7 +1807,8 @@
       "nativeId": "public:watched",
       "title": "watched",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:whats-new",
@@ -1615,7 +1816,8 @@
       "nativeId": "public:whats-new",
       "title": "whats-new",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XF:public:whats-new/posts",
@@ -1623,7 +1825,8 @@
       "nativeId": "public:whats-new/posts",
       "title": "whats-new/posts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "posts/:int<find_new_id>/:page"
     },
     {
       "id": "route:XF:public:whats-new/profile-posts",
@@ -1631,7 +1834,8 @@
       "nativeId": "public:whats-new/profile-posts",
       "title": "whats-new/profile-posts",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "profile-posts/:int<find_new_id>/:page"
     },
     {
       "id": "route:XFES:admin:enhanced-search",
@@ -1639,7 +1843,8 @@
       "nativeId": "admin:enhanced-search",
       "title": "enhanced-search",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFMG:admin:media-gallery",
@@ -1647,7 +1852,8 @@
       "nativeId": "admin:media-gallery",
       "title": "media-gallery",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFMG:admin:media-gallery/batch-update",
@@ -1655,7 +1861,8 @@
       "nativeId": "admin:media-gallery/batch-update",
       "title": "media-gallery/batch-update",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "batch-update/"
     },
     {
       "id": "route:XFMG:admin:media-gallery/batch-update/albums",
@@ -1663,7 +1870,8 @@
       "nativeId": "admin:media-gallery/batch-update/albums",
       "title": "media-gallery/batch-update/albums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "batch-update/albums"
     },
     {
       "id": "route:XFMG:admin:media-gallery/batch-update/media",
@@ -1671,7 +1879,8 @@
       "nativeId": "admin:media-gallery/batch-update/media",
       "title": "media-gallery/batch-update/media",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "batch-update/media"
     },
     {
       "id": "route:XFMG:admin:media-gallery/categories",
@@ -1679,7 +1888,8 @@
       "nativeId": "admin:media-gallery/categories",
       "title": "media-gallery/categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "categories/:int<category_id,title>/"
     },
     {
       "id": "route:XFMG:admin:media-gallery/fields",
@@ -1687,7 +1897,8 @@
       "nativeId": "admin:media-gallery/fields",
       "title": "media-gallery/fields",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "fields/:str<field_id>/"
     },
     {
       "id": "route:XFMG:admin:permissions/media-categories",
@@ -1695,7 +1906,8 @@
       "nativeId": "admin:permissions/media-categories",
       "title": "permissions/media-categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "media-categories/:int<category_id,title>/"
     },
     {
       "id": "route:XFMG:api:media",
@@ -1703,7 +1915,8 @@
       "nativeId": "api:media",
       "title": "media",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFMG:api:media-albums",
@@ -1711,7 +1924,8 @@
       "nativeId": "api:media-albums",
       "title": "media-albums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFMG:api:media-albums/-",
@@ -1719,7 +1933,8 @@
       "nativeId": "api:media-albums/-",
       "title": "media-albums/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<album_id>/"
     },
     {
       "id": "route:XFMG:api:media-categories",
@@ -1727,7 +1942,8 @@
       "nativeId": "api:media-categories",
       "title": "media-categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFMG:api:media-categories/-",
@@ -1735,7 +1951,8 @@
       "nativeId": "api:media-categories/-",
       "title": "media-categories/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<category_id>/"
     },
     {
       "id": "route:XFMG:api:media-comments",
@@ -1743,7 +1960,8 @@
       "nativeId": "api:media-comments",
       "title": "media-comments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFMG:api:media-comments/-",
@@ -1751,7 +1969,8 @@
       "nativeId": "api:media-comments/-",
       "title": "media-comments/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<comment_id>/"
     },
     {
       "id": "route:XFMG:api:media/-",
@@ -1759,7 +1978,8 @@
       "nativeId": "api:media/-",
       "title": "media/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<media_id>/"
     },
     {
       "id": "route:XFMG:public:media",
@@ -1767,7 +1987,8 @@
       "nativeId": "public:media",
       "title": "media",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<media_id,title>/:page"
     },
     {
       "id": "route:XFMG:public:media/album-comments",
@@ -1775,7 +1996,8 @@
       "nativeId": "public:media/album-comments",
       "title": "media/album-comments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "album-comments/:int<album_id,title>/"
     },
     {
       "id": "route:XFMG:public:media/album-ratings",
@@ -1783,7 +2005,8 @@
       "nativeId": "public:media/album-ratings",
       "title": "media/album-ratings",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "album-ratings/:int<album_id,title>/"
     },
     {
       "id": "route:XFMG:public:media/albums",
@@ -1791,7 +2014,8 @@
       "nativeId": "public:media/albums",
       "title": "media/albums",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "albums/:int<album_id,title>/:page"
     },
     {
       "id": "route:XFMG:public:media/albums/dialog",
@@ -1799,7 +2023,8 @@
       "nativeId": "public:media/albums/dialog",
       "title": "media/albums/dialog",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "albums/dialog/"
     },
     {
       "id": "route:XFMG:public:media/albums/users",
@@ -1807,7 +2032,8 @@
       "nativeId": "public:media/albums/users",
       "title": "media/albums/users",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "albums/users/:int<user_id,username>/:page"
     },
     {
       "id": "route:XFMG:public:media/categories",
@@ -1815,7 +2041,8 @@
       "nativeId": "public:media/categories",
       "title": "media/categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "categories/:int<category_id,title>/:page"
     },
     {
       "id": "route:XFMG:public:media/comments",
@@ -1823,7 +2050,8 @@
       "nativeId": "public:media/comments",
       "title": "media/comments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "comments/:int<comment_id>/"
     },
     {
       "id": "route:XFMG:public:media/dialog",
@@ -1831,7 +2059,8 @@
       "nativeId": "public:media/dialog",
       "title": "media/dialog",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "dialog/"
     },
     {
       "id": "route:XFMG:public:media/media-comments",
@@ -1839,7 +2068,8 @@
       "nativeId": "public:media/media-comments",
       "title": "media/media-comments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "media-comments/:int<media_id,title>/"
     },
     {
       "id": "route:XFMG:public:media/media-ratings",
@@ -1847,7 +2077,8 @@
       "nativeId": "public:media/media-ratings",
       "title": "media/media-ratings",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "media-ratings/:int<media_id,title>/"
     },
     {
       "id": "route:XFMG:public:media/users",
@@ -1855,7 +2086,8 @@
       "nativeId": "public:media/users",
       "title": "media/users",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "users/:int<user_id,username>/:page"
     },
     {
       "id": "route:XFMG:public:whats-new/media",
@@ -1863,7 +2095,8 @@
       "nativeId": "public:whats-new/media",
       "title": "whats-new/media",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "media/:int<find_new_id>/:page"
     },
     {
       "id": "route:XFMG:public:whats-new/media-comments",
@@ -1871,7 +2104,8 @@
       "nativeId": "public:whats-new/media-comments",
       "title": "whats-new/media-comments",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "media-comments/:int<find_new_id>/:page"
     },
     {
       "id": "route:XFRM:admin:permissions/resource-categories",
@@ -1879,7 +2113,8 @@
       "nativeId": "admin:permissions/resource-categories",
       "title": "permissions/resource-categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "resource-categories/:int<resource_category_id,title>/"
     },
     {
       "id": "route:XFRM:admin:resource-manager",
@@ -1887,7 +2122,8 @@
       "nativeId": "admin:resource-manager",
       "title": "resource-manager",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFRM:admin:resource-manager/categories",
@@ -1895,7 +2131,8 @@
       "nativeId": "admin:resource-manager/categories",
       "title": "resource-manager/categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "categories/:int<resource_category_id,title>/"
     },
     {
       "id": "route:XFRM:admin:resource-manager/fields",
@@ -1903,7 +2140,8 @@
       "nativeId": "admin:resource-manager/fields",
       "title": "resource-manager/fields",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "fields/:str<field_id>/"
     },
     {
       "id": "route:XFRM:admin:resource-manager/prefixes",
@@ -1911,7 +2149,8 @@
       "nativeId": "admin:resource-manager/prefixes",
       "title": "resource-manager/prefixes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "prefixes/:int<prefix_id,title>/"
     },
     {
       "id": "route:XFRM:admin:resource-manager/prefixes/group",
@@ -1919,7 +2158,8 @@
       "nativeId": "admin:resource-manager/prefixes/group",
       "title": "resource-manager/prefixes/group",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "prefixes/group/:int<prefix_group_id,title>/"
     },
     {
       "id": "route:XFRM:admin:resource-manager/review-fields",
@@ -1927,7 +2167,8 @@
       "nativeId": "admin:resource-manager/review-fields",
       "title": "resource-manager/review-fields",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "review-fields/:str<field_id>/"
     },
     {
       "id": "route:XFRM:api:resource-categories",
@@ -1935,7 +2176,8 @@
       "nativeId": "api:resource-categories",
       "title": "resource-categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFRM:api:resource-categories/-",
@@ -1943,7 +2185,8 @@
       "nativeId": "api:resource-categories/-",
       "title": "resource-categories/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<resource_category_id>/"
     },
     {
       "id": "route:XFRM:api:resource-reviews",
@@ -1951,7 +2194,8 @@
       "nativeId": "api:resource-reviews",
       "title": "resource-reviews",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFRM:api:resource-reviews/-",
@@ -1959,7 +2203,8 @@
       "nativeId": "api:resource-reviews/-",
       "title": "resource-reviews/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<resource_rating_id>/"
     },
     {
       "id": "route:XFRM:api:resource-updates",
@@ -1967,7 +2212,8 @@
       "nativeId": "api:resource-updates",
       "title": "resource-updates",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFRM:api:resource-updates/-",
@@ -1975,7 +2221,8 @@
       "nativeId": "api:resource-updates/-",
       "title": "resource-updates/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<resource_update_id>/"
     },
     {
       "id": "route:XFRM:api:resource-versions",
@@ -1983,7 +2230,8 @@
       "nativeId": "api:resource-versions",
       "title": "resource-versions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFRM:api:resource-versions/-",
@@ -1991,7 +2239,8 @@
       "nativeId": "api:resource-versions/-",
       "title": "resource-versions/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<resource_version_id>/"
     },
     {
       "id": "route:XFRM:api:resources",
@@ -1999,7 +2248,8 @@
       "nativeId": "api:resources",
       "title": "resources",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": null
     },
     {
       "id": "route:XFRM:api:resources/-",
@@ -2007,7 +2257,8 @@
       "nativeId": "api:resources/-",
       "title": "resources/-",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<resource_id>/"
     },
     {
       "id": "route:XFRM:public:resources",
@@ -2015,7 +2266,8 @@
       "nativeId": "public:resources",
       "title": "resources",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":int<resource_id,title>/"
     },
     {
       "id": "route:XFRM:public:resources/authors",
@@ -2023,7 +2275,8 @@
       "nativeId": "public:resources/authors",
       "title": "resources/authors",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "authors/:int<user_id,username>/"
     },
     {
       "id": "route:XFRM:public:resources/categories",
@@ -2031,7 +2284,8 @@
       "nativeId": "public:resources/categories",
       "title": "resources/categories",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "categories/:int<resource_category_id,title>/"
     },
     {
       "id": "route:XFRM:public:resources/review",
@@ -2039,7 +2293,8 @@
       "nativeId": "public:resources/review",
       "title": "resources/review",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<resource_id,resource_title>/review/:+int<resource_rating_id>/"
     },
     {
       "id": "route:XFRM:public:resources/update",
@@ -2047,7 +2302,8 @@
       "nativeId": "public:resources/update",
       "title": "resources/update",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<resource_id,resource_title>/update/:+int<resource_update_id>/"
     },
     {
       "id": "route:XFRM:public:resources/version",
@@ -2055,7 +2311,8 @@
       "nativeId": "public:resources/version",
       "title": "resources/version",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": ":+int<resource_id,resource_title>/version/:+int<resource_version_id>/"
     },
     {
       "id": "route:XFRM:public:whats-new/resources",
@@ -2063,7 +2320,8 @@
       "nativeId": "public:whats-new/resources",
       "title": "whats-new/resources",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "format": "resources/:int<find_new_id>/:page"
     }
   ],
   "missingPhrases": []

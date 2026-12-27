@@ -4,6 +4,7 @@ description: Make the forum slow and unreliable for visitors from an IP address 
 type: how-to
 covers:
   - acp-task:XF:discourage-an-ip-address
+  - acp-navigation:XF:discouragedIps
 replaces: []
 sidebar_position: 6
 ---

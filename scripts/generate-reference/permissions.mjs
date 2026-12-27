@@ -19,6 +19,7 @@ export function extract(source, addOns, lookup) {
         group,
         interfaceGroup: text(row.interface_group_id),
         type: text(row.permission_type),
+        displayOrder: Number(text(row.display_order)),
       };
     }),
   );

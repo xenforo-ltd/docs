@@ -13,7 +13,6 @@ covers:
   - config:XF:chmodwritablevalue
   - config:XF:javascripturl
   - config:XF:serviceworkerpath
-  - acp-navigation:XF:pwa
 replaces: []
 verified: "2.3.15@0d08fab"
 sidebar_label: Files

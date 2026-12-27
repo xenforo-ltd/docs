@@ -8,7 +8,11 @@
       "title": "alert_reaction",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnAlertReaction"
+      "method": "XF\\Template\\Templater::fnAlertReaction",
+      "arguments": [
+        "$reactionId",
+        "$size = 'small'"
+      ]
     },
     {
       "id": "template-function:XF:anchor_target",
@@ -17,7 +21,10 @@
       "title": "anchor_target",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnAnchorTarget"
+      "method": "XF\\Template\\Templater::fnAnchorTarget",
+      "arguments": [
+        "$hash"
+      ]
     },
     {
       "id": "template-function:XF:anon_referer",
@@ -26,7 +33,10 @@
       "title": "anon_referer",
       "description": "@deprecated please use rel=\"noreferrer noopener\" on your anchor tags",
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnAnonReferer"
+      "method": "XF\\Template\\Templater::fnAnonReferer",
+      "arguments": [
+        "$url"
+      ]
     },
     {
       "id": "template-function:XF:array_diff",
@@ -35,7 +45,11 @@
       "title": "array_diff",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArrayDiff"
+      "method": "XF\\Template\\Templater::fnArrayDiff",
+      "arguments": [
+        "$array",
+        "..."
+      ]
     },
     {
       "id": "template-function:XF:array_first",
@@ -44,7 +58,10 @@
       "title": "array_first",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArrayFirst"
+      "method": "XF\\Template\\Templater::fnArrayFirst",
+      "arguments": [
+        "$array"
+      ]
     },
     {
       "id": "template-function:XF:array_is_list",
@@ -53,7 +70,10 @@
       "title": "array_is_list",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArrayIsList"
+      "method": "XF\\Template\\Templater::fnArrayIsList",
+      "arguments": [
+        "$array"
+      ]
     },
     {
       "id": "template-function:XF:array_keys",
@@ -62,7 +82,12 @@
       "title": "array_keys",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArrayKeys"
+      "method": "XF\\Template\\Templater::fnArrayKeys",
+      "arguments": [
+        "$array",
+        "$searchValue = null",
+        "$strict = null"
+      ]
     },
     {
       "id": "template-function:XF:array_last",
@@ -71,7 +96,10 @@
       "title": "array_last",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArrayLast"
+      "method": "XF\\Template\\Templater::fnArrayLast",
+      "arguments": [
+        "$array"
+      ]
     },
     {
       "id": "template-function:XF:array_merge",
@@ -80,7 +108,11 @@
       "title": "array_merge",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArrayMerge"
+      "method": "XF\\Template\\Templater::fnArrayMerge",
+      "arguments": [
+        "$array",
+        "..."
+      ]
     },
     {
       "id": "template-function:XF:array_reverse",
@@ -89,7 +121,11 @@
       "title": "array_reverse",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArrayReverse"
+      "method": "XF\\Template\\Templater::fnArrayReverse",
+      "arguments": [
+        "$array",
+        "$preserveKeys = false"
+      ]
     },
     {
       "id": "template-function:XF:array_sum",
@@ -98,7 +134,10 @@
       "title": "array_sum",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArraySum"
+      "method": "XF\\Template\\Templater::fnArraySum",
+      "arguments": [
+        "$array"
+      ]
     },
     {
       "id": "template-function:XF:array_values",
@@ -107,7 +146,10 @@
       "title": "array_values",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnArrayValues"
+      "method": "XF\\Template\\Templater::fnArrayValues",
+      "arguments": [
+        "$array"
+      ]
     },
     {
       "id": "template-function:XF:asset",
@@ -116,7 +158,13 @@
       "title": "asset",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnAsset"
+      "method": "XF\\Template\\Templater::fnAsset",
+      "arguments": [
+        "$key",
+        "$suffix = ''",
+        "$fallback = null",
+        "$withPath = true"
+      ]
     },
     {
       "id": "template-function:XF:asset_display",
@@ -125,7 +173,12 @@
       "title": "asset_display",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnAssetDisplay"
+      "method": "XF\\Template\\Templater::fnAssetDisplay",
+      "arguments": [
+        "$entity",
+        "string $fieldName",
+        "?string $variant = null"
+      ]
     },
     {
       "id": "template-function:XF:attributes",
@@ -134,7 +187,11 @@
       "title": "attributes",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnAttributes"
+      "method": "XF\\Template\\Templater::fnAttributes",
+      "arguments": [
+        "$attributes",
+        "array $skipAttrs = []"
+      ]
     },
     {
       "id": "template-function:XF:avatar",
@@ -143,7 +200,13 @@
       "title": "avatar",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnAvatar"
+      "method": "XF\\Template\\Templater::fnAvatar",
+      "arguments": [
+        "$user",
+        "$size",
+        "$canonical = false",
+        "$attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:base_url",
@@ -152,7 +215,11 @@
       "title": "base_url",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnBaseUrl"
+      "method": "XF\\Template\\Templater::fnBaseUrl",
+      "arguments": [
+        "$url = null",
+        "$full = false"
+      ]
     },
     {
       "id": "template-function:XF:bb_code",
@@ -161,7 +228,14 @@
       "title": "bb_code",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnBbCode"
+      "method": "XF\\Template\\Templater::fnBbCode",
+      "arguments": [
+        "$bbCode",
+        "$context",
+        "$content",
+        "array $options = []",
+        "$type = 'html'"
+      ]
     },
     {
       "id": "template-function:XF:bb_code_snippet",
@@ -170,7 +244,15 @@
       "title": "bb_code_snippet",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnBbCodeSnippet"
+      "method": "XF\\Template\\Templater::fnBbCodeSnippet",
+      "arguments": [
+        "$bbCode",
+        "$context",
+        "$content",
+        "$maxLength",
+        "array $options = []",
+        "$type = 'html'"
+      ]
     },
     {
       "id": "template-function:XF:bb_code_type",
@@ -179,7 +261,14 @@
       "title": "bb_code_type",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnBbCodeType"
+      "method": "XF\\Template\\Templater::fnBbCodeType",
+      "arguments": [
+        "$type",
+        "$bbCode",
+        "$context",
+        "$content",
+        "array $options = []"
+      ]
     },
     {
       "id": "template-function:XF:bb_code_type_snippet",
@@ -188,7 +277,15 @@
       "title": "bb_code_type_snippet",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnBbCodeTypeSnippet"
+      "method": "XF\\Template\\Templater::fnBbCodeTypeSnippet",
+      "arguments": [
+        "$type",
+        "$bbCode",
+        "$context",
+        "$content",
+        "$maxLength",
+        "array $options = []"
+      ]
     },
     {
       "id": "template-function:XF:button_icon",
@@ -197,7 +294,10 @@
       "title": "button_icon",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnButtonIcon"
+      "method": "XF\\Template\\Templater::fnButtonIcon",
+      "arguments": [
+        "$icon"
+      ]
     },
     {
       "id": "template-function:XF:cache_key",
@@ -206,7 +306,8 @@
       "title": "cache_key",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCacheKey"
+      "method": "XF\\Template\\Templater::fnCacheKey",
+      "arguments": []
     },
     {
       "id": "template-function:XF:call_macro",
@@ -215,7 +316,12 @@
       "title": "call_macro",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCallMacro"
+      "method": "XF\\Template\\Templater::fnCallMacro",
+      "arguments": [
+        "$template",
+        "$name",
+        "array $arguments = []"
+      ]
     },
     {
       "id": "template-function:XF:callable",
@@ -224,7 +330,11 @@
       "title": "callable",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCallable"
+      "method": "XF\\Template\\Templater::fnCallable",
+      "arguments": [
+        "$var",
+        "$fn"
+      ]
     },
     {
       "id": "template-function:XF:captcha",
@@ -233,7 +343,11 @@
       "title": "captcha",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCaptcha"
+      "method": "XF\\Template\\Templater::fnCaptcha",
+      "arguments": [
+        "$force = false",
+        "$forceVisible = false"
+      ]
     },
     {
       "id": "template-function:XF:captcha_options",
@@ -242,7 +356,10 @@
       "title": "captcha_options",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCaptchaOptions"
+      "method": "XF\\Template\\Templater::fnCaptchaOptions",
+      "arguments": [
+        "array $options = []"
+      ]
     },
     {
       "id": "template-function:XF:ceil",
@@ -251,7 +368,10 @@
       "title": "ceil",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCeil"
+      "method": "XF\\Template\\Templater::fnCeil",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:contains",
@@ -260,7 +380,11 @@
       "title": "contains",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnContains"
+      "method": "XF\\Template\\Templater::fnContains",
+      "arguments": [
+        "$haystack",
+        "$needle"
+      ]
     },
     {
       "id": "template-function:XF:copyright",
@@ -269,7 +393,8 @@
       "title": "copyright",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCopyright"
+      "method": "XF\\Template\\Templater::fnCopyright",
+      "arguments": []
     },
     {
       "id": "template-function:XF:core_js",
@@ -278,7 +403,8 @@
       "title": "core_js",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCoreJs"
+      "method": "XF\\Template\\Templater::fnCoreJs",
+      "arguments": []
     },
     {
       "id": "template-function:XF:count",
@@ -287,7 +413,10 @@
       "title": "count",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCount"
+      "method": "XF\\Template\\Templater::fnCount",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:csrf_input",
@@ -296,7 +425,8 @@
       "title": "csrf_input",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCsrfInput"
+      "method": "XF\\Template\\Templater::fnCsrfInput",
+      "arguments": []
     },
     {
       "id": "template-function:XF:csrf_token",
@@ -305,7 +435,8 @@
       "title": "csrf_token",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCsrfToken"
+      "method": "XF\\Template\\Templater::fnCsrfToken",
+      "arguments": []
     },
     {
       "id": "template-function:XF:css_url",
@@ -314,7 +445,11 @@
       "title": "css_url",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnCssUrl"
+      "method": "XF\\Template\\Templater::fnCssUrl",
+      "arguments": [
+        "array $templates",
+        "$includeValidation = true"
+      ]
     },
     {
       "id": "template-function:XF:date",
@@ -323,7 +458,11 @@
       "title": "date",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDate"
+      "method": "XF\\Template\\Templater::fnDate",
+      "arguments": [
+        "$date",
+        "$format = null"
+      ]
     },
     {
       "id": "template-function:XF:date_dynamic",
@@ -332,7 +471,11 @@
       "title": "date_dynamic",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDateDynamic"
+      "method": "XF\\Template\\Templater::fnDateDynamic",
+      "arguments": [
+        "$dateTime",
+        "array $attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:date_from_format",
@@ -341,7 +484,12 @@
       "title": "date_from_format",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDateFromFormat"
+      "method": "XF\\Template\\Templater::fnDateFromFormat",
+      "arguments": [
+        "$format",
+        "$dateString",
+        "$timeZone = null"
+      ]
     },
     {
       "id": "template-function:XF:date_time",
@@ -350,7 +498,10 @@
       "title": "date_time",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDateTime"
+      "method": "XF\\Template\\Templater::fnDateTime",
+      "arguments": [
+        "$date"
+      ]
     },
     {
       "id": "template-function:XF:debug_url",
@@ -359,7 +510,10 @@
       "title": "debug_url",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDebugUrl"
+      "method": "XF\\Template\\Templater::fnDebugUrl",
+      "arguments": [
+        "$url = null"
+      ]
     },
     {
       "id": "template-function:XF:display_totals",
@@ -368,7 +522,11 @@
       "title": "display_totals",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDisplayTotals"
+      "method": "XF\\Template\\Templater::fnDisplayTotals",
+      "arguments": [
+        "$count",
+        "$total = null"
+      ]
     },
     {
       "id": "template-function:XF:dump",
@@ -377,7 +535,10 @@
       "title": "dump",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDump"
+      "method": "XF\\Template\\Templater::fnDump",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:dump_simple",
@@ -386,7 +547,10 @@
       "title": "dump_simple",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDumpSimple"
+      "method": "XF\\Template\\Templater::fnDumpSimple",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:duration",
@@ -395,7 +559,11 @@
       "title": "duration",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnDuration"
+      "method": "XF\\Template\\Templater::fnDuration",
+      "arguments": [
+        "$number",
+        "$units"
+      ]
     },
     {
       "id": "template-function:XF:empty",
@@ -404,7 +572,10 @@
       "title": "empty",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnEmpty"
+      "method": "XF\\Template\\Templater::fnEmpty",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:extension_value",
@@ -413,7 +584,8 @@
       "title": "extension_value",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Compiler\\Func\\ExtensionValue::compile"
+      "method": "XF\\Template\\Compiler\\Func\\ExtensionValue::compile",
+      "arguments": null
     },
     {
       "id": "template-function:XF:fa_weight",
@@ -422,7 +594,8 @@
       "title": "fa_weight",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnFaWeight"
+      "method": "XF\\Template\\Templater::fnFaWeight",
+      "arguments": []
     },
     {
       "id": "template-function:XF:file_size",
@@ -431,7 +604,10 @@
       "title": "file_size",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnFileSize"
+      "method": "XF\\Template\\Templater::fnFileSize",
+      "arguments": [
+        "$number"
+      ]
     },
     {
       "id": "template-function:XF:floor",
@@ -440,7 +616,10 @@
       "title": "floor",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnFloor"
+      "method": "XF\\Template\\Templater::fnFloor",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:gravatar_url",
@@ -449,7 +628,11 @@
       "title": "gravatar_url",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnGravatarUrl"
+      "method": "XF\\Template\\Templater::fnGravatarUrl",
+      "arguments": [
+        "$user",
+        "$size"
+      ]
     },
     {
       "id": "template-function:XF:highlight",
@@ -458,7 +641,12 @@
       "title": "highlight",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnHighlight"
+      "method": "XF\\Template\\Templater::fnHighlight",
+      "arguments": [
+        "$string",
+        "$term",
+        "$class = 'textHighlight'"
+      ]
     },
     {
       "id": "template-function:XF:icon_url",
@@ -467,7 +655,12 @@
       "title": "icon_url",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnIconUrl"
+      "method": "XF\\Template\\Templater::fnIconUrl",
+      "arguments": [
+        "?string $variant",
+        "string $name",
+        "bool $standalone = false"
+      ]
     },
     {
       "id": "template-function:XF:in_array",
@@ -476,7 +669,12 @@
       "title": "in_array",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnInArray"
+      "method": "XF\\Template\\Templater::fnInArray",
+      "arguments": [
+        "$needle",
+        "$haystack",
+        "$strict = false"
+      ]
     },
     {
       "id": "template-function:XF:include",
@@ -485,7 +683,8 @@
       "title": "include",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Compiler\\Func\\IncludeFn::compile"
+      "method": "XF\\Template\\Compiler\\Func\\IncludeFn::compile",
+      "arguments": null
     },
     {
       "id": "template-function:XF:is_addon_active",
@@ -494,7 +693,12 @@
       "title": "is_addon_active",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnIsAddonActive"
+      "method": "XF\\Template\\Templater::fnIsAddonActive",
+      "arguments": [
+        "$addOnId",
+        "$versionId = null",
+        "$operator = '>='"
+      ]
     },
     {
       "id": "template-function:XF:is_array",
@@ -503,7 +707,10 @@
       "title": "is_array",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnIsArray"
+      "method": "XF\\Template\\Templater::fnIsArray",
+      "arguments": [
+        "$array"
+      ]
     },
     {
       "id": "template-function:XF:is_changed",
@@ -512,7 +719,11 @@
       "title": "is_changed",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnIsChanged"
+      "method": "XF\\Template\\Templater::fnIsChanged",
+      "arguments": [
+        "$entity",
+        "$key"
+      ]
     },
     {
       "id": "template-function:XF:is_editor_capable",
@@ -521,7 +732,8 @@
       "title": "is_editor_capable",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnIsEditorCapable"
+      "method": "XF\\Template\\Templater::fnIsEditorCapable",
+      "arguments": []
     },
     {
       "id": "template-function:XF:is_phrase",
@@ -530,7 +742,10 @@
       "title": "is_phrase",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnIsPhrase"
+      "method": "XF\\Template\\Templater::fnIsPhrase",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:is_scalar",
@@ -539,7 +754,10 @@
       "title": "is_scalar",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnIsScalar"
+      "method": "XF\\Template\\Templater::fnIsScalar",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:is_toggled",
@@ -548,7 +766,11 @@
       "title": "is_toggled",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnIsToggled"
+      "method": "XF\\Template\\Templater::fnIsToggled",
+      "arguments": [
+        "$storageKey",
+        "$storageContainer = 'toggle'"
+      ]
     },
     {
       "id": "template-function:XF:js_mt",
@@ -557,7 +779,8 @@
       "title": "js_mt",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnJsMtimes"
+      "method": "XF\\Template\\Templater::fnJsMtimes",
+      "arguments": []
     },
     {
       "id": "template-function:XF:js_url",
@@ -566,7 +789,10 @@
       "title": "js_url",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnJsUrl"
+      "method": "XF\\Template\\Templater::fnJsUrl",
+      "arguments": [
+        "$file"
+      ]
     },
     {
       "id": "template-function:XF:key_exists",
@@ -575,7 +801,11 @@
       "title": "key_exists",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnKeyExists"
+      "method": "XF\\Template\\Templater::fnKeyExists",
+      "arguments": [
+        "$array",
+        "$key"
+      ]
     },
     {
       "id": "template-function:XF:last_pages",
@@ -584,7 +814,12 @@
       "title": "last_pages",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnLastPages"
+      "method": "XF\\Template\\Templater::fnLastPages",
+      "arguments": [
+        "$total",
+        "$perPage",
+        "$max = 2"
+      ]
     },
     {
       "id": "template-function:XF:likes",
@@ -593,7 +828,14 @@
       "title": "likes",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnLikes"
+      "method": "XF\\Template\\Templater::fnLikes",
+      "arguments": [
+        "$count",
+        "$users",
+        "$liked",
+        "$url",
+        "array $attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:likes_content",
@@ -602,7 +844,12 @@
       "title": "likes_content",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnLikesContent"
+      "method": "XF\\Template\\Templater::fnLikesContent",
+      "arguments": [
+        "$content",
+        "$url",
+        "array $attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:link",
@@ -611,7 +858,13 @@
       "title": "link",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnLink"
+      "method": "XF\\Template\\Templater::fnLink",
+      "arguments": [
+        "$link",
+        "$data = null",
+        "array $params = []",
+        "$hash = null"
+      ]
     },
     {
       "id": "template-function:XF:link_type",
@@ -620,7 +873,14 @@
       "title": "link_type",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnLinkType"
+      "method": "XF\\Template\\Templater::fnLinkType",
+      "arguments": [
+        "$type",
+        "$link",
+        "$data = null",
+        "array $params = []",
+        "$hash = null"
+      ]
     },
     {
       "id": "template-function:XF:max",
@@ -629,7 +889,10 @@
       "title": "max",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnMax"
+      "method": "XF\\Template\\Templater::fnMax",
+      "arguments": [
+        "...$args"
+      ]
     },
     {
       "id": "template-function:XF:max_length",
@@ -638,7 +901,11 @@
       "title": "max_length",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnMaxLength"
+      "method": "XF\\Template\\Templater::fnMaxLength",
+      "arguments": [
+        "$entity",
+        "$column"
+      ]
     },
     {
       "id": "template-function:XF:media_sites",
@@ -647,7 +914,8 @@
       "title": "media_sites",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnMediaSites"
+      "method": "XF\\Template\\Templater::fnMediaSites",
+      "arguments": []
     },
     {
       "id": "template-function:XF:method_exists",
@@ -656,7 +924,11 @@
       "title": "method_exists",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnMethodExists"
+      "method": "XF\\Template\\Templater::fnMethodExists",
+      "arguments": [
+        "$object",
+        "$method"
+      ]
     },
     {
       "id": "template-function:XF:min",
@@ -665,7 +937,10 @@
       "title": "min",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnMin"
+      "method": "XF\\Template\\Templater::fnMin",
+      "arguments": [
+        "...$args"
+      ]
     },
     {
       "id": "template-function:XF:mustache",
@@ -674,7 +949,11 @@
       "title": "mustache",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnMustache"
+      "method": "XF\\Template\\Templater::fnMustache",
+      "arguments": [
+        "$name",
+        "$inner = null"
+      ]
     },
     {
       "id": "template-function:XF:named_colors",
@@ -683,7 +962,8 @@
       "title": "named_colors",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnNamedColors"
+      "method": "XF\\Template\\Templater::fnNamedColors",
+      "arguments": []
     },
     {
       "id": "template-function:XF:number",
@@ -692,7 +972,11 @@
       "title": "number",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnNumber"
+      "method": "XF\\Template\\Templater::fnNumber",
+      "arguments": [
+        "$number",
+        "$precision = 0"
+      ]
     },
     {
       "id": "template-function:XF:number_short",
@@ -701,7 +985,11 @@
       "title": "number_short",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnNumberShort"
+      "method": "XF\\Template\\Templater::fnNumberShort",
+      "arguments": [
+        "$number",
+        "$precision = 0"
+      ]
     },
     {
       "id": "template-function:XF:oembed_hash",
@@ -710,7 +998,11 @@
       "title": "oembed_hash",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnOembedHash"
+      "method": "XF\\Template\\Templater::fnOembedHash",
+      "arguments": [
+        "$mediaSiteId",
+        "$mediaId"
+      ]
     },
     {
       "id": "template-function:XF:page_description",
@@ -719,7 +1011,8 @@
       "title": "page_description",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPageDescription"
+      "method": "XF\\Template\\Templater::fnPageDescription",
+      "arguments": []
     },
     {
       "id": "template-function:XF:page_h1",
@@ -728,7 +1021,10 @@
       "title": "page_h1",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPageH1"
+      "method": "XF\\Template\\Templater::fnPageH1",
+      "arguments": [
+        "$fallback = ''"
+      ]
     },
     {
       "id": "template-function:XF:page_nav",
@@ -737,7 +1033,10 @@
       "title": "page_nav",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPageNav"
+      "method": "XF\\Template\\Templater::fnPageNav",
+      "arguments": [
+        "array $config"
+      ]
     },
     {
       "id": "template-function:XF:page_param",
@@ -746,7 +1045,10 @@
       "title": "page_param",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPageParam"
+      "method": "XF\\Template\\Templater::fnPageParam",
+      "arguments": [
+        "string $name"
+      ]
     },
     {
       "id": "template-function:XF:page_title",
@@ -755,7 +1057,12 @@
       "title": "page_title",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPageTitle"
+      "method": "XF\\Template\\Templater::fnPageTitle",
+      "arguments": [
+        "$formatter = null",
+        "$fallback = ''",
+        "$page = null"
+      ]
     },
     {
       "id": "template-function:XF:parens",
@@ -764,7 +1071,10 @@
       "title": "parens",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnParens"
+      "method": "XF\\Template\\Templater::fnParens",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:parse_less_color",
@@ -773,7 +1083,10 @@
       "title": "parse_less_color",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnParseLessColor"
+      "method": "XF\\Template\\Templater::fnParseLessColor",
+      "arguments": [
+        "$value"
+      ]
     },
     {
       "id": "template-function:XF:passkey_icon",
@@ -782,7 +1095,10 @@
       "title": "passkey_icon",
       "description": "@deprecated use fab fa-passkey as an icon as usual instead",
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPasskeyIcon"
+      "method": "XF\\Template\\Templater::fnPasskeyIcon",
+      "arguments": [
+        "string $class = ''"
+      ]
     },
     {
       "id": "template-function:XF:phrase",
@@ -791,7 +1107,8 @@
       "title": "phrase",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Compiler\\Func\\Phrase::compile"
+      "method": "XF\\Template\\Compiler\\Func\\Phrase::compile",
+      "arguments": null
     },
     {
       "id": "template-function:XF:phrase_dynamic",
@@ -800,7 +1117,11 @@
       "title": "phrase_dynamic",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPhraseDynamic"
+      "method": "XF\\Template\\Templater::fnPhraseDynamic",
+      "arguments": [
+        "$phraseName",
+        "array $params = []"
+      ]
     },
     {
       "id": "template-function:XF:preescaped",
@@ -809,7 +1130,8 @@
       "title": "preescaped",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Compiler\\Func\\PreEscaped::compile"
+      "method": "XF\\Template\\Compiler\\Func\\PreEscaped::compile",
+      "arguments": null
     },
     {
       "id": "template-function:XF:prefix",
@@ -818,7 +1140,13 @@
       "title": "prefix",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPrefix"
+      "method": "XF\\Template\\Templater::fnPrefix",
+      "arguments": [
+        "$contentType",
+        "$prefixId",
+        "$format = 'html'",
+        "$append = null"
+      ]
     },
     {
       "id": "template-function:XF:prefix_description",
@@ -827,7 +1155,11 @@
       "title": "prefix_description",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPrefixDescription"
+      "method": "XF\\Template\\Templater::fnPrefixDescription",
+      "arguments": [
+        "$contentType",
+        "$prefixId"
+      ]
     },
     {
       "id": "template-function:XF:prefix_group",
@@ -836,7 +1168,11 @@
       "title": "prefix_group",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPrefixGroup"
+      "method": "XF\\Template\\Templater::fnPrefixGroup",
+      "arguments": [
+        "$contentType",
+        "$groupId"
+      ]
     },
     {
       "id": "template-function:XF:prefix_title",
@@ -845,7 +1181,11 @@
       "title": "prefix_title",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPrefixTitle"
+      "method": "XF\\Template\\Templater::fnPrefixTitle",
+      "arguments": [
+        "$contentType",
+        "$prefixId"
+      ]
     },
     {
       "id": "template-function:XF:prefix_usage_help",
@@ -854,7 +1194,11 @@
       "title": "prefix_usage_help",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPrefixUsageHelp"
+      "method": "XF\\Template\\Templater::fnPrefixUsageHelp",
+      "arguments": [
+        "$contentType",
+        "$prefixId"
+      ]
     },
     {
       "id": "template-function:XF:profile_banner",
@@ -863,7 +1207,14 @@
       "title": "profile_banner",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnProfileBanner"
+      "method": "XF\\Template\\Templater::fnProfileBanner",
+      "arguments": [
+        "$user",
+        "$sizeCode",
+        "$canonical = false",
+        "$attributes = []",
+        "$contentHtml = ''"
+      ]
     },
     {
       "id": "template-function:XF:property",
@@ -872,7 +1223,11 @@
       "title": "property",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnProperty"
+      "method": "XF\\Template\\Templater::fnProperty",
+      "arguments": [
+        "$name",
+        "$fallback = null"
+      ]
     },
     {
       "id": "template-function:XF:property_variation",
@@ -881,7 +1236,12 @@
       "title": "property_variation",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnPropertyVariation"
+      "method": "XF\\Template\\Templater::fnPropertyVariation",
+      "arguments": [
+        "$name",
+        "$variation",
+        "$fallback = null"
+      ]
     },
     {
       "id": "template-function:XF:rand",
@@ -890,7 +1250,11 @@
       "title": "rand",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnRand"
+      "method": "XF\\Template\\Templater::fnRand",
+      "arguments": [
+        "$min = 0",
+        "$max = 999"
+      ]
     },
     {
       "id": "template-function:XF:range",
@@ -899,7 +1263,12 @@
       "title": "range",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnRange"
+      "method": "XF\\Template\\Templater::fnRange",
+      "arguments": [
+        "$start",
+        "$end",
+        "$step = 1"
+      ]
     },
     {
       "id": "template-function:XF:react",
@@ -908,7 +1277,10 @@
       "title": "react",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnReact"
+      "method": "XF\\Template\\Templater::fnReact",
+      "arguments": [
+        "array $config"
+      ]
     },
     {
       "id": "template-function:XF:reaction",
@@ -917,7 +1289,10 @@
       "title": "reaction",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnReaction"
+      "method": "XF\\Template\\Templater::fnReaction",
+      "arguments": [
+        "array $config"
+      ]
     },
     {
       "id": "template-function:XF:reaction_title",
@@ -926,7 +1301,10 @@
       "title": "reaction_title",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnReactionTitle"
+      "method": "XF\\Template\\Templater::fnReactionTitle",
+      "arguments": [
+        "$reactionId"
+      ]
     },
     {
       "id": "template-function:XF:reactions",
@@ -935,7 +1313,12 @@
       "title": "reactions",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnReactions"
+      "method": "XF\\Template\\Templater::fnReactions",
+      "arguments": [
+        "$content",
+        "$link",
+        "array $linkParams = []"
+      ]
     },
     {
       "id": "template-function:XF:reactions_summary",
@@ -944,7 +1327,10 @@
       "title": "reactions_summary",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnReactionsSummary"
+      "method": "XF\\Template\\Templater::fnReactionsSummary",
+      "arguments": [
+        "$reactions"
+      ]
     },
     {
       "id": "template-function:XF:redirect_input",
@@ -953,7 +1339,12 @@
       "title": "redirect_input",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnRedirectInput"
+      "method": "XF\\Template\\Templater::fnRedirectInput",
+      "arguments": [
+        "$url = null",
+        "$fallbackUrl = null",
+        "$useReferrer = true"
+      ]
     },
     {
       "id": "template-function:XF:repeat",
@@ -962,7 +1353,11 @@
       "title": "repeat",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnRepeat"
+      "method": "XF\\Template\\Templater::fnRepeat",
+      "arguments": [
+        "$string",
+        "$count"
+      ]
     },
     {
       "id": "template-function:XF:repeat_raw",
@@ -971,7 +1366,11 @@
       "title": "repeat_raw",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnRepeatRaw"
+      "method": "XF\\Template\\Templater::fnRepeatRaw",
+      "arguments": [
+        "$string",
+        "$count"
+      ]
     },
     {
       "id": "template-function:XF:short_to_emoji",
@@ -980,7 +1379,12 @@
       "title": "short_to_emoji",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnShortToEmoji"
+      "method": "XF\\Template\\Templater::fnShortToEmoji",
+      "arguments": [
+        "$string",
+        "$forceStyle = null",
+        "$forceCdn = false"
+      ]
     },
     {
       "id": "template-function:XF:show_ignored",
@@ -989,7 +1393,10 @@
       "title": "show_ignored",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnShowIgnored"
+      "method": "XF\\Template\\Templater::fnShowIgnored",
+      "arguments": [
+        "array $attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:smilie",
@@ -998,7 +1405,11 @@
       "title": "smilie",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnSmilie"
+      "method": "XF\\Template\\Templater::fnSmilie",
+      "arguments": [
+        "$smilieString",
+        "$format = null"
+      ]
     },
     {
       "id": "template-function:XF:snippet",
@@ -1007,7 +1418,12 @@
       "title": "snippet",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnSnippet"
+      "method": "XF\\Template\\Templater::fnSnippet",
+      "arguments": [
+        "$string",
+        "$maxLength = 0",
+        "array $options = []"
+      ]
     },
     {
       "id": "template-function:XF:sprintf",
@@ -1016,7 +1432,11 @@
       "title": "sprintf",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnSprintf"
+      "method": "XF\\Template\\Templater::fnSprintf",
+      "arguments": [
+        "$string",
+        "...$args"
+      ]
     },
     {
       "id": "template-function:XF:strlen",
@@ -1025,7 +1445,10 @@
       "title": "strlen",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnStrlen"
+      "method": "XF\\Template\\Templater::fnStrlen",
+      "arguments": [
+        "$string"
+      ]
     },
     {
       "id": "template-function:XF:structured_text",
@@ -1034,7 +1457,11 @@
       "title": "structured_text",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnStructuredText"
+      "method": "XF\\Template\\Templater::fnStructuredText",
+      "arguments": [
+        "$string",
+        "$nl2br = true"
+      ]
     },
     {
       "id": "template-function:XF:templater",
@@ -1043,7 +1470,8 @@
       "title": "templater",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnTemplater"
+      "method": "XF\\Template\\Templater::fnTemplater",
+      "arguments": []
     },
     {
       "id": "template-function:XF:time",
@@ -1052,7 +1480,11 @@
       "title": "time",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnTime"
+      "method": "XF\\Template\\Templater::fnTime",
+      "arguments": [
+        "$time",
+        "$format = null"
+      ]
     },
     {
       "id": "template-function:XF:transparent_img",
@@ -1061,7 +1493,8 @@
       "title": "transparent_img",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnTransparentImg"
+      "method": "XF\\Template\\Templater::fnTransparentImg",
+      "arguments": []
     },
     {
       "id": "template-function:XF:trim",
@@ -1070,7 +1503,11 @@
       "title": "trim",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnTrim"
+      "method": "XF\\Template\\Templater::fnTrim",
+      "arguments": [
+        "$str",
+        "$charlist = \" \\t\\n\\r\\0\\x0B\""
+      ]
     },
     {
       "id": "template-function:XF:unique_id",
@@ -1079,7 +1516,10 @@
       "title": "unique_id",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnUniqueId"
+      "method": "XF\\Template\\Templater::fnUniqueId",
+      "arguments": [
+        "$baseValue = null"
+      ]
     },
     {
       "id": "template-function:XF:user_activity",
@@ -1088,7 +1528,10 @@
       "title": "user_activity",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnUserActivity"
+      "method": "XF\\Template\\Templater::fnUserActivity",
+      "arguments": [
+        "$user"
+      ]
     },
     {
       "id": "template-function:XF:user_banners",
@@ -1097,7 +1540,11 @@
       "title": "user_banners",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnUserBanners"
+      "method": "XF\\Template\\Templater::fnUserBanners",
+      "arguments": [
+        "$user",
+        "$attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:user_blurb",
@@ -1106,7 +1553,11 @@
       "title": "user_blurb",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnUserBlurb"
+      "method": "XF\\Template\\Templater::fnUserBlurb",
+      "arguments": [
+        "$user",
+        "$attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:user_title",
@@ -1115,7 +1566,12 @@
       "title": "user_title",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnUserTitle"
+      "method": "XF\\Template\\Templater::fnUserTitle",
+      "arguments": [
+        "$user",
+        "$withBanner = false",
+        "$attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:username_link",
@@ -1124,7 +1580,12 @@
       "title": "username_link",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnUsernameLink"
+      "method": "XF\\Template\\Templater::fnUsernameLink",
+      "arguments": [
+        "$user",
+        "$rich = false",
+        "$attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:username_link_email",
@@ -1133,7 +1594,12 @@
       "title": "username_link_email",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnUsernameLinkEmail"
+      "method": "XF\\Template\\Templater::fnUsernameLinkEmail",
+      "arguments": [
+        "$user",
+        "$defaultName = ''",
+        "array $attributes = []"
+      ]
     },
     {
       "id": "template-function:XF:vars",
@@ -1142,7 +1608,8 @@
       "title": "vars",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Compiler\\Func\\Vars::compile"
+      "method": "XF\\Template\\Compiler\\Func\\Vars::compile",
+      "arguments": null
     },
     {
       "id": "template-function:XF:widget_data",
@@ -1151,7 +1618,11 @@
       "title": "widget_data",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnWidgetData"
+      "method": "XF\\Template\\Templater::fnWidgetData",
+      "arguments": [
+        "$widgetData",
+        "$asArray = false"
+      ]
     },
     {
       "id": "template-function:XF:x_logo",
@@ -1160,7 +1631,10 @@
       "title": "x_logo",
       "description": "@deprecated use fab fa-x as an icon as usual instead",
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::fnXLogo"
+      "method": "XF\\Template\\Templater::fnXLogo",
+      "arguments": [
+        "$class = ''"
+      ]
     },
     {
       "id": "template-function:XFMG:xfmg_allowed_media",
@@ -1169,7 +1643,10 @@
       "title": "xfmg_allowed_media",
       "description": null,
       "newSince2314": false,
-      "method": "XFMG\\Template\\TemplaterSetup::fnAllowedMedia"
+      "method": "XFMG\\Template\\TemplaterSetup::fnAllowedMedia",
+      "arguments": [
+        "$type"
+      ]
     },
     {
       "id": "template-function:XFMG:xfmg_thumbnail",
@@ -1178,7 +1655,13 @@
       "title": "xfmg_thumbnail",
       "description": null,
       "newSince2314": false,
-      "method": "XFMG\\Template\\TemplaterSetup::fnThumbnail"
+      "method": "XFMG\\Template\\TemplaterSetup::fnThumbnail",
+      "arguments": [
+        "Entity $entity",
+        "$additionalClasses = ''",
+        "$inline = false",
+        "$forceType = null"
+      ]
     },
     {
       "id": "template-function:XFMG:xfmg_watermark",
@@ -1187,7 +1670,10 @@
       "title": "xfmg_watermark",
       "description": null,
       "newSince2314": false,
-      "method": "XFMG\\Template\\TemplaterSetup::fnWatermark"
+      "method": "XFMG\\Template\\TemplaterSetup::fnWatermark",
+      "arguments": [
+        "$type"
+      ]
     },
     {
       "id": "template-function:XFRM:resource_icon",
@@ -1196,7 +1682,13 @@
       "title": "resource_icon",
       "description": null,
       "newSince2314": false,
-      "method": "XFRM\\Template\\TemplaterSetup::fnResourceIcon"
+      "method": "XFRM\\Template\\TemplaterSetup::fnResourceIcon",
+      "arguments": [
+        "ResourceItem $resource",
+        "$size = 'm'",
+        "$href = ''",
+        "$attributes = []"
+      ]
     }
   ],
   "missingPhrases": [],

@@ -4,7 +4,6 @@ description: Enable variations in a style so it has a default and an alternate (
 type: how-to
 covers:
   - acp-task:XF:turn-on-style-variations
-  - acp-navigation:XF:styles
 replaces: []
 sidebar_position: 6
 ---

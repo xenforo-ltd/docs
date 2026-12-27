@@ -4,7 +4,6 @@ description: Use quick set to choose the forums several prefixes (or prompts) ca
 type: how-to
 covers:
   - acp-task:XF:apply-prefixes-to-forums
-  - acp-navigation:XF:threadPrompts
 replaces: []
 sidebar_position: 4
 ---

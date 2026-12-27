@@ -4,6 +4,7 @@ description: Connect a payment provider account so you can take payments for use
 type: how-to
 covers:
   - acp-task:XF:configure-a-payment-profile
+  - acp-navigation:XF:paymentProfiles
   - route:XF:admin:payment-profiles
 replaces:
   - /manual/configuration/payments

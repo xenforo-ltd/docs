@@ -6368,7 +6368,8 @@
     "description": "The largest animated image, in pixels across all frames, that XenForo will process.",
     "audience": "manual",
     "cloud": null,
-    "related": []
+    "related": [],
+    "newSince2314": true
   },
   {
     "id": "config:XF:maximageresizepixelcount",
@@ -6434,8 +6435,8 @@
     "id": "config:XF:searchinnodb",
     "kind": "config",
     "addOn": "XF",
-    "title": "`searchInnoDb`: create search tables with InnoDB",
-    "description": "Creates the search tables with the InnoDB engine.",
+    "title": "`searchInnoDb`: tell built-in search its table uses InnoDB",
+    "description": "Tells the built-in search that its table already uses InnoDB. It doesn't convert the table.",
     "audience": "manual",
     "cloud": null,
     "related": ["cli:XF:xf:convert-search-innodb"]
@@ -12287,7 +12288,7 @@
     "kind": "troubleshooting",
     "addOn": "XF",
     "title": "You do not have permission to upgrade",
-    "description": "Only super administrators can upgrade.",
+    "description": "Upgrading in the admin control panel needs the \"Upgrade XenForo\" admin permission.",
     "audience": "manual",
     "cloud": null,
     "related": []

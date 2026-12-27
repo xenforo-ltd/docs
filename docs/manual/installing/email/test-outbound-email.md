@@ -4,6 +4,7 @@ description: Send a test message from your board, and find the reason in the ser
 type: how-to
 covers:
   - acp-task:XF:test-outbound-email
+  - acp-navigation:XF:testOutboundEmail
 replaces: []
 verified: "2.3.15@0d08fab"
 sidebar_position: 3

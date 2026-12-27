@@ -1,6 +1,6 @@
 ---
 title: Template tags N to Z
-description: "The xf: template tags from N to Z, with their attributes and what they output."
+description: "The xf: template tags from N to Z, with the attributes each one requires."
 type: reference
 covers:
   - template-tag:XF:numberbox
@@ -50,8 +50,74 @@ covers:
   - template-tag:XF:widgetpos
   - template-tag:XF:wrap
 replaces: []
+verified: ""
 sidebar_position: 3
 ---
 
-:::info[Being written]
-:::
+These are the template tags XenForo includes, for anyone who edits templates. You write one like an HTML tag, such as `<xf:avatar user="$user" size="m" />`. [Template syntax](../../../concepts/styles-and-languages/template-syntax.md) explains how they work.
+
+<!-- generated:start -->
+
+<!-- Written by `pnpm generate:reference-pages`. Don't edit this part by hand. -->
+
+<!-- lint disable prose maximum-heading-length -->
+
+The second column lists only the attributes a tag always needs. Most tags take others as well, and a few need one of several, so a blank cell doesn't mean a tag has no attributes.
+
+| Tag | Required attributes | Can have content |
+| --- | --- | --- |
+| `xf:numberbox` | | Yes |
+| `xf:numberboxrow` | | Yes |
+| `xf:page` | `option` | Yes |
+| `xf:pageaction` | | Yes |
+| `xf:pagenav` | `page`, `perpage`, `total`, `link` | Yes |
+| `xf:passwordbox` | | Yes |
+| `xf:passwordboxrow` | | Yes |
+| `xf:prefixinput` | `prefixes`, `type` | No |
+| `xf:prefixinputrow` | `prefixes`, `type` | No |
+| `xf:profilebanner` | `user`, `size` | Yes |
+| `xf:radio` | | Yes |
+| `xf:radiorow` | | Yes |
+| `xf:radiotabs` | | Yes |
+| `xf:react` | `link`, `content` | Yes |
+| `xf:reaction` | `id` | Yes |
+| `xf:reactions` | | No |
+| `xf:redirect` | | No |
+| `xf:select` | | Yes |
+| `xf:selectrow` | | Yes |
+| `xf:set` | `var` | Yes |
+| `xf:showignored` | | No |
+| `xf:sidebar` | | Yes |
+| `xf:sidenav` | | Yes |
+| `xf:submitrow` | | Yes |
+| `xf:telbox` | `dialcodename`, `intlnumbername` | Yes |
+| `xf:telboxrow` | `dialcodename`, `intlnumbername` | Yes |
+| `xf:textarea` | | Yes |
+| `xf:textarearow` | | Yes |
+| `xf:textbox` | | Yes |
+| `xf:textboxrow` | | Yes |
+| `xf:timeinput` | | Yes |
+| `xf:timeinputrow` | | Yes |
+| `xf:title` | | Yes |
+| `xf:tokeninput` | | Yes |
+| `xf:tokeninputrow` | | Yes |
+| `xf:trim` | | Yes |
+| `xf:upload` | | Yes |
+| `xf:uploadrow` | | Yes |
+| `xf:useractivity` | `user` | No |
+| `xf:userbanners` | `user` | No |
+| `xf:userblurb` | `user` | No |
+| `xf:username` | `user` | No |
+| `xf:usertitle` | `user` | No |
+| `xf:widget` | | No |
+| `xf:widgetpos` | `id` | No |
+| `xf:wrap` | `template` | Yes |
+
+<!-- lint enable prose maximum-heading-length -->
+
+<!-- generated:end -->
+
+## Related
+
+- [Template syntax](../../../concepts/styles-and-languages/template-syntax.md)
+- [Template tags](./index.md)

@@ -4,7 +4,6 @@ description: Publish an ads.txt file on your XenForo Cloud board, from your ad p
 type: how-to
 covers:
   - acp-task:XF:cloud-set-ads-txt
-  - acp-navigation:XF:advertising
 replaces: []
 verified: "2.3.15@0d08fab"
 sidebar_position: 7

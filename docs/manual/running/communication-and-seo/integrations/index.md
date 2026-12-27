@@ -6,8 +6,6 @@ covers:
   - concept:XF:api-keys-and-the-rest-api
   - concept:XF:oauth2
   - concept:XF:webhooks
-  - acp-navigation:XF:webhooks
-  - route:XF:public:account/applications
 replaces:
   - /manual/reference/rest-api
 sidebar_position: 1

@@ -65,12 +65,29 @@ export const ADD_ONS = [
  */
 
 /**
+ * @typedef {(
+ *   source: import("./source.mjs").Source,
+ *   addOns: string[],
+ * ) => string[]} DebugOnlyGroups Ids of the groups shown only in debug mode.
+ */
+
+/**
+ * @typedef {(
+ *   source: import("./source.mjs").Source,
+ *   addOns: string[],
+ * ) => { name: string, parents: string[] }[]} NestedTags Tags that only work
+ *   inside others.
+ */
+
+/**
  * @typedef {object} KindModule
  * @property {string} kind The prefix of its item ids.
  * @property {string} file
  * @property {Extract} extract
  * @property {GroupTitles} [groupTitles]
  * @property {Unresolved} [unresolved]
+ * @property {DebugOnlyGroups} [debugOnlyGroups]
+ * @property {NestedTags} [nestedTags]
  */
 
 /** @type {KindModule[]} */
@@ -153,6 +170,14 @@ export function buildKind(
     ...(groups && {
       groupTitles: Object.fromEntries(groups.sort(([a], [b]) => compare(a, b))),
     }),
+    ...(module.debugOnlyGroups && {
+      debugOnlyGroups: module.debugOnlyGroups(source, addOns).sort(compare),
+    }),
+    ...(module.nestedTags && {
+      nestedTags: module
+        .nestedTags(source, addOns)
+        .sort((a, b) => compare(a.name, b.name)),
+    }),
   };
 }
 
@@ -195,7 +220,6 @@ export function generateReference({ sourceDir, outDir, addOns, baseTag }) {
       /** @type {const} */ ([
         "source",
         {
-          repo: "xenforo-ltd/xenforo",
           commit,
           version,
           baseTag,

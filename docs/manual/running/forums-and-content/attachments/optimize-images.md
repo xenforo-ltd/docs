@@ -4,7 +4,6 @@ description: Convert existing attachments, avatars and profile banners to the op
 type: how-to
 covers:
   - acp-task:XF:optimize-images
-  - acp-navigation:XF:rebuildCaches
 replaces: []
 sidebar_position: 4
 ---

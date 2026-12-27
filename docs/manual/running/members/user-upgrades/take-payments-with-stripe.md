@@ -4,7 +4,6 @@ description: "Create the Stripe payment profile: get the keys from Stripe, enter
 type: how-to
 covers:
   - acp-task:XF:set-up-stripe-payments
-  - acp-navigation:XF:paymentProviderLog
 replaces: []
 sidebar_position: 3
 ---

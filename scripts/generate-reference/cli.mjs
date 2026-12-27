@@ -76,6 +76,10 @@ function evaluate(expression, scope) {
   if (/^"[\s\S]*"$/.test(code)) {
     return code
       .slice(1, -1)
+      .replace(/\{(\$this->\w+)\}/g, (/** @type {string} */ all, code) => {
+        const value = evaluate(String(code), scope);
+        return typeof value === "string" ? value : all;
+      })
       .replace(
         /\{?\$(\w+)(?:\[['"]?(\w+)['"]?\])?\}?/g,
         (/** @type {string} */ all, /** @type {string} */ name, key) => {
@@ -100,6 +104,23 @@ function evaluate(expression, scope) {
       }
     }
     return undefined;
+  }
+  if ((match = /^\$this->(\w+)$/.exec(code))) {
+    for (
+      let owner = /** @type {PhpClass | undefined} */ (command);
+      owner;
+      owner = classes.get(owner.parent ?? "")
+    ) {
+      const value = owner.properties.get(match[1]);
+      if (value !== undefined) {
+        return evaluate(value, scope);
+      }
+    }
+    return undefined;
+  }
+  if ((match = /^strtolower\(([\s\S]+)\)$/.exec(code))) {
+    const value = evaluate(match[1], scope);
+    return typeof value === "string" ? value.toLowerCase() : undefined;
   }
   if ((match = /^\$this->(\w+)\(\)$/.exec(code))) {
     const method = findMethod(classes, command, match[1]);
@@ -195,6 +216,24 @@ function run(state, name, from) {
       return value;
     };
 
+    /**
+     * @param {string | undefined} argument
+     * @returns {string | null} The default when it's a value to show.
+     */
+    const defaultOf = (argument) => {
+      if (
+        argument === undefined ||
+        /^(?:null|false|true|\[\])$/.test(argument)
+      ) {
+        return null;
+      }
+      if (/^-?\d+$/.test(argument)) {
+        return argument;
+      }
+      const value = evaluate(argument, { classes, command, body });
+      return typeof value === "string" && value !== "" ? value : null;
+    };
+
     if (call === "setName") {
       definition.command = string(args[0]);
     } else if (call === "setDescription") {
@@ -209,6 +248,7 @@ function run(state, name, from) {
         value: args[1]?.includes("REQUIRED") ? "required" : "optional",
         multiple: args[1]?.includes("IS_ARRAY") ?? false,
         description: string(args[2]),
+        default: defaultOf(args[3]),
       });
     } else {
       const shortcut = string(args[1]);
@@ -224,6 +264,7 @@ function run(state, name, from) {
             : "none",
         multiple: mode.includes("VALUE_IS_ARRAY"),
         description: string(args[3]),
+        default: defaultOf(args[4]),
       });
     }
   }

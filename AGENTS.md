@@ -52,7 +52,9 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
     description, type, the inventory items it covers, the old URLs it
     replaces and its writing batch. The curated pages in it are edited by
     hand; `node scripts/plan-reference-pages.mjs` plans the reference pages
-    and the generated items again, and fills `replaces`. It fails when two
+    and the generated items again, and fills `replaces`. When it homes an
+    admin menu entry or a route on the wrong page, name the right one in
+    `HOMES` in that script. It fails when two
     pages share a title (ignoring case and a trailing "s"), a title is over
     40 characters (`reference` and `troubleshooting` pages are exempt) or a
     reference page covers more than 60 items. An optional `sidebarLabel`
@@ -74,13 +76,16 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
 - `pnpm build`: production build into `build/`. Fails on broken links and
   anchors.
 - `pnpm lint`: every lint check (ESLint, Prettier, remark with the prose rule,
-  cspell, tsc, coverage report).
+  cspell, tsc, coverage report, generated reference pages).
 - `pnpm fix`: fix formatting and lint issues where it can.
 - `pnpm check:coverage`: the strict coverage check (see [Checks](#checks)).
 - `pnpm test`: tests for `scripts/` (`node --test scripts/`).
 - `pnpm generate:reference --source <checkout>`: regenerate `data/2.3/` from a
   local checkout of the XenForo source. The checkout needs the `2314` tag, which
   marks the items that are new since then.
+- `pnpm generate:reference-pages`: write the lists on the reference pages from
+  `data/`. It needs no XenForo source. Run it after `data/2.3/`, the inventory
+  or the page plan changes. `pnpm lint` fails when a page is out of date.
 
 ## Rules
 
@@ -96,7 +101,15 @@ that matter most:
   `replaces` and `verified`. When a page exists as a stub, keep its front
   matter, add `verified: ""` after `replaces`, and write its body from the
   template for its `type`. Stubs come from `data/page-plan.json`, written by
-  `node scripts/scaffold-pages.mjs`, which never changes a written page.
+  `node scripts/scaffold-pages.mjs`, which never changes a written page. It
+  rebuilds a stub's front matter from the plan, so change the plan, not the
+  stub.
+- **Generated lists.** On a reference page, `pnpm generate:reference-pages`
+  owns everything between `<!-- generated:start -->` and
+  `<!-- generated:end -->`, and replaces it each time. Don't edit that part by
+  hand: change the data, or the renderers in `scripts/reference-pages/`. The
+  prose rule and the spelling check skip it, because it quotes XenForo's own
+  wording. Edit the text around it like any other page.
 - **Pages are `.md`**, parsed as CommonMark, so a brace in prose can't break
   the build. Use `.mdx` only when a page needs a React component.
 - **Code and placeholders go in code.** Commands, paths, configuration and

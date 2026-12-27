@@ -4,6 +4,7 @@ description: Check the forum meets the requirements to be installed as a progres
 type: how-to
 covers:
   - acp-task:XF:set-up-the-pwa
+  - acp-navigation:XF:pwa
   - route:XF:admin:pwa
 replaces:
   - /manual/configuration/pwa

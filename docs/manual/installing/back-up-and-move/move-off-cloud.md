@@ -1,5 +1,5 @@
 ---
-title: Move from Cloud to your own server
+title: Move off XenForo Cloud
 description: Move a XenForo Cloud board, with its content and members, to a server you run yourself.
 type: how-to
 covers: []

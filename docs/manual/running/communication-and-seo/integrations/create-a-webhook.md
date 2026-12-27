@@ -4,6 +4,7 @@ description: Send a request to an external URL whenever chosen content is create
 type: how-to
 covers:
   - acp-task:XF:create-a-webhook
+  - acp-navigation:XF:webhooks
   - route:XF:admin:webhooks
 replaces: []
 sidebar_position: 4

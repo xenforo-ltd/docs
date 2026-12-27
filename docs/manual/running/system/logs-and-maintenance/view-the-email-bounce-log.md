@@ -4,6 +4,7 @@ description: See the bounced emails XenForo has received and what it did about e
 type: how-to
 covers:
   - acp-task:XF:view-the-email-bounce-log
+  - acp-navigation:XF:emailBounceLog
 replaces: []
 sidebar_position: 7
 ---
