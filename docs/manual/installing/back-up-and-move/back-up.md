@@ -1,12 +1,71 @@
 ---
 title: Back up your board
-description: Save the database, data, internal_data and configuration so the board can be restored.
+description: Save your board's database and files, so that you can restore the board or move it to another server.
 type: how-to
 covers:
   - acp-task:XF:back-up
 replaces: []
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
-:::info[Being written]
+:::note[XenForo Cloud]
+This page is for self-hosted boards. If your board is on XenForo Cloud, you can skip it. See [XenForo Cloud backups](../../xenforo-cloud/backups/index.md) instead.
 :::
+
+A backup is a copy of your [board](../../concepts/board/index.md)'s database and files. Make one regularly, and before you upgrade XenForo, install an [add-on](../../concepts/board/add-ons.md) or change files on the server. You need access to the server or to your web host's control panel. XenForo's own [admin control panel](../../running/system/admin-control-panel/index.md) has no backup tool.
+
+## Before you start
+
+- Ask your web host whether it already backs up both your database and your files, how often, and how you'd get a copy back. If it does, use its tool for regular backups.
+- Find the database host, name and username in `src/config.php`, in the folder where XenForo is installed. They're the `host`, `dbname` and `username` values. The password is there too.
+- Check that `src/config.php` doesn't [store files elsewhere](../config/file-storage.md). If it sets `externalDataPath`, `internalDataPath` or `fsAdapters`, some of your board's files are outside its folder, and you need to back up that place as well.
+- Have enough free disk space for a second copy of the board.
+
+## Steps
+
+Back up the database first, then the files. A file uploaded in between is then an unused extra in the backup, not a file that's missing.
+
+### Use your host's control panel
+
+1. In your host's database tool, such as phpMyAdmin, export the whole database as an SQL file.
+2. In the file manager, or an app that connects to your server over SFTP, download the whole folder where XenForo is installed. Include hidden files, such as `.htaccess`.
+3. Keep the two copies together, labeled with the date and your XenForo version.
+
+### Use the command line
+
+Run these commands on the server that hosts your board, over SSH, from your home folder. Replace each placeholder with your own value.
+
+1. Export the database. The command asks for the database password.
+
+   ```bash
+   mysqldump --single-transaction --no-tablespaces -h <database-host> -u <database-user> -p <database-name> > board.sql
+   ```
+
+   It prints nothing else when it succeeds, apart from a possible warning such as "Deprecated program name". On some MariaDB servers the command is named `mariadb-dump`.
+
+2. Pack the board's files into one archive. `<board-folder>` is the full path of the folder that contains XenForo's `index.php`.
+
+   ```bash
+   tar -czf board-files.tar.gz -C <board-folder> .
+   ```
+
+3. Copy `board.sql` and `board-files.tar.gz` to another computer or storage service. [Check the copies](#check-that-it-worked), then delete the two files from the server.
+
+:::warning
+A backup contains your members' email addresses and private messages, and your database password. Never leave one in a folder that visitors can open in a browser.
+:::
+
+## Check that it worked
+
+- Open the SQL file in a text editor, or run `tail -n 1 board.sql`. A complete `mysqldump` file ends with a line that starts `-- Dump completed`.
+- Check that the copy of the files contains `src/config.php`, `data` and `internal_data`, and that its size is close to what you expect.
+
+The only full test is to use the backup. [Create a test copy of your board](./create-a-test-copy.md) from it now and then.
+
+## Related
+
+- [Restore your board from a backup](./restore.md)
+- [Move your board to a new server](./move-server.md)
+- [Attachments and file storage](../../concepts/system/attachments-and-file-storage.md): what's in `data` and `internal_data`
+- [Build the Elasticsearch index](../../official-add-ons/enhanced-search/setup/build-the-search-index.md): Enhanced Search keeps its index outside the database, and you rebuild it rather than back it up
