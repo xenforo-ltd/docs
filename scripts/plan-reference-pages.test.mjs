@@ -542,6 +542,22 @@ describe("planPages", () => {
     assert.deepEqual(byPath.get("docs/manual/index.md")?.replaces, []);
   });
 
+  it("lists an old URL once when the map also has the page's own URL", () => {
+    const pages = planPages({
+      pages: curated,
+      inventory,
+      data,
+      oldUrlMap: { "/manual/running": "docs/manual/running/index.md" },
+      oldUrls: ["/manual/running"],
+    });
+
+    assert.deepEqual(
+      pages.find(({ path }) => path === "docs/manual/running/index.md")
+        ?.replaces,
+      ["/manual/running"],
+    );
+  });
+
   it("gives the same plan when run on its own output", () => {
     const once = planPages({ pages: curated, inventory, data, oldUrlMap });
     const twice = planPages({ pages: once, inventory, data, oldUrlMap });
@@ -702,6 +718,25 @@ describe("checkPlan", () => {
         "old URL /manual/x: replaced by docs/manual/a.md, docs/manual/b.md",
       ),
     );
+  });
+
+  it("finds a replaced URL that isn't an old URL", () => {
+    const problems = checkPlan({
+      pages: [
+        index,
+        page("docs/manual/a.md", {
+          covers: ["bb-code:XF:a", "bb-code:XF:b"],
+          replaces: ["/manual/a", "/manual/typo"],
+        }),
+      ],
+      inventory,
+      oldUrls: ["/manual/a"],
+      oldUrlMap: {},
+    });
+
+    assert.deepEqual(problems, [
+      "old URL /manual/typo: in replaces, but not in data/old-urls.txt",
+    ]);
   });
 
   it("finds oversized batches", () => {

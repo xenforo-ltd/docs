@@ -131,7 +131,7 @@ function insideQuotes(text) {
  * @param {import("mdast").Nodes} node
  * @returns {string}
  */
-function plainText(node) {
+export function plainText(node) {
   if ("value" in node) return node.value;
   if ("children" in node) return node.children.map(plainText).join("");
   return "";

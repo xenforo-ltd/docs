@@ -61,6 +61,14 @@ jobs:
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: pnpm lint:spell
 
+      - name: Check interface paths and identifiers
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: pnpm lint:identifiers --strict
+
+      - name: Check generated reference pages
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: pnpm lint:reference-pages
+
       - name: Typecheck
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: pnpm lint:tsc

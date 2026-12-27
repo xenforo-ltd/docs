@@ -76,7 +76,8 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
 - `pnpm build`: production build into `build/`. Fails on broken links and
   anchors.
 - `pnpm lint`: every lint check (ESLint, Prettier, remark with the prose rule,
-  cspell, tsc, coverage report, generated reference pages).
+  cspell, tsc, coverage, redirect and identifier reports, generated reference
+  pages).
 - `pnpm fix`: fix formatting and lint issues where it can.
 - `pnpm check:coverage`: the strict coverage check (see [Checks](#checks)).
 - `pnpm test`: tests for `scripts/` (`node --test scripts/`).
@@ -205,6 +206,23 @@ reply, never in a pull request or the repository.
   writing `build/_redirects` from every page's `replaces`, with and without a
   trailing slash, and `pnpm lint` runs the check as a report
   (`pnpm lint:redirects`) until every page is written.
+- **Identifier check** (`pnpm lint:identifiers`): finds admin control panel
+  paths and identifiers on the written pages that aren't in `data/2.3/`, so a
+  renamed or removed one shows up when the data is regenerated. It skips stubs
+  and generated blocks. It prints what it finds and passes; `--strict` makes it
+  fail. In the developer docs, ids that start with `demo` are the examples'
+  own. When a finding is right on the page but can't be in the data, add it to
+  `ALLOWED_PATHS` or `ALLOWED_NAMES` in `scripts/check-identifiers.mjs`, with
+  the reason. It checks:
+  - **paths**: every bold run with `>` between its items must be a menu entry or
+    an option group, from the top-level menu down;
+  - **identifiers in code** whose form says what they are: `$xf.options.<id>`,
+    `hasPermission('<group>', '<id>')`, `$config['<key>']`, `xf:<command>`,
+    `<xf:tag>`, functions and filters in `{{ … }}`, and code events. An id
+    after a label is checked too: "**Option ID:** `boardTitle`".
+    `config.php` keys come from `data/inventory/2.3.json`, because `data/2.3/`
+    doesn't have them.
+- CI's build job runs the strict coverage and redirect checks.
 
 ## Skills
 
