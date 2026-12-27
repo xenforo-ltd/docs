@@ -1,5 +1,5 @@
 ---
-title: Receive XenForo webhooks in another system
+title: Receive webhooks
 description: Accept webhook requests from XenForo, check the `XF-Webhook-Secret` header and read the event from `XF-Webhook-Event` and the JSON body.
 type: how-to
 covers:

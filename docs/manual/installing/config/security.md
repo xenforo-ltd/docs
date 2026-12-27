@@ -13,6 +13,7 @@ covers:
   - config:XF:enabletfa
   - config:XF:superadmins
 replaces: []
+sidebar_label: Security
 sidebar_position: 7
 ---
 

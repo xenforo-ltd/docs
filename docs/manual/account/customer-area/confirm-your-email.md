@@ -1,5 +1,5 @@
 ---
-title: Confirm your customer account email address
+title: Confirm your customer account email
 description: Confirm your address so you can buy and sign up for Cloud.
 type: how-to
 covers:

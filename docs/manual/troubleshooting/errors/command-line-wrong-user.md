@@ -1,5 +1,5 @@
 ---
-title: Command line tools refuse to run or create unwritable files
+title: Command line tools refuse to run
 description: Commands run as the wrong system user.
 type: troubleshooting
 covers:

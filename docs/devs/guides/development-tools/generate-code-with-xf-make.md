@@ -1,5 +1,5 @@
 ---
-title: Generate add-on code with xf-make commands
+title: Generate code with xf-make
 description: Scaffold classes and add-on data such as entities, controllers, routes, options and phrases with the `xf-make` commands, and customize their stubs.
 type: how-to
 covers:

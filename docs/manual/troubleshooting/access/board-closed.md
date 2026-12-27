@@ -1,5 +1,5 @@
 ---
-title: The board is closed and visitors can't get in
+title: Visitors see that the board is closed
 description: Only administrators can reach the board until it is reopened.
 type: troubleshooting
 covers:

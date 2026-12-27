@@ -1,5 +1,5 @@
 ---
-title: An add-on has broken the board or control panel
+title: An add-on has broken the board
 description: Disable add-on code from config.php or the command line to get back in.
 type: troubleshooting
 covers:

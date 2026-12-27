@@ -1,5 +1,5 @@
 ---
-title: Move your media to another album or category
+title: Move your media
 description: Change where one of your media items lives.
 type: how-to
 covers:

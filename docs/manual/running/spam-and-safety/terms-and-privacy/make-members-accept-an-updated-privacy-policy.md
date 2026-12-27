@@ -1,5 +1,5 @@
 ---
-title: Make members accept an updated privacy policy
+title: Require acceptance of a privacy policy
 description: Require every member to accept the privacy policy again before they can keep using the forum.
 type: how-to
 covers:

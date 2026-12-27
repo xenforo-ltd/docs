@@ -1,5 +1,5 @@
 ---
-title: Add or remove watermarks on members' media
+title: Watermark members' media
 description: Watermark members' images, or remove the watermark.
 type: how-to
 covers:

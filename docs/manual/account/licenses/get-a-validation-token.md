@@ -1,5 +1,5 @@
 ---
-title: Get a license or subscription validation token
+title: Get a license validation token
 description: Give a third party a token to check your license without sharing personal data.
 type: how-to
 covers:

@@ -1,5 +1,5 @@
 ---
-title: Set attachment limits and allowed file types
+title: Set attachment limits
 description: Choose which file extensions members may upload, the maximum size and dimensions, and how many attachments a message can have.
 type: how-to
 covers:

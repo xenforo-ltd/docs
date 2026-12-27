@@ -1,5 +1,5 @@
 ---
-title: Automatically feature new media in a category
+title: Feature new media automatically
 description: Mark everything posted in a category as featured.
 type: how-to
 covers:

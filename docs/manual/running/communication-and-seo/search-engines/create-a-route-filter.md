@@ -1,5 +1,5 @@
 ---
-title: Change a page's URL with a route filter
+title: Create a route filter
 description: Change the URL of a page on your forum (for example, /forums/ to /community/) or redirect an old URL.
 type: how-to
 covers:

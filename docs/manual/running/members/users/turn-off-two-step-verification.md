@@ -1,5 +1,5 @@
 ---
-title: Turn off two-step verification for a member
+title: Turn off two-step for a member
 description: Remove a user's two-step verification when they've lost access to their device.
 type: how-to
 covers:

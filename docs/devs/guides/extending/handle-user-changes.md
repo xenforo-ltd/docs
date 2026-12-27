@@ -1,5 +1,5 @@
 ---
-title: Handle user renames, merges and deletions
+title: Handle user renames and deletions
 description: Update an add-on's data when a user is renamed, merged into another user or deleted, through the user change code events.
 type: how-to
 covers:

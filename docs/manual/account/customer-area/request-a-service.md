@@ -1,5 +1,5 @@
 ---
-title: Request an installation or upgrade service
+title: Request an install or upgrade service
 description: Submit the server details for a service you have bought.
 type: how-to
 covers:

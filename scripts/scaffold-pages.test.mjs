@@ -115,6 +115,13 @@ describe("renderStub", () => {
     assert.ok(content.endsWith(`---\n\n${STUB_BODY}`));
   });
 
+  it("writes a sidebar label when the plan has one", () => {
+    const fields = { sidebarLabel: "Cache" };
+    const content = renderStub(page("docs/manual/a.md", fields), 1);
+
+    assert.equal(readFrontMatter(content).sidebar_label, "Cache");
+  });
+
   it("keeps the manual's landing page at the home page", () => {
     const content = renderStub(page("docs/manual/index.md"), 1);
 

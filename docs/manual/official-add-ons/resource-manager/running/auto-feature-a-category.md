@@ -1,5 +1,5 @@
 ---
-title: Automatically feature new resources in a category
+title: Feature new resources automatically
 description: Mark everything posted in a category as featured.
 type: how-to
 covers:

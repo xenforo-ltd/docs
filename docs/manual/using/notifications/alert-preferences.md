@@ -1,5 +1,5 @@
 ---
-title: Choose which alerts and push notifications you get
+title: Choose your alerts
 description: Switch each kind of alert and push notification on or off.
 type: how-to
 covers:

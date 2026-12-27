@@ -1,5 +1,5 @@
 ---
-title: Set the board title, URL and contact details
+title: Set the board title and URL
 description: Set the forum's title, description, URL, home page URL and the contact and default email addresses in Basic options.
 type: how-to
 covers:

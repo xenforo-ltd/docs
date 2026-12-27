@@ -1,5 +1,5 @@
 ---
-title: View moderator actions on media and albums
+title: View gallery moderator actions
 description: See the history of moderator actions on a media item or album.
 type: how-to
 covers:

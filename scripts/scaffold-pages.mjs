@@ -27,6 +27,7 @@ import { SLUGS } from "./plan-reference-pages.mjs";
  * @property {string} type
  * @property {string[]} covers
  * @property {string[]} replaces
+ * @property {string} [sidebarLabel] A shorter title for the sidebar.
  */
 
 /** The body of a page that isn't written yet. */
@@ -115,6 +116,9 @@ export function renderStub(page, position) {
   const slug = Object.hasOwn(SLUGS, page.path) ? SLUGS[page.path] : undefined;
   if (slug) {
     frontMatter.slug = slug;
+  }
+  if (page.sidebarLabel) {
+    frontMatter.sidebar_label = page.sidebarLabel;
   }
   frontMatter.sidebar_position = position;
 

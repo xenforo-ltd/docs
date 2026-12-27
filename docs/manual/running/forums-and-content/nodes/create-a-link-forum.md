@@ -1,5 +1,5 @@
 ---
-title: Add a link to another site to the forum list
+title: Create a link forum
 description: Add a node that appears in the forum list but takes visitors to another URL.
 type: how-to
 covers:

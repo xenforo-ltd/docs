@@ -1,5 +1,5 @@
 ---
-title: Check IPs and clean up spam from the gallery
+title: Clean up gallery spam
 description: Use the IP and spam cleaner links on media, albums and comments.
 type: how-to
 covers:

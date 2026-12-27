@@ -14,6 +14,7 @@ covers:
   - config:XF:pagecache
   - config:XF:pagecache-advanced
 replaces: []
+sidebar_label: Cache
 sidebar_position: 4
 ---
 

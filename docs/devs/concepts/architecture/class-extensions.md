@@ -1,5 +1,5 @@
 ---
-title: The class extension system and XFCP_ classes
+title: The class extension system
 description: How XenForo builds a chain of add-on subclasses at runtime so several add-ons can extend the same class, and why extensions extend an `XFCP_` proxy class.
 type: explanation
 covers:

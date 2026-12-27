@@ -1,5 +1,5 @@
 ---
-title: Choose which media types a category accepts
+title: Choose a category's media types
 description: Restrict a category to images, video, audio or embeds.
 type: how-to
 covers:

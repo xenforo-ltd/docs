@@ -1,5 +1,5 @@
 ---
-title: The cache settings cause errors or have no effect
+title: Cache settings cause errors
 description: A provider is invalid, deprecated or missing required settings.
 type: troubleshooting
 covers:

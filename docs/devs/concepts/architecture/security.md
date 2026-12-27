@@ -1,5 +1,5 @@
 ---
-title: "Security in add-ons: CSRF, escaping and permissions"
+title: Security in add-ons
 description: How XenForo protects forms with CSRF tokens, escapes template output by default, and expects add-ons to check permissions before acting.
 type: explanation
 covers:

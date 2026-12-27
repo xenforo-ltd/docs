@@ -1,5 +1,5 @@
 ---
-title: Cancel or reactivate your Cloud subscription
+title: Cancel your Cloud subscription
 description: Stop renewal, or reverse it before the period ends; data is deleted afterwards.
 type: how-to
 covers:

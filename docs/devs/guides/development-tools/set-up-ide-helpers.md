@@ -1,5 +1,5 @@
 ---
-title: Set up IDE type hinting and static analysis
+title: Set up IDE helpers
 description: Generate type hints for entities, a PhpStorm metadata file and an options stub, and check that classes load with `xf-dev:class-lint`.
 type: how-to
 covers:

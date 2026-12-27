@@ -1,5 +1,5 @@
 ---
-title: Edit another member's thread title and settings
+title: Edit a member's thread
 description: Change the title, prefix, custom fields, lock and sticky state of a thread.
 type: how-to
 covers:

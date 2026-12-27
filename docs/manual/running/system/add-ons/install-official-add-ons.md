@@ -1,5 +1,5 @@
 ---
-title: Install or upgrade official add-ons from the control panel
+title: Install official add-ons
 description: Download official XenForo add-ons licensed to you without uploading files.
 type: how-to
 covers:

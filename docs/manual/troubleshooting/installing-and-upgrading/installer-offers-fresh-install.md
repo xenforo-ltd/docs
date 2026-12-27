@@ -1,5 +1,5 @@
 ---
-title: The installer offers a fresh install or finds no upgrade
+title: The installer doesn't find the upgrade
 description: Files were uploaded to the wrong place or not merged.
 type: troubleshooting
 covers:

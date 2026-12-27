@@ -1,5 +1,5 @@
 ---
-title: Apply or remove a prefix on several threads
+title: Change the prefix on several threads
 description: Set the same prefix on the selected threads.
 type: how-to
 covers:

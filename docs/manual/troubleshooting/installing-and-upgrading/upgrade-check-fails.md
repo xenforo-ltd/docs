@@ -1,5 +1,5 @@
 ---
-title: The upgrade check fails or reports license problems
+title: The upgrade check fails
 description: The board cannot check for new versions, or the license or board URL does not match.
 type: troubleshooting
 covers:

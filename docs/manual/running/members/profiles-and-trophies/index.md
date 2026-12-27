@@ -1,5 +1,5 @@
 ---
-title: Set up profiles, user titles and trophies
+title: Set up profiles and trophies
 description: Add custom profile fields, edit the user title ladder, and create trophies and member statistics.
 type: explanation
 covers: []

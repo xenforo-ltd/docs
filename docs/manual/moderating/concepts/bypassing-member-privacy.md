@@ -1,5 +1,5 @@
 ---
-title: Profiles moderators can see despite privacy settings
+title: Moderators and member privacy
 description: What the bypass user privacy permission lets a moderator see.
 type: explanation
 covers:

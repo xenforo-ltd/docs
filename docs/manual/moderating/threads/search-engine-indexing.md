@@ -1,5 +1,5 @@
 ---
-title: Control search engine indexing of a thread
+title: Control indexing of a thread
 description: Set a thread to follow the forum setting, or to always or never be indexed by search engines.
 type: how-to
 covers:

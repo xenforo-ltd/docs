@@ -1,5 +1,5 @@
 ---
-title: Stop similar thread suggestions in some forums
+title: Turn off similar threads in some forums
 description: Exclude forums from suggestions, from the Enhanced search page or a forum's settings.
 type: how-to
 covers:

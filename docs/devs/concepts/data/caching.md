@@ -1,5 +1,5 @@
 ---
-title: Caching, the simple cache and the data registry
+title: Caching and the data registry
 description: "Where add-ons can store computed data: the configured cache, the per-add-on simple cache, and the data registry."
 type: explanation
 covers:

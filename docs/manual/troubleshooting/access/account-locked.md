@@ -1,5 +1,5 @@
 ---
-title: An account is temporarily locked after failed logins
+title: An account is locked after failed logins
 description: Too many wrong passwords have been entered.
 type: troubleshooting
 covers:

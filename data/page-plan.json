@@ -317,7 +317,7 @@
     {
       "path": "docs/manual/installing/back-up-and-move/move-off-cloud.md",
       "url": "/manual/installing/back-up-and-move/move-off-cloud",
-      "title": "Move a XenForo Cloud board to your own server",
+      "title": "Move from Cloud to your own server",
       "description": "Move a XenForo Cloud board, with its content and members, to a server you run yourself.",
       "type": "how-to",
       "section": "installing/back-up-and-move",
@@ -328,7 +328,7 @@
     {
       "path": "docs/manual/installing/back-up-and-move/switch-from-other-software.md",
       "url": "/manual/installing/back-up-and-move/switch-from-other-software",
-      "title": "Switch to XenForo from other forum software",
+      "title": "Switch from other forum software",
       "description": "Plan a move from phpBB, vBulletin or other forum software to XenForo, and find the importer for your software.",
       "type": "how-to",
       "section": "installing/back-up-and-move",
@@ -660,6 +660,7 @@
       "path": "docs/manual/installing/config/database.md",
       "url": "/manual/installing/config/database",
       "title": "Database settings in config.php",
+      "sidebarLabel": "Database",
       "description": "The config.php settings for connecting to the database, its character set and engine, replication, sockets and SSL.",
       "type": "reference",
       "section": "installing/config",
@@ -679,6 +680,7 @@
       "path": "docs/manual/installing/config/cache.md",
       "url": "/manual/installing/config/cache",
       "title": "Cache settings in config.php",
+      "sidebarLabel": "Cache",
       "description": "The config.php settings that turn on caching, choose a cache provider, and control session and guest page caching.",
       "type": "reference",
       "section": "installing/config",
@@ -700,7 +702,8 @@
     {
       "path": "docs/manual/installing/config/file-storage.md",
       "url": "/manual/installing/config/file-storage",
-      "title": "File and directory settings in config.php",
+      "title": "File settings in config.php",
+      "sidebarLabel": "Files",
       "description": "The config.php settings for where XenForo keeps data, internal data, code cache and temporary files, and their URLs.",
       "type": "reference",
       "section": "installing/config",
@@ -724,6 +727,7 @@
       "path": "docs/manual/installing/config/email.md",
       "url": "/manual/installing/config/email",
       "title": "Email settings in config.php",
+      "sidebarLabel": "Email",
       "description": "The config.php settings that turn email off, queue it, and control sendmail and SMTP connections.",
       "type": "reference",
       "section": "installing/config",
@@ -740,6 +744,7 @@
       "path": "docs/manual/installing/config/security.md",
       "url": "/manual/installing/config/security",
       "title": "Security settings in config.php",
+      "sidebarLabel": "Security",
       "description": "The config.php settings for cookies, password hashing, request forgery protection, framing and two-step verification.",
       "type": "reference",
       "section": "installing/config",
@@ -760,7 +765,8 @@
     {
       "path": "docs/manual/installing/config/outgoing-requests.md",
       "url": "/manual/installing/config/outgoing-requests",
-      "title": "Outgoing request and proxy settings in config.php",
+      "title": "Outgoing request settings in config.php",
+      "sidebarLabel": "Outgoing requests",
       "description": "The config.php settings for sending outgoing requests through a proxy, checking SSL certificates, and the image proxy URL.",
       "type": "reference",
       "section": "installing/config",
@@ -776,6 +782,7 @@
       "path": "docs/manual/installing/config/images-and-uploads.md",
       "url": "/manual/installing/config/images-and-uploads",
       "title": "Image and upload settings in config.php",
+      "sidebarLabel": "Images and uploads",
       "description": "The config.php settings for the largest images XenForo processes, resize quality, and unposted attachments.",
       "type": "reference",
       "section": "installing/config",
@@ -791,7 +798,8 @@
     {
       "path": "docs/manual/installing/config/add-ons-and-upgrades.md",
       "url": "/manual/installing/config/add-ons-and-upgrades",
-      "title": "Add-on, upgrade and command line settings in config.php",
+      "title": "Add-on and upgrade settings in config.php",
+      "sidebarLabel": "Add-ons and upgrades",
       "description": "The config.php settings for installing add-ons from archives, one-click upgrades, disabling add-ons and the command line user.",
       "type": "reference",
       "section": "installing/config",
@@ -808,7 +816,8 @@
     {
       "path": "docs/manual/installing/config/performance.md",
       "url": "/manual/installing/config/performance",
-      "title": "Performance and response settings in config.php",
+      "title": "Performance settings in config.php",
+      "sidebarLabel": "Performance",
       "description": "The config.php settings for response compression, CSS loading, job run time, session activity and the upgrade status code.",
       "type": "reference",
       "section": "installing/config",
@@ -828,7 +837,8 @@
     {
       "path": "docs/manual/installing/config/admin-api-and-payments.md",
       "url": "/manual/installing/config/admin-api-and-payments",
-      "title": "Admin control panel, API and payment settings in config.php",
+      "title": "Admin, API and payment settings in config.php",
+      "sidebarLabel": "Admin, API and payments",
       "description": "The config.php settings for the admin control panel's color, admin log length, the REST API and test payments.",
       "type": "reference",
       "section": "installing/config",
@@ -882,7 +892,7 @@
     {
       "path": "docs/manual/xenforo-cloud/subscription/move-a-board-to-cloud.md",
       "url": "/manual/xenforo-cloud/subscription/move-a-board-to-cloud",
-      "title": "Move a self-hosted board to XenForo Cloud",
+      "title": "Move your board to XenForo Cloud",
       "description": "Bring an existing self-hosted board, with its content and members, onto a XenForo Cloud subscription.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
@@ -906,7 +916,7 @@
     {
       "path": "docs/manual/xenforo-cloud/subscription/schedule-upgrades.md",
       "url": "/manual/xenforo-cloud/subscription/schedule-upgrades",
-      "title": "Schedule upgrades and maintenance for your Cloud site",
+      "title": "Schedule Cloud upgrades",
       "description": "Choose a maintenance hour and when new versions are installed, or upgrade now.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
@@ -971,7 +981,7 @@
     {
       "path": "docs/manual/xenforo-cloud/subscription/cancel-or-reactivate.md",
       "url": "/manual/xenforo-cloud/subscription/cancel-or-reactivate",
-      "title": "Cancel or reactivate your Cloud subscription",
+      "title": "Cancel your Cloud subscription",
       "description": "Stop renewal, or reverse it before the period ends; data is deleted afterwards.",
       "type": "how-to",
       "section": "xenforo-cloud/subscription",
@@ -984,7 +994,7 @@
     {
       "path": "docs/manual/xenforo-cloud/how-cloud-changes-the-admin-control-panel.md",
       "url": "/manual/xenforo-cloud/how-cloud-changes-the-admin-control-panel",
-      "title": "How XenForo Cloud changes the admin control panel",
+      "title": "The control panel on XenForo Cloud",
       "description": "What XenForo Cloud manages for you, which settings are hidden and which extra pages appear under XenForo Cloud.",
       "type": "explanation",
       "section": "xenforo-cloud",
@@ -998,7 +1008,7 @@
     {
       "path": "docs/manual/xenforo-cloud/software-xenforo-cloud-updates.md",
       "url": "/manual/xenforo-cloud/software-xenforo-cloud-updates",
-      "title": "Software that XenForo Cloud updates for you",
+      "title": "Automatic updates on XenForo Cloud",
       "description": "XenForo and official add-ons such as Media Gallery, Resource Manager and Enhanced Search are updated automatically and can't be uploaded by you.",
       "type": "explanation",
       "section": "xenforo-cloud",
@@ -1157,7 +1167,7 @@
     {
       "path": "docs/manual/xenforo-cloud/backups/backup-download-unavailable.md",
       "url": "/manual/xenforo-cloud/backups/backup-download-unavailable",
-      "title": "A backup can't be downloaded or the download email hasn't arrived",
+      "title": "A backup can't be downloaded",
       "description": "A backup can only be downloaded while it is complete and still available, and you should contact XenForo if no download link arrives within 24 hours.",
       "type": "troubleshooting",
       "section": "xenforo-cloud/backups",
@@ -1196,7 +1206,7 @@
     {
       "path": "docs/manual/xenforo-cloud/files/organize-file-folders.md",
       "url": "/manual/xenforo-cloud/files/organize-file-folders",
-      "title": "Create and browse folders in the file manager",
+      "title": "Organize files into folders",
       "description": "Create folders, up to a limit on nesting and name length, and move between them.",
       "type": "how-to",
       "section": "xenforo-cloud/files",
@@ -1222,7 +1232,7 @@
     {
       "path": "docs/manual/xenforo-cloud/files/delete-files.md",
       "url": "/manual/xenforo-cloud/files/delete-files",
-      "title": "Delete files and folders in the file manager",
+      "title": "Delete files and folders",
       "description": "Permanently delete a file, or a folder and everything in it.",
       "type": "how-to",
       "section": "xenforo-cloud/files",
@@ -1328,7 +1338,7 @@
     {
       "path": "docs/manual/running/forums-and-content/nodes/create-a-link-forum.md",
       "url": "/manual/running/forums-and-content/nodes/create-a-link-forum",
-      "title": "Add a link to another site to the forum list",
+      "title": "Create a link forum",
       "description": "Add a node that appears in the forum list but takes visitors to another URL.",
       "type": "how-to",
       "section": "running/forums-and-content/nodes",
@@ -1356,7 +1366,7 @@
     {
       "path": "docs/manual/running/forums-and-content/nodes/create-a-search-forum.md",
       "url": "/manual/running/forums-and-content/nodes/create-a-search-forum",
-      "title": "Create a forum that lists threads matching a search",
+      "title": "Create a search forum",
       "description": "Add a node that lists threads matching search criteria, such as threads with a tag or prefix, as if they were in one forum.",
       "type": "how-to",
       "section": "running/forums-and-content/nodes",
@@ -1435,7 +1445,7 @@
     {
       "path": "docs/manual/running/forums-and-content/nodes/require-approval-in-a-forum.md",
       "url": "/manual/running/forums-and-content/nodes/require-approval-in-a-forum",
-      "title": "Require approval for new threads or replies in a forum",
+      "title": "Require approval for posts in a forum",
       "description": "Make new threads or replies in a forum wait in the approval queue until a moderator approves them.",
       "type": "how-to",
       "section": "running/forums-and-content/nodes",
@@ -1448,7 +1458,7 @@
     {
       "path": "docs/manual/running/forums-and-content/nodes/feature-new-threads-automatically.md",
       "url": "/manual/running/forums-and-content/nodes/feature-new-threads-automatically",
-      "title": "Feature new threads in a forum automatically",
+      "title": "Feature new threads automatically",
       "description": "Make every new thread in a forum featured content as soon as it's posted.",
       "type": "how-to",
       "section": "running/forums-and-content/nodes",
@@ -1461,7 +1471,7 @@
     {
       "path": "docs/manual/running/forums-and-content/nodes/convert-reactions-to-votes.md",
       "url": "/manual/running/forums-and-content/nodes/convert-reactions-to-votes",
-      "title": "Convert reactions to votes in a suggestion forum",
+      "title": "Convert reactions to votes",
       "description": "Turn the existing reactions on threads in a suggestion forum into votes.",
       "type": "how-to",
       "section": "running/forums-and-content/nodes",
@@ -1554,7 +1564,7 @@
     {
       "path": "docs/manual/running/forums-and-content/threads/make-prefixes-available-in-forums.md",
       "url": "/manual/running/forums-and-content/threads/make-prefixes-available-in-forums",
-      "title": "Make prefixes available in several forums at once",
+      "title": "Add prefixes to several forums",
       "description": "Use quick set to choose the forums several prefixes (or prompts) can be used in.",
       "type": "how-to",
       "section": "running/forums-and-content/threads",
@@ -1675,7 +1685,7 @@
     {
       "path": "docs/manual/running/forums-and-content/attachments/set-attachment-limits.md",
       "url": "/manual/running/forums-and-content/attachments/set-attachment-limits",
-      "title": "Set attachment limits and allowed file types",
+      "title": "Set attachment limits",
       "description": "Choose which file extensions members may upload, the maximum size and dimensions, and how many attachments a message can have.",
       "type": "how-to",
       "section": "running/forums-and-content/attachments",
@@ -1703,7 +1713,7 @@
     {
       "path": "docs/manual/running/forums-and-content/attachments/optimize-images.md",
       "url": "/manual/running/forums-and-content/attachments/optimize-images",
-      "title": "Optimize attachment, avatar and banner images",
+      "title": "Optimize uploaded images",
       "description": "Convert existing attachments, avatars and profile banners to the optimized image format, and rebuild attachment thumbnails.",
       "type": "how-to",
       "section": "running/forums-and-content/attachments",
@@ -1953,7 +1963,7 @@
     {
       "path": "docs/manual/running/members/users/change-a-members-password.md",
       "url": "/manual/running/members/users/change-a-members-password",
-      "title": "Change a member's password or make them reset it",
+      "title": "Change a member's password",
       "description": "Set a new password for a user, or lock the account until they change or reset their password.",
       "type": "how-to",
       "section": "running/members/users",
@@ -1966,7 +1976,7 @@
     {
       "path": "docs/manual/running/members/users/change-a-members-avatar-or-banner.md",
       "url": "/manual/running/members/users/change-a-members-avatar-or-banner",
-      "title": "Change or remove a member's avatar or profile banner",
+      "title": "Change a member's avatar or banner",
       "description": "Upload, change or delete the avatar or profile banner of a user.",
       "type": "how-to",
       "section": "running/members/users",
@@ -1979,7 +1989,7 @@
     {
       "path": "docs/manual/running/members/users/turn-off-two-step-verification.md",
       "url": "/manual/running/members/users/turn-off-two-step-verification",
-      "title": "Turn off two-step verification for a member",
+      "title": "Turn off two-step for a member",
       "description": "Remove a user's two-step verification when they've lost access to their device.",
       "type": "how-to",
       "section": "running/members/users",
@@ -2060,7 +2070,7 @@
     {
       "path": "docs/manual/running/members/users/manage-a-members-watched-content.md",
       "url": "/manual/running/members/users/manage-a-members-watched-content",
-      "title": "Manage a member's watched threads and forums",
+      "title": "Manage a member's watched content",
       "description": "Turn off email notifications for, or stop watching, all of a user's watched threads or forums.",
       "type": "how-to",
       "section": "running/members/users",
@@ -2112,7 +2122,7 @@
     {
       "path": "docs/manual/running/members/users/revoke-a-members-authorized-applications.md",
       "url": "/manual/running/members/users/revoke-a-members-authorized-applications",
-      "title": "Revoke a member's authorized applications",
+      "title": "Revoke a member's applications",
       "description": "See the OAuth2 applications and connected accounts linked to a user, and revoke an application's access.",
       "type": "how-to",
       "section": "running/members/users",
@@ -2126,7 +2136,7 @@
     {
       "path": "docs/manual/running/members/profiles-and-trophies/index.md",
       "url": "/manual/running/members/profiles-and-trophies",
-      "title": "Set up profiles, user titles and trophies",
+      "title": "Set up profiles and trophies",
       "description": "Add custom profile fields, edit the user title ladder, and create trophies and member statistics.",
       "type": "explanation",
       "section": "running/members/profiles-and-trophies",
@@ -2380,7 +2390,7 @@
     {
       "path": "docs/manual/running/members/registration-and-login/log-in-with-xenforo.md",
       "url": "/manual/running/members/registration-and-login/log-in-with-xenforo",
-      "title": "Let members log in with another XenForo board",
+      "title": "Set up login with another XenForo board",
       "description": "Create the app at the other XenForo forum, then enter its credentials in the XenForo forum connected account provider.",
       "type": "how-to",
       "section": "running/members/registration-and-login",
@@ -2434,7 +2444,7 @@
     {
       "path": "docs/manual/running/members/groups-and-permissions/style-a-user-group.md",
       "url": "/manual/running/members/groups-and-permissions/style-a-user-group",
-      "title": "Give a user group a banner and username style",
+      "title": "Style a user group's names and banners",
       "description": "Show a banner under group members' names, style their usernames with CSS, and set which group's style wins with display styling priority.",
       "type": "how-to",
       "section": "running/members/groups-and-permissions",
@@ -2519,7 +2529,7 @@
     {
       "path": "docs/manual/running/members/groups-and-permissions/let-only-some-groups-post.md",
       "url": "/manual/running/members/groups-and-permissions/let-only-some-groups-post",
-      "title": "Let only some user groups post in a forum",
+      "title": "Limit who can post in a forum",
       "description": "Make a forum where everyone can read but only some user groups can start threads or reply, such as an announcements forum.",
       "type": "how-to",
       "section": "running/members/groups-and-permissions",
@@ -2619,7 +2629,7 @@
     {
       "path": "docs/manual/running/members/staff/add-a-super-moderator.md",
       "url": "/manual/running/members/staff/add-a-super-moderator",
-      "title": "Make a member a moderator of every forum",
+      "title": "Add a super moderator",
       "description": "Make a user a moderator of all content on the forum, with chosen moderator permissions.",
       "type": "how-to",
       "section": "running/members/staff",
@@ -2635,7 +2645,7 @@
     {
       "path": "docs/manual/running/members/staff/add-a-forum-moderator.md",
       "url": "/manual/running/members/staff/add-a-forum-moderator",
-      "title": "Make a member a moderator of one forum",
+      "title": "Add a forum moderator",
       "description": "Make a user a moderator of one forum or other content only, with chosen moderator permissions.",
       "type": "how-to",
       "section": "running/members/staff",
@@ -2805,7 +2815,7 @@
     {
       "path": "docs/manual/running/members/user-upgrades/look-up-a-payment.md",
       "url": "/manual/running/members/user-upgrades/look-up-a-payment",
-      "title": "Look up a payment in the payment provider log",
+      "title": "Look up a payment",
       "description": "Search the payment provider log for a payment, subscription or callback from a payment provider, to check why an upgrade didn't apply.",
       "type": "how-to",
       "section": "running/members/user-upgrades",
@@ -2848,7 +2858,7 @@
     {
       "path": "docs/manual/running/spam-and-safety/spam/set-up-spam-checks.md",
       "url": "/manual/running/spam-and-safety/spam/set-up-spam-checks",
-      "title": "Set up spam checks for registrations and content",
+      "title": "Set up spam checks",
       "description": "Turn on Stop Forum Spam, DNS blacklist and Project Honey Pot, Akismet, spam phrases and the registration timer to block spammers.",
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
@@ -2972,7 +2982,7 @@
     {
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/ban-a-member.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/ban-a-member",
-      "title": "Ban a member from the admin control panel",
+      "title": "Ban a member in the control panel",
       "description": "Ban a user permanently or until a date, with a reason they'll see.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
@@ -3016,7 +3026,7 @@
     {
       "path": "docs/manual/running/spam-and-safety/bans-and-warnings/discourage-a-member.md",
       "url": "/manual/running/spam-and-safety/bans-and-warnings/discourage-a-member",
-      "title": "Discourage a member by slowing down the board for them",
+      "title": "Discourage a member",
       "description": "Turn on discouragement for one user account so the forum becomes slow and unreliable for them.",
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
@@ -3081,7 +3091,7 @@
     {
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/set-terms-and-privacy-policy.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/set-terms-and-privacy-policy",
-      "title": "Set the terms and rules and privacy policy",
+      "title": "Set the terms and privacy policy",
       "description": "Change the text of the built-in terms and rules and privacy policy pages, or point them at your own URLs.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
@@ -3099,7 +3109,7 @@
     {
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/make-members-accept-updated-terms.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/make-members-accept-updated-terms",
-      "title": "Make members accept updated terms and rules",
+      "title": "Require acceptance of new terms",
       "description": "Require every member to accept the terms and rules again before they can keep using the forum.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
@@ -3113,7 +3123,7 @@
     {
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/make-members-accept-an-updated-privacy-policy.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/make-members-accept-an-updated-privacy-policy",
-      "title": "Make members accept an updated privacy policy",
+      "title": "Require acceptance of a privacy policy",
       "description": "Require every member to accept the privacy policy again before they can keep using the forum.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
@@ -3170,7 +3180,7 @@
     {
       "path": "docs/manual/running/spam-and-safety/terms-and-privacy/import-a-members-data.md",
       "url": "/manual/running/spam-and-safety/terms-and-privacy/import-a-members-data",
-      "title": "Import a member exported from another XenForo board",
+      "title": "Import a member from another board",
       "description": "Create a user from a data portability file exported from another XenForo forum.",
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
@@ -3184,7 +3194,7 @@
     {
       "path": "docs/manual/running/appearance/index.md",
       "url": "/manual/running/appearance",
-      "title": "Customize the look, language and navigation",
+      "title": "Customize your board's appearance",
       "description": "Change how the board looks with styles and templates, translate it with languages and phrases, and set up navigation and widgets.",
       "type": "explanation",
       "section": "running/appearance",
@@ -3554,7 +3564,7 @@
     {
       "path": "docs/manual/running/appearance/styles/templates/check-a-template-modification.md",
       "url": "/manual/running/appearance/styles/templates/check-a-template-modification",
-      "title": "Check whether a template modification applied",
+      "title": "Check a template modification",
       "description": "See the template modification log to find modifications that didn't match or caused errors.",
       "type": "how-to",
       "section": "running/appearance/styles/templates",
@@ -3716,7 +3726,7 @@
     {
       "path": "docs/manual/running/appearance/navigation-and-widgets/index.md",
       "url": "/manual/running/appearance/navigation-and-widgets",
-      "title": "Set up navigation, widgets and advertisements",
+      "title": "Set up navigation, widgets and ads",
       "description": "Change the board's navigation menu, place widgets, and show advertisements.",
       "type": "explanation",
       "section": "running/appearance/navigation-and-widgets",
@@ -3799,7 +3809,7 @@
     {
       "path": "docs/manual/running/communication-and-seo/index.md",
       "url": "/manual/running/communication-and-seo",
-      "title": "Reach members, search engines and other systems",
+      "title": "Reach members and search engines",
       "description": "Send notices, alerts and email to members, help search engines index the board, and connect other systems.",
       "type": "explanation",
       "section": "running/communication-and-seo",
@@ -3914,7 +3924,7 @@
     {
       "path": "docs/manual/running/communication-and-seo/communication/add-an-activity-summary-section.md",
       "url": "/manual/running/communication-and-seo/communication/add-an-activity-summary-section",
-      "title": "Add a section to the activity summary email",
+      "title": "Add an activity summary section",
       "description": "Add, edit, reorder or turn off a section (such as latest threads) in the activity summary email.",
       "type": "how-to",
       "section": "running/communication-and-seo/communication",
@@ -3971,7 +3981,7 @@
     {
       "path": "docs/manual/running/communication-and-seo/search-engines/control-search-engine-indexing-for-a-forum.md",
       "url": "/manual/running/communication-and-seo/search-engines/control-search-engine-indexing-for-a-forum",
-      "title": "Control search engine indexing for a forum",
+      "title": "Control indexing of a forum",
       "description": "Choose whether search engines may index all threads in a forum, none, or only threads that meet criteria.",
       "type": "how-to",
       "section": "running/communication-and-seo/search-engines",
@@ -3984,7 +3994,7 @@
     {
       "path": "docs/manual/running/communication-and-seo/search-engines/create-a-route-filter.md",
       "url": "/manual/running/communication-and-seo/search-engines/create-a-route-filter",
-      "title": "Change a page's URL with a route filter",
+      "title": "Create a route filter",
       "description": "Change the URL of a page on your forum (for example, /forums/ to /community/) or redirect an old URL.",
       "type": "how-to",
       "section": "running/communication-and-seo/search-engines",
@@ -4182,7 +4192,7 @@
     {
       "path": "docs/manual/running/system/admin-control-panel/change-your-admin-preferences.md",
       "url": "/manual/running/system/admin-control-panel/change-your-admin-preferences",
-      "title": "Change your admin control panel language and style variation",
+      "title": "Change your control panel preferences",
       "description": "Pick the language and the light or dark style variation you see in the admin control panel, without changing the forum for anyone else.",
       "type": "how-to",
       "section": "running/system/admin-control-panel",
@@ -4206,7 +4216,7 @@
     {
       "path": "docs/manual/running/system/board-settings/set-the-board-title-and-url.md",
       "url": "/manual/running/system/board-settings/set-the-board-title-and-url",
-      "title": "Set the board title, URL and contact details",
+      "title": "Set the board title and URL",
       "description": "Set the forum's title, description, URL, home page URL and the contact and default email addresses in Basic options.",
       "type": "how-to",
       "section": "running/system/board-settings",
@@ -4344,7 +4354,7 @@
     {
       "path": "docs/manual/running/system/add-ons/install-official-add-ons.md",
       "url": "/manual/running/system/add-ons/install-official-add-ons",
-      "title": "Install or upgrade official add-ons from the control panel",
+      "title": "Install official add-ons",
       "description": "Download official XenForo add-ons licensed to you without uploading files.",
       "type": "how-to",
       "section": "running/system/add-ons",
@@ -4357,7 +4367,7 @@
     {
       "path": "docs/manual/running/system/add-ons/allow-add-on-archive-installs.md",
       "url": "/manual/running/system/add-ons/allow-add-on-archive-installs",
-      "title": "Allow add-on installs from the control panel",
+      "title": "Allow add-on installs from archives",
       "description": "Turn on archive uploads and make the needed directories writable.",
       "type": "how-to",
       "section": "running/system/add-ons",
@@ -4370,7 +4380,7 @@
     {
       "path": "docs/manual/running/system/add-ons/install-on-xenforo-cloud.md",
       "url": "/manual/running/system/add-ons/install-on-xenforo-cloud",
-      "title": "Install a third-party add-on on XenForo Cloud",
+      "title": "Install an add-on on XenForo Cloud",
       "description": "Upload the add-on's archive in the admin control panel, where it is checked for XenForo Cloud compatibility before it can be installed.",
       "type": "how-to",
       "section": "running/system/add-ons",
@@ -4767,7 +4777,7 @@
     {
       "path": "docs/manual/moderating/basics/staff-bar.md",
       "url": "/manual/moderating/basics/staff-bar",
-      "title": "Watch the staff bar for waiting reports and approvals",
+      "title": "Use the staff bar",
       "description": "The staff bar badges show how many reports (assigned/total) and unapproved items are waiting.",
       "type": "how-to",
       "section": "moderating/basics",
@@ -4881,7 +4891,7 @@
     {
       "path": "docs/manual/moderating/threads/edit-a-thread.md",
       "url": "/manual/moderating/threads/edit-a-thread",
-      "title": "Edit another member's thread title and settings",
+      "title": "Edit a member's thread",
       "description": "Change the title, prefix, custom fields, lock and sticky state of a thread.",
       "type": "how-to",
       "section": "moderating/threads",
@@ -4907,7 +4917,7 @@
     {
       "path": "docs/manual/moderating/threads/apply-a-prefix.md",
       "url": "/manual/moderating/threads/apply-a-prefix",
-      "title": "Apply or remove a prefix on several threads",
+      "title": "Change the prefix on several threads",
       "description": "Set the same prefix on the selected threads.",
       "type": "how-to",
       "section": "moderating/threads",
@@ -4946,7 +4956,7 @@
     {
       "path": "docs/manual/moderating/threads/mark-a-solution.md",
       "url": "/manual/moderating/threads/mark-a-solution",
-      "title": "Mark the solution in another member's question thread",
+      "title": "Mark a solution as a moderator",
       "description": "Choose or remove the solution on any question thread.",
       "type": "how-to",
       "section": "moderating/threads",
@@ -4985,7 +4995,7 @@
     {
       "path": "docs/manual/moderating/threads/thread-redirects.md",
       "url": "/manual/moderating/threads/thread-redirects",
-      "title": "Leave a redirect when moving or merging threads",
+      "title": "Leave a thread redirect",
       "description": "Choose no redirect, a permanent one or an expiring one in the old location.",
       "type": "how-to",
       "section": "moderating/threads",
@@ -5053,7 +5063,7 @@
     {
       "path": "docs/manual/moderating/threads/search-engine-indexing.md",
       "url": "/manual/moderating/threads/search-engine-indexing",
-      "title": "Control search engine indexing of a thread",
+      "title": "Control indexing of a thread",
       "description": "Set a thread to follow the forum setting, or to always or never be indexed by search engines.",
       "type": "how-to",
       "section": "moderating/threads",
@@ -5103,7 +5113,7 @@
     {
       "path": "docs/manual/moderating/posts/silent-edits.md",
       "url": "/manual/moderating/posts/silent-edits",
-      "title": "Edit without showing a \"last edited\" note",
+      "title": "Edit a post silently",
       "description": "Edit silently, and optionally clear the existing edit notice.",
       "type": "how-to",
       "section": "moderating/posts",
@@ -5406,7 +5416,7 @@
     {
       "path": "docs/manual/moderating/members/clean-up-a-spammer.md",
       "url": "/manual/moderating/members/clean-up-a-spammer",
-      "title": "Remove a spammer and everything they posted",
+      "title": "Clean up a spammer",
       "description": "Ban a spammer and remove or move their threads, posts and direct messages in one step.",
       "type": "how-to",
       "section": "moderating/members",
@@ -5539,7 +5549,7 @@
     {
       "path": "docs/manual/moderating/warnings/delete-or-annotate-warned-content.md",
       "url": "/manual/moderating/warnings/delete-or-annotate-warned-content",
-      "title": "Delete or publicly annotate warned content",
+      "title": "Delete or annotate warned content",
       "description": "While warning, delete the content or post a public warning notice on it.",
       "type": "how-to",
       "section": "moderating/warnings",
@@ -5591,7 +5601,7 @@
     {
       "path": "docs/manual/moderating/profile-posts-and-messages/index.md",
       "url": "/manual/moderating/profile-posts-and-messages",
-      "title": "Profile post and direct message moderation",
+      "title": "Profile post and message moderation",
       "description": "Moderate profile posts, their comments and reported direct messages.",
       "type": "explanation",
       "section": "moderating/profile-posts-and-messages",
@@ -5602,7 +5612,7 @@
     {
       "path": "docs/manual/moderating/profile-posts-and-messages/moderate-profile-posts.md",
       "url": "/manual/moderating/profile-posts-and-messages/moderate-profile-posts",
-      "title": "Edit, delete, restore or approve profile posts and comments",
+      "title": "Moderate profile posts",
       "description": "Act on a single profile post or profile post comment.",
       "type": "how-to",
       "section": "moderating/profile-posts-and-messages",
@@ -5678,7 +5688,7 @@
     {
       "path": "docs/manual/moderating/concepts/bypassing-member-privacy.md",
       "url": "/manual/moderating/concepts/bypassing-member-privacy",
-      "title": "Profiles moderators can see despite privacy settings",
+      "title": "Moderators and member privacy",
       "description": "What the bypass user privacy permission lets a moderator see.",
       "type": "explanation",
       "section": "moderating/concepts",
@@ -5841,7 +5851,7 @@
     {
       "path": "docs/manual/using/account/confirm-your-email.md",
       "url": "/manual/using/account/confirm-your-email",
-      "title": "Confirm your email address and wait for approval",
+      "title": "Confirm your email address",
       "description": "Follow the confirmation link, resend it if it did not arrive, and understand what an account awaiting approval can do.",
       "type": "how-to",
       "section": "using/account",
@@ -6394,7 +6404,7 @@
     {
       "path": "docs/manual/using/notifications/alert-preferences.md",
       "url": "/manual/using/notifications/alert-preferences",
-      "title": "Choose which alerts and push notifications you get",
+      "title": "Choose your alerts",
       "description": "Switch each kind of alert and push notification on or off.",
       "type": "how-to",
       "section": "using/notifications",
@@ -6923,7 +6933,7 @@
     {
       "path": "docs/manual/using/posting/warnings-and-moderator-changes.md",
       "url": "/manual/using/posting/warnings-and-moderator-changes",
-      "title": "Warnings and moderator changes to your content",
+      "title": "Moderator changes to your content",
       "description": "Read the alerts and warnings you get when staff warn you or edit, move, merge or delete your content.",
       "type": "explanation",
       "section": "using/posting",
@@ -8315,7 +8325,7 @@
     {
       "path": "docs/manual/troubleshooting/installing-and-upgrading/installer-offers-fresh-install.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/installer-offers-fresh-install",
-      "title": "The installer offers a fresh install or finds no upgrade",
+      "title": "The installer doesn't find the upgrade",
       "description": "Files were uploaded to the wrong place or not merged.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
@@ -8328,7 +8338,7 @@
     {
       "path": "docs/manual/troubleshooting/installing-and-upgrading/uploaded-files-incomplete.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/uploaded-files-incomplete",
-      "title": "The upgrader says the uploaded files are incomplete",
+      "title": "The upgrader says files are incomplete",
       "description": "An upgrade step is newer than the files, so they need uploading again.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
@@ -8393,7 +8403,7 @@
     {
       "path": "docs/manual/troubleshooting/installing-and-upgrading/upgrade-check-fails.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/upgrade-check-fails",
-      "title": "The upgrade check fails or reports license problems",
+      "title": "The upgrade check fails",
       "description": "The board cannot check for new versions, or the license or board URL does not match.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
@@ -8495,7 +8505,7 @@
     {
       "path": "docs/manual/troubleshooting/errors/server-errors-logged.md",
       "url": "/manual/troubleshooting/errors/server-errors-logged",
-      "title": "\"Server errors have been logged\" appears on the dashboard",
+      "title": "\"Server errors have been logged\" appears",
       "description": "The dashboard warns you about entries in the server error log.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
@@ -8545,7 +8555,7 @@
     {
       "path": "docs/manual/troubleshooting/errors/command-line-wrong-user.md",
       "url": "/manual/troubleshooting/errors/command-line-wrong-user",
-      "title": "Command line tools refuse to run or create unwritable files",
+      "title": "Command line tools refuse to run",
       "description": "Commands run as the wrong system user.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
@@ -8558,7 +8568,7 @@
     {
       "path": "docs/manual/troubleshooting/errors/cache-errors.md",
       "url": "/manual/troubleshooting/errors/cache-errors",
-      "title": "The cache settings cause errors or have no effect",
+      "title": "Cache settings cause errors",
       "description": "A provider is invalid, deprecated or missing required settings.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
@@ -8597,7 +8607,7 @@
     {
       "path": "docs/manual/troubleshooting/errors/emoji-not-saving.md",
       "url": "/manual/troubleshooting/errors/emoji-not-saving",
-      "title": "Emoji can't be saved or Unicode settings don't match",
+      "title": "Emoji can't be saved",
       "description": "fullUnicode is on but the database was not converted.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
@@ -8634,7 +8644,7 @@
     {
       "path": "docs/manual/troubleshooting/access/member-cant-see-content.md",
       "url": "/manual/troubleshooting/access/member-cant-see-content",
-      "title": "A member can't see a forum, thread or feature",
+      "title": "A member can't see a forum or thread",
       "description": "Find which permission hides a forum, thread or feature from a member, and change it.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
@@ -8645,7 +8655,7 @@
     {
       "path": "docs/manual/troubleshooting/access/account-locked.md",
       "url": "/manual/troubleshooting/access/account-locked",
-      "title": "An account is temporarily locked after failed logins",
+      "title": "An account is locked after failed logins",
       "description": "Too many wrong passwords have been entered.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
@@ -8658,7 +8668,7 @@
     {
       "path": "docs/manual/troubleshooting/access/admin-locked-out-two-step.md",
       "url": "/manual/troubleshooting/access/admin-locked-out-two-step",
-      "title": "An administrator is locked out by two-step verification",
+      "title": "Two-step verification locks out an admin",
       "description": "Turn two-step verification off temporarily to get back in.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
@@ -8684,7 +8694,7 @@
     {
       "path": "docs/manual/troubleshooting/access/board-closed.md",
       "url": "/manual/troubleshooting/access/board-closed",
-      "title": "The board is closed and visitors can't get in",
+      "title": "Visitors see that the board is closed",
       "description": "Only administrators can reach the board until it is reopened.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
@@ -8710,7 +8720,7 @@
     {
       "path": "docs/manual/troubleshooting/access/friendly-urls-not-found.md",
       "url": "/manual/troubleshooting/access/friendly-urls-not-found",
-      "title": "Pages return \"not found\" after turning on friendly URLs",
+      "title": "Friendly URLs return \"not found\"",
       "description": "The web server rewrite rules are missing or wrong.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
@@ -8734,7 +8744,7 @@
     {
       "path": "docs/manual/troubleshooting/add-ons/add-on-broke-the-board.md",
       "url": "/manual/troubleshooting/add-ons/add-on-broke-the-board",
-      "title": "An add-on has broken the board or control panel",
+      "title": "An add-on has broken the board",
       "description": "Disable add-on code from config.php or the command line to get back in.",
       "type": "troubleshooting",
       "section": "troubleshooting/add-ons",
@@ -8747,7 +8757,7 @@
     {
       "path": "docs/manual/troubleshooting/add-ons/add-on-stuck.md",
       "url": "/manual/troubleshooting/add-ons/add-on-stuck",
-      "title": "An add-on is stuck part-way through an action",
+      "title": "An add-on is stuck part-way",
       "description": "An install, upgrade or uninstall did not finish.",
       "type": "troubleshooting",
       "section": "troubleshooting/add-ons",
@@ -8760,7 +8770,7 @@
     {
       "path": "docs/manual/troubleshooting/add-ons/archive-install-fails.md",
       "url": "/manual/troubleshooting/add-ons/archive-install-fails",
-      "title": "Installing an add-on from an archive fails",
+      "title": "An add-on archive won't install",
       "description": "Archive installs are disabled, directories are not writable or the archive is invalid.",
       "type": "troubleshooting",
       "section": "troubleshooting/add-ons",
@@ -8847,7 +8857,7 @@
     {
       "path": "docs/manual/troubleshooting/features/images-not-processed.md",
       "url": "/manual/troubleshooting/features/images-not-processed",
-      "title": "Images, avatars or thumbnails can't be processed",
+      "title": "Images can't be processed",
       "description": "An image is rejected or thumbnails are missing.",
       "type": "troubleshooting",
       "section": "troubleshooting/features",
@@ -9247,7 +9257,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/posting/move-your-media.md",
       "url": "/manual/official-add-ons/media-gallery/posting/move-your-media",
-      "title": "Move your media to another album or category",
+      "title": "Move your media",
       "description": "Change where one of your media items lives.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/posting",
@@ -9440,7 +9450,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/moderating/approve-gallery-content.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/approve-gallery-content",
-      "title": "Approve gallery media, albums and comments",
+      "title": "Approve gallery content",
       "description": "Approve or unapprove held media, albums and comments, in place or from the approval queue.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
@@ -9453,7 +9463,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/moderating/moderate-several-items.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/moderate-several-items",
-      "title": "Moderate several media items, albums or comments at once",
+      "title": "Moderate several gallery items at once",
       "description": "Select several media items, albums or comments and approve, move, delete or change them in one action.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
@@ -9574,7 +9584,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/moderating/watermark-members-media.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/watermark-members-media",
-      "title": "Add or remove watermarks on members' media",
+      "title": "Watermark members' media",
       "description": "Watermark members' images, or remove the watermark.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
@@ -9587,7 +9597,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/moderating/warn-and-handle-reports.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/warn-and-handle-reports",
-      "title": "Warn for and handle reports of gallery content",
+      "title": "Handle reported gallery content",
       "description": "Warn members for media, albums or comments and handle reports about them.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
@@ -9600,7 +9610,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/moderating/check-ips-and-clean-spam.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/check-ips-and-clean-spam",
-      "title": "Check IPs and clean up spam from the gallery",
+      "title": "Clean up gallery spam",
       "description": "Use the IP and spam cleaner links on media, albums and comments.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
@@ -9613,7 +9623,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/moderating/view-the-moderator-log.md",
       "url": "/manual/official-add-ons/media-gallery/moderating/view-the-moderator-log",
-      "title": "View moderator actions on media and albums",
+      "title": "View gallery moderator actions",
       "description": "See the history of moderator actions on a media item or album.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/moderating",
@@ -9637,7 +9647,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/running/set-up-gallery-permissions.md",
       "url": "/manual/official-add-ons/media-gallery/running/set-up-gallery-permissions",
-      "title": "Set up gallery permissions for user groups",
+      "title": "Set up gallery permissions",
       "description": "Decide who can view, upload, create albums, comment, rate and add notes, and review the defaults after installing.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/running",
@@ -9693,7 +9703,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/running/choose-allowed-media-types.md",
       "url": "/manual/official-add-ons/media-gallery/running/choose-allowed-media-types",
-      "title": "Choose which media types a category accepts",
+      "title": "Choose a category's media types",
       "description": "Restrict a category to images, video, audio or embeds.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/running",
@@ -9706,7 +9716,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/running/auto-feature-a-category.md",
       "url": "/manual/official-add-ons/media-gallery/running/auto-feature-a-category",
-      "title": "Automatically feature new media in a category",
+      "title": "Feature new media automatically",
       "description": "Mark everything posted in a category as featured.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/running",
@@ -9773,7 +9783,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/running/mirror-forum-attachments.md",
       "url": "/manual/official-add-ons/media-gallery/running/mirror-forum-attachments",
-      "title": "Mirror forum attachments into the gallery",
+      "title": "Mirror attachments into the gallery",
       "description": "Choose which forum's attachments are copied to a category and sync existing ones.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/running",
@@ -9838,7 +9848,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/running/add-gallery-to-activity-summary.md",
       "url": "/manual/official-add-ons/media-gallery/running/add-gallery-to-activity-summary",
-      "title": "Include gallery content in activity summary emails",
+      "title": "Add the gallery to activity summaries",
       "description": "Add latest media, albums and comments sections to the activity summary.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/running",
@@ -9906,7 +9916,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/importing/import-from-xenforo-media-gallery.md",
       "url": "/manual/official-add-ons/media-gallery/importing/import-from-xenforo-media-gallery",
-      "title": "Import from another XenForo Media Gallery",
+      "title": "Import from another Media Gallery",
       "description": "Merge the gallery from a XenForo Media Gallery 2.0 to 2.3 site, including categories, permissions, albums, media, ratings, comments and tags.",
       "type": "how-to",
       "section": "official-add-ons/media-gallery/importing",
@@ -10112,7 +10122,7 @@
     {
       "path": "docs/manual/official-add-ons/media-gallery/concepts/hidden-gallery-content.md",
       "url": "/manual/official-add-ons/media-gallery/concepts/hidden-gallery-content",
-      "title": "Deleted, unapproved and private gallery content",
+      "title": "Hidden gallery content",
       "description": "What gallery moderators can see that others cannot.",
       "type": "explanation",
       "section": "official-add-ons/media-gallery/concepts",
@@ -10696,7 +10706,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/publishing/save-a-draft.md",
       "url": "/manual/official-add-ons/resource-manager/publishing/save-a-draft",
-      "title": "Save and preview a resource or update draft",
+      "title": "Save a resource draft",
       "description": "Keep unfinished resource text and check how it looks before posting.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
@@ -11033,7 +11043,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/moderating/manage-tags-and-teams.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/manage-tags-and-teams",
-      "title": "Manage tags and team members on members' resources",
+      "title": "Manage resource tags and teams",
       "description": "Edit tags or remove team members on another member's resource.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
@@ -11059,7 +11069,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/moderating/warn-and-handle-reports.md",
       "url": "/manual/official-add-ons/resource-manager/moderating/warn-and-handle-reports",
-      "title": "Warn for and handle reports of resource content",
+      "title": "Handle reported resources",
       "description": "Warn members for resource updates or reviews and handle reports about them.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/moderating",
@@ -11083,7 +11093,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/running/set-up-resource-permissions.md",
       "url": "/manual/official-add-ons/resource-manager/running/set-up-resource-permissions",
-      "title": "Set up resource permissions for user groups",
+      "title": "Set up resource permissions",
       "description": "Decide who can view, download, post, review and react, and review the defaults after installing.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
@@ -11126,7 +11136,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/running/manage-categories.md",
       "url": "/manual/official-add-ons/resource-manager/running/manage-categories",
-      "title": "Sort, edit and delete resource categories",
+      "title": "Manage resource categories",
       "description": "Reorder the tree, change a category or delete it.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
@@ -11139,7 +11149,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/running/choose-category-features.md",
       "url": "/manual/official-add-ons/resource-manager/running/choose-category-features",
-      "title": "Turn on versions, support links and tags for a category",
+      "title": "Choose a category's resource features",
       "description": "Choose which resource features a category offers and how many tags it requires.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
@@ -11152,7 +11162,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/running/hold-resources-for-approval.md",
       "url": "/manual/official-add-ons/resource-manager/running/hold-resources-for-approval",
-      "title": "Hold new resources or updates for approval",
+      "title": "Hold resources for approval",
       "description": "Make a category queue new resources or updates for moderation.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
@@ -11178,7 +11188,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/running/auto-feature-a-category.md",
       "url": "/manual/official-add-ons/resource-manager/running/auto-feature-a-category",
-      "title": "Automatically feature new resources in a category",
+      "title": "Feature new resources automatically",
       "description": "Mark everything posted in a category as featured.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
@@ -11191,7 +11201,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/running/create-resource-prefixes.md",
       "url": "/manual/official-add-ons/resource-manager/running/create-resource-prefixes",
-      "title": "Create resource prefixes and prefix groups",
+      "title": "Create resource prefixes",
       "description": "Add labels, group them, assign them to categories and require one if wanted.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
@@ -11274,7 +11284,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/running/add-resources-to-activity-summary.md",
       "url": "/manual/official-add-ons/resource-manager/running/add-resources-to-activity-summary",
-      "title": "Include resources in activity summary emails",
+      "title": "Add resources to activity summaries",
       "description": "Add latest resources and reviews sections to the activity summary.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
@@ -11300,7 +11310,7 @@
     {
       "path": "docs/manual/official-add-ons/resource-manager/running/import-from-another-resource-manager.md",
       "url": "/manual/official-add-ons/resource-manager/running/import-from-another-resource-manager",
-      "title": "Import from another XenForo Resource Manager",
+      "title": "Import from another Resource Manager",
       "description": "Merge categories, permissions, prefixes, fields, resources, ratings, reactions and tags from an XFRM 2.0 to 2.3 site.",
       "type": "how-to",
       "section": "official-add-ons/resource-manager/running",
@@ -11847,7 +11857,7 @@
     {
       "path": "docs/manual/official-add-ons/enhanced-search/similar-threads/configure-similar-threads.md",
       "url": "/manual/official-add-ons/enhanced-search/similar-threads/configure-similar-threads",
-      "title": "Configure similar thread suggestions and the widget",
+      "title": "Configure similar threads",
       "description": "Turn on suggestions and the widget, set the number of results and the same-forum boost, and clear the caches.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/similar-threads",
@@ -11860,7 +11870,7 @@
     {
       "path": "docs/manual/official-add-ons/enhanced-search/similar-threads/exclude-forums-from-similar-threads.md",
       "url": "/manual/official-add-ons/enhanced-search/similar-threads/exclude-forums-from-similar-threads",
-      "title": "Stop similar thread suggestions in some forums",
+      "title": "Turn off similar threads in some forums",
       "description": "Exclude forums from suggestions, from the Enhanced search page or a forum's settings.",
       "type": "how-to",
       "section": "official-add-ons/enhanced-search/similar-threads",
@@ -12294,7 +12304,7 @@
     {
       "path": "docs/manual/official-add-ons/amazon-s3/s3-storage-settings.md",
       "url": "/manual/official-add-ons/amazon-s3/s3-storage-settings",
-      "title": "Amazon S3 file storage settings in config.php",
+      "title": "Amazon S3 settings in config.php",
       "description": "The config.php settings that store XenForo's data and internal data in Amazon S3 or compatible storage.",
       "type": "reference",
       "section": "official-add-ons/amazon-s3",
@@ -12350,7 +12360,7 @@
     {
       "path": "docs/manual/official-add-ons/vbulletin-redirects/redirect-from-an-old-address.md",
       "url": "/manual/official-add-ons/vbulletin-redirects/redirect-from-an-old-address",
-      "title": "Redirect when vBulletin lived at a different address",
+      "title": "Redirect from an old vBulletin address",
       "description": "Copy the supplied index.php and htaccess file to the old vBulletin folder and point them at XenForo.",
       "type": "how-to",
       "section": "official-add-ons/vbulletin-redirects",
@@ -12411,7 +12421,7 @@
     {
       "path": "docs/manual/account/customer-area/create-an-account.md",
       "url": "/manual/account/customer-area/create-an-account",
-      "title": "Create and log in to your customer account",
+      "title": "Create your customer account",
       "description": "Get into the xenforo.com customer area, which is created when you sign up or buy.",
       "type": "how-to",
       "section": "account/customer-area",
@@ -12424,7 +12434,7 @@
     {
       "path": "docs/manual/account/customer-area/confirm-your-email.md",
       "url": "/manual/account/customer-area/confirm-your-email",
-      "title": "Confirm your customer account email address",
+      "title": "Confirm your customer account email",
       "description": "Confirm your address so you can buy and sign up for Cloud.",
       "type": "how-to",
       "section": "account/customer-area",
@@ -12463,7 +12473,7 @@
     {
       "path": "docs/manual/account/customer-area/turn-on-two-step-verification.md",
       "url": "/manual/account/customer-area/turn-on-two-step-verification",
-      "title": "Protect your customer account with two-step verification",
+      "title": "Secure your customer account",
       "description": "Turn on two-step verification and keep your backup codes.",
       "type": "how-to",
       "section": "account/customer-area",
@@ -12515,7 +12525,7 @@
     {
       "path": "docs/manual/account/customer-area/request-a-service.md",
       "url": "/manual/account/customer-area/request-a-service",
-      "title": "Request an installation or upgrade service",
+      "title": "Request an install or upgrade service",
       "description": "Submit the server details for a service you have bought.",
       "type": "how-to",
       "section": "account/customer-area",
@@ -12630,7 +12640,7 @@
     {
       "path": "docs/manual/account/licenses/get-a-validation-token.md",
       "url": "/manual/account/licenses/get-a-validation-token",
-      "title": "Get a license or subscription validation token",
+      "title": "Get a license validation token",
       "description": "Give a third party a token to check your license without sharing personal data.",
       "type": "how-to",
       "section": "account/licenses",
@@ -14520,7 +14530,7 @@
     {
       "path": "docs/devs/guides/add-ons/write-a-setup-class.md",
       "url": "/devs/guides/add-ons/write-a-setup-class",
-      "title": "Write a Setup class with install, upgrade and uninstall steps",
+      "title": "Write a Setup class",
       "description": "Use `AbstractSetup` and the step runner traits to split install, upgrade and uninstall work into numbered steps, and run a single step from the command line.",
       "type": "how-to",
       "section": "guides/add-ons",
@@ -14622,7 +14632,7 @@
     {
       "path": "docs/devs/guides/development-tools/generate-code-with-xf-make.md",
       "url": "/devs/guides/development-tools/generate-code-with-xf-make",
-      "title": "Generate add-on code with xf-make commands",
+      "title": "Generate code with xf-make",
       "description": "Scaffold classes and add-on data such as entities, controllers, routes, options and phrases with the `xf-make` commands, and customize their stubs.",
       "type": "how-to",
       "section": "guides/development-tools",
@@ -14635,7 +14645,7 @@
     {
       "path": "docs/devs/guides/development-tools/set-up-ide-helpers.md",
       "url": "/devs/guides/development-tools/set-up-ide-helpers",
-      "title": "Set up IDE type hinting and static analysis",
+      "title": "Set up IDE helpers",
       "description": "Generate type hints for entities, a PhpStorm metadata file and an options stub, and check that classes load with `xf-dev:class-lint`.",
       "type": "how-to",
       "section": "guides/development-tools",
@@ -14747,7 +14757,7 @@
     {
       "path": "docs/devs/guides/extending/extend-an-entity.md",
       "url": "/devs/guides/extending/extend-an-entity",
-      "title": "Add columns or relations to an existing entity",
+      "title": "Extend an entity",
       "description": "Add columns, relations, getters or behaviors to a core entity through the `entity_structure` event or a class extension of the entity.",
       "type": "how-to",
       "section": "guides/extending",
@@ -14760,7 +14770,7 @@
     {
       "path": "docs/devs/guides/extending/handle-user-changes.md",
       "url": "/devs/guides/extending/handle-user-changes",
-      "title": "Handle user renames, merges and deletions",
+      "title": "Handle user renames and deletions",
       "description": "Update an add-on's data when a user is renamed, merged into another user or deleted, through the user change code events.",
       "type": "how-to",
       "section": "guides/extending",
@@ -14797,7 +14807,7 @@
     {
       "path": "docs/devs/guides/data/create-a-finder.md",
       "url": "/devs/guides/data/create-a-finder",
-      "title": "Create a finder and custom finder methods",
+      "title": "Create a finder",
       "description": "Query entities with a finder (`where`, `whereOr`, `with`, `order`, `limit`, `limitByPage`) and add reusable finder methods in a finder class.",
       "type": "how-to",
       "section": "guides/data",
@@ -14849,7 +14859,7 @@
     {
       "path": "docs/devs/guides/data/use-core-services.md",
       "url": "/devs/guides/data/use-core-services",
-      "title": "Create and change content with built-in services",
+      "title": "Create content with built-in services",
       "description": "Create or change threads, posts and other content from code with XenForo's own services and their validation.",
       "type": "how-to",
       "section": "guides/data",
@@ -14873,7 +14883,7 @@
     {
       "path": "docs/devs/guides/controllers-and-routes/add-a-public-page.md",
       "url": "/devs/guides/controllers-and-routes/add-a-public-page",
-      "title": "Add a public page with a controller and route",
+      "title": "Add a public page",
       "description": "Add a public route that maps a URL prefix to a controller, and write the controller actions that return replies.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
@@ -14888,7 +14898,7 @@
     {
       "path": "docs/devs/guides/controllers-and-routes/add-a-control-panel-page.md",
       "url": "/devs/guides/controllers-and-routes/add-a-control-panel-page",
-      "title": "Add a control panel page with an admin controller and navigation entry",
+      "title": "Add a control panel page",
       "description": "Add an admin route, an admin controller that checks an admin permission, and an entry in the control panel navigation.",
       "type": "how-to",
       "section": "guides/controllers-and-routes",
@@ -15006,7 +15016,7 @@
     {
       "path": "docs/devs/guides/options-and-permissions/write-option-callbacks.md",
       "url": "/devs/guides/options-and-permissions/write-option-callbacks",
-      "title": "Write option render and validation callbacks",
+      "title": "Write option callbacks",
       "description": "Render an option with a custom template or callback and validate submitted values with a validation callback, using `AbstractOption`.",
       "type": "how-to",
       "section": "guides/options-and-permissions",
@@ -15088,7 +15098,7 @@
     {
       "path": "docs/devs/guides/templates/add-a-template.md",
       "url": "/devs/guides/templates/add-a-template",
-      "title": "Ship a template with your add-on",
+      "title": "Ship a template",
       "description": "Add a public, admin or email template to an add-on and render it from a controller reply or include it from another template.",
       "type": "how-to",
       "section": "guides/templates",
@@ -15101,7 +15111,7 @@
     {
       "path": "docs/devs/guides/templates/modify-a-template.md",
       "url": "/devs/guides/templates/modify-a-template",
-      "title": "Ship a template modification with your add-on",
+      "title": "Ship a template modification",
       "description": "Change a public, admin or email template without editing it, using a find-and-replace string, a regular expression or a PHP callback.",
       "type": "how-to",
       "section": "guides/templates",
@@ -15140,7 +15150,7 @@
     {
       "path": "docs/devs/guides/templates/add-a-phrase.md",
       "url": "/devs/guides/templates/add-a-phrase",
-      "title": "Ship a phrase with your add-on",
+      "title": "Ship a phrase",
       "description": "Add phrases for an add-on's text and use them from PHP with `\\XF::phrase()` and from templates with `phrase()`.",
       "type": "how-to",
       "section": "guides/templates",
@@ -15166,7 +15176,7 @@
     {
       "path": "docs/devs/guides/templates/add-a-style-property.md",
       "url": "/devs/guides/templates/add-a-style-property",
-      "title": "Add a style property and style property group",
+      "title": "Ship a style property",
       "description": "Add style properties and a group so style designers can customize an add-on's appearance from the style properties page.",
       "type": "how-to",
       "section": "guides/templates",
@@ -15293,7 +15303,7 @@
     {
       "path": "docs/devs/guides/bb-code/add-a-bb-code.md",
       "url": "/devs/guides/bb-code/add-a-bb-code",
-      "title": "Ship a custom BB code with your add-on",
+      "title": "Ship a custom BB code",
       "description": "Ship a custom BB code with an add-on, with a replacement template or a PHP callback, and optionally an editor button.",
       "type": "how-to",
       "section": "guides/bb-code",
@@ -15306,7 +15316,7 @@
     {
       "path": "docs/devs/guides/bb-code/add-a-media-site.md",
       "url": "/devs/guides/bb-code/add-a-media-site",
-      "title": "Ship a BB code media site with your add-on",
+      "title": "Ship a BB code media site",
       "description": "Add a media site so links to it are embedded, with match URLs or a match callback and an embed template or callback.",
       "type": "how-to",
       "section": "guides/bb-code",
@@ -15672,7 +15682,7 @@
     {
       "path": "docs/devs/guides/moderation/add-inline-moderation.md",
       "url": "/devs/guides/moderation/add-inline-moderation",
-      "title": "Add inline moderation and inline moderation actions",
+      "title": "Add inline moderation",
       "description": "Let moderators select several items of an add-on's content and act on them together, with an inline moderation handler and actions.",
       "type": "how-to",
       "section": "guides/moderation",
@@ -15852,7 +15862,7 @@
     {
       "path": "docs/devs/guides/alerts-and-email/add-an-activity-summary-section.md",
       "url": "/devs/guides/alerts-and-email/add-an-activity-summary-section",
-      "title": "Add an activity summary section",
+      "title": "Ship an activity summary section",
       "description": "Add a section to the activity summary email with an activity summary definition and a section class.",
       "type": "how-to",
       "section": "guides/alerts-and-email",
@@ -16175,7 +16185,7 @@
     {
       "path": "docs/devs/guides/users/support-guest-actions.md",
       "url": "/devs/guides/users/support-guest-actions",
-      "title": "Support actions by guests before registration",
+      "title": "Support actions before registration",
       "description": "Let a guest start an action, such as posting, that completes after they register, with a pre-registration action handler.",
       "type": "how-to",
       "section": "guides/users",
@@ -16315,7 +16325,7 @@
     {
       "path": "docs/devs/guides/jobs-and-commands/add-a-rebuild-job.md",
       "url": "/devs/guides/jobs-and-commands/add-a-rebuild-job",
-      "title": "Add a rebuild job to the Rebuild caches page",
+      "title": "Add a rebuild job",
       "description": "Write a rebuild job based on `AbstractRebuildJob` and list it on the control panel's Rebuild caches page.",
       "type": "how-to",
       "section": "guides/jobs-and-commands",
@@ -16543,7 +16553,7 @@
     {
       "path": "docs/devs/concepts/add-ons/development-output.md",
       "url": "/devs/concepts/add-ons/development-output",
-      "title": "Development output and the _output folder",
+      "title": "Development output",
       "description": "How development mode writes an add-on's phrases, templates, options and routes to files in _output, and imports them back.",
       "type": "explanation",
       "section": "concepts/add-ons",
@@ -16619,7 +16629,7 @@
     {
       "path": "docs/devs/concepts/architecture/app-types.md",
       "url": "/devs/concepts/architecture/app-types",
-      "title": "Application types: public, admin, API and CLI",
+      "title": "Application types",
       "description": "The separate apps XenForo runs for the public site, the control panel, the REST API and the command line, and how they differ.",
       "type": "explanation",
       "section": "concepts/architecture",
@@ -16729,7 +16739,7 @@
     {
       "path": "docs/devs/concepts/architecture/class-extensions.md",
       "url": "/devs/concepts/architecture/class-extensions",
-      "title": "The class extension system and XFCP_ classes",
+      "title": "The class extension system",
       "description": "How XenForo builds a chain of add-on subclasses at runtime so several add-ons can extend the same class, and why extensions extend an `XFCP_` proxy class.",
       "type": "explanation",
       "section": "concepts/architecture",
@@ -16755,7 +16765,7 @@
     {
       "path": "docs/devs/concepts/architecture/security.md",
       "url": "/devs/concepts/architecture/security",
-      "title": "Security in add-ons: CSRF, escaping and permissions",
+      "title": "Security in add-ons",
       "description": "How XenForo protects forms with CSRF tokens, escapes template output by default, and expects add-ons to check permissions before acting.",
       "type": "explanation",
       "section": "concepts/architecture",
@@ -16835,7 +16845,7 @@
     {
       "path": "docs/devs/concepts/data/caching.md",
       "url": "/devs/concepts/data/caching",
-      "title": "Caching, the simple cache and the data registry",
+      "title": "Caching and the data registry",
       "description": "Where add-ons can store computed data: the configured cache, the per-add-on simple cache, and the data registry.",
       "type": "explanation",
       "section": "concepts/data",
@@ -17075,7 +17085,7 @@
     {
       "path": "docs/devs/rest-api/receive-webhooks.md",
       "url": "/devs/rest-api/receive-webhooks",
-      "title": "Receive XenForo webhooks in another system",
+      "title": "Receive webhooks",
       "description": "Accept webhook requests from XenForo, check the `XF-Webhook-Secret` header and read the event from `XF-Webhook-Event` and the JSON body.",
       "type": "how-to",
       "section": "rest-api",

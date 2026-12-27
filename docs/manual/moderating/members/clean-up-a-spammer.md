@@ -1,5 +1,5 @@
 ---
-title: Remove a spammer and everything they posted
+title: Clean up a spammer
 description: Ban a spammer and remove or move their threads, posts and direct messages in one step.
 type: how-to
 covers:

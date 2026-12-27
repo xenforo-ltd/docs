@@ -1,5 +1,5 @@
 ---
-title: Include resources in activity summary emails
+title: Add resources to activity summaries
 description: Add latest resources and reviews sections to the activity summary.
 type: how-to
 covers:

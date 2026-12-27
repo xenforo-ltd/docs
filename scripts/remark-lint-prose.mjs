@@ -2,6 +2,8 @@
  * remark-lint rule that flags filler, minimizing words, chat leftovers and
  * misspelled names in prose. The patterns live in `prose-rules.mjs`.
  *
+ * It also flags a `title` over the limit in `title-limit.mjs`.
+ *
  * Ported from XenForo's internal docs.
  *
  * Only prose is checked, including the `title` and `description` front matter
@@ -16,6 +18,7 @@ import { SKIP, visit } from "unist-util-visit";
 import { location } from "vfile-location";
 import { isScalar, parseDocument } from "yaml";
 import { RULES } from "./prose-rules.mjs";
+import { isTitleTooLong, TITLE_LIMIT } from "./title-limit.mjs";
 
 /** Link text that says nothing about where the link goes. */
 const VAGUE_LINK_TEXT = new Set([
@@ -57,6 +60,20 @@ function proseValues(yaml) {
     }
     return [[start, end]];
   });
+}
+
+/**
+ * @param {string} yaml The front matter, with its `---` fences
+ * @returns {{ title: string, type: string }}
+ */
+function titleAndType(yaml) {
+  const document = parseDocument(yaml.replaceAll(/^---/gmu, ""));
+  /** @param {string} field */
+  const text = (field) => {
+    const value = document.get(field);
+    return typeof value === "string" ? value : "";
+  };
+  return { title: text("title"), type: text("type") };
 }
 
 /**
@@ -177,6 +194,13 @@ const remarkLintProse = lintRule(
         if (offset === undefined || end === undefined) return;
         for (const [from, to] of proseValues(source.slice(offset, end))) {
           check(offset + from, source.slice(offset + from, offset + to), true);
+        }
+        const { title, type } = titleAndType(source.slice(offset, end));
+        if (isTitleTooLong({ title, type })) {
+          file.message(
+            `The title is ${String(title.length)} characters. Keep it to ${String(TITLE_LIMIT)}, and put the detail in the description.`,
+            node,
+          );
         }
         return;
       }

@@ -1,5 +1,5 @@
 ---
-title: Set up navigation, widgets and advertisements
+title: Set up navigation, widgets and ads
 description: Change the board's navigation menu, place widgets, and show advertisements.
 type: explanation
 covers: []

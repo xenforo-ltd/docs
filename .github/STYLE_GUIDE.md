@@ -147,7 +147,7 @@ verified: ""
 
 | Field | What it holds |
 | --- | --- |
-| `title` | The page title, in sentence case, in the form its type's row in [Page types](#page-types) gives. It's the page's heading, so the body has no `#` heading. |
+| `title` | The page title, in sentence case, in the form its type's row in [Page types](#page-types) gives. It's the page's heading, so the body has no `#` heading. At most 40 characters, except on `reference` and `troubleshooting` pages; see [Titles](#titles). |
 | `description` | One sentence, under 160 characters, saying what the reader can do or learn here. It's shown in search results and link previews. Don't repeat the title. |
 | `type` | `tutorial`, `how-to`, `troubleshooting`, `explanation` or `reference`. |
 | `covers` | The inventory ids this page is the home for, copied from `data/inventory/2.3.json`, such as `option:XF:boardTitle`. Each id is covered by exactly one page. May be `[]`, for example on a landing page. |
@@ -160,6 +160,25 @@ issue.
 
 Add Docusaurus keys such as `slug`, `sidebar_label` or `sidebar_position` only
 when the page needs them, after `verified`.
+
+### Titles
+
+A title is also a sidebar entry and the text of every link to the page, so keep
+it short:
+
+- **Name the task, not the details.** "Add a control panel page", not "Add a
+  control panel page with an admin controller and navigation entry".
+- **Use XenForo's own term**, and explain it in the description and the opening
+  paragraph: "Discourage a member", not "Discourage a member by slowing down
+  the board for them".
+- **Don't list everything on the page.** "Moderate profile posts", not "Edit,
+  delete, restore or approve profile posts".
+
+`pnpm lint` fails on a title over 40 characters. `reference` and
+`troubleshooting` pages are exempt, because they're named after an interface
+label or a symptom, but keep those short too. When a title needs context that
+its folder already gives, keep the full title and set a shorter
+`sidebar_label`: "Cache settings in config.php" is "Cache" in the sidebar.
 
 ### The opening paragraph
 

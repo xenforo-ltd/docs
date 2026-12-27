@@ -1,5 +1,5 @@
 ---
-title: Import from another XenForo Resource Manager
+title: Import from another Resource Manager
 description: Merge categories, permissions, prefixes, fields, resources, ratings, reactions and tags from an XFRM 2.0 to 2.3 site.
 type: how-to
 covers:

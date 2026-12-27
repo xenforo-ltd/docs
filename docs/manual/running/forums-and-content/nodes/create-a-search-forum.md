@@ -1,5 +1,5 @@
 ---
-title: Create a forum that lists threads matching a search
+title: Create a search forum
 description: Add a node that lists threads matching search criteria, such as threads with a tag or prefix, as if they were in one forum.
 type: how-to
 covers:

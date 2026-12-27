@@ -1,5 +1,5 @@
 ---
-title: Software that XenForo Cloud updates for you
+title: Automatic updates on XenForo Cloud
 description: XenForo and official add-ons such as Media Gallery, Resource Manager and Enhanced Search are updated automatically and can't be uploaded by you.
 type: explanation
 covers:

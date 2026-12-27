@@ -1,5 +1,5 @@
 ---
-title: Write a Setup class with install, upgrade and uninstall steps
+title: Write a Setup class
 description: Use `AbstractSetup` and the step runner traits to split install, upgrade and uninstall work into numbered steps, and run a single step from the command line.
 type: how-to
 covers:

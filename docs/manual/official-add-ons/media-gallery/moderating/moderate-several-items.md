@@ -1,5 +1,5 @@
 ---
-title: Moderate several media items, albums or comments at once
+title: Moderate several gallery items at once
 description: Select several media items, albums or comments and approve, move, delete or change them in one action.
 type: how-to
 covers:

@@ -1,5 +1,5 @@
 ---
-title: Mark the solution in another member's question thread
+title: Mark a solution as a moderator
 description: Choose or remove the solution on any question thread.
 type: how-to
 covers:

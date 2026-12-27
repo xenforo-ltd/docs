@@ -1,5 +1,5 @@
 ---
-title: Schedule upgrades and maintenance for your Cloud site
+title: Schedule Cloud upgrades
 description: Choose a maintenance hour and when new versions are installed, or upgrade now.
 type: how-to
 covers:

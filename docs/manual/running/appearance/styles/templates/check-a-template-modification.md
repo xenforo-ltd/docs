@@ -1,5 +1,5 @@
 ---
-title: Check whether a template modification applied
+title: Check a template modification
 description: See the template modification log to find modifications that didn't match or caused errors.
 type: how-to
 covers:

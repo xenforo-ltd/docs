@@ -1,5 +1,5 @@
 ---
-title: Give a user group a banner and username style
+title: Style a user group's names and banners
 description: Show a banner under group members' names, style their usernames with CSS, and set which group's style wins with display styling priority.
 type: how-to
 covers:

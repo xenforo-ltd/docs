@@ -1,5 +1,5 @@
 ---
-title: Add a control panel page with an admin controller and navigation entry
+title: Add a control panel page
 description: Add an admin route, an admin controller that checks an admin permission, and an entry in the control panel navigation.
 type: how-to
 covers:

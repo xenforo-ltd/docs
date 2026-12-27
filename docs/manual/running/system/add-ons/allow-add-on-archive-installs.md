@@ -1,5 +1,5 @@
 ---
-title: Allow add-on installs from the control panel
+title: Allow add-on installs from archives
 description: Turn on archive uploads and make the needed directories writable.
 type: how-to
 covers:

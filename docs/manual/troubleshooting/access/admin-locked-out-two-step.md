@@ -1,5 +1,5 @@
 ---
-title: An administrator is locked out by two-step verification
+title: Two-step verification locks out an admin
 description: Turn two-step verification off temporarily to get back in.
 type: troubleshooting
 covers:

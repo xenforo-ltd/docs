@@ -1,5 +1,5 @@
 ---
-title: Set up spam checks for registrations and content
+title: Set up spam checks
 description: Turn on Stop Forum Spam, DNS blacklist and Project Honey Pot, Akismet, spam phrases and the registration timer to block spammers.
 type: how-to
 covers:

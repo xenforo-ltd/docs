@@ -1,5 +1,5 @@
 ---
-title: Configure similar thread suggestions and the widget
+title: Configure similar threads
 description: Turn on suggestions and the widget, set the number of results and the same-forum boost, and clear the caches.
 type: how-to
 covers:

@@ -1,5 +1,5 @@
 ---
-title: Installing an add-on from an archive fails
+title: An add-on archive won't install
 description: Archive installs are disabled, directories are not writable or the archive is invalid.
 type: troubleshooting
 covers:

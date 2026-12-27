@@ -1,5 +1,5 @@
 ---
-title: Protect your customer account with two-step verification
+title: Secure your customer account
 description: Turn on two-step verification and keep your backup codes.
 type: how-to
 covers:

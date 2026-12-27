@@ -232,3 +232,13 @@ test("checks a multi-line front matter value", async () => {
     );
   }
 });
+
+test("flags a title over 40 characters, except on exempt types", async () => {
+  const at40 = "a".repeat(40);
+  /** @param {string} title @param {string} type */
+  const page = (title, type) => `---\ntitle: ${title}\ntype: ${type}\n---\n`;
+  assert.deepEqual(await lint(page(at40, "how-to")), []);
+  assert.equal((await lint(page(`${at40}a`, "how-to"))).length, 1);
+  assert.deepEqual(await lint(page(`${at40}a`, "troubleshooting")), []);
+  assert.deepEqual(await lint(page(`${at40}a`, "reference")), []);
+});

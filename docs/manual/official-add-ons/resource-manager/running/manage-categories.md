@@ -1,5 +1,5 @@
 ---
-title: Sort, edit and delete resource categories
+title: Manage resource categories
 description: Reorder the tree, change a category or delete it.
 type: how-to
 covers:

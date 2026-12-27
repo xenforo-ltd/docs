@@ -1,5 +1,5 @@
 ---
-title: Create and change content with built-in services
+title: Create content with built-in services
 description: Create or change threads, posts and other content from code with XenForo's own services and their validation.
 type: how-to
 covers:

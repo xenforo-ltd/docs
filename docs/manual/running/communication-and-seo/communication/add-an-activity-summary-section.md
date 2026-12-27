@@ -1,5 +1,5 @@
 ---
-title: Add a section to the activity summary email
+title: Add an activity summary section
 description: Add, edit, reorder or turn off a section (such as latest threads) in the activity summary email.
 type: how-to
 covers:

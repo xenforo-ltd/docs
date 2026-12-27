@@ -8,6 +8,7 @@ covers:
   - config:XF:maximageresizequality
   - config:XF:unassociatedattachmentlimit
 replaces: []
+sidebar_label: Images and uploads
 sidebar_position: 9
 ---
 

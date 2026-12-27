@@ -1,5 +1,5 @@
 ---
-title: Ship a phrase with your add-on
+title: Ship a phrase
 description: Add phrases for an add-on's text and use them from PHP with `\XF::phrase()` and from templates with `phrase()`.
 type: how-to
 covers:

@@ -1,5 +1,5 @@
 ---
-title: Ship a template with your add-on
+title: Ship a template
 description: Add a public, admin or email template to an add-on and render it from a controller reply or include it from another template.
 type: how-to
 covers:

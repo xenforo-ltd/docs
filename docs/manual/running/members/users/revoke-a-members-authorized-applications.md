@@ -1,5 +1,5 @@
 ---
-title: Revoke a member's authorized applications
+title: Revoke a member's applications
 description: See the OAuth2 applications and connected accounts linked to a user, and revoke an application's access.
 type: how-to
 covers:

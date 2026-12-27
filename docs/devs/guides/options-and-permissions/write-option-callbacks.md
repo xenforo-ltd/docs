@@ -1,5 +1,5 @@
 ---
-title: Write option render and validation callbacks
+title: Write option callbacks
 description: Render an option with a custom template or callback and validate submitted values with a validation callback, using `AbstractOption`.
 type: how-to
 covers:

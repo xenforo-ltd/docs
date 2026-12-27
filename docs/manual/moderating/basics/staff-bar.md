@@ -1,5 +1,5 @@
 ---
-title: Watch the staff bar for waiting reports and approvals
+title: Use the staff bar
 description: The staff bar badges show how many reports (assigned/total) and unapproved items are waiting.
 type: how-to
 covers:

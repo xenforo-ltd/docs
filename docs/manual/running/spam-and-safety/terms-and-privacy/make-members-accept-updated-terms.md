@@ -1,5 +1,5 @@
 ---
-title: Make members accept updated terms and rules
+title: Require acceptance of new terms
 description: Require every member to accept the terms and rules again before they can keep using the forum.
 type: how-to
 covers:

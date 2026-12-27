@@ -11,6 +11,7 @@ covers:
   - config:XF:fullunicode
   - config:XF:searchinnodb
 replaces: []
+sidebar_label: Database
 sidebar_position: 3
 ---
 

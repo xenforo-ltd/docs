@@ -1,5 +1,5 @@
 ---
-title: Make a member a moderator of every forum
+title: Add a super moderator
 description: Make a user a moderator of all content on the forum, with chosen moderator permissions.
 type: how-to
 covers:

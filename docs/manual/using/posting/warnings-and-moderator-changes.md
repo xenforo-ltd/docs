@@ -1,5 +1,5 @@
 ---
-title: Warnings and moderator changes to your content
+title: Moderator changes to your content
 description: Read the alerts and warnings you get when staff warn you or edit, move, merge or delete your content.
 type: explanation
 covers:

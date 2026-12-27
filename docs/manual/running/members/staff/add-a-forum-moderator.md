@@ -1,5 +1,5 @@
 ---
-title: Make a member a moderator of one forum
+title: Add a forum moderator
 description: Make a user a moderator of one forum or other content only, with chosen moderator permissions.
 type: how-to
 covers:

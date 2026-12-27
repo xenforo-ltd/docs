@@ -1,5 +1,5 @@
 ---
-title: Add a public page with a controller and route
+title: Add a public page
 description: Add a public route that maps a URL prefix to a controller, and write the controller actions that return replies.
 type: how-to
 covers:

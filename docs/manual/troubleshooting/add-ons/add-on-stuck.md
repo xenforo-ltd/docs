@@ -1,5 +1,5 @@
 ---
-title: An add-on is stuck part-way through an action
+title: An add-on is stuck part-way
 description: An install, upgrade or uninstall did not finish.
 type: troubleshooting
 covers:

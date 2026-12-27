@@ -1,5 +1,5 @@
 ---
-title: Change or remove a member's avatar or profile banner
+title: Change a member's avatar or banner
 description: Upload, change or delete the avatar or profile banner of a user.
 type: how-to
 covers:

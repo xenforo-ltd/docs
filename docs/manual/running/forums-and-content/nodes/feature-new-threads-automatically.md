@@ -1,5 +1,5 @@
 ---
-title: Feature new threads in a forum automatically
+title: Feature new threads automatically
 description: Make every new thread in a forum featured content as soon as it's posted.
 type: how-to
 covers:

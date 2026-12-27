@@ -1,5 +1,5 @@
 ---
-title: Warn for and handle reports of gallery content
+title: Handle reported gallery content
 description: Warn members for media, albums or comments and handle reports about them.
 type: how-to
 covers:

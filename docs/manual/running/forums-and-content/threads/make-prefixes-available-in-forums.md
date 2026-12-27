@@ -1,5 +1,5 @@
 ---
-title: Make prefixes available in several forums at once
+title: Add prefixes to several forums
 description: Use quick set to choose the forums several prefixes (or prompts) can be used in.
 type: how-to
 covers:

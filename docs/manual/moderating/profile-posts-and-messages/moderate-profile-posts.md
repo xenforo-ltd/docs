@@ -1,5 +1,5 @@
 ---
-title: Edit, delete, restore or approve profile posts and comments
+title: Moderate profile posts
 description: Act on a single profile post or profile post comment.
 type: how-to
 covers:

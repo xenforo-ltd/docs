@@ -1,5 +1,5 @@
 ---
-title: Create and browse folders in the file manager
+title: Organize files into folders
 description: Create folders, up to a limit on nesting and name length, and move between them.
 type: how-to
 covers:

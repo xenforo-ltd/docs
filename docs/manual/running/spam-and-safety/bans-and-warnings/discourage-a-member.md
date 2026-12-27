@@ -1,5 +1,5 @@
 ---
-title: Discourage a member by slowing down the board for them
+title: Discourage a member
 description: Turn on discouragement for one user account so the forum becomes slow and unreliable for them.
 type: how-to
 covers:

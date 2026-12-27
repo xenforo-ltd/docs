@@ -1,5 +1,5 @@
 ---
-title: Set up gallery permissions for user groups
+title: Set up gallery permissions
 description: Decide who can view, upload, create albums, comment, rate and add notes, and review the defaults after installing.
 type: how-to
 covers:

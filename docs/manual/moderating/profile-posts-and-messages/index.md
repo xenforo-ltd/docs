@@ -1,5 +1,5 @@
 ---
-title: Profile post and direct message moderation
+title: Profile post and message moderation
 description: Moderate profile posts, their comments and reported direct messages.
 type: explanation
 covers: []

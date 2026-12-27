@@ -1,5 +1,5 @@
 ---
-title: Change your admin control panel language and style variation
+title: Change your control panel preferences
 description: Pick the language and the light or dark style variation you see in the admin control panel, without changing the forum for anyone else.
 type: how-to
 covers:

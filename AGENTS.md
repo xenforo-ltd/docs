@@ -53,8 +53,10 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
     replaces and its writing batch. The curated pages in it are edited by
     hand; `node scripts/plan-reference-pages.mjs` plans the reference pages
     and the generated items again, and fills `replaces`. It fails when two
-    pages share a title (ignoring case and a trailing "s") or a reference
-    page covers more than 60 items.
+    pages share a title (ignoring case and a trailing "s"), a title is over
+    40 characters (`reference` and `troubleshooting` pages are exempt) or a
+    reference page covers more than 60 items. An optional `sidebarLabel`
+    becomes the page's `sidebar_label`.
   - `data/old-url-map.json`: the page that replaces each old URL, edited by
     hand. An old URL that a page is served at needs no entry: it goes in
     that page's `replaces` without one.

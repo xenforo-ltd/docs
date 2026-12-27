@@ -1,5 +1,5 @@
 ---
-title: Control search engine indexing for a forum
+title: Control indexing of a forum
 description: Choose whether search engines may index all threads in a forum, none, or only threads that meet criteria.
 type: how-to
 covers:

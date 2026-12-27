@@ -1,5 +1,5 @@
 ---
-title: Add a rebuild job to the Rebuild caches page
+title: Add a rebuild job
 description: Write a rebuild job based on `AbstractRebuildJob` and list it on the control panel's Rebuild caches page.
 type: how-to
 covers:

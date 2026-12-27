@@ -1,5 +1,5 @@
 ---
-title: Pages return "not found" after turning on friendly URLs
+title: Friendly URLs return "not found"
 description: The web server rewrite rules are missing or wrong.
 type: troubleshooting
 covers:

@@ -1,5 +1,5 @@
 ---
-title: Deleted, unapproved and private gallery content
+title: Hidden gallery content
 description: What gallery moderators can see that others cannot.
 type: explanation
 covers:

@@ -1,5 +1,5 @@
 ---
-title: Development output and the _output folder
+title: Development output
 description: How development mode writes an add-on's phrases, templates, options and routes to files in _output, and imports them back.
 type: explanation
 covers:

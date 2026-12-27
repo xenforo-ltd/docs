@@ -1,5 +1,5 @@
 ---
-title: Outgoing request and proxy settings in config.php
+title: Outgoing request settings in config.php
 description: The config.php settings for sending outgoing requests through a proxy, checking SSL certificates, and the image proxy URL.
 type: reference
 covers:
@@ -7,6 +7,7 @@ covers:
   - config:XF:http-sslverify
   - config:XF:proxyurlformat
 replaces: []
+sidebar_label: Outgoing requests
 sidebar_position: 8
 ---
 

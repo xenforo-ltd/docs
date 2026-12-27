@@ -1,5 +1,5 @@
 ---
-title: Create resource prefixes and prefix groups
+title: Create resource prefixes
 description: Add labels, group them, assign them to categories and require one if wanted.
 type: how-to
 covers:

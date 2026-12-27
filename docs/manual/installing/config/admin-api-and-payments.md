@@ -1,5 +1,5 @@
 ---
-title: Admin control panel, API and payment settings in config.php
+title: Admin, API and payment settings in config.php
 description: The config.php settings for the admin control panel's color, admin log length, the REST API and test payments.
 type: reference
 covers:
@@ -11,6 +11,7 @@ covers:
   - acp-navigation:XF:apiKeys
   - acp-navigation:XF:paymentProfiles
 replaces: []
+sidebar_label: Admin, API and payments
 sidebar_position: 12
 ---
 

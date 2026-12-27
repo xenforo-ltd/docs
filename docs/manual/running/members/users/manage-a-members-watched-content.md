@@ -1,5 +1,5 @@
 ---
-title: Manage a member's watched threads and forums
+title: Manage a member's watched content
 description: Turn off email notifications for, or stop watching, all of a user's watched threads or forums.
 type: how-to
 covers:

@@ -1,5 +1,5 @@
 ---
-title: Convert reactions to votes in a suggestion forum
+title: Convert reactions to votes
 description: Turn the existing reactions on threads in a suggestion forum into votes.
 type: how-to
 covers:

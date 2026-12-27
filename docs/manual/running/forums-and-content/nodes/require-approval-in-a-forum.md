@@ -1,5 +1,5 @@
 ---
-title: Require approval for new threads or replies in a forum
+title: Require approval for posts in a forum
 description: Make new threads or replies in a forum wait in the approval queue until a moderator approves them.
 type: how-to
 covers:

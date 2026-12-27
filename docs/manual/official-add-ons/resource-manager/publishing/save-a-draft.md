@@ -1,5 +1,5 @@
 ---
-title: Save and preview a resource or update draft
+title: Save a resource draft
 description: Keep unfinished resource text and check how it looks before posting.
 type: how-to
 covers:

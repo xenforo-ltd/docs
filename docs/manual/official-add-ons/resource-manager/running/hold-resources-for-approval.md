@@ -1,5 +1,5 @@
 ---
-title: Hold new resources or updates for approval
+title: Hold resources for approval
 description: Make a category queue new resources or updates for moderation.
 type: how-to
 covers:

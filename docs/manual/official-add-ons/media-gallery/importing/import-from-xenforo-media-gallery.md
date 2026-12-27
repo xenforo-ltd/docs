@@ -1,5 +1,5 @@
 ---
-title: Import from another XenForo Media Gallery
+title: Import from another Media Gallery
 description: Merge the gallery from a XenForo Media Gallery 2.0 to 2.3 site, including categories, permissions, albums, media, ratings, comments and tags.
 type: how-to
 covers:

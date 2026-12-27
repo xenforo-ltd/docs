@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 
 import { normalizeUrl } from "./list-site-urls.mjs";
+import { isTitleTooLong, TITLE_LIMIT } from "./title-limit.mjs";
 
 /**
  * @typedef {object} Item
@@ -28,6 +29,7 @@ import { normalizeUrl } from "./list-site-urls.mjs";
  * @property {string} path
  * @property {string} [url]
  * @property {string} title
+ * @property {string} [sidebarLabel] A shorter title for the sidebar.
  * @property {string} [description]
  * @property {string} type
  * @property {string} section
@@ -1452,6 +1454,7 @@ export function planPages({ pages, inventory, data, oldUrlMap, oldUrls = [] }) {
       compareOrder(a.order, b.order) ||
       a.title.localeCompare(b.title),
   );
+  /** @type {Page[]} */
   const reference = drafts.map((draft) => ({
     path: draft.path,
     title: draft.title,
@@ -1469,6 +1472,7 @@ export function planPages({ pages, inventory, data, oldUrlMap, oldUrls = [] }) {
     path: page.path,
     url: pageUrl(page.path),
     title: page.title,
+    ...(page.sidebarLabel ? { sidebarLabel: page.sidebarLabel } : {}),
     description: page.description ?? "",
     type: page.type,
     section: page.section,
@@ -1579,6 +1583,11 @@ export function checkPlan({ pages, inventory, oldUrls, oldUrlMap }) {
         problems.push(`${where}: same title as ${sameTitle}`);
       }
       titles.set(key, page.path);
+      if (isTitleTooLong(page)) {
+        problems.push(
+          `${where}: title is over ${String(TITLE_LIMIT)} characters`,
+        );
+      }
     }
     if (page.type === "reference" && page.covers.length > SPLIT_LIMIT) {
       problems.push(

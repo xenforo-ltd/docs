@@ -1,5 +1,5 @@
 ---
-title: Set up resource permissions for user groups
+title: Set up resource permissions
 description: Decide who can view, download, post, review and react, and review the defaults after installing.
 type: how-to
 covers:

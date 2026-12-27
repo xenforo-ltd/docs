@@ -1,5 +1,5 @@
 ---
-title: How XenForo Cloud changes the admin control panel
+title: The control panel on XenForo Cloud
 description: What XenForo Cloud manages for you, which settings are hidden and which extra pages appear under XenForo Cloud.
 type: explanation
 covers:

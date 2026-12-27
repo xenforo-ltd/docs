@@ -1,5 +1,5 @@
 ---
-title: Add an activity summary section
+title: Ship an activity summary section
 description: Add a section to the activity summary email with an activity summary definition and a section class.
 type: how-to
 covers:

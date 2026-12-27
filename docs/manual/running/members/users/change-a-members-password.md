@@ -1,5 +1,5 @@
 ---
-title: Change a member's password or make them reset it
+title: Change a member's password
 description: Set a new password for a user, or lock the account until they change or reset their password.
 type: how-to
 covers:

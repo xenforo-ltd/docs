@@ -1,5 +1,5 @@
 ---
-title: Emoji can't be saved or Unicode settings don't match
+title: Emoji can't be saved
 description: fullUnicode is on but the database was not converted.
 type: troubleshooting
 covers:

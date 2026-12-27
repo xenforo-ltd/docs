@@ -1,5 +1,5 @@
 ---
-title: Customize the look, language and navigation
+title: Customize your board's appearance
 description: Change how the board looks with styles and templates, translate it with languages and phrases, and set up navigation and widgets.
 type: explanation
 covers: []

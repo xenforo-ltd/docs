@@ -1,5 +1,5 @@
 ---
-title: Edit without showing a "last edited" note
+title: Edit a post silently
 description: Edit silently, and optionally clear the existing edit notice.
 type: how-to
 covers:

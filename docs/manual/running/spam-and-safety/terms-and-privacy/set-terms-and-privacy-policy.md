@@ -1,5 +1,5 @@
 ---
-title: Set the terms and rules and privacy policy
+title: Set the terms and privacy policy
 description: Change the text of the built-in terms and rules and privacy policy pages, or point them at your own URLs.
 type: how-to
 covers:

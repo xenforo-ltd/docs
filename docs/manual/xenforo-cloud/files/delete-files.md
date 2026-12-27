@@ -1,5 +1,5 @@
 ---
-title: Delete files and folders in the file manager
+title: Delete files and folders
 description: Permanently delete a file, or a folder and everything in it.
 type: how-to
 covers:

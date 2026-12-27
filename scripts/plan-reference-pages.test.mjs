@@ -642,6 +642,25 @@ describe("checkPlan", () => {
     );
   });
 
+  it("finds titles over 40 characters, except on exempt types", () => {
+    const title = "a".repeat(41);
+    const problems = checkPlan({
+      pages: [
+        index,
+        page("docs/manual/a.md", { title, type: "how-to" }),
+        page("docs/manual/b.md", { title: `b${title}`, type: "reference" }),
+      ],
+      inventory: [],
+      oldUrls: [],
+      oldUrlMap: {},
+    });
+
+    assert.deepEqual(
+      problems.filter((problem) => problem.includes("title")),
+      ["docs/manual/a.md: title is over 40 characters"],
+    );
+  });
+
   it("treats titles that differ only by a trailing s as the same", () => {
     const problems = checkPlan({
       pages: [

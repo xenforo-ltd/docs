@@ -1,5 +1,5 @@
 ---
-title: Let members log in with another XenForo board
+title: Set up login with another XenForo board
 description: Create the app at the other XenForo forum, then enter its credentials in the XenForo forum connected account provider.
 type: how-to
 covers:

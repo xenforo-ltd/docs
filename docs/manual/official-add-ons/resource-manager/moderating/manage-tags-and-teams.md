@@ -1,5 +1,5 @@
 ---
-title: Manage tags and team members on members' resources
+title: Manage resource tags and teams
 description: Edit tags or remove team members on another member's resource.
 type: how-to
 covers:

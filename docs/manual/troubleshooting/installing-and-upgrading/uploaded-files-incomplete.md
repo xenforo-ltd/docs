@@ -1,5 +1,5 @@
 ---
-title: The upgrader says the uploaded files are incomplete
+title: The upgrader says files are incomplete
 description: An upgrade step is newer than the files, so they need uploading again.
 type: troubleshooting
 covers:

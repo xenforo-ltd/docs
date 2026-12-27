@@ -8,6 +8,7 @@ covers:
   - config:XF:sendmailpath
   - config:XF:smtpkeepalivepingthreshold
 replaces: []
+sidebar_label: Email
 sidebar_position: 6
 ---
 

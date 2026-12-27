@@ -1,5 +1,5 @@
 ---
-title: Optimize attachment, avatar and banner images
+title: Optimize uploaded images
 description: Convert existing attachments, avatars and profile banners to the optimized image format, and rebuild attachment thumbnails.
 type: how-to
 covers:

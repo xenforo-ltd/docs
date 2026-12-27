@@ -1,5 +1,5 @@
 ---
-title: Add-on, upgrade and command line settings in config.php
+title: Add-on and upgrade settings in config.php
 description: The config.php settings for installing add-ons from archives, one-click upgrades, disabling add-ons and the command line user.
 type: reference
 covers:
@@ -9,6 +9,7 @@ covers:
   - config:XF:checkversion
   - config:XF:forcecliuser
 replaces: []
+sidebar_label: Add-ons and upgrades
 sidebar_position: 10
 ---
 

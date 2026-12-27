@@ -1,5 +1,5 @@
 ---
-title: Redirect when vBulletin lived at a different address
+title: Redirect from an old vBulletin address
 description: Copy the supplied index.php and htaccess file to the old vBulletin folder and point them at XenForo.
 type: how-to
 covers:

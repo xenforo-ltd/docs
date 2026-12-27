@@ -1,5 +1,5 @@
 ---
-title: File and directory settings in config.php
+title: File settings in config.php
 description: The config.php settings for where XenForo keeps data, internal data, code cache and temporary files, and their URLs.
 type: reference
 covers:
@@ -15,6 +15,7 @@ covers:
   - config:XF:serviceworkerpath
   - acp-navigation:XF:pwa
 replaces: []
+sidebar_label: Files
 sidebar_position: 5
 ---
 

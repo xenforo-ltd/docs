@@ -1,5 +1,5 @@
 ---
-title: Delete or publicly annotate warned content
+title: Delete or annotate warned content
 description: While warning, delete the content or post a public warning notice on it.
 type: how-to
 covers:

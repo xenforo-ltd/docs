@@ -1,5 +1,5 @@
 ---
-title: Support actions by guests before registration
+title: Support actions before registration
 description: Let a guest start an action, such as posting, that completes after they register, with a pre-registration action handler.
 type: how-to
 covers:

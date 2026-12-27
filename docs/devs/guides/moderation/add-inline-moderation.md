@@ -1,5 +1,5 @@
 ---
-title: Add inline moderation and inline moderation actions
+title: Add inline moderation
 description: Let moderators select several items of an add-on's content and act on them together, with an inline moderation handler and actions.
 type: how-to
 covers:

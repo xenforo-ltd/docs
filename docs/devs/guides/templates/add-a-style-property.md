@@ -1,5 +1,5 @@
 ---
-title: Add a style property and style property group
+title: Ship a style property
 description: Add style properties and a group so style designers can customize an add-on's appearance from the style properties page.
 type: how-to
 covers:

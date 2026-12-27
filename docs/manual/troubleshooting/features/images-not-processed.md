@@ -1,5 +1,5 @@
 ---
-title: Images, avatars or thumbnails can't be processed
+title: Images can't be processed
 description: An image is rejected or thumbnails are missing.
 type: troubleshooting
 covers:
