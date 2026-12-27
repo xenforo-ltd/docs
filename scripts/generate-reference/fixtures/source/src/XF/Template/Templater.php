@@ -30,7 +30,7 @@ class Templater
 	 *
 	 * @return string
 	 */
-	public function fnDate($templater, &$escape, $date)
+	public function fnDate($templater, &$escape, $date, $format = null)
 	{
 		return $date;
 	}
@@ -40,7 +40,7 @@ class Templater
 		return empty($value);
 	}
 
-	public function filterRaw($templater, $value, &$escape)
+	public function filterRaw($templater, $value, &$escape, ...$args)
 	{
 		return $value;
 	}

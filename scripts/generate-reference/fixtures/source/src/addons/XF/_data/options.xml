@@ -19,6 +19,14 @@
   </option>
   <option option_id="pageLimit" edit_format="spinbox" data_type="unsigned_integer" advanced="1">
     <default_value>20</default_value>
+    <edit_format_params>min=1
+units={{ phrase('days') }}</edit_format_params>
     <relation group_id="basicBoard" display_order="60"/>
+  </option>
+  <option option_id="visitorCount" edit_format="radio" data_type="string" advanced="0">
+    <default_value>all</default_value>
+    <edit_format_params>all={{ phrase('show_all...') }}
+none=Nothing</edit_format_params>
+    <relation group_id="basicBoard" display_order="70"/>
   </option>
 </options>

@@ -231,13 +231,12 @@ const FIXED =
     "docs/manual/reference/bb-codes.md": {
       title: "Built-in BB codes",
       description:
-        "The BB codes XenForo includes, with what each one does and how to write it.",
+        "The BB codes XenForo includes, with what each one does and an example.",
       order: 4,
     },
     "docs/manual/reference/cron-entries.md": {
       title: "Cron entries",
-      description:
-        "The cron entries XenForo includes, with what each one does and when it runs.",
+      description: "The cron entries XenForo includes, and when each one runs.",
       order: 5,
     },
     "docs/manual/reference/widgets.md": {
@@ -254,12 +253,14 @@ const FIXED =
     },
     "docs/manual/reference/admin-control-panel-pages.md": {
       title: "Admin control panel pages",
-      description: "Admin control panel pages and what each one opens.",
+      description:
+        "The sections that group pages in the admin control panel's menu, and the pages in each one.",
       order: 20,
     },
     "docs/manual/reference/board-urls.md": {
       title: "Board URLs",
-      description: "The URLs of your board's pages and what each one shows.",
+      description:
+        "The URLs of your board's pages and of its admin control panel pages.",
       order: 21,
     },
     "docs/devs/reference/code-events.md": {
@@ -271,19 +272,18 @@ const FIXED =
     "docs/devs/reference/entity-column-types.md": {
       title: "Entity column types",
       description:
-        "The column types an entity structure can use, and the kind of value each one holds.",
+        "The column types an entity structure can use, with the value of each constant.",
       order: 3,
     },
     "docs/devs/reference/admin-control-panel-pages.md": {
       title: "Development pages in the admin control panel",
       description:
-        "The admin control panel pages for add-on development, such as code events, routes and class extensions.",
+        "The sections of the admin control panel's Development menu, and the pages in each one.",
       order: 20,
     },
     "docs/devs/reference/routes.md": {
       title: "Development routes",
-      description:
-        "The admin control panel routes of the development pages, and what each one opens.",
+      description: "The admin control panel routes of the development pages.",
       order: 21,
     },
   });
@@ -335,19 +335,19 @@ const TEMPLATE_PAGES =
       slug: "functions",
       title: "Template functions",
       description:
-        "The functions you can call in XenForo templates, with their arguments and what they return.",
+        "The functions you can call in XenForo templates, with their arguments.",
     },
     "template-filter": {
       slug: "filters",
       title: "Template filters",
       description:
-        "The filters you can apply to values in XenForo templates, and what each one does.",
+        "The filters you can apply to values in XenForo templates, with their arguments.",
     },
     "template-tag": {
       slug: "tags",
       title: "Template tags",
       description:
-        "The xf: tags you can use in XenForo templates, with their attributes and what they output.",
+        "The xf: tags you can use in XenForo templates, with the attributes each one requires.",
     },
   });
 
@@ -429,19 +429,18 @@ export const SPLITS = /** @type {Record<string, Split>} */ ({
         slug: "members-and-accounts",
         title: "Member and account URLs",
         description:
-          "The URLs of the board's account, login, profile and message pages, and what each one shows.",
+          "The URLs of the board's account, login, profile and message pages.",
       },
       {
         slug: "forums-and-content",
         title: "Forum and content URLs",
         description:
-          "The URLs of the board's forum, thread, search and other content pages, and what each one shows.",
+          "The URLs of the board's forum, thread, search and other content pages.",
       },
       {
         slug: "admin-control-panel",
         title: "Admin control panel URLs",
-        description:
-          "The URLs of admin control panel pages and what each one opens.",
+        description: "The URLs of admin control panel pages.",
       },
     ],
     groupOf: (id) => {
@@ -517,14 +516,14 @@ export const SPLITS = /** @type {Record<string, Split>} */ ({
     range: (from, to) => ({
       slug: `functions-${from}-to-${to}`,
       title: `Template functions ${from.toUpperCase()} to ${to.toUpperCase()}`,
-      description: `The template functions from ${from.toUpperCase()} to ${to.toUpperCase()}, with their arguments and what they return.`,
+      description: `The template functions from ${from.toUpperCase()} to ${to.toUpperCase()}, with their arguments.`,
     }),
   },
   "docs/manual/reference/templates/tags.md": {
     range: (from, to) => ({
       slug: `tags-${from}-to-${to}`,
       title: `Template tags ${from.toUpperCase()} to ${to.toUpperCase()}`,
-      description: `The xf: template tags from ${from.toUpperCase()} to ${to.toUpperCase()}, with their attributes and what they output.`,
+      description: `The xf: template tags from ${from.toUpperCase()} to ${to.toUpperCase()}, with the attributes each one requires.`,
     }),
   },
 });
@@ -1057,9 +1056,9 @@ function addOnDescription(name, kind) {
     case "criteria":
       return `The user and page criteria the ${name} add-on adds, and what each one matches.`;
     case "bb-code":
-      return `The BB codes the ${name} add-on adds, with what each one does and how to write it.`;
+      return `The BB codes the ${name} add-on adds, with what each one does and an example.`;
     case "cron":
-      return `The cron entries the ${name} add-on adds, with what each one does and when it runs.`;
+      return `The cron entries the ${name} add-on adds, and when each one runs.`;
     case "widget":
       return `The widget definitions the ${name} add-on adds, and what a widget of each kind shows.`;
     case "style-property":
@@ -1067,7 +1066,7 @@ function addOnDescription(name, kind) {
     case "template-function":
     case "template-filter":
     case "template-tag":
-      return `The template syntax the ${name} add-on adds, and what each part does.`;
+      return `The template syntax the ${name} add-on adds, with its arguments.`;
     case "cli":
       return `The command line commands the ${name} add-on adds, with their arguments and options.`;
     default:

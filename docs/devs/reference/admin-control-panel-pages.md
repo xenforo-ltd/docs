@@ -1,14 +1,36 @@
 ---
 title: Development pages in the admin control panel
-description: The admin control panel pages for add-on development, such as code events, routes and class extensions.
+description: The sections of the admin control panel's Development menu, and the pages in each one.
 type: reference
 covers:
   - acp-navigation:XF:devNavigation
   - acp-navigation:XF:devPermissions
   - acp-navigation:XF:executionManipulation
 replaces: []
+verified: ""
 sidebar_position: 5
 ---
 
-:::info[Being written]
-:::
+These sections are in the **Development** menu of the admin control panel, for add-on developers. XenForo shows that menu only when [development mode](../concepts/add-ons/development-mode.md) is on.
+
+<!-- generated:start -->
+
+<!-- Written by `pnpm generate:reference-pages`. Don't edit this part by hand. -->
+
+<!-- lint disable prose maximum-heading-length -->
+
+| Section | Pages in it |
+| --- | --- |
+| **Development > Execution manipulation** | [Class extensions](../guides/extending/extend-a-class.md), [Code event listeners](../guides/extending/listen-to-a-code-event.md), [Code events](../guides/extending/define-a-code-event.md), [Content types](../guides/content/register-a-content-type.md) |
+| **Development > Navigation** | [Admin navigation](../guides/controllers-and-routes/add-a-control-panel-page.md), [Routes](../guides/controllers-and-routes/add-a-public-page.md) |
+| **Development > Permissions** | [Administrator permissions](../guides/options-and-permissions/add-an-admin-permission.md), [API scopes](../guides/api-and-webhooks/add-an-api-scope.md), [Permission definitions](../guides/options-and-permissions/add-a-permission.md) |
+
+<!-- lint enable prose maximum-heading-length -->
+
+<!-- generated:end -->
+
+## Related
+
+- [Development mode](../concepts/add-ons/development-mode.md)
+- [Use the admin control panel](../../manual/running/system/admin-control-panel/index.md)
+- [Developer reference](./index.md)

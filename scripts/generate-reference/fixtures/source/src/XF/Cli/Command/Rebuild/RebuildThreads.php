@@ -4,6 +4,8 @@ namespace XF\Cli\Command\Rebuild;
 
 class RebuildThreads extends AbstractRebuildCommand
 {
+	protected $type = 'Thread';
+
 	protected function getRebuildName()
 	{
 		return 'threads';
@@ -11,7 +13,9 @@ class RebuildThreads extends AbstractRebuildCommand
 
 	protected function getRebuildDescription()
 	{
-		return 'Rebuilds thread counters.';
+		$typeLower = strtolower($this->type);
+
+		return "Rebuilds {$typeLower} counters. {$this->type} only.";
 	}
 
 	protected function configureOptions()

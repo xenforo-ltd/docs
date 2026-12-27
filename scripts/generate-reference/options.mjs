@@ -28,6 +28,40 @@ function typedDefault(raw, dataType) {
   return raw;
 }
 
+const PHRASE = /\{\{\s*phrase\('([^']+)'\)\s*\}\}/g;
+
+/** Edit formats whose parameters are the choices on offer. */
+const CHOICE_FORMATS = new Set(["radio", "select", "checkbox"]);
+
+/** Edit formats whose parameters set up a number or text box. */
+const BOX_FORMATS = new Set(["spinbox", "textbox", "onofftextbox"]);
+
+/**
+ * The `name=value` lines of an option's edit format parameters, with the
+ * phrases in them looked up.
+ *
+ * @param {string} params
+ * @param {import("./phrases.mjs").Lookup} lookup
+ * @returns {[string, string][]}
+ */
+function formatParams(params, lookup) {
+  return params
+    .split(/\r?\n/)
+    .filter((line) => line.includes("="))
+    .map((line) => {
+      const at = line.indexOf("=");
+      return [
+        line.slice(0, at).trim(),
+        line
+          .slice(at + 1)
+          .trim()
+          .replace(PHRASE, (_match, /** @type {string} */ name) =>
+            lookup.title(name, name),
+          ),
+      ];
+    });
+}
+
 /** @type {import("./index.mjs").Extract} */
 export function extract(source, addOns, lookup) {
   return addOns.flatMap((addOn) =>
@@ -41,13 +75,28 @@ export function extract(source, addOns, lookup) {
           row.relation
         ) ?? [];
 
+      const editFormat = text(row.edit_format);
+      const params = formatParams(text(row.edit_format_params), lookup);
+
       return {
         addOn,
         nativeId,
         title: lookup.title(`option.${nativeId}`, nativeId),
         description: lookup.optional(`option_explain.${nativeId}`),
         groups: relations.map((relation) => text(relation.group_id)).sort(),
-        editFormat: text(row.edit_format),
+        displayOrder: Object.fromEntries(
+          relations.map((relation) => [
+            text(relation.group_id),
+            Number(text(relation.display_order)),
+          ]),
+        ),
+        // Hidden until the administrator shows advanced options
+        advanced: text(row.advanced) === "1",
+        editFormat,
+        params: BOX_FORMATS.has(editFormat) ? Object.fromEntries(params) : {},
+        choices: CHOICE_FORMATS.has(editFormat)
+          ? params.map(([value, label]) => ({ value, label }))
+          : [],
         dataType,
         default: raw === null ? null : typedDefault(raw, dataType),
         defaultRaw: raw,
@@ -66,5 +115,14 @@ export function groupTitles(source, addOns, lookup) {
         lookup.title(`option_group.${id}`, id),
       ]);
     }),
+  );
+}
+
+/** @type {import("./index.mjs").DebugOnlyGroups} */
+export function debugOnlyGroups(source, addOns) {
+  return addOns.flatMap((addOn) =>
+    readRows(source, addOn, "option_groups", "group")
+      .filter((row) => text(row.debug_only) === "1")
+      .map((row) => text(row.group_id)),
   );
 }

@@ -94,7 +94,11 @@ describe("options", () => {
         "The title of your board. This will be displayed at the top of pages and used in emails.",
       newSince2314: false,
       groups: ["basicBoard", "pwa"],
+      displayOrder: { basicBoard: 10, pwa: 10 },
+      advanced: false,
       editFormat: "textbox",
+      params: {},
+      choices: [],
       dataType: "string",
       default: "XenForo",
       defaultRaw: "XenForo",
@@ -127,6 +131,21 @@ describe("options", () => {
     assert.equal(serialized.default, null);
     assert.equal(item(file, "option:XF:boardUrlCanonical").default, false);
     assert.equal(item(file, "option:XF:pageLimit").default, 20);
+  });
+
+  it("reads what a reader can enter or choose", () => {
+    const file = build(options);
+    const limit = item(file, "option:XF:pageLimit");
+    assert.deepEqual(limit.params, { min: "1", units: "Days" });
+    assert.equal(limit.advanced, true);
+    assert.deepEqual(item(file, "option:XF:visitorCount").choices, [
+      { value: "all", label: "Show all..." },
+      { value: "none", label: "Nothing" },
+    ]);
+  });
+
+  it("lists the groups shown only in debug mode", () => {
+    assert.deepEqual(build(options).debugOnlyGroups, ["debug"]);
   });
 
   it("never reads an add-on that is out of scope", () => {
@@ -209,6 +228,12 @@ describe("other kinds", () => {
       item(build(cron), "cron:XF:cleanUpDaily").title,
       "Daily clean up",
     );
+    assert.deepEqual(item(build(cron), "cron:XF:cleanUpDaily").runRules, {
+      day_type: "dom",
+      dom: [-1],
+      hours: [3],
+      minutes: [0],
+    });
     assert.equal(
       item(build(widgets), "widget:XF:birthdays").description,
       "A block of avatars of users whose birthday is today.",
@@ -224,7 +249,11 @@ describe("other kinds", () => {
   it("reads core and add-on BB codes", () => {
     const file = build(bbCodes);
     assert.equal(item(file, "bb-code:XF:quote").title, "[QUOTE=name]");
-    assert.equal(item(file, "bb-code:XF:b").title, "b");
+    assert.equal(
+      item(file, "bb-code:XF:b").title,
+      "[B], [I] - Bold and italics",
+    );
+    assert.equal(item(file, "bb-code:XF:b").example, "This is [B]bold[/B].");
     assert.equal(item(file, "bb-code:XFMG:gallery").title, "Gallery");
     assert.deepEqual(file.missingPhrases, []);
   });
@@ -251,6 +280,10 @@ describe("other kinds", () => {
       build(routes).items.map((route) => route.id),
       ["route:XF:admin:activity-summary/definitions", "route:XF:public:forums"],
     );
+    assert.equal(
+      item(build(routes), "route:XF:public:forums").format,
+      ":int<node_id,title>/",
+    );
   });
 });
 
@@ -270,6 +303,8 @@ describe("template syntax", () => {
     const date = item(file, "template-function:XF:date");
     assert.equal(date.method, "XF\\Template\\Templater::fnDate");
     assert.equal(date.description, "Formats a date.");
+    assert.deepEqual(date.arguments, ["$date", "$format = null"]);
+    assert.equal(item(file, "template-function:XF:phrase").arguments, null);
     assert.equal(
       item(file, "template-function:XF:anon_referer").description,
       "@deprecated use a rel attribute instead",
@@ -299,6 +334,9 @@ describe("template syntax", () => {
       item(file, "template-filter:XF:raw").method,
       "XF\\Template\\Templater::filterRaw",
     );
+    assert.deepEqual(item(file, "template-filter:XF:raw").arguments, [
+      "...$args",
+    ]);
   });
 
   it("reads tags and their classes", () => {
@@ -310,6 +348,9 @@ describe("template syntax", () => {
     const tag = item(file, "template-tag:XF:checkbox");
     assert.equal(tag.title, "xf:checkbox");
     assert.equal(tag.class, "XF\\Template\\Compiler\\Tag\\CheckBoxRow");
+    // Not `label`, which is needed only in one case
+    assert.deepEqual(tag.requiredAttributes, ["name", "value"]);
+    assert.equal(tag.empty, true);
   });
 });
 
@@ -371,6 +412,10 @@ describe("cli", () => {
     assert.equal(
       item(file, "cli:XF:xf-dev:export-phrases").description,
       "Exports phrases to development files",
+    );
+    assert.equal(
+      item(file, "cli:XF:xf-rebuild:threads").description,
+      "Rebuilds thread counters. Thread only.",
     );
     assert.deepEqual(optionNames(item(file, "cli:XF:xf-rebuild:threads")), [
       "--batch",

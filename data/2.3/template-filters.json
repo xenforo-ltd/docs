@@ -8,7 +8,10 @@
       "title": "censor",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterCensor"
+      "method": "XF\\Template\\Templater::filterCensor",
+      "arguments": [
+        "$censorChar = null"
+      ]
     },
     {
       "id": "template-filter:XF:count",
@@ -17,7 +20,8 @@
       "title": "count",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterCount"
+      "method": "XF\\Template\\Templater::filterCount",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:currency",
@@ -26,7 +30,12 @@
       "title": "currency",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterCurrency"
+      "method": "XF\\Template\\Templater::filterCurrency",
+      "arguments": [
+        "$code = ''",
+        "$format = null",
+        "$showZero = true"
+      ]
     },
     {
       "id": "template-filter:XF:de_camel",
@@ -35,7 +44,10 @@
       "title": "de_camel",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterDeCamel"
+      "method": "XF\\Template\\Templater::filterDeCamel",
+      "arguments": [
+        "$glue = ' '"
+      ]
     },
     {
       "id": "template-filter:XF:default",
@@ -44,7 +56,10 @@
       "title": "default",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterDefault"
+      "method": "XF\\Template\\Templater::filterDefault",
+      "arguments": [
+        "$defaultValue"
+      ]
     },
     {
       "id": "template-filter:XF:email_display",
@@ -53,7 +68,8 @@
       "title": "email_display",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterEmailDisplay"
+      "method": "XF\\Template\\Templater::filterEmailDisplay",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:email_mask",
@@ -62,7 +78,8 @@
       "title": "email_mask",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterEmailMask"
+      "method": "XF\\Template\\Templater::filterEmailMask",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:emoji",
@@ -71,7 +88,8 @@
       "title": "emoji",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterEmoji"
+      "method": "XF\\Template\\Templater::filterEmoji",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:escape",
@@ -80,7 +98,10 @@
       "title": "escape",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterEscape"
+      "method": "XF\\Template\\Templater::filterEscape",
+      "arguments": [
+        "$type = true"
+      ]
     },
     {
       "id": "template-filter:XF:file_size",
@@ -89,7 +110,8 @@
       "title": "file_size",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterFileSize"
+      "method": "XF\\Template\\Templater::filterFileSize",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:first",
@@ -98,7 +120,8 @@
       "title": "first",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterFirst"
+      "method": "XF\\Template\\Templater::filterFirst",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:for_attr",
@@ -107,7 +130,8 @@
       "title": "for_attr",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterForAttr"
+      "method": "XF\\Template\\Templater::filterForAttr",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:format",
@@ -116,7 +140,10 @@
       "title": "format",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterFormat"
+      "method": "XF\\Template\\Templater::filterFormat",
+      "arguments": [
+        "...$args"
+      ]
     },
     {
       "id": "template-filter:XF:hex",
@@ -125,7 +152,8 @@
       "title": "hex",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterHex"
+      "method": "XF\\Template\\Templater::filterHex",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:host",
@@ -134,7 +162,8 @@
       "title": "host",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterHost"
+      "method": "XF\\Template\\Templater::filterHost",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:htmlspecialchars",
@@ -143,7 +172,8 @@
       "title": "htmlspecialchars",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterHtmlspecialchars"
+      "method": "XF\\Template\\Templater::filterHtmlspecialchars",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:ip",
@@ -152,7 +182,8 @@
       "title": "ip",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterIp"
+      "method": "XF\\Template\\Templater::filterIp",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:join",
@@ -161,7 +192,10 @@
       "title": "join",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterJoin"
+      "method": "XF\\Template\\Templater::filterJoin",
+      "arguments": [
+        "$join = ','"
+      ]
     },
     {
       "id": "template-filter:XF:json",
@@ -170,7 +204,10 @@
       "title": "json",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterJson"
+      "method": "XF\\Template\\Templater::filterJson",
+      "arguments": [
+        "$prettyPrint = false"
+      ]
     },
     {
       "id": "template-filter:XF:last",
@@ -179,7 +216,8 @@
       "title": "last",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterLast"
+      "method": "XF\\Template\\Templater::filterLast",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:nl2br",
@@ -188,7 +226,8 @@
       "title": "nl2br",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterNl2Br"
+      "method": "XF\\Template\\Templater::filterNl2Br",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:nl2nl",
@@ -197,7 +236,8 @@
       "title": "nl2nl",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterNl2Nl"
+      "method": "XF\\Template\\Templater::filterNl2Nl",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:number",
@@ -206,7 +246,10 @@
       "title": "number",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterNumber"
+      "method": "XF\\Template\\Templater::filterNumber",
+      "arguments": [
+        "$precision = 0"
+      ]
     },
     {
       "id": "template-filter:XF:number_short",
@@ -215,7 +258,10 @@
       "title": "number_short",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterNumberShort"
+      "method": "XF\\Template\\Templater::filterNumberShort",
+      "arguments": [
+        "$precision = 0"
+      ]
     },
     {
       "id": "template-filter:XF:numeric_keys_only",
@@ -224,7 +270,8 @@
       "title": "numeric_keys_only",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterNumericKeysOnly"
+      "method": "XF\\Template\\Templater::filterNumericKeysOnly",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:pad",
@@ -233,7 +280,12 @@
       "title": "pad",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterPad"
+      "method": "XF\\Template\\Templater::filterPad",
+      "arguments": [
+        "$padChar",
+        "$length",
+        "$postPad = false"
+      ]
     },
     {
       "id": "template-filter:XF:parens",
@@ -242,7 +294,8 @@
       "title": "parens",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterParens"
+      "method": "XF\\Template\\Templater::filterParens",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:pluck",
@@ -251,7 +304,11 @@
       "title": "pluck",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterPluck"
+      "method": "XF\\Template\\Templater::filterPluck",
+      "arguments": [
+        "$valueField",
+        "$keyField = null"
+      ]
     },
     {
       "id": "template-filter:XF:preescaped",
@@ -260,7 +317,10 @@
       "title": "preescaped",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterPreEscaped"
+      "method": "XF\\Template\\Templater::filterPreEscaped",
+      "arguments": [
+        "$type = 'html'"
+      ]
     },
     {
       "id": "template-filter:XF:raw",
@@ -269,7 +329,8 @@
       "title": "raw",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterRaw"
+      "method": "XF\\Template\\Templater::filterRaw",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:replace",
@@ -278,7 +339,11 @@
       "title": "replace",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterReplace"
+      "method": "XF\\Template\\Templater::filterReplace",
+      "arguments": [
+        "$from",
+        "$to = null"
+      ]
     },
     {
       "id": "template-filter:XF:split",
@@ -287,7 +352,11 @@
       "title": "split",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterSplit"
+      "method": "XF\\Template\\Templater::filterSplit",
+      "arguments": [
+        "$delimiter = ','",
+        "$limit = PHP_INT_MAX"
+      ]
     },
     {
       "id": "template-filter:XF:split_long",
@@ -296,7 +365,11 @@
       "title": "split_long",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterSplitLong"
+      "method": "XF\\Template\\Templater::filterSplitLong",
+      "arguments": [
+        "$breakLength",
+        "$inserter = null"
+      ]
     },
     {
       "id": "template-filter:XF:strip_tags",
@@ -305,7 +378,10 @@
       "title": "strip_tags",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterStripTags"
+      "method": "XF\\Template\\Templater::filterStripTags",
+      "arguments": [
+        "$allowableTags = null"
+      ]
     },
     {
       "id": "template-filter:XF:substr",
@@ -314,7 +390,11 @@
       "title": "substr",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterSubstr"
+      "method": "XF\\Template\\Templater::filterSubstr",
+      "arguments": [
+        "$start = null",
+        "$length = null"
+      ]
     },
     {
       "id": "template-filter:XF:to_lower",
@@ -323,7 +403,10 @@
       "title": "to_lower",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterToLower"
+      "method": "XF\\Template\\Templater::filterToLower",
+      "arguments": [
+        "$type = 'strtolower'"
+      ]
     },
     {
       "id": "template-filter:XF:to_upper",
@@ -332,7 +415,10 @@
       "title": "to_upper",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterToUpper"
+      "method": "XF\\Template\\Templater::filterToUpper",
+      "arguments": [
+        "$type = 'strtoupper'"
+      ]
     },
     {
       "id": "template-filter:XF:url",
@@ -341,7 +427,11 @@
       "title": "url",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterUrl"
+      "method": "XF\\Template\\Templater::filterUrl",
+      "arguments": [
+        "$component = null",
+        "$fallback = ''"
+      ]
     },
     {
       "id": "template-filter:XF:url_display",
@@ -350,7 +440,11 @@
       "title": "url_display",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterUrlDisplay"
+      "method": "XF\\Template\\Templater::filterUrlDisplay",
+      "arguments": [
+        "$component = null",
+        "$fallback = ''"
+      ]
     },
     {
       "id": "template-filter:XF:urlencode",
@@ -359,7 +453,8 @@
       "title": "urlencode",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterUrlencode"
+      "method": "XF\\Template\\Templater::filterUrlencode",
+      "arguments": []
     },
     {
       "id": "template-filter:XF:zerofill",
@@ -368,7 +463,10 @@
       "title": "zerofill",
       "description": null,
       "newSince2314": false,
-      "method": "XF\\Template\\Templater::filterZeroFill"
+      "method": "XF\\Template\\Templater::filterZeroFill",
+      "arguments": [
+        "$length = 3"
+      ]
     }
   ],
   "missingPhrases": [],

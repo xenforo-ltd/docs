@@ -3337,7 +3337,7 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the controller (e.g. \"Demo/Thing:ControllerName\" or \"ControllerName\" with --addon)"
         },
         {
           "name": "--type",
@@ -3519,7 +3519,7 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the entity (e.g. \"Demo/Thing:EntityName\" or \"EntityName\" with --addon)"
         },
         {
           "name": "--finder",
@@ -3637,7 +3637,7 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the finder (e.g. \"Demo/Thing:FinderName\" or \"FinderName\" with --addon)"
         },
         {
           "name": "--entity",
@@ -3779,7 +3779,7 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the job (e.g. \"Demo/Thing:JobName\" or \"JobName\" with --addon)"
         }
       ]
     },
@@ -4606,7 +4606,7 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the repository (e.g. \"Demo/Thing:RepositoryName\" or \"RepositoryName\" with --addon)"
         }
       ]
     },
@@ -4796,7 +4796,7 @@
           "shortcut": null,
           "value": "required",
           "multiple": false,
-          "description": "The name of the {$typeLower} (e.g. \"Demo/Thing:{$this->type}Name\" or \"{$this->type}Name\" with --addon)"
+          "description": "The name of the service (e.g. \"Demo/Thing:ServiceName\" or \"ServiceName\" with --addon)"
         }
       ]
     },

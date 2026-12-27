@@ -1,6 +1,6 @@
 ---
 title: Template functions P to Z
-description: The template functions from P to Z, with their arguments and what they return.
+description: The template functions from P to Z, with their arguments.
 type: reference
 covers:
   - template-function:XF:page_description
@@ -54,8 +54,78 @@ covers:
   - template-function:XF:widget_data
   - template-function:XF:x_logo
 replaces: []
+verified: ""
 sidebar_position: 4
 ---
 
-:::info[Being written]
-:::
+These are template functions XenForo includes, for anyone who edits templates. You call one inside a template, such as `{{ count($items) }}`. An argument with `=` after it is optional, and `...` means the function takes any number of further arguments. [Template syntax](../../../concepts/styles-and-languages/template-syntax.md) explains where you can use them.
+
+<!-- generated:start -->
+
+<!-- Written by `pnpm generate:reference-pages`. Don't edit this part by hand. -->
+
+<!-- lint disable prose maximum-heading-length -->
+
+The template compiler handles some of these functions itself, so the arguments they take aren't listed. Their rows say so.
+
+| Function | Arguments | Notes |
+| --- | --- | --- |
+| `page_description` | None | |
+| `page_h1` | `$fallback = ''` | |
+| `page_nav` | `array $config` | |
+| `page_param` | `string $name` | |
+| `page_title` | `$formatter = null, $fallback = '', $page = null` | |
+| `parens` | `$value` | |
+| `parse_less_color` | `$value` | |
+| `passkey_icon` | `string $class = ''` | Deprecated: use fab fa-passkey as an icon as usual instead |
+| `phrase` | Handled by the template compiler | |
+| `phrase_dynamic` | `$phraseName, array $params = []` | |
+| `preescaped` | Handled by the template compiler | |
+| `prefix` | `$contentType, $prefixId, $format = 'html', $append = null` | |
+| `prefix_description` | `$contentType, $prefixId` | |
+| `prefix_group` | `$contentType, $groupId` | |
+| `prefix_title` | `$contentType, $prefixId` | |
+| `prefix_usage_help` | `$contentType, $prefixId` | |
+| `profile_banner` | `$user, $sizeCode, $canonical = false, $attributes = [], $contentHtml = ''` | |
+| `property` | `$name, $fallback = null` | |
+| `property_variation` | `$name, $variation, $fallback = null` | |
+| `rand` | `$min = 0, $max = 999` | |
+| `range` | `$start, $end, $step = 1` | |
+| `react` | `array $config` | |
+| `reaction` | `array $config` | |
+| `reaction_title` | `$reactionId` | |
+| `reactions` | `$content, $link, array $linkParams = []` | |
+| `reactions_summary` | `$reactions` | |
+| `redirect_input` | `$url = null, $fallbackUrl = null, $useReferrer = true` | |
+| `repeat` | `$string, $count` | |
+| `repeat_raw` | `$string, $count` | |
+| `short_to_emoji` | `$string, $forceStyle = null, $forceCdn = false` | |
+| `show_ignored` | `array $attributes = []` | |
+| `smilie` | `$smilieString, $format = null` | |
+| `snippet` | `$string, $maxLength = 0, array $options = []` | |
+| `sprintf` | `$string, ...$args` | |
+| `strlen` | `$string` | |
+| `structured_text` | `$string, $nl2br = true` | |
+| `templater` | None | |
+| `time` | `$time, $format = null` | |
+| `transparent_img` | None | |
+| `trim` | `$str, $charlist = " \t\n\r\0\x0B"` | |
+| `unique_id` | `$baseValue = null` | |
+| `user_activity` | `$user` | |
+| `user_banners` | `$user, $attributes = []` | |
+| `user_blurb` | `$user, $attributes = []` | |
+| `user_title` | `$user, $withBanner = false, $attributes = []` | |
+| `username_link` | `$user, $rich = false, $attributes = []` | |
+| `username_link_email` | `$user, $defaultName = '', array $attributes = []` | |
+| `vars` | Handled by the template compiler | |
+| `widget_data` | `$widgetData, $asArray = false` | |
+| `x_logo` | `$class = ''` | Deprecated: use fab fa-x as an icon as usual instead |
+
+<!-- lint enable prose maximum-heading-length -->
+
+<!-- generated:end -->
+
+## Related
+
+- [Template syntax](../../../concepts/styles-and-languages/template-syntax.md)
+- [Template functions](./index.md)

@@ -7,7 +7,20 @@
       "nativeId": "activitySummaryEmail",
       "title": "Send activity summary email",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          14
+        ],
+        "minutes": [
+          20
+        ]
+      }
     },
     {
       "id": "cron:XF:cleanUpDaily",
@@ -15,7 +28,20 @@
       "nativeId": "cleanUpDaily",
       "title": "Daily clean up",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          3
+        ],
+        "minutes": [
+          0
+        ]
+      }
     },
     {
       "id": "cron:XF:cleanUpHourly",
@@ -23,7 +49,20 @@
       "nativeId": "cleanUpHourly",
       "title": "Hourly clean up",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          10
+        ]
+      }
     },
     {
       "id": "cron:XF:dailyStats",
@@ -31,7 +70,20 @@
       "nativeId": "dailyStats",
       "title": "Record daily statistics",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          0
+        ],
+        "minutes": [
+          30
+        ]
+      }
     },
     {
       "id": "cron:XF:deleteExpiredBans",
@@ -39,7 +91,20 @@
       "nativeId": "deleteExpiredBans",
       "title": "Delete expired bans",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          45
+        ]
+      }
     },
     {
       "id": "cron:XF:downgradeExpired",
@@ -47,7 +112,20 @@
       "nativeId": "downgradeExpired",
       "title": "Downgrade expired user upgrades",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          50
+        ]
+      }
     },
     {
       "id": "cron:XF:emailBounce",
@@ -55,7 +133,21 @@
       "nativeId": "emailBounce",
       "title": "Process email bounces",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          23,
+          53
+        ]
+      }
     },
     {
       "id": "cron:XF:emailUnsubscribe",
@@ -63,7 +155,21 @@
       "nativeId": "emailUnsubscribe",
       "title": "Process email unsubscribe requests",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          13,
+          43
+        ]
+      }
     },
     {
       "id": "cron:XF:expireTempUserChanges",
@@ -71,7 +177,20 @@
       "nativeId": "expireTempUserChanges",
       "title": "Expire temporary user changes",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          42
+        ]
+      }
     },
     {
       "id": "cron:XF:feeder",
@@ -79,7 +198,25 @@
       "nativeId": "feeder",
       "title": "Feeder",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          2,
+          12,
+          22,
+          32,
+          42,
+          52
+        ]
+      }
     },
     {
       "id": "cron:XF:fileCheck",
@@ -87,7 +224,20 @@
       "nativeId": "fileCheck",
       "title": "Perform file health check",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          0
+        ],
+        "minutes": [
+          10
+        ]
+      }
     },
     {
       "id": "cron:XF:forumStatistics",
@@ -95,7 +245,25 @@
       "nativeId": "forumStatistics",
       "title": "Rebuild forum statistics",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          3,
+          13,
+          23,
+          33,
+          43,
+          53
+        ]
+      }
     },
     {
       "id": "cron:XF:memberStatsCache",
@@ -103,7 +271,25 @@
       "nativeId": "memberStatsCache",
       "title": "Rebuild member stats cache",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      }
     },
     {
       "id": "cron:XF:rebuildSearchForumCache",
@@ -111,7 +297,23 @@
       "nativeId": "rebuildSearchForumCache",
       "title": "Rebuild expired search forum caches",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          0,
+          15,
+          30,
+          45
+        ]
+      }
     },
     {
       "id": "cron:XF:sitemap",
@@ -119,7 +321,22 @@
       "nativeId": "sitemap",
       "title": "Rebuild sitemap",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dow",
+        "dow": [
+          1,
+          3,
+          5
+        ],
+        "hours": [
+          5
+        ],
+        "minutes": [
+          37
+        ]
+      }
     },
     {
       "id": "cron:XF:trophy",
@@ -127,7 +344,20 @@
       "nativeId": "trophy",
       "title": "Update user trophies",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          40
+        ]
+      }
     },
     {
       "id": "cron:XF:userGroupPromotions",
@@ -135,7 +365,20 @@
       "nativeId": "userGroupPromotions",
       "title": "User group promotions",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          20
+        ]
+      }
     },
     {
       "id": "cron:XF:views",
@@ -143,7 +386,23 @@
       "nativeId": "views",
       "title": "Update view counters",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          0,
+          15,
+          30,
+          45
+        ]
+      }
     },
     {
       "id": "cron:XF:warningExpiry",
@@ -151,7 +410,20 @@
       "nativeId": "warningExpiry",
       "title": "Handle expired warnings",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          55
+        ]
+      }
     },
     {
       "id": "cron:XFES:xfesReindex",
@@ -159,7 +431,25 @@
       "nativeId": "xfesReindex",
       "title": "XFES: Reindex",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          5,
+          15,
+          25,
+          35,
+          45,
+          55
+        ]
+      }
     },
     {
       "id": "cron:XFES:xfesSimilarThreads",
@@ -167,7 +457,20 @@
       "nativeId": "xfesSimilarThreads",
       "title": "XFES: Update similar threads caches",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          0
+        ]
+      }
     },
     {
       "id": "cron:XFMG:xfmgCacheStats",
@@ -175,7 +478,21 @@
       "nativeId": "xfmgCacheStats",
       "title": "XFMG: Cache gallery statistics",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          10,
+          40
+        ]
+      }
     },
     {
       "id": "cron:XFMG:xfmgCleanUpDaily",
@@ -183,7 +500,20 @@
       "nativeId": "xfmgCleanUpDaily",
       "title": "XFMG: Daily clean up",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          2
+        ],
+        "minutes": [
+          50
+        ]
+      }
     },
     {
       "id": "cron:XFMG:xfmgCleanUpHourly",
@@ -191,7 +521,20 @@
       "nativeId": "xfmgCleanUpHourly",
       "title": "XFMG: Hourly clean up",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          0
+        ]
+      }
     },
     {
       "id": "cron:XFMG:xfmgGenerateRandomAlbum",
@@ -199,7 +542,21 @@
       "nativeId": "xfmgGenerateRandomAlbum",
       "title": "XFMG: Generate random album cache",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          12,
+          42
+        ]
+      }
     },
     {
       "id": "cron:XFMG:xfmgGenerateRandomMedia",
@@ -207,7 +564,21 @@
       "nativeId": "xfmgGenerateRandomMedia",
       "title": "XFMG: Generate random media cache",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          22,
+          52
+        ]
+      }
     },
     {
       "id": "cron:XFMG:xfmgViews",
@@ -215,7 +586,23 @@
       "nativeId": "xfmgViews",
       "title": "XFMG: Update view counters",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          0,
+          15,
+          30,
+          45
+        ]
+      }
     },
     {
       "id": "cron:XFRM:xfrmCacheStats",
@@ -223,7 +610,21 @@
       "nativeId": "xfrmCacheStats",
       "title": "XFRM: Cache resource manager statistics",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          10,
+          40
+        ]
+      }
     },
     {
       "id": "cron:XFRM:xfrmViews",
@@ -231,7 +632,23 @@
       "nativeId": "xfrmViews",
       "title": "XFRM: Update view counters",
       "description": null,
-      "newSince2314": false
+      "newSince2314": false,
+      "active": true,
+      "runRules": {
+        "day_type": "dom",
+        "dom": [
+          -1
+        ],
+        "hours": [
+          -1
+        ],
+        "minutes": [
+          2,
+          17,
+          32,
+          47
+        ]
+      }
     }
   ],
   "missingPhrases": []

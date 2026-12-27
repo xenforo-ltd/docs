@@ -10320,7 +10320,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/bb-codes.md",
       "url": "/manual/official-add-ons/media-gallery/reference/bb-codes",
       "title": "Media Gallery BB codes",
-      "description": "The BB codes the Media Gallery add-on adds, with what each one does and how to write it.",
+      "description": "The BB codes the Media Gallery add-on adds, with what each one does and an example.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference",
       "covers": [
@@ -10333,7 +10333,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/cron-entries.md",
       "url": "/manual/official-add-ons/media-gallery/reference/cron-entries",
       "title": "Media Gallery cron entries",
-      "description": "The cron entries the Media Gallery add-on adds, with what each one does and when it runs.",
+      "description": "The cron entries the Media Gallery add-on adds, and when each one runs.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference",
       "covers": [
@@ -10380,7 +10380,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/template-functions.md",
       "url": "/manual/official-add-ons/media-gallery/reference/template-functions",
       "title": "Media Gallery template functions",
-      "description": "The template syntax the Media Gallery add-on adds, and what each part does.",
+      "description": "The template syntax the Media Gallery add-on adds, with its arguments.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference",
       "covers": [
@@ -11552,7 +11552,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/reference/cron-entries.md",
       "url": "/manual/official-add-ons/resource-manager/reference/cron-entries",
       "title": "Resource Manager cron entries",
-      "description": "The cron entries the Resource Manager add-on adds, with what each one does and when it runs.",
+      "description": "The cron entries the Resource Manager add-on adds, and when each one runs.",
       "type": "reference",
       "section": "official-add-ons/resource-manager/reference",
       "covers": [
@@ -11582,7 +11582,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/reference/template-functions.md",
       "url": "/manual/official-add-ons/resource-manager/reference/template-functions",
       "title": "Resource Manager template functions",
-      "description": "The template syntax the Resource Manager add-on adds, and what each part does.",
+      "description": "The template syntax the Resource Manager add-on adds, with its arguments.",
       "type": "reference",
       "section": "official-add-ons/resource-manager/reference",
       "covers": [
@@ -11925,7 +11925,7 @@
       "path": "docs/manual/official-add-ons/enhanced-search/reference/cron-entries.md",
       "url": "/manual/official-add-ons/enhanced-search/reference/cron-entries",
       "title": "Enhanced Search cron entries",
-      "description": "The cron entries the Enhanced Search add-on adds, with what each one does and when it runs.",
+      "description": "The cron entries the Enhanced Search add-on adds, and when each one runs.",
       "type": "reference",
       "section": "official-add-ons/enhanced-search/reference",
       "covers": [
@@ -13609,7 +13609,7 @@
       "path": "docs/manual/reference/bb-codes.md",
       "url": "/manual/reference/bb-codes",
       "title": "Built-in BB codes",
-      "description": "The BB codes XenForo includes, with what each one does and how to write it.",
+      "description": "The BB codes XenForo includes, with what each one does and an example.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -13655,7 +13655,7 @@
       "path": "docs/manual/reference/cron-entries.md",
       "url": "/manual/reference/cron-entries",
       "title": "Cron entries",
-      "description": "The cron entries XenForo includes, with what each one does and when it runs.",
+      "description": "The cron entries XenForo includes, and when each one runs.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -13768,7 +13768,7 @@
       "path": "docs/manual/reference/templates/functions/index.md",
       "url": "/manual/reference/templates/functions",
       "title": "Template functions",
-      "description": "The functions you can call in XenForo templates, with their arguments and what they return.",
+      "description": "The functions you can call in XenForo templates, with their arguments.",
       "type": "explanation",
       "section": "reference/templates/functions",
       "covers": [],
@@ -13779,7 +13779,7 @@
       "path": "docs/manual/reference/templates/functions/functions-a-to-d.md",
       "url": "/manual/reference/templates/functions/functions-a-to-d",
       "title": "Template functions A to D",
-      "description": "The template functions from A to D, with their arguments and what they return.",
+      "description": "The template functions from A to D, with their arguments.",
       "type": "reference",
       "section": "reference/templates/functions",
       "covers": [
@@ -13835,7 +13835,7 @@
       "path": "docs/manual/reference/templates/functions/functions-e-to-o.md",
       "url": "/manual/reference/templates/functions/functions-e-to-o",
       "title": "Template functions E to O",
-      "description": "The template functions from E to O, with their arguments and what they return.",
+      "description": "The template functions from E to O, with their arguments.",
       "type": "reference",
       "section": "reference/templates/functions",
       "covers": [
@@ -13882,7 +13882,7 @@
       "path": "docs/manual/reference/templates/functions/functions-p-to-z.md",
       "url": "/manual/reference/templates/functions/functions-p-to-z",
       "title": "Template functions P to Z",
-      "description": "The template functions from P to Z, with their arguments and what they return.",
+      "description": "The template functions from P to Z, with their arguments.",
       "type": "reference",
       "section": "reference/templates/functions",
       "covers": [
@@ -13944,7 +13944,7 @@
       "path": "docs/manual/reference/templates/filters.md",
       "url": "/manual/reference/templates/filters",
       "title": "Template filters",
-      "description": "The filters you can apply to values in XenForo templates, and what each one does.",
+      "description": "The filters you can apply to values in XenForo templates, with their arguments.",
       "type": "reference",
       "section": "reference/templates",
       "covers": [
@@ -13997,7 +13997,7 @@
       "path": "docs/manual/reference/templates/tags/index.md",
       "url": "/manual/reference/templates/tags",
       "title": "Template tags",
-      "description": "The xf: tags you can use in XenForo templates, with their attributes and what they output.",
+      "description": "The xf: tags you can use in XenForo templates, with the attributes each one requires.",
       "type": "explanation",
       "section": "reference/templates/tags",
       "covers": [],
@@ -14008,7 +14008,7 @@
       "path": "docs/manual/reference/templates/tags/tags-a-to-m.md",
       "url": "/manual/reference/templates/tags/tags-a-to-m",
       "title": "Template tags A to M",
-      "description": "The xf: template tags from A to M, with their attributes and what they output.",
+      "description": "The xf: template tags from A to M, with the attributes each one requires.",
       "type": "reference",
       "section": "reference/templates/tags",
       "covers": [
@@ -14065,7 +14065,7 @@
       "path": "docs/manual/reference/templates/tags/tags-n-to-z.md",
       "url": "/manual/reference/templates/tags/tags-n-to-z",
       "title": "Template tags N to Z",
-      "description": "The xf: template tags from N to Z, with their attributes and what they output.",
+      "description": "The xf: template tags from N to Z, with the attributes each one requires.",
       "type": "reference",
       "section": "reference/templates/tags",
       "covers": [
@@ -14236,7 +14236,7 @@
       "path": "docs/manual/reference/admin-control-panel-pages.md",
       "url": "/manual/reference/admin-control-panel-pages",
       "title": "Admin control panel pages",
-      "description": "Admin control panel pages and what each one opens.",
+      "description": "The sections that group pages in the admin control panel's menu, and the pages in each one.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -14271,7 +14271,7 @@
       "path": "docs/manual/reference/board-urls/index.md",
       "url": "/manual/reference/board-urls",
       "title": "Board URLs",
-      "description": "The URLs of your board's pages and what each one shows.",
+      "description": "The URLs of your board's pages and of its admin control panel pages.",
       "type": "explanation",
       "section": "reference/board-urls",
       "covers": [],
@@ -14282,7 +14282,7 @@
       "path": "docs/manual/reference/board-urls/members-and-accounts.md",
       "url": "/manual/reference/board-urls/members-and-accounts",
       "title": "Member and account URLs",
-      "description": "The URLs of the board's account, login, profile and message pages, and what each one shows.",
+      "description": "The URLs of the board's account, login, profile and message pages.",
       "type": "reference",
       "section": "reference/board-urls",
       "covers": [
@@ -14321,7 +14321,7 @@
       "path": "docs/manual/reference/board-urls/forums-and-content.md",
       "url": "/manual/reference/board-urls/forums-and-content",
       "title": "Forum and content URLs",
-      "description": "The URLs of the board's forum, thread, search and other content pages, and what each one shows.",
+      "description": "The URLs of the board's forum, thread, search and other content pages.",
       "type": "reference",
       "section": "reference/board-urls",
       "covers": [
@@ -14367,7 +14367,7 @@
       "path": "docs/manual/reference/board-urls/admin-control-panel.md",
       "url": "/manual/reference/board-urls/admin-control-panel",
       "title": "Admin control panel URLs",
-      "description": "The URLs of admin control panel pages and what each one opens.",
+      "description": "The URLs of admin control panel pages.",
       "type": "reference",
       "section": "reference/board-urls",
       "covers": [
@@ -17473,7 +17473,7 @@
       "path": "docs/devs/reference/entity-column-types.md",
       "url": "/devs/reference/entity-column-types",
       "title": "Entity column types",
-      "description": "The column types an entity structure can use, and the kind of value each one holds.",
+      "description": "The column types an entity structure can use, with the value of each constant.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -17498,7 +17498,7 @@
       "path": "docs/devs/reference/admin-control-panel-pages.md",
       "url": "/devs/reference/admin-control-panel-pages",
       "title": "Development pages in the admin control panel",
-      "description": "The admin control panel pages for add-on development, such as code events, routes and class extensions.",
+      "description": "The sections of the admin control panel's Development menu, and the pages in each one.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -17513,7 +17513,7 @@
       "path": "docs/devs/reference/routes.md",
       "url": "/devs/reference/routes",
       "title": "Development routes",
-      "description": "The admin control panel routes of the development pages, and what each one opens.",
+      "description": "The admin control panel routes of the development pages.",
       "type": "reference",
       "section": "reference",
       "covers": [

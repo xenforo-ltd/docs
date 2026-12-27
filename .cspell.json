@@ -367,7 +367,10 @@
     "upgrader",
     "upvote"
   ],
-  "ignoreRegExpList": ["/^\\s+- [a-z][a-z-]*:[A-Za-z0-9]+:\\S+$/gm"],
+  "ignoreRegExpList": [
+    "/^\\s+- [a-z][a-z-]*:[A-Za-z0-9]+:\\S+$/gm",
+    "/<!-- generated:start -->[\\s\\S]*?<!-- generated:end -->/g"
+  ],
   "flagWords": [],
   "dictionaries": [
     "en_US",

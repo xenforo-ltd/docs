@@ -65,12 +65,20 @@ export const ADD_ONS = [
  */
 
 /**
+ * @typedef {(
+ *   source: import("./source.mjs").Source,
+ *   addOns: string[],
+ * ) => string[]} DebugOnlyGroups Ids of the groups shown only in debug mode.
+ */
+
+/**
  * @typedef {object} KindModule
  * @property {string} kind The prefix of its item ids.
  * @property {string} file
  * @property {Extract} extract
  * @property {GroupTitles} [groupTitles]
  * @property {Unresolved} [unresolved]
+ * @property {DebugOnlyGroups} [debugOnlyGroups]
  */
 
 /** @type {KindModule[]} */
@@ -152,6 +160,9 @@ export function buildKind(
     }),
     ...(groups && {
       groupTitles: Object.fromEntries(groups.sort(([a], [b]) => compare(a, b))),
+    }),
+    ...(module.debugOnlyGroups && {
+      debugOnlyGroups: module.debugOnlyGroups(source, addOns).sort(compare),
     }),
   };
 }

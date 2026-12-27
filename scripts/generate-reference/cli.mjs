@@ -76,6 +76,10 @@ function evaluate(expression, scope) {
   if (/^"[\s\S]*"$/.test(code)) {
     return code
       .slice(1, -1)
+      .replace(/\{(\$this->\w+)\}/g, (/** @type {string} */ all, code) => {
+        const value = evaluate(String(code), scope);
+        return typeof value === "string" ? value : all;
+      })
       .replace(
         /\{?\$(\w+)(?:\[['"]?(\w+)['"]?\])?\}?/g,
         (/** @type {string} */ all, /** @type {string} */ name, key) => {
@@ -100,6 +104,23 @@ function evaluate(expression, scope) {
       }
     }
     return undefined;
+  }
+  if ((match = /^\$this->(\w+)$/.exec(code))) {
+    for (
+      let owner = /** @type {PhpClass | undefined} */ (command);
+      owner;
+      owner = classes.get(owner.parent ?? "")
+    ) {
+      const value = owner.properties.get(match[1]);
+      if (value !== undefined) {
+        return evaluate(value, scope);
+      }
+    }
+    return undefined;
+  }
+  if ((match = /^strtolower\(([\s\S]+)\)$/.exec(code))) {
+    const value = evaluate(match[1], scope);
+    return typeof value === "string" ? value.toLowerCase() : undefined;
   }
   if ((match = /^\$this->(\w+)\(\)$/.exec(code))) {
     const method = findMethod(classes, command, match[1]);
