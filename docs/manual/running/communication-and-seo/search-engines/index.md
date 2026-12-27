@@ -1,13 +1,49 @@
 ---
 title: Help search engines index the board
-description: Set up the XML sitemap, control indexing, and change page URLs with route filters.
+description: Decide what search engines can list from your board, help them find it, and change the addresses of its pages.
 type: explanation
 covers: []
 replaces:
   - /manual/configuration/options-list/seo
   - /manual/configuration/seo
+verified: ""
 sidebar_position: 1
 ---
 
-:::info[Being written]
+A search engine such as Google visits your [board](../../../concepts/board/index.md), reads its pages and adds them to its index, the store it takes search results from. These pages are for administrators who want to control which of the board's pages can be listed, and help search engines find them. Whether a page appears in results, and how high, is up to the search engine.
+
+## What search engines can read
+
+A search engine sees your board as a guest does: a visitor who isn't logged in. If guests can't view a forum, its [threads](../../../concepts/content/threads-and-posts.md) aren't available to search engines either. That's decided by [permissions](../../../concepts/groups-and-permissions/permissions.md).
+
+If guests can view a forum but you don't want it in search results, ask search engines to leave it out. XenForo adds a `noindex` tag to the page, which people don't see but search engines look for.
+
+- [Make a forum private](../../members/groups-and-permissions/make-a-forum-private.md): only the people you choose can read it
+- [Control indexing of a forum](./control-search-engine-indexing-for-a-forum.md): anyone can read it, but search engines are asked not to list its threads
+- [Control indexing of a thread](../../../moderating/threads/search-engine-indexing.md): the same, for a single thread
+
+## Help search engines find your pages
+
+XenForo builds an XML sitemap, a list of your board's public pages written for search engines, and updates it three times a week. You tell search engines where it is. You can also turn on IndexNow, which tells the search engines that support it each time something is posted or changed.
+
+- [Set up the XML sitemap](./set-up-the-xml-sitemap.md): includes telling search engines about it, and IndexNow
+- [View the sitemap log](./view-the-sitemap-log.md): check that the sitemap is being updated
+
+A `robots.txt` file asks search engines to stay out of parts of a website. XenForo doesn't come with one. If you host the board yourself, you can add your own to the main folder of your website.
+
+:::note[XenForo Cloud]
+XenForo Cloud provides a `robots.txt` file, which already includes your sitemap's address. You can [customize it](../../../xenforo-cloud/files/customize-robots-txt.md).
 :::
+
+## Choose what page addresses look like
+
+- [Set up friendly URLs](../../../installing/server/set-up-friendly-urls.md): remove `index.php?` from every address. This is for self-hosted boards.
+- [Create a route filter](./create-a-route-filter.md): change a word in your addresses, such as `forums` to `community`, or redirect an old address
+
+The option **Include content title in URLs**, on for a new board, puts titles in addresses, such as `/threads/my-thread.128/` instead of `/threads/128/`. It's in **Setup > Options > Search engine optimization (SEO)**.
+
+## Related
+
+- [Search engine optimization (SEO) options](../../../reference/options/search-engine-optimization.md)
+- [Add Google Analytics](../integrations/add-google-analytics.md): measure visits to the board
+- [How search works](../../../concepts/system/search.md): the board's own search, which is separate
