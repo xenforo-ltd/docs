@@ -1583,11 +1583,15 @@ export function planPages({ pages, inventory, data, oldUrlMap, oldUrls = [] }) {
     type: page.type,
     section: page.section,
     covers: page.covers,
+    // The map can also have the URL the page is served at, or one URL twice,
+    // with and without its trailing slash
     replaces: [
-      ...Object.keys(oldUrlMap)
-        .filter((url) => oldUrlMap[url] === page.path)
-        .map((url) => normalizeUrl(url)),
-      ...[pageUrl(page.path)].filter((url) => old.has(url) && !isKept(url)),
+      ...new Set([
+        ...Object.keys(oldUrlMap)
+          .filter((url) => oldUrlMap[url] === page.path)
+          .map((url) => normalizeUrl(url)),
+        ...[pageUrl(page.path)].filter((url) => old.has(url) && !isKept(url)),
+      ]),
     ].sort(),
     batch: page.batch,
   }));

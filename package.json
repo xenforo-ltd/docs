@@ -38,6 +38,7 @@
     "lint": "pn run --no-bail \"/^lint:/\"",
     "lint:coverage": "node scripts/check-coverage.mjs",
     "lint:eslint": "eslint",
+    "lint:identifiers": "node scripts/check-identifiers.mjs",
     "lint:prettier": "prettier --check .",
     "lint:redirects": "node scripts/build-redirects.mjs",
     "lint:reference-pages": "node scripts/generate-reference-pages.mjs --check",
