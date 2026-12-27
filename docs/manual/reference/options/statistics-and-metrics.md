@@ -24,8 +24,8 @@ XenForo would like to collect some anonymous statistics including information ab
 If enabled, any data collected will be stored anonymously and will not include any user data.
 
 - **Option ID:** `collectServerStats`
-- **Type:** Its own control, saved as several values
-- **Default:** Off; `configured`: `0`; `last_sent`: `0`
+- **Type:** On or off
+- **Default:** Off
 
 ## Options in this group on other pages {#other-options}
 

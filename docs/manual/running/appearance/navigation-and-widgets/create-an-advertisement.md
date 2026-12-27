@@ -4,6 +4,7 @@ description: Place HTML ad code in an advertising position, and limit who sees i
 type: how-to
 covers:
   - acp-task:XF:create-an-advertisement
+  - acp-navigation:XF:advertising
   - route:XF:admin:advertising
 replaces:
   - /manual/appearance/advertising

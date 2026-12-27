@@ -4,7 +4,6 @@ description: Choose whether and how visitors are asked to accept cookies, and se
 type: how-to
 covers:
   - acp-task:XF:set-up-cookie-consent
-  - acp-navigation:XF:cookieConsentLog
 replaces: []
 sidebar_position: 5
 ---

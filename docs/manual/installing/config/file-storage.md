@@ -13,7 +13,6 @@ covers:
   - config:XF:chmodwritablevalue
   - config:XF:javascripturl
   - config:XF:serviceworkerpath
-  - acp-navigation:XF:pwa
 replaces: []
 sidebar_label: Files
 sidebar_position: 5

@@ -19,4 +19,9 @@
   <phrase title="bb_code_help_quote_title" version_id="2000010"><![CDATA[[QUOTE=<span class="x">name</span>]]]></phrase>
   <phrase title="user_is_banned" version_id="2000010"><![CDATA[User is banned]]></phrase>
   <phrase title="selected_navigation_tab_id_is" version_id="2000010"><![CDATA[Selected navigation tab ID is]]></phrase>
+  <phrase title="bb_code_help_url_email_title" version_id="2000010"><![CDATA[[URL], [EMAIL] - Linking]]></phrase>
+  <phrase title="bb_code_help_url_email_advanced_title" version_id="2000010"><![CDATA[[URL=link] - Linking (Advanced)]]></phrase>
+  <phrase title="bb_code_help_url_email_advanced_example" version_id="2000010"><![CDATA[[URL=https://www.example.com]Example[/URL]]]></phrase>
+  <phrase title="inactive_for" version_id="2000010"><![CDATA[Inactive for]]></phrase>
+  <phrase title="beta" version_id="2000010"><![CDATA[Beta]]></phrase>
 </phrases>

@@ -38,8 +38,7 @@ reply, never in a pull request or the repository.
    this skill applies it.
 2. Check the pin: `git -C <source> rev-parse HEAD` must equal `commit` in
    `data/2.3/source.json`, a file shaped
-   `{repo, commit, version, baseTag, generated}`. If it doesn't, stop and say
-   so.
+   `{commit, version, baseTag, generated}`. If it doesn't, stop and say so.
 3. Find your pages in `data/page-plan.json`. Each entry is
    `{path, url, title, type, section, covers, replaces, batch}`. Your batch is
    the entries whose `batch` is your batch's name. If the list in your prompt

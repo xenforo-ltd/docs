@@ -30,8 +30,8 @@ These [options](../../concepts/board/options.md) are in the **User discouragemen
 Discouraged users will be subjected to a page loading delay of a random period between the two values provided here.
 
 - **Option ID:** `discourageDelay`
-- **Type:** Its own control, saved as several values
-- **Default:** `min`: `5`; `max`: `20`
+- **Type:** Several settings
+- **Default:** Minimum: 5 seconds; Maximum: 20 seconds
 - **Read more:** [Discourage a member](../../running/spam-and-safety/bans-and-warnings/discourage-a-member.md), [Discourage an IP address](../../running/spam-and-safety/bans-and-warnings/discourage-an-ip-address.md), [Ban, discourage and warn members](../../running/spam-and-safety/bans-and-warnings/index.md)
 
 ## Blank page chance {#discourageBlankChance}
@@ -83,7 +83,7 @@ You may randomly redirect discouraged users to a different page. Leave this blan
 You may prevent any visitors browsing from discouraged IP addresses from registering new accounts. They will be informed that registration is currently disabled.
 
 - **Option ID:** `preventDiscouragedRegistration`
-- **Type:** Its own control, saved as on or off
+- **Type:** On or off
 - **Default:** On
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > User registration**
@@ -94,8 +94,8 @@ You may prevent any visitors browsing from discouraged IP addresses from registe
 When a user is banned, they can be added to a specific user group while the ban is active. This allows overrides to their user group styling, for example.
 
 - **Option ID:** `addBanUserGroup`
-- **Type:** Its own control, saved as a whole number
-- **Default:** 0
+- **Type:** One of your user groups
+- **Default:** None
 - **Read more:** [Ban a member from their profile](../../moderating/members/ban-a-member.md), [Ban a member in the control panel](../../running/spam-and-safety/bans-and-warnings/ban-a-member.md)
 
 ## Send reports into forum {#reportIntoForumId}
@@ -103,8 +103,8 @@ When a user is banned, they can be added to a specific user group while the ban 
 If a forum is selected here, the report center will be disabled and a thread will be posted whenever content is reported.
 
 - **Option ID:** `reportIntoForumId`
-- **Type:** Its own control, saved as a whole number
-- **Default:** 0
+- **Type:** One of your forums
+- **Default:** None
 - **Read more:** [Use the staff bar](../../moderating/basics/staff-bar.md), [Find and review reports](../../moderating/reports/review-reports.md), [Handle reports as threads in a forum](../../moderating/reports/reports-in-a-forum.md)
 
 <!-- lint enable prose maximum-heading-length -->

@@ -1,6 +1,6 @@
 ---
 title: Resource Manager criteria
-description: The user and page criteria the Resource Manager add-on adds, and what each one matches.
+description: The user and page criteria the Resource Manager add-on adds, with the rule name of each one.
 type: reference
 covers:
   - criteria:XFRM:page.xfrm_categories

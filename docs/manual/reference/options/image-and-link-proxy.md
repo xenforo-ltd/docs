@@ -51,8 +51,8 @@ By default, all images are proxied. Alternatively, you can choose to bypass it f
 **Note:** Images not requested with HTTPS will always be proxied.
 
 - **Option ID:** `imageProxyBypass`
-- **Type:** Its own control, saved as several values
-- **Default:** Empty
+- **Type:** One of: Do not bypass image proxy; Bypass all HTTPS requests; Bypass only the domains listed below
+- **Default:** Do not bypass image proxy
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Turn on the image and link proxy](../../running/system/board-settings/turn-on-the-image-and-link-proxy.md)
 
@@ -90,8 +90,8 @@ This is the maximum file size for images that are displayed through the image pr
 If enabled, whenever a proxied image or link is accessed, referrer information will be maintained. This can be viewed in the logs to determine where the image or link has been mentioned. Use 0 to keep the referrer data forever.
 
 - **Option ID:** `imageLinkProxyReferrer`
-- **Type:** On or off, with a whole number, 0 or more
-- **Default:** On; 60
+- **Type:** On or off, with a whole number, 0 or more, in days
+- **Default:** On; 60 days
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > Logging options**
 

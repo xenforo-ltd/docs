@@ -60,19 +60,19 @@ This feature enables users to quote snippets of messages by using their browser'
 If enabled, drafts will be periodically sent to the server and stored to allow users to resume working on their messages later. Disabling this will also disable the automatic checking for new messages when composing a reply.
 
 - **Option ID:** `saveDrafts`
-- **Type:** Its own control, saved as several values
-- **Default:** On; `lifetime`: `24`; `saveFrequency`: `60`
+- **Type:** On or off, with more settings
+- **Default:** On; Store drafts for X hours: 24; Save drafts every X seconds: 60
 - **Read more:** [Save and restore drafts](../../using/posting/save-drafts.md), [Save drafts in your editor](../../../devs/guides/content/save-drafts.md)
 
 ## Convert URLs to page titles {#urlToPageTitle}
 
 With this enabled, if a URL is used inside a message and is not given a title by the author, where possible the linked page's title will be fetched and used instead.
 
-Use the textbox above to specify a format. `{title}` will be replaced with the fetched page title and `{url}` will be replaced with the original URL. If no format is entered, the title itself will be displayed.
+You can enter a format for the title. `{title}` will be replaced with the fetched page title and `{url}` will be replaced with the original URL. If no format is entered, the title itself will be displayed.
 
 - **Option ID:** `urlToPageTitle`
 - **Type:** On or off, with text
-- **Default:** Off; `format`: `{title}`
+- **Default:** Off; `{title}`
 - **Also in:** **Setup > Options > Search engine optimization (SEO)**
 - **Read more:** [Embed media and links](../../using/editor/embed-media.md), [Media embeds, oEmbed and URL unfurling](../../concepts/content/media-embeds.md)
 
@@ -126,13 +126,13 @@ In order to maximise your 'signal to noise' ratio when displaying threads to gue
 
 ## Emoji style {#emojiStyle}
 
-Emojis can look vastly different depending on which device you are using. Older devices may not support emoji at all. We can replace native device emoji (or missing emoji) with the artwork sets above.
+Emojis can look vastly different depending on which device you are using. Older devices may not support emoji at all. We can replace native device emoji (or missing emoji) with one of the artwork sets.
 
 **Note:** Image emojis will only be displayed in areas which support rich text input.
 
 - **Option ID:** `emojiStyle`
-- **Type:** Its own control, saved as text
-- **Default:** `emojione`
+- **Type:** One of: Emoji by JoyPixels; Twemoji by Twitter; Native device emoji (where supported)
+- **Default:** Emoji by JoyPixels
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Insert emoji, smilies and GIFs](../../using/editor/emoji-and-smilies.md)
 
@@ -143,8 +143,8 @@ If you have chosen a value above other than "native" (which will always be serve
 By default, we will always serve the graphics from the preferred CDN, though if you wanted to download the artwork and host it yourself, or use a different CDN, you can specify the path here.
 
 - **Option ID:** `emojiSource`
-- **Type:** Its own control, saved as several values
-- **Default:** `source`: `cdn`
+- **Type:** One of: Serve from preferred CDN; Host from following location
+- **Default:** Serve from preferred CDN
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 
 ## Convert short code to emoji / smilies {#shortcodeToEmoji}
@@ -170,7 +170,7 @@ If enabled, the smilie menu will display a categorised list of all emoji in addi
 If enabled, users will be able to search for GIFs while composing messages using the rich-text editor. Powered by [GIPHY](https://giphy.com/).
 
 - **Option ID:** `giphy`
-- **Type:** Its own control, saved as several values
+- **Type:** On or off, with more settings
 - **Default:** Off
 - **Read more:** [Set up GIPHY](../../running/forums-and-content/posting/set-up-giphy.md), [Insert emoji, smilies and GIFs](../../using/editor/emoji-and-smilies.md)
 

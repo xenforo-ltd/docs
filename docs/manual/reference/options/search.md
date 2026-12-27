@@ -53,7 +53,7 @@ If enabled, search suggestions will appear as users type. After enabling this op
 **Note:** Enabling this feature requires a search source configured which supports search suggestions, such as [Enhanced search](https://xenforo.com/solutions/#xfes).
 
 - **Option ID:** `searchSuggestions`
-- **Type:** Its own control, saved as several values
+- **Type:** On or off
 - **Default:** Off
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Turn on search suggestions](../../official-add-ons/enhanced-search/tuning/turn-on-search-suggestions.md), [Pick a result from search suggestions](../../official-add-ons/enhanced-search/tuning/use-search-suggestions.md), [Search the board](../../using/finding-content/search-the-board.md)

@@ -4,7 +4,6 @@ description: Change the text of the built-in terms and rules and privacy policy 
 type: how-to
 covers:
   - acp-task:XF:set-terms-and-privacy-policy
-  - acp-navigation:XF:helpPages
 replaces:
   - /manual/configuration/terms
   - /manual/terms-rules

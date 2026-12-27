@@ -5,10 +5,6 @@ type: explanation
 covers:
   - concept:XF:banning
   - concept:XF:discouragement
-  - acp-navigation:XF:bannedEmails
-  - acp-navigation:XF:bannedIps
-  - acp-navigation:XF:bannedUsers
-  - acp-navigation:XF:discouragedIps
 replaces:
   - /manual/users/discipline
   - /manual/users/discipline/discouragement

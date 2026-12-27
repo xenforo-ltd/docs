@@ -39,12 +39,14 @@ import { link, plain, strong } from "./markdown.mjs";
  * @property {Item[]} items
  * @property {Record<string, string>} [groupTitles]
  * @property {string[]} [debugOnlyGroups]
+ * @property {{ name: string, parents: string[] }[]} [nestedTags]
  */
 
 /**
  * @typedef {object} InventoryItem
  * @property {string} id
  * @property {boolean} curated
+ * @property {string} [audience]
  * @property {string[]} [related]
  */
 
@@ -98,6 +100,13 @@ export class Context {
     /** @type {Map<string, Page>} The page each item is on, by item id. */
     this.home = new Map(
       data.pages.flatMap((page) => page.covers.map((id) => [id, page])),
+    );
+
+    /** @type {Set<string>} The items only add-on developers see. */
+    this.forDevelopers = new Set(
+      data.inventory
+        .filter(({ audience }) => audience === "devs")
+        .map(({ id }) => id),
     );
 
     /** @type {Map<string, Set<Page>>} The pages of the tasks that use an item. */
@@ -216,7 +225,7 @@ export class Context {
    * @returns {import("./markdown.mjs").ResolveLink}
    */
   linkResolver(page) {
-    return (href, content) => {
+    return (href, content, before) => {
       const words = plain(content);
       const vague = /^(?:here|more info\.*)$/iu.test(words);
 
@@ -251,8 +260,9 @@ export class Context {
       if (vague) {
         return [{ type: "text", value: "at " }, menu];
       }
-      return entry.title.toLowerCase() === words.toLowerCase()
-        ? [menu]
+      const inBrackets = before.lastIndexOf("(") > before.lastIndexOf(")");
+      return inBrackets
+        ? [...content, { type: "text", value: ", " }, menu]
         : [
             ...content,
             { type: "text", value: " (" },

@@ -53,7 +53,14 @@
       "title": "[URL], [EMAIL] - Linking",
       "description": "Creates a link using the wrapped text as the target.",
       "newSince2314": false,
-      "example": "[URL]https://www.example.com[/URL]\n[EMAIL]example@example.com[/EMAIL]"
+      "example": "[URL]https://www.example.com[/URL]\n[EMAIL]example@example.com[/EMAIL]",
+      "moreHelp": [
+        {
+          "title": "[URL=link], [EMAIL=address] - Linking (Advanced)",
+          "description": "Links the wrapped text to the specified web page or email address.",
+          "example": "[URL=https://www.example.com]Go to example.com[/URL]\n[EMAIL=example@example.com]Email me[/EMAIL]"
+        }
+      ]
     },
     {
       "id": "bb-code:XF:embed",
@@ -257,28 +264,28 @@
       "id": "bb-code:XF:td",
       "addOn": "XF",
       "nativeId": "td",
-      "title": "td",
-      "description": null,
+      "title": "[TABLE] - Tables",
+      "description": "Special markup to display tables in your content.",
       "newSince2314": false,
-      "example": null
+      "example": "[TABLE]\n[TR]\n[TH]Header 1[/TH]\n[TH]Header 2[/TH]\n[/TR]\n[TR]\n[TD]Content 1[/TD]\n[TD]Content 2[/TD]\n[/TR]\n[/TABLE]"
     },
     {
       "id": "bb-code:XF:th",
       "addOn": "XF",
       "nativeId": "th",
-      "title": "th",
-      "description": null,
+      "title": "[TABLE] - Tables",
+      "description": "Special markup to display tables in your content.",
       "newSince2314": false,
-      "example": null
+      "example": "[TABLE]\n[TR]\n[TH]Header 1[/TH]\n[TH]Header 2[/TH]\n[/TR]\n[TR]\n[TD]Content 1[/TD]\n[TD]Content 2[/TD]\n[/TR]\n[/TABLE]"
     },
     {
       "id": "bb-code:XF:tr",
       "addOn": "XF",
       "nativeId": "tr",
-      "title": "tr",
-      "description": null,
+      "title": "[TABLE] - Tables",
+      "description": "Special markup to display tables in your content.",
       "newSince2314": false,
-      "example": null
+      "example": "[TABLE]\n[TR]\n[TH]Header 1[/TH]\n[TH]Header 2[/TH]\n[/TR]\n[TR]\n[TD]Content 1[/TD]\n[TD]Content 2[/TD]\n[/TR]\n[/TABLE]"
     },
     {
       "id": "bb-code:XF:u",
@@ -296,7 +303,14 @@
       "title": "[URL], [EMAIL] - Linking",
       "description": "Creates a link using the wrapped text as the target.",
       "newSince2314": false,
-      "example": "[URL]https://www.example.com[/URL]\n[EMAIL]example@example.com[/EMAIL]"
+      "example": "[URL]https://www.example.com[/URL]\n[EMAIL]example@example.com[/EMAIL]",
+      "moreHelp": [
+        {
+          "title": "[URL=link], [EMAIL=address] - Linking (Advanced)",
+          "description": "Links the wrapped text to the specified web page or email address.",
+          "example": "[URL=https://www.example.com]Go to example.com[/URL]\n[EMAIL=example@example.com]Email me[/EMAIL]"
+        }
+      ]
     },
     {
       "id": "bb-code:XF:user",

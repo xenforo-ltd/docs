@@ -429,7 +429,7 @@ Called when the default data for the guest User entity object is being prepared.
 
 | Argument | Type | Description |
 | --- | --- | --- |
-| `&$defaultData` | `array` | The default data to be added to the guest User entity and its relations. Add new values to the User entity: `$defaultData`\['keyName'] = 'value'; Add new values to the entity's relations: `$defaultData`\['`_relations`']\['relationName']\['keyName'] = 'value'; |
+| `&$defaultData` | `array` | The default data to be added to the guest User entity and its relations. Add new values to the User entity: `$defaultData['keyName']` = 'value'; Add new values to the entity's relations: `$defaultData['_relations']['relationName']['keyName']` = 'value'; |
 
 **Read more:** [The visitor and acting as another user](../../concepts/architecture/visitor.md)
 

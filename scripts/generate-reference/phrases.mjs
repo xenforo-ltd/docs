@@ -42,13 +42,16 @@ export function createLookup(phrases) {
   /** @type {Set<string>} */
   const missing = new Set();
 
-  // As XenForo does, a name ending in ":" or "..." is that phrase with the
-  // same ending.
+  // As XenForo does, a name in brackets, or ending in ":" or "...", is that
+  // phrase with the same signs around it.
   /** @param {string} name */
   const find = (name) => {
-    const ending = /(?::|\.\.\.)$/.exec(name)?.[0] ?? "";
-    const phrase = phrases.get(name.slice(0, name.length - ending.length));
-    return phrase === undefined ? undefined : `${phrase}${ending}`;
+    const start = name.startsWith("(") ? "(" : "";
+    const ending = /(?::|\.\.\.|\))$/.exec(name)?.[0] ?? "";
+    const phrase = phrases.get(
+      name.slice(start.length, name.length - ending.length),
+    );
+    return phrase === undefined ? undefined : `${start}${phrase}${ending}`;
   };
 
   return {

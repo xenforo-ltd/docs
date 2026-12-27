@@ -4,6 +4,7 @@ description: Recalculate counters, thumbnails, the search index and other stored
 type: how-to
 covers:
   - acp-task:XF:rebuild-caches
+  - acp-navigation:XF:rebuildCaches
 replaces:
   - /manual/maintenance/rebuild-caches
 sidebar_position: 14

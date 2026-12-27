@@ -4,7 +4,6 @@ description: What XenForo Cloud manages for you, which settings are hidden and w
 type: explanation
 covers:
   - concept:XF:xenforo-cloud-differences
-  - acp-navigation:XF:setup
 replaces: []
 sidebar_position: 3
 ---

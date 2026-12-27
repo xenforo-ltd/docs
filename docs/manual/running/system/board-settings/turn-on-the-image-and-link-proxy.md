@@ -4,9 +4,6 @@ description: Serve embedded images and outgoing links through your forum so memb
 type: how-to
 covers:
   - acp-task:XF:turn-on-the-image-and-link-proxy
-  - acp-navigation:XF:imageProxyLog
-  - acp-navigation:XF:linkProxyLog
-  - acp-navigation:XF:testImageProxy
 replaces:
   - /manual/configuration/options-list/proxy
   - /manual/configuration/proxy

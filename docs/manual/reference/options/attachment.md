@@ -31,8 +31,8 @@ These [options](../../concepts/board/options.md) are in the **Attachments** grou
 Provide the maximum attachment file size in kilobytes (KB). Attachments over this size will be rejected.
 
 - **Option ID:** `attachmentMaxFileSize`
-- **Type:** Its own control, saved as a whole number
-- **Default:** 1024
+- **Type:** A whole number, 0 or more, in KB
+- **Default:** 1024 KB
 - **Read more:** [Uploads fail or files are too large](../../troubleshooting/features/uploads-fail.md), [Attach files and images](../../using/editor/attach-files.md), [Set attachment limits](../../running/forums-and-content/attachments/set-attachment-limits.md)
 
 ## Allow video/audio uploads with maximum file size {#allowVideoUploads}
@@ -42,8 +42,8 @@ Use this option to globally enable or disable video/audio uploads. If enabled, y
 You should also provide the maximum video/audio file size in kilobytes (KB). Video/audio over this size will be rejected.
 
 - **Option ID:** `allowVideoUploads`
-- **Type:** Its own control, saved as several values
-- **Default:** Off; `size`: `1024`
+- **Type:** On or off, with more settings
+- **Default:** Off
 - **Read more:** [Upload a video](../../using/editor/upload-a-video.md), [Set attachment limits](../../running/forums-and-content/attachments/set-attachment-limits.md)
 
 ## Maximum attachments per message {#attachmentMaxPerMessage}
@@ -69,7 +69,7 @@ List the file extensions that are allowed to be uploaded. Use spaces or line bre
 The maximum allowed dimensions for attached images (width x height). Use 0 or blank to not restrict dimensions.
 
 - **Option ID:** `attachmentMaxDimensions`
-- **Type:** Its own control, saved as several values
+- **Type:** Several settings
 - **Default:** Empty
 - **Read more:** [Image and upload settings in config.php](../../installing/config/images-and-uploads.md), [Set attachment limits](../../running/forums-and-content/attachments/set-attachment-limits.md)
 
@@ -103,11 +103,11 @@ If enabled, the lightbox overlay will show images from all messages on the curre
 
 ## Default image processor {#imageLibrary}
 
-XenForo can make use of various different image processing libraries to produce image thumbnails etc. Select your preferred library from the list above.
+XenForo can make use of various different image processing libraries to produce image thumbnails etc. Select your preferred library from the list.
 
 - **Option ID:** `imageLibrary`
-- **Type:** Its own control, saved as text
-- **Default:** `gd`
+- **Type:** One of: PHP built-in GD image library; ImageMagick (via PIE)
+- **Default:** PHP built-in GD image library
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Resize and manipulate images](../../../devs/guides/files-and-http/resize-images.md), [Server requirements](../../installing/install/server-requirements.md), [Choose GD or ImageMagick for images](../../installing/server/choose-image-library.md)
 
@@ -115,7 +115,7 @@ XenForo can make use of various different image processing libraries to produce 
 
 XenForo is able to optimize images (including, but not limited to, attachments and avatars) by converting them to WebP format on upload. You can choose to store either the original file, or the optimized (WebP) file.
 
-If you wish to optimize existing images, you can do this from within the **Tools > Data maintenance > Rebuild caches** page after you have enabled this option.
+If you wish to optimize existing images, you can do this from within the Rebuild caches (**Tools > Data maintenance > Rebuild caches**) page after you have enabled this option.
 
 **Note:** Optimized images will not load on certain [older browsers](https://caniuse.com/webp) such as some Apple systems released prior to September 2020.
 

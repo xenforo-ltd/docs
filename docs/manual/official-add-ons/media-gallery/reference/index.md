@@ -17,8 +17,8 @@ These pages list the parts the XenForo Media Gallery add-on adds to your board, 
 <!-- lint disable prose maximum-heading-length -->
 
 - [Media Gallery options](./options.md): The Media Gallery add-on's options, with what each one controls.
-- [Media Gallery permissions](./permissions/index.md): The permissions the Media Gallery add-on adds, and what each one lets a member do.
-- [Media Gallery criteria](./criteria.md): The user and page criteria the Media Gallery add-on adds, and what each one matches.
+- [Media Gallery permissions](./permissions/index.md): The permissions the Media Gallery add-on adds, with the values and ID of each one.
+- [Media Gallery criteria](./criteria.md): The user and page criteria the Media Gallery add-on adds, with the rule name of each one.
 - [Media Gallery BB codes](./bb-codes.md): The BB codes the Media Gallery add-on adds, with what each one does and an example.
 - [Media Gallery cron entries](./cron-entries.md): The cron entries the Media Gallery add-on adds, and when each one runs.
 - [Media Gallery widget definitions](./widgets.md): The widget definitions the Media Gallery add-on adds, and what a widget of each kind shows.

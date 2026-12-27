@@ -85,6 +85,48 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "last_activity_min_days",
+          "type": "value",
+          "label": "Start sending summary email when user has been inactive for",
+          "units": "Days",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "email_frequency_days",
+          "type": "value",
+          "label": "Send summary email while user is inactive every",
+          "units": "Days",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "last_activity_max_days",
+          "type": "value",
+          "label": "Stop sending summary email when user has been inactive for",
+          "units": "Days",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": true,
@@ -337,6 +379,26 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "size",
+          "type": "value",
+          "label": "",
+          "units": "KB",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "0",
@@ -440,6 +502,22 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "width",
+          "type": "value",
+          "label": "Width",
+          "units": "Pixels",
+          "within": []
+        },
+        {
+          "key": "height",
+          "type": "value",
+          "label": "Height",
+          "units": "Pixels",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "width": "",
@@ -555,6 +633,41 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "embedType",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "0",
+              "label": "Do not auto-embed media links"
+            },
+            {
+              "value": "1",
+              "label": "Auto-embed media links"
+            },
+            {
+              "value": "2",
+              "label": "Auto-embed media, and add a link to the content within this BB code"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "linkBbCode",
+          "type": "value",
+          "label": "Auto-embed media, and add a link to the content within this BB code",
+          "units": "",
+          "within": [
+            {
+              "key": "embedType",
+              "value": "2"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "embedType": "1",
@@ -782,6 +895,45 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "None"
+            },
+            {
+              "value": "HCaptcha",
+              "label": "Use hCaptcha"
+            },
+            {
+              "value": "Turnstile",
+              "label": "Use Cloudflare Turnstile"
+            },
+            {
+              "value": "ReCaptcha",
+              "label": "Use reCAPTCHA v2"
+            },
+            {
+              "value": "Question",
+              "label": "Use question & answer CAPTCHA"
+            },
+            {
+              "value": "TextCaptcha",
+              "label": "Use textCAPTCHA"
+            },
+            {
+              "value": "KeyCaptcha",
+              "label": "Use KeyCAPTCHA"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "HCaptcha",
       "defaultRaw": "HCaptcha"
@@ -890,6 +1042,15 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "configured": "0",
@@ -962,6 +1123,53 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "type",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "No contact URL"
+            },
+            {
+              "value": "default",
+              "label": "Default URL"
+            },
+            {
+              "value": "custom",
+              "label": "Custom URL"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "custom",
+          "type": "value",
+          "label": "Custom URL",
+          "units": "",
+          "within": [
+            {
+              "key": "type",
+              "value": "custom"
+            }
+          ]
+        },
+        {
+          "key": "overlay",
+          "type": "switch",
+          "label": "Open this link in an overlay",
+          "units": "",
+          "within": [
+            {
+              "key": "type",
+              "value": "custom"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "type": "default",
@@ -1032,6 +1240,29 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "type",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "disabled",
+              "label": "Disabled"
+            },
+            {
+              "value": "simple",
+              "label": "Simple"
+            },
+            {
+              "value": "advanced",
+              "label": "Advanced (Beta)"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "type": "disabled"
@@ -1240,6 +1471,22 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "min",
+          "type": "value",
+          "label": "Minimum",
+          "units": "Seconds",
+          "within": []
+        },
+        {
+          "key": "max",
+          "type": "value",
+          "label": "Maximum",
+          "units": "Seconds",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "min": "5",
@@ -1549,6 +1796,7 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "xfList": {
@@ -1581,6 +1829,7 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "toolbarButtons": {
@@ -1814,6 +2063,26 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "type",
+          "type": "value",
+          "label": "Connection type",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -1867,6 +2136,15 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -1964,6 +2242,29 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "bounce_total",
+          "type": "value",
+          "label": "Minimum number of bounces",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "unique_days",
+          "type": "value",
+          "label": "Minimum number of days with bounces",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "days_between",
+          "type": "value",
+          "label": "Min. days between oldest and newest bounce",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "bounce_total": "3",
@@ -1989,6 +2290,25 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "emailTransport",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "sendmail",
+              "label": "PHP built-in mail system"
+            },
+            {
+              "value": "smtp",
+              "label": "SMTP"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "emailTransport": "sendmail"
@@ -2012,6 +2332,26 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "type",
+          "type": "value",
+          "label": "Connection type",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -2107,6 +2447,37 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "source",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "cdn",
+              "label": "Serve from preferred CDN"
+            },
+            {
+              "value": "local",
+              "label": "Host from following location"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "path",
+          "type": "value",
+          "label": "Host from following location",
+          "units": "",
+          "within": [
+            {
+              "key": "source",
+              "value": "local"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "source": "cdn",
@@ -2131,6 +2502,29 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "emojione",
+              "label": "Emoji by JoyPixels"
+            },
+            {
+              "value": "twemoji",
+              "label": "Twemoji by Twitter"
+            },
+            {
+              "value": "native",
+              "label": "Native device emoji (where supported)"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "emojione",
       "defaultRaw": "emojione"
@@ -2219,6 +2613,15 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "boolean",
       "default": false,
       "defaultRaw": "0"
@@ -2284,6 +2687,15 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -2350,6 +2762,7 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": [],
       "defaultRaw": "[]"
@@ -2469,6 +2882,25 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "forums",
+              "label": "Forums"
+            },
+            {
+              "value": "new_posts",
+              "label": "New posts"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "forums",
       "defaultRaw": "forums"
@@ -2511,6 +2943,55 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "api_key",
+          "type": "value",
+          "label": "API key",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "rating",
+          "type": "choice",
+          "label": "Only show GIFs up to and including the following rating",
+          "units": "",
+          "choices": [
+            {
+              "value": "g",
+              "label": "G - General audiences"
+            },
+            {
+              "value": "pg",
+              "label": "PG - Parental guidance suggested"
+            },
+            {
+              "value": "pg-13",
+              "label": "PG-13 - Parents strongly cautioned"
+            },
+            {
+              "value": "r",
+              "label": "R - Restricted"
+            }
+          ],
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -2741,6 +3222,25 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "gd",
+              "label": "PHP built-in GD image library"
+            },
+            {
+              "value": "imPecl",
+              "label": "ImageMagick (via PIE)"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "gd",
       "defaultRaw": "gd"
@@ -2907,6 +3407,41 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "bypassType",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "Do not bypass image proxy"
+            },
+            {
+              "value": "https",
+              "label": "Bypass all HTTPS requests"
+            },
+            {
+              "value": "domains",
+              "label": "Bypass only the domains listed below"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "bypassDomains",
+          "type": "value",
+          "label": "Bypass only the domains listed below",
+          "units": "",
+          "within": [
+            {
+              "key": "bypassType",
+              "value": "domains"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "bypassType": "",
@@ -2978,6 +3513,29 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "convert",
+              "label": "Convert emoji to text"
+            },
+            {
+              "value": "include",
+              "label": "Keep emoji in title"
+            },
+            {
+              "value": "remove",
+              "label": "Remove emoji from title"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "convert",
       "defaultRaw": "convert"
@@ -3022,6 +3580,15 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -3836,6 +4403,15 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "Enable writing before registering",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -3865,6 +4441,15 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "boolean",
       "default": true,
       "defaultRaw": "1"
@@ -3930,6 +4515,41 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "type",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "No privacy policy"
+            },
+            {
+              "value": "default",
+              "label": "Default URL"
+            },
+            {
+              "value": "custom",
+              "label": "Custom URL"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "custom",
+          "type": "value",
+          "label": "Custom URL",
+          "units": "",
+          "within": [
+            {
+              "key": "type",
+              "value": "custom"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "type": "default",
@@ -3977,6 +4597,7 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "publicKey": "",
@@ -4049,6 +4670,47 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "check",
+          "type": "switch",
+          "label": "Check DNSBL on registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "projectHoneyPotKey",
+          "type": "value",
+          "label": "Project Honey Pot key",
+          "units": "",
+          "within": [
+            {
+              "key": "check"
+            }
+          ]
+        },
+        {
+          "key": "action",
+          "type": "choice",
+          "label": "Action",
+          "units": "",
+          "choices": [
+            {
+              "value": "moderate",
+              "label": "Require the registration to be manually approved by an admin"
+            },
+            {
+              "value": "block",
+              "label": "Block this registration"
+            }
+          ],
+          "within": [
+            {
+              "key": "check"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "check": "1",
@@ -4074,6 +4736,223 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "visible",
+          "type": "switch",
+          "label": "Show online status",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "activity_visible",
+          "type": "switch",
+          "label": "Show current activity",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "content_show_signature",
+          "type": "switch",
+          "label": "Show signatures with messages",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "show_dob_date",
+          "type": "switch",
+          "label": "Show day and month of birth",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "show_dob_year",
+          "type": "switch",
+          "label": "Show year of birth",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "receive_admin_email",
+          "type": "switch",
+          "label": "Receive news and update emails",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "email_on_conversation",
+          "type": "switch",
+          "label": "Receive email when a new direct message is received",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "push_on_conversation",
+          "type": "switch",
+          "label": "Receive push notification when a new direct message is received",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "creation_watch_state",
+          "type": "choice",
+          "label": "Watch content on creation",
+          "units": "",
+          "choices": [
+            {
+              "value": "watch_no_email",
+              "label": "Yes"
+            },
+            {
+              "value": "watch_email",
+              "label": "Yes, with email"
+            },
+            {
+              "value": "",
+              "label": "No"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "interaction_watch_state",
+          "type": "choice",
+          "label": "Watch content on interaction",
+          "units": "",
+          "choices": [
+            {
+              "value": "watch_no_email",
+              "label": "Yes"
+            },
+            {
+              "value": "watch_email",
+              "label": "Yes, with email"
+            },
+            {
+              "value": "",
+              "label": "No"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_view_profile",
+          "type": "choice",
+          "label": "View this user's profile page details",
+          "units": "",
+          "choices": [
+            {
+              "value": "everyone",
+              "label": "All visitors"
+            },
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_post_profile",
+          "type": "choice",
+          "label": "Post messages on this user's profile page",
+          "units": "",
+          "choices": [
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_receive_news_feed",
+          "type": "choice",
+          "label": "Receive this user's news feed",
+          "units": "",
+          "choices": [
+            {
+              "value": "everyone",
+              "label": "All visitors"
+            },
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_send_personal_conversation",
+          "type": "choice",
+          "label": "Send direct messages to this user",
+          "units": "",
+          "choices": [
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "allow_view_identities",
+          "type": "choice",
+          "label": "View this user's identities",
+          "units": "",
+          "choices": [
+            {
+              "value": "everyone",
+              "label": "All visitors"
+            },
+            {
+              "value": "members",
+              "label": "Members only"
+            },
+            {
+              "value": "followed",
+              "label": "Followed members only"
+            },
+            {
+              "value": "none",
+              "label": "Nobody"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "visible": "1",
@@ -4111,6 +4990,57 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "Enable registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "emailConfirmation",
+          "type": "switch",
+          "label": "Enable email confirmation",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "moderation",
+          "type": "switch",
+          "label": "Enable manual approval",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "requireDob",
+          "type": "switch",
+          "label": "Require date of birth",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "minimumAge",
+          "type": "value",
+          "label": "Minimum age",
+          "units": "Years",
+          "within": []
+        },
+        {
+          "key": "requireEmailChoice",
+          "type": "switch",
+          "label": "Require site email preference",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "requireLocation",
+          "type": "switch",
+          "label": "Require location",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -4166,6 +5096,167 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "messageEnabled",
+          "type": "switch",
+          "label": "Send welcome direct message on registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "messageParticipants",
+          "type": "value",
+          "label": "Other participants",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageTitle",
+          "type": "value",
+          "label": "Direct message title",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageBody",
+          "type": "value",
+          "label": "Direct message body",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageOpenInvite",
+          "type": "switch",
+          "label": "Allow anyone in the direct message to invite others",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageLocked",
+          "type": "switch",
+          "label": "Lock direct message (no responses will be allowed)",
+          "units": "",
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "messageDelete",
+          "type": "choice",
+          "label": "Future message handling",
+          "units": "",
+          "choices": [
+            {
+              "value": "delete",
+              "label": "Leave direct message and accept future responses"
+            },
+            {
+              "value": "delete_ignore",
+              "label": "Leave direct message and ignore future responses"
+            },
+            {
+              "value": "no_delete",
+              "label": "Do not leave direct message"
+            }
+          ],
+          "within": [
+            {
+              "key": "messageEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailEnabled",
+          "type": "switch",
+          "label": "Send welcome email on registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "emailFromName",
+          "type": "value",
+          "label": "From name",
+          "units": "",
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailFromEmail",
+          "type": "value",
+          "label": "From email",
+          "units": "",
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailTitle",
+          "type": "value",
+          "label": "Email title",
+          "units": "",
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailFormat",
+          "type": "choice",
+          "label": "Email format",
+          "units": "",
+          "choices": [
+            {
+              "value": "plain",
+              "label": "Plain text"
+            },
+            {
+              "value": "html",
+              "label": "HTML"
+            }
+          ],
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        },
+        {
+          "key": "emailBody",
+          "type": "value",
+          "label": "Email body",
+          "units": "",
+          "within": [
+            {
+              "key": "emailEnabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "messageEnabled": false,
@@ -4264,6 +5355,37 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "lifetime",
+          "type": "value",
+          "label": "Store drafts for X hours",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "saveFrequency",
+          "type": "value",
+          "label": "Save drafts every X seconds",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -4335,6 +5457,15 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false
@@ -4660,6 +5791,32 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "phrases",
+          "type": "value",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "action",
+          "type": "choice",
+          "label": "Action",
+          "units": "",
+          "choices": [
+            {
+              "value": "moderate",
+              "label": "Manually approve"
+            },
+            {
+              "value": "reject",
+              "label": "Reject"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "phrases": "",
@@ -4684,6 +5841,47 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "action",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "delete",
+              "label": "Permanently delete"
+            },
+            {
+              "value": "soft-delete",
+              "label": "Remove from public view"
+            },
+            {
+              "value": "move",
+              "label": "Move to forum"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "node_id",
+          "type": "choice",
+          "label": "Move to forum",
+          "units": "",
+          "choices": [
+            {
+              "value": "0",
+              "label": "&nbsp;"
+            }
+          ],
+          "within": [
+            {
+              "key": "action",
+              "value": "move"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "action": "soft-delete",
@@ -4708,6 +5906,29 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "message_count",
+          "type": "value",
+          "label": "Maximum message count",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "register_date",
+          "type": "value",
+          "label": "Maximum days since registration",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "reaction_score",
+          "type": "value",
+          "label": "Maximum reaction score received",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "message_count": "30",
@@ -4735,6 +5956,88 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "Check new registrations against the StopForumSpam database",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "moderateThreshold",
+          "type": "value",
+          "label": "Moderate registrations when this many warning flags are detected",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "denyThreshold",
+          "type": "value",
+          "label": "Reject registrations when this many warning flags are detected",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "lastSeenCutOff",
+          "type": "value",
+          "label": "Only count flags recorded within the last",
+          "units": "Days",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "frequencyCutOff",
+          "type": "value",
+          "label": "Only count flags recorded at least this many times",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "hashEmail",
+          "type": "switch",
+          "label": "Hash emails before submission",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "submitRejections",
+          "type": "switch",
+          "label": "Submit spammer information to StopForumSpam using API key",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "apiKey",
+          "type": "value",
+          "label": "Submit spammer information to StopForumSpam using API key",
+          "units": "",
+          "within": [
+            {
+              "key": "submitRejections"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -4818,6 +6121,22 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "min",
+          "type": "value",
+          "label": "Minimum",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "max",
+          "type": "value",
+          "label": "Maximum",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "min": "3",
@@ -4842,6 +6161,22 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "disallowedWords",
+          "type": "value",
+          "label": "Disallowed words in tags",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "matchRegex",
+          "type": "value",
+          "label": "Tag match regular expression",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "disallowedWords": "",
@@ -4934,6 +6269,41 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "type",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "No terms and rules"
+            },
+            {
+              "value": "default",
+              "label": "Default URL"
+            },
+            {
+              "value": "custom",
+              "label": "Custom URL"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "custom",
+          "type": "value",
+          "label": "Custom URL",
+          "units": "",
+          "within": [
+            {
+              "key": "type",
+              "value": "custom"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "type": "default",
@@ -4982,6 +6352,50 @@
       "editFormat": "callback",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "view_count",
+          "type": "value",
+          "label": "View count",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "reply_count",
+          "type": "value",
+          "label": "Reply count",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "reaction_count",
+          "type": "value",
+          "label": "Reaction count",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "reaction_score",
+          "type": "value",
+          "label": "Reaction score",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "vote_count",
+          "type": "value",
+          "label": "Vote count",
+          "units": "Points",
+          "within": []
+        },
+        {
+          "key": "vote_score",
+          "type": "value",
+          "label": "Vote score",
+          "units": "Points",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "view_count": 1,
@@ -5031,6 +6445,37 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "via",
+          "type": "value",
+          "label": "Via account",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "related",
+          "type": "value",
+          "label": "Related account",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": "1",
@@ -5231,6 +6676,36 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "showStaff",
+          "type": "switch",
+          "label": "Show staff banner",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "displayMultiple",
+          "type": "switch",
+          "label": "Allow banner stacking",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "showStaffAndOther",
+          "type": "switch",
+          "label": "Show staff and group banner",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "hideUserTitle",
+          "type": "switch",
+          "label": "Hide standard user title",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "showStaff": "1",
@@ -5278,6 +6753,29 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "trophy_points",
+              "label": "Trophy points"
+            },
+            {
+              "value": "message_count",
+              "label": "Messages"
+            },
+            {
+              "value": "reaction_score",
+              "label": "Reaction score"
+            }
+          ],
+          "within": []
+        }
+      ],
       "dataType": "string",
       "default": "trophy_points",
       "defaultRaw": "trophy_points"
@@ -5374,6 +6872,22 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "min",
+          "type": "value",
+          "label": "Minimum",
+          "units": "Characters",
+          "within": []
+        },
+        {
+          "key": "max",
+          "type": "value",
+          "label": "Maximum",
+          "units": "Characters",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "min": "3",
@@ -5425,6 +6939,22 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "disallowedNames",
+          "type": "value",
+          "label": "Disallowed text in usernames",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "matchRegex",
+          "type": "value",
+          "label": "Username match regular expression",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "disallowedNames": "",
@@ -5449,6 +6979,26 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "guest",
+          "type": "switch",
+          "label": "Count views by guests",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "robot",
+          "type": "switch",
+          "label": "Count views by robots",
+          "units": "",
+          "within": [
+            {
+              "key": "guest"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "guest": "1",
@@ -5546,6 +7096,7 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "host": "",
@@ -5598,6 +7149,7 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "enabled": true,
@@ -5622,6 +7174,7 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": {
         "suggestionsEnabled": true,
@@ -5648,6 +7201,7 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "editable": false,
       "dataType": "array",
       "default": [],
       "defaultRaw": "[]"
@@ -5795,6 +7349,101 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "ffmpegPath",
+          "type": "value",
+          "label": "FFmpeg binary path",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "thumbnail",
+          "type": "switch",
+          "label": "Generate thumbnails",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "poster",
+          "type": "switch",
+          "label": "Generate posters",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "transcode",
+          "type": "switch",
+          "label": "Transcode media",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            }
+          ]
+        },
+        {
+          "key": "phpPath",
+          "type": "value",
+          "label": "PHP binary path",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            },
+            {
+              "key": "transcode"
+            }
+          ]
+        },
+        {
+          "key": "limit",
+          "type": "value",
+          "label": "Transcode limit",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            },
+            {
+              "key": "transcode"
+            }
+          ]
+        },
+        {
+          "key": "forceTranscode",
+          "type": "switch",
+          "label": "Force transcoding of all videos",
+          "units": "",
+          "within": [
+            {
+              "key": "enabled"
+            },
+            {
+              "key": "transcode"
+            }
+          ]
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -6033,6 +7682,22 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "width",
+          "type": "value",
+          "label": "Width",
+          "units": "Pixels",
+          "within": []
+        },
+        {
+          "key": "height",
+          "type": "value",
+          "label": "Height",
+          "units": "Pixels",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "width": 300,
@@ -6101,6 +7766,15 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "enabled",
+          "type": "switch",
+          "label": "",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "enabled": false,
@@ -6416,6 +8090,54 @@
       "editFormat": "template",
       "params": {},
       "choices": [],
+      "form": [
+        {
+          "key": "action",
+          "type": "choice",
+          "label": "",
+          "units": "",
+          "choices": [
+            {
+              "value": "",
+              "label": "No change"
+            },
+            {
+              "value": "delete",
+              "label": "Delete thread"
+            },
+            {
+              "value": "close",
+              "label": "Close thread"
+            }
+          ],
+          "within": []
+        },
+        {
+          "key": "update_title",
+          "type": "switch",
+          "label": "Update thread title on resource deletion",
+          "units": "",
+          "within": []
+        },
+        {
+          "key": "title_template",
+          "type": "value",
+          "label": "Update thread title on resource deletion",
+          "units": "",
+          "within": [
+            {
+              "key": "update_title"
+            }
+          ]
+        },
+        {
+          "key": "add_post",
+          "type": "switch",
+          "label": "Automatically post in the resource thread on resource deletion",
+          "units": "",
+          "within": []
+        }
+      ],
       "dataType": "array",
       "default": {
         "action": "close",

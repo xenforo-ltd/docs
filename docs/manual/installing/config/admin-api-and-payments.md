@@ -7,9 +7,6 @@ covers:
   - config:XF:adminloglength
   - config:XF:enableapi
   - config:XF:enablelivepayments
-  - acp-navigation:XF:adminLog
-  - acp-navigation:XF:apiKeys
-  - acp-navigation:XF:paymentProfiles
 replaces: []
 sidebar_label: Admin, API and payments
 sidebar_position: 12

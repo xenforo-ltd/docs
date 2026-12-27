@@ -499,7 +499,7 @@ Fired when the String formatter object has been setup.
 
 Allows the modification of the rendered extension output.
 
-**Event hint:** A string representing the template type, template name and extension name, e.g. public:`template_name`:name. Note that the name value takes the same format as the name argument.
+**Event hint:** A string representing the template type, template name and extension name, e.g. `public:template_name:name`. Note that the name value takes the same format as the name argument.
 
 | Argument | Type | Description |
 | --- | --- | --- |
@@ -515,7 +515,7 @@ Allows the modification of the rendered extension output.
 
 Allows the modification of various properties for template extensions before they are rendered.
 
-**Event hint:** A string representing the template type, template name and extension name, e.g. public:`template_name`:name. Note that the name value takes the same format as the name argument.
+**Event hint:** A string representing the template type, template name and extension name, e.g. `public:template_name:name`. Note that the name value takes the same format as the name argument.
 
 | Argument | Type | Description |
 | --- | --- | --- |
@@ -543,7 +543,7 @@ Allows the global template data to be manipulated. This is the data available to
 
 Allows the modification of the rendered macro output.
 
-**Event hint:** A string representing the template type, template name and macro ID, e.g. public:`template_name`:`macro_id`.
+**Event hint:** A string representing the template type, template name and macro ID, e.g. `public:template_name:macro_id`.
 
 | Argument | Type | Description |
 | --- | --- | --- |
@@ -559,7 +559,7 @@ Allows the modification of the rendered macro output.
 
 Allows the modification of various properties for template macros before they are rendered.
 
-**Event hint:** A string representing the template type, template name and macro ID, e.g. public:`template_name`:`macro_id`.
+**Event hint:** A string representing the template type, template name and macro ID, e.g. `public:template_name:macro_id`.
 
 | Argument | Type | Description |
 | --- | --- | --- |
@@ -587,7 +587,7 @@ Fired when the Templater object has been setup.
 
 Allows the modification of the rendered template output.
 
-**Event hint:** A string representing the template type and name, e.g. public:`template_name`.
+**Event hint:** A string representing the template type and name, e.g. `public:template_name`.
 
 | Argument | Type | Description |
 | --- | --- | --- |
@@ -602,7 +602,7 @@ Allows the modification of the rendered template output.
 
 Allows the modification of various properties for templates before they are rendered.
 
-**Event hint:** A string representing the template type and name, e.g. public:`template_name`.
+**Event hint:** A string representing the template type and name, e.g. `public:template_name`.
 
 | Argument | Type | Description |
 | --- | --- | --- |

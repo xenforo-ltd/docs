@@ -34,7 +34,7 @@ This is a list of words or phrases that are to be censored. If a replacement wor
 If you wish to match a wildcard at the beginning or end of the matched word, add a "\*" in the correct position. For example, "dog" will not censor "dogs" but "dog\*" will.
 
 - **Option ID:** `censorWords`
-- **Type:** Its own control, saved as several values
+- **Type:** Any number of words or phrases, each with an optional replacement
 - **Default:** Empty
 - **Read more:** [Censor words](../../running/forums-and-content/posting/censor-words.md)
 

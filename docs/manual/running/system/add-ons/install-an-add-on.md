@@ -5,6 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:install-an-add-on
   - acp-task:XF:install-an-add-on-from-an-archive
+  - acp-navigation:XF:listAddOns
   - route:XF:admin:add-ons
 replaces: []
 sidebar_position: 2

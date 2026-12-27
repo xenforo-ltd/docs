@@ -21,6 +21,25 @@ class CheckBoxRow extends AbstractTag
 	{
 		$tag->assertAttribute('value');
 
+		foreach ($tag->children AS $child)
+		{
+			if ($this->isNamedTag($child, ['option', 'if']))
+			{
+				$this->compileOptionChildren($child->children, $compiler, $context);
+			}
+		}
+
 		return '';
+	}
+
+	protected function compileOptionChildren(array $children, Compiler $compiler, array $context)
+	{
+		foreach ($children AS $child)
+		{
+			if ($this->isNamedTag($child, 'dependent'))
+			{
+				continue;
+			}
+		}
 	}
 }

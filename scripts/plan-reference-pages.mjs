@@ -79,6 +79,101 @@ export const MIN_REFERENCE_FOLDER = 3;
 /** The most pages in one batch. */
 export const BATCH_SIZE = 8;
 
+/**
+ * The homes of admin navigation entries and routes that several curated pages
+ * list, where the first of them isn't the page to read about it. The other
+ * entries need no line here: `homeLinkedItems` finds their page.
+ */
+export const HOMES = /** @type {Record<string, string>} */ (
+  Object.fromEntries(
+    Object.entries({
+      "docs/manual/installing/email/test-outbound-email.md": [
+        "acp-navigation:XF:testOutboundEmail",
+      ],
+      "docs/manual/official-add-ons/resource-manager/running/create-resource-prefixes.md":
+        ["acp-navigation:XFRM:xfrmPrefixes"],
+      "docs/manual/official-add-ons/resource-manager/using/read-updates-and-versions.md":
+        ["route:XFRM:public:resources/update"],
+      "docs/manual/running/appearance/navigation-and-widgets/create-an-advertisement.md":
+        ["acp-navigation:XF:advertising"],
+      "docs/manual/running/appearance/styles/create-a-style.md": [
+        "acp-navigation:XF:styles",
+      ],
+      "docs/manual/running/appearance/styles/customize-style-properties.md": [
+        "acp-navigation:XF:styleProperties",
+      ],
+      "docs/manual/running/appearance/styles/templates/edit-a-template.md": [
+        "acp-navigation:XF:templates",
+        "route:XF:admin:templates",
+      ],
+      "docs/manual/running/communication-and-seo/integrations/create-a-webhook.md":
+        ["acp-navigation:XF:webhooks"],
+      "docs/manual/running/communication-and-seo/integrations/create-an-api-key.md":
+        ["acp-navigation:XF:apiKeys"],
+      "docs/manual/running/communication-and-seo/integrations/create-an-oauth2-client.md":
+        ["acp-navigation:XF:oAuthClients"],
+      "docs/manual/running/communication-and-seo/search-engines/view-the-sitemap-log.md":
+        ["acp-navigation:XF:sitemapLog"],
+      "docs/manual/running/forums-and-content/threads/create-a-thread-prompt.md":
+        ["acp-navigation:XF:threadPrompts"],
+      "docs/manual/running/members/staff/add-an-administrator.md": [
+        "acp-navigation:XF:admins",
+      ],
+      "docs/manual/running/members/user-upgrades/configure-a-payment-profile.md":
+        ["acp-navigation:XF:paymentProfiles"],
+      "docs/manual/running/members/user-upgrades/look-up-a-payment.md": [
+        "acp-navigation:XF:paymentProviderLog",
+      ],
+      "docs/manual/running/spam-and-safety/bans-and-warnings/ban-a-member.md": [
+        "acp-navigation:XF:bannedUsers",
+      ],
+      "docs/manual/running/spam-and-safety/bans-and-warnings/ban-an-email-address.md":
+        ["acp-navigation:XF:bannedEmails"],
+      "docs/manual/running/spam-and-safety/bans-and-warnings/ban-an-ip-address.md":
+        ["acp-navigation:XF:bannedIps"],
+      "docs/manual/running/spam-and-safety/bans-and-warnings/discourage-an-ip-address.md":
+        ["acp-navigation:XF:discouragedIps"],
+      "docs/manual/running/spam-and-safety/spam/add-a-qa-captcha-question.md": [
+        "acp-navigation:XF:qAndACaptcha",
+      ],
+      "docs/manual/running/spam-and-safety/spam/undo-a-spam-cleaner-action.md":
+        ["acp-navigation:XF:spamCleanerLog"],
+      "docs/manual/running/spam-and-safety/spam/view-the-spam-trigger-log.md": [
+        "acp-navigation:XF:spamTriggerLog",
+      ],
+      "docs/manual/running/spam-and-safety/terms-and-privacy/view-the-cookie-consent-log.md":
+        ["acp-navigation:XF:cookieConsentLog"],
+      "docs/manual/running/system/add-ons/install-an-add-on.md": [
+        "acp-navigation:XF:listAddOns",
+      ],
+      "docs/manual/running/system/admin-control-panel/index.md": [
+        "acp-navigation:XF:setup",
+      ],
+      "docs/manual/running/system/board-settings/create-a-help-page.md": [
+        "acp-navigation:XF:helpPages",
+      ],
+      "docs/manual/running/system/board-settings/make-the-board-installable.md":
+        ["acp-navigation:XF:pwa"],
+      "docs/manual/running/system/board-settings/view-the-image-and-link-proxy-logs.md":
+        ["acp-navigation:XF:imageProxyLog", "acp-navigation:XF:linkProxyLog"],
+      "docs/manual/running/system/logs-and-maintenance/rebuild-caches.md": [
+        "acp-navigation:XF:rebuildCaches",
+      ],
+      "docs/manual/running/system/logs-and-maintenance/test-image-proxy.md": [
+        "acp-navigation:XF:testImageProxy",
+      ],
+      "docs/manual/running/system/logs-and-maintenance/view-the-admin-log.md": [
+        "acp-navigation:XF:adminLog",
+      ],
+      "docs/manual/running/system/logs-and-maintenance/view-the-email-bounce-log.md":
+        ["acp-navigation:XF:emailBounceLog"],
+      "docs/manual/using/account/authorized-applications.md": [
+        "route:XF:public:account/applications",
+      ],
+    }).flatMap(([home, ids]) => ids.map((id) => [id, home])),
+  )
+);
+
 /** Pages whose URL isn't the one their path gives. */
 export const SLUGS = /** @type {Record<string, string>} */ ({
   // The manual's landing page is the site's home page, as it was before
@@ -254,7 +349,7 @@ const FIXED =
     "docs/manual/reference/admin-control-panel-pages.md": {
       title: "Admin control panel pages",
       description:
-        "The sections that group pages in the admin control panel's menu, and the pages in each one.",
+        "Every entry in the admin control panel's menu, by menu and section.",
       order: 20,
     },
     "docs/manual/reference/board-urls.md": {
@@ -278,7 +373,7 @@ const FIXED =
     "docs/devs/reference/admin-control-panel-pages.md": {
       title: "Development pages in the admin control panel",
       description:
-        "The sections of the admin control panel's Development menu, and the pages in each one.",
+        "Every entry in the admin control panel's Development menu, by section.",
       order: 20,
     },
     "docs/devs/reference/routes.md": {
@@ -421,6 +516,20 @@ const DATA_EVENTS = new Set([
   "visitor",
 ]);
 
+/**
+ * @param {string} id A public or admin route, such as `route:XF:public:login`.
+ * @returns {string} The name of the "Board URLs" page it goes on.
+ */
+export function boardUrlPage(id) {
+  const [, , app = "", route = ""] = id.split(":");
+  if (app === "admin") {
+    return "admin-control-panel";
+  }
+  return MEMBER_ROUTES.has(route.split("/")[0] ?? "")
+    ? "members-and-accounts"
+    : "forums-and-content";
+}
+
 /** The core reference pages that are split when they're too long. */
 export const SPLITS = /** @type {Record<string, Split>} */ ({
   "docs/manual/reference/board-urls.md": {
@@ -443,15 +552,7 @@ export const SPLITS = /** @type {Record<string, Split>} */ ({
         description: "The URLs of admin control panel pages.",
       },
     ],
-    groupOf: (id) => {
-      const [, , app = "", route = ""] = id.split(":");
-      if (app === "admin") {
-        return "admin-control-panel";
-      }
-      return MEMBER_ROUTES.has(route.split("/")[0] ?? "")
-        ? "members-and-accounts"
-        : "forums-and-content";
-    },
+    groupOf: boardUrlPage,
   },
   "docs/devs/reference/code-events.md": {
     groups: [
@@ -853,7 +954,7 @@ function homeCore(item, data, page, landing) {
         `${manual}/permissions/${slugify(title.replace(/ permissions$/i, ""))}.md`,
         {
           title,
-          description: `The permissions in the ${title} group, and what each one lets a member do.`,
+          description: `The permissions in the ${title} group, with the values and ID of each one.`,
         },
         [2, 1],
       );
@@ -1002,7 +1103,7 @@ function planAddOnKinds(items, data, page, landing) {
           `${folder}/${kind.slug}/${slugify(groupTitle.replace(new RegExp(` ${kind.noun}$`), ""))}.md`,
           {
             title: `${info.name} ${groupTitle}`,
-            description: `The ${info.name} ${groupTitle}, and what each one controls.`,
+            description: `The ${info.name} ${groupTitle}, with the values and ID of each one.`,
           },
           [100, kind.order, 1],
         );
@@ -1052,9 +1153,9 @@ function addOnDescription(name, kind) {
     case "option":
       return `The ${name} add-on's options, with what each one controls.`;
     case "permission":
-      return `The permissions the ${name} add-on adds, and what each one lets a member do.`;
+      return `The permissions the ${name} add-on adds, with the values and ID of each one.`;
     case "criteria":
-      return `The user and page criteria the ${name} add-on adds, and what each one matches.`;
+      return `The user and page criteria the ${name} add-on adds, with the rule name of each one.`;
     case "bb-code":
       return `The BB codes the ${name} add-on adds, with what each one does and an example.`;
     case "cron":
@@ -1211,7 +1312,8 @@ export function alphabetRanges(ids) {
 /**
  * Homes each admin navigation entry and route on the curated page whose
  * covered items list it in `related`: the first such page with the item's
- * audience, else the first such page. Items no curated page lists go to the
+ * audience, else the first such page, except where `HOMES` names another.
+ * Items no curated page lists go to the
  * "Admin control panel pages" and "Board URLs" reference pages.
  *
  * @param {Page[]} pages Curated pages, in plan order.
@@ -1227,6 +1329,8 @@ export function homeLinkedItems(pages, inventory) {
       pageOf.set(id, index);
     }
   });
+
+  const indexOfPath = new Map(pages.map((page, index) => [page.path, index]));
 
   /** @type {Map<string, Set<number>>} Linked id to the pages listing it. */
   const candidates = new Map();
@@ -1249,10 +1353,13 @@ export function homeLinkedItems(pages, inventory) {
       continue;
     }
     const indexes = [...(candidates.get(item.id) ?? [])].sort((a, b) => a - b);
+    const chosen = lookup(HOMES, item.id);
     const index =
+      (chosen === undefined ? undefined : indexOfPath.get(chosen)) ??
       indexes.find(
         (i) => areaOf(pages[i]?.path ?? "") === audienceArea(item),
-      ) ?? indexes.at(0);
+      ) ??
+      indexes.at(0);
     const home = index === undefined ? undefined : pages[index];
     if (home) {
       linked.set(home.path, [...(linked.get(home.path) ?? []), item.id]);

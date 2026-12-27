@@ -1085,5 +1085,378 @@
       "empty": false
     }
   ],
-  "missingPhrases": []
+  "missingPhrases": [],
+  "nestedTags": [
+    {
+      "name": "xf:action",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:afterhint",
+      "parents": [
+        "xf:option"
+      ]
+    },
+    {
+      "name": "xf:afterhtml",
+      "parents": [
+        "xf:option"
+      ]
+    },
+    {
+      "name": "xf:cell",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:contentcheck",
+      "parents": [
+        "xf:if"
+      ]
+    },
+    {
+      "name": "xf:delete",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:dependent",
+      "parents": [
+        "xf:option"
+      ]
+    },
+    {
+      "name": "xf:else",
+      "parents": [
+        "xf:foreach",
+        "xf:if"
+      ]
+    },
+    {
+      "name": "xf:elseif",
+      "parents": [
+        "xf:if"
+      ]
+    },
+    {
+      "name": "xf:explain",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:datarow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:main",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:extract",
+      "parents": [
+        "xf:wrap"
+      ]
+    },
+    {
+      "name": "xf:finalhtml",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:hint",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:datarow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:main",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:option",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:html",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:option",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:initialhtml",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:label",
+      "parents": [
+        "xf:assetupload",
+        "xf:assetuploadrow",
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:codeeditor",
+        "xf:codeeditorrow",
+        "xf:datarow",
+        "xf:dateinput",
+        "xf:dateinputrow",
+        "xf:datetimeinput",
+        "xf:datetimeinputrow",
+        "xf:editor",
+        "xf:editorrow",
+        "xf:main",
+        "xf:numberbox",
+        "xf:numberboxrow",
+        "xf:option",
+        "xf:passwordbox",
+        "xf:passwordboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow",
+        "xf:submitrow",
+        "xf:telbox",
+        "xf:telboxrow",
+        "xf:textarea",
+        "xf:textarearow",
+        "xf:textbox",
+        "xf:textboxrow",
+        "xf:timeinput",
+        "xf:timeinputrow",
+        "xf:tokeninput",
+        "xf:tokeninputrow",
+        "xf:upload",
+        "xf:uploadrow"
+      ]
+    },
+    {
+      "name": "xf:main",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:map",
+      "parents": [
+        "xf:include",
+        "xf:wrap"
+      ]
+    },
+    {
+      "name": "xf:menu",
+      "parents": [
+        "xf:button"
+      ]
+    },
+    {
+      "name": "xf:optgroup",
+      "parents": [
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow"
+      ]
+    },
+    {
+      "name": "xf:option",
+      "parents": [
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow"
+      ]
+    },
+    {
+      "name": "xf:options",
+      "parents": [
+        "xf:checkbox",
+        "xf:checkboxrow",
+        "xf:radio",
+        "xf:radiorow",
+        "xf:radiotabs",
+        "xf:select",
+        "xf:selectrow"
+      ]
+    },
+    {
+      "name": "xf:popup",
+      "parents": [
+        "xf:datarow"
+      ]
+    },
+    {
+      "name": "xf:toggle",
+      "parents": [
+        "xf:datarow"
+      ]
+    }
+  ]
 }

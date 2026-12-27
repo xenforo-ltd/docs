@@ -52,8 +52,8 @@ Enabling this button will allow your visitors to share pages easily using their 
 You may also specify up to two X accounts to recommend to visitors after they use the post button. [developer.x.com](https://developer.x.com/en/docs/twitter-for-websites/web-intents/overview)
 
 - **Option ID:** `tweet`
-- **Type:** Its own control, saved as several values
-- **Default:** On
+- **Type:** On or off, with more settings
+- **Default:** On; Via account: Empty; Related account: Empty
 
 ## Enable Bluesky share button {#blueskyShare}
 

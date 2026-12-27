@@ -22,8 +22,8 @@ The XenForo vBulletin Redirects add-on adds this option. Administrators find it 
 Select the database table which holds information about your vBulletin import. It will be used to aid with URL redirections.
 
 - **Option ID:** `import_vb_table`
-- **Type:** Its own control, saved as text
-- **Default:** `import_table_name`
+- **Type:** One of the tables in your database
+- **Default:** None
 - **Read more:** [The import log table](../importers/import-log-table.md), [vBulletin link redirects](./index.md), [Set up vBulletin redirects](./set-up-redirects.md)
 
 <!-- lint enable prose maximum-heading-length -->

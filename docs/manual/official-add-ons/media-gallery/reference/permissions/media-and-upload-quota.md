@@ -1,6 +1,6 @@
 ---
 title: Media Gallery media and upload quota permissions
-description: The Media Gallery media and upload quota permissions, and what each one controls.
+description: The Media Gallery media and upload quota permissions, with the values and ID of each one.
 type: reference
 covers:
   - permission:XFMG:xfmg.add
@@ -39,7 +39,7 @@ verified: ""
 sidebar_position: 4
 ---
 
-The XenForo Media Gallery add-on adds these [permissions](../../../../concepts/groups-and-permissions/permissions.md). Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. [Permission values: Yes, No and Never](../../../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+The XenForo Media Gallery add-on adds these [permissions](../../../../concepts/groups-and-permissions/permissions.md). Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. They also set those in the moderator groups for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 

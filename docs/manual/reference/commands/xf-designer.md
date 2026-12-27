@@ -197,7 +197,7 @@ php cmd.php xf-designer:revert-template [options] <designer-mode> <template>
 | Argument or option | Description |
 | --- | --- |
 | `<designer-mode>` | Designer mode ID |
-| `<template>` | Template to mark as modified. Must include the type prefix, e.g. 'public:`template_name`' |
+| `<template>` | Template to mark as modified. Must include the type prefix, e.g. '`public:template_name`' |
 | `-f`, `--force` | If specified, no confirmation is required. |
 
 ## `xf-designer:sync-templates` {#xf-designer-sync-templates}
@@ -223,7 +223,7 @@ php cmd.php xf-designer:touch-template [options] <designer-mode> <template>
 | Argument or option | Description |
 | --- | --- |
 | `<designer-mode>` | Designer mode ID |
-| `<template>` | Template to mark as modified. Must include the type prefix, e.g. 'public:`template_name`' |
+| `<template>` | Template to mark as modified. Must include the type prefix, e.g. '`public:template_name`' |
 | `-c`, `--custom` | If specified, allows the creation of a custom template. |
 
 <!-- lint enable prose maximum-heading-length -->

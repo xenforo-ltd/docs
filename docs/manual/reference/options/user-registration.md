@@ -27,24 +27,34 @@ These [options](../../concepts/board/options.md) are in the **User registration*
 These basic options set the foundation for new registrations to your forum.
 
 - **Option ID:** `registrationSetup`
-- **Type:** Its own control, saved as several values
-- **Default:** On; `emailConfirmation`: `1`; `requireDob`: `0`; `minimumAge`: `13`
+- **Type:** Several settings
+- **Default:** see below
 - **Read more:** [Register an account](../../using/account/register.md), [Configure registration](../../running/members/registration-and-login/configure-registration.md)
+
+The default is:
+
+- Enable registration: On
+- Enable email confirmation: On
+- Enable manual approval: Off
+- Require date of birth: Off
+- Minimum age: 13 years
+- Require site email preference: Off
+- Require location: Off
 
 ## Writing before registering setup {#preRegAction}
 
 If enabled, guests will be able to write supported content but asked to register before it is submitted and publicly viewable. In most circumstances, the permissions should be inherited from the group or groups that a newly registered user would be placed into. By default, this is the "Registered" group.
 
 - **Option ID:** `preRegAction`
-- **Type:** Its own control, saved as several values
-- **Default:** Off; `userGroups`: `[2]`
+- **Type:** Several settings
+- **Default:** Enable writing before registering: Off
 - **Read more:** [Post before registering](../../using/account/post-before-registering.md), [Support actions before registration](../../../devs/guides/users/support-guest-actions.md), [Configure registration](../../running/members/registration-and-login/configure-registration.md)
 
 ## New user welcome {#registrationWelcome}
 
 - **Option ID:** `registrationWelcome`
-- **Type:** Its own control, saved as several values
-- **Default:** Empty
+- **Type:** Several settings
+- **Default:** Send welcome direct message on registration: Off; Send welcome email on registration: Off
 - **Read more:** [Configure registration](../../running/members/registration-and-login/configure-registration.md)
 
 ## Default registration values {#registrationDefaults}
@@ -52,23 +62,41 @@ If enabled, guests will be able to write supported content but asked to register
 In order to keep the registration form short, many preferences are not shown. This option allows you to set the default values for newly registered users.
 
 - **Option ID:** `registrationDefaults`
-- **Type:** Its own control, saved as several values
-- **Default:** `visible`: `1`; `activity_visible`: `1`; `content_show_signature`: `1`; `show_dob_date`: `1`; `show_dob_year`: `0`; `receive_admin_email`: `0`; `email_on_conversation`: `1`; `push_on_conversation`: `1`; `creation_watch_state`: `watch_email`; `interaction_watch_state`: `watch_email`; `allow_view_profile`: `everyone`; `allow_post_profile`: `members`; `allow_receive_news_feed`: `everyone`; `allow_send_personal_conversation`: `members`; `allow_view_identities`: `everyone`
+- **Type:** Several settings
+- **Default:** see below
 - **Read more:** [Register an account](../../using/account/register.md), [Configure registration](../../running/members/registration-and-login/configure-registration.md)
+
+The default is:
+
+- Show online status: On
+- Show current activity: On
+- Show signatures with messages: On
+- Show day and month of birth: On
+- Show year of birth: Off
+- Receive news and update emails: Off
+- Receive email when a new direct message is received: On
+- Receive push notification when a new direct message is received: On
+- Watch content on creation: Yes, with email
+- Watch content on interaction: Yes, with email
+- View this user's profile page details: All visitors
+- Post messages on this user's profile page: Members only
+- Receive this user's news feed: All visitors
+- Send direct messages to this user: Members only
+- View this user's identities: All visitors
 
 ## Username length limit {#usernameLength}
 
 This controls the minimum and maximum length of usernames. Use 0 to disable a limit. Usernames may never be longer than 50 characters.
 
 - **Option ID:** `usernameLength`
-- **Type:** Its own control, saved as several values
-- **Default:** `min`: `3`; `max`: `25`
+- **Type:** Several settings
+- **Default:** Minimum: 3 characters; Maximum: 25 characters
 - **Read more:** [Configure registration](../../running/members/registration-and-login/configure-registration.md)
 
 ## Username validation {#usernameValidation}
 
 - **Option ID:** `usernameValidation`
-- **Type:** Its own control, saved as several values
+- **Type:** Several settings
 - **Default:** Empty
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Configure registration](../../running/members/registration-and-login/configure-registration.md)

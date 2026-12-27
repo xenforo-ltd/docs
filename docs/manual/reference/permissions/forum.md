@@ -1,6 +1,6 @@
 ---
 title: Forum permissions
-description: The permissions in the Forum permissions group, and what each one lets a member do.
+description: The permissions in the Forum permissions group, with the values and ID of each one.
 type: reference
 covers:
   - permission:XF:forum.contentVote
@@ -27,7 +27,7 @@ verified: ""
 sidebar_position: 6
 ---
 
-These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Forum permissions** group. Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Forum permissions** group. Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. [Set node permissions](../../running/members/groups-and-permissions/set-node-permissions.md) explains how to give a group or member different values in one forum. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 

@@ -77,7 +77,7 @@ Check each page against the style guide, in this order:
    US English, active voice, "you", no filler, minimizing words, unsupported
    adjectives, em dashes, or words that date, such as "currently" or "new".
 8. **Labels and formatting:** UI labels in bold, admin control panel paths in
-   one bold run with ` > ` between items, error messages in quotation marks,
+   one bold run with `>` between items, error messages in quotation marks,
    commands, paths and placeholders in code, fenced blocks with a language from
    the style guide's list, relative `.md` links with descriptive text, only the
    admonitions the style guide lists, never two of them next to each other, and

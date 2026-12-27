@@ -44,7 +44,7 @@ If Google Analytics is enabled above and you wish to anonymize IP addresses, you
 IndexNow offers a way to inform supported search engines about new and updated content on your site allowing them to prioritise crawling the right content. You may learn more about IndexNow and supported search engines [indexnow.org](https://www.indexnow.org).
 
 - **Option ID:** `indexNow`
-- **Type:** Its own control, saved as several values
+- **Type:** On or off
 - **Default:** Off
 - **Read more:** [Set up the XML sitemap](../../running/communication-and-seo/search-engines/set-up-the-xml-sitemap.md)
 

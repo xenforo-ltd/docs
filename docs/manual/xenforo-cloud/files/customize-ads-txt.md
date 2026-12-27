@@ -4,7 +4,6 @@ description: Choose no ads.txt, the contents of a file at your ad provider's URL
 type: how-to
 covers:
   - acp-task:XF:cloud-set-ads-txt
-  - acp-navigation:XF:advertising
 replaces: []
 sidebar_position: 7
 ---

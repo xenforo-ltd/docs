@@ -1,6 +1,6 @@
 ---
 title: General permissions
-description: The permissions in the General permissions group, and what each one lets a member do.
+description: The permissions in the General permissions group, with the values and ID of each one.
 type: reference
 covers:
   - permission:XF:avatar.allowed

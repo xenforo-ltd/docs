@@ -4,7 +4,6 @@ description: Set up the mailboxes for bounced and unsubscribe emails so that Xen
 type: how-to
 covers:
   - acp-task:XF:setup-bounce-handling
-  - acp-navigation:XF:emailBounceLog
 replaces: []
 sidebar_position: 5
 ---

@@ -216,6 +216,24 @@ function run(state, name, from) {
       return value;
     };
 
+    /**
+     * @param {string | undefined} argument
+     * @returns {string | null} The default when it's a value to show.
+     */
+    const defaultOf = (argument) => {
+      if (
+        argument === undefined ||
+        /^(?:null|false|true|\[\])$/.test(argument)
+      ) {
+        return null;
+      }
+      if (/^-?\d+$/.test(argument)) {
+        return argument;
+      }
+      const value = evaluate(argument, { classes, command, body });
+      return typeof value === "string" && value !== "" ? value : null;
+    };
+
     if (call === "setName") {
       definition.command = string(args[0]);
     } else if (call === "setDescription") {
@@ -230,6 +248,7 @@ function run(state, name, from) {
         value: args[1]?.includes("REQUIRED") ? "required" : "optional",
         multiple: args[1]?.includes("IS_ARRAY") ?? false,
         description: string(args[2]),
+        default: defaultOf(args[3]),
       });
     } else {
       const shortcut = string(args[1]);
@@ -245,6 +264,7 @@ function run(state, name, from) {
             : "none",
         multiple: mode.includes("VALUE_IS_ARRAY"),
         description: string(args[3]),
+        default: defaultOf(args[4]),
       });
     }
   }

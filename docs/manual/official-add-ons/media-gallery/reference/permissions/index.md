@@ -1,6 +1,6 @@
 ---
 title: Media Gallery permissions
-description: The permissions the Media Gallery add-on adds, and what each one lets a member do.
+description: The permissions the Media Gallery add-on adds, with the values and ID of each one.
 type: explanation
 covers: []
 replaces: []

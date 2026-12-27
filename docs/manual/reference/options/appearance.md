@@ -25,27 +25,27 @@ These [options](../../concepts/board/options.md) are in the **Appearance** group
 ## Default style {#defaultStyleId}
 
 - **Option ID:** `defaultStyleId`
-- **Type:** Its own control, saved as a whole number
-- **Default:** 1
+- **Type:** One of your styles
+- **Default:** The style with the ID `1`
 - **Read more:** [Choose a style](../../using/settings/choose-a-style.md), [Set the default style](../../running/appearance/styles/set-the-default-style.md)
 
 ## Default email style {#defaultEmailStyleId}
 
 - **Option ID:** `defaultEmailStyleId`
-- **Type:** Its own control, saved as a whole number
-- **Default:** 0
+- **Type:** One of your styles
+- **Default:** Use default style
 - **Also in:** **Setup > Options > Email options**
 
 ## Default language {#defaultLanguageId}
 
 - **Option ID:** `defaultLanguageId`
-- **Type:** Its own control, saved as a whole number
-- **Default:** 1
+- **Type:** One of your languages
+- **Default:** The language with the ID `1`
 - **Read more:** [Choose a language](../../using/settings/choose-a-language.md), [Set the default language](../../running/appearance/languages/set-the-default-language.md)
 
 ## Prevent ads showing in these templates {#adsDisallowedTemplates}
 
-You may want to prevent all ads from showing within certain templates, such as errors or other pages that may be against your ad provider's ToS. List them above.
+You may want to prevent all ads from showing within certain templates, such as errors or other pages that may be against your ad provider's ToS. List those templates here.
 
 - **Option ID:** `adsDisallowedTemplates`
 - **Type:** Text, on several lines

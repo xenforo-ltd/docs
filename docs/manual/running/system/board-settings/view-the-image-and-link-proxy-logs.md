@@ -4,6 +4,8 @@ description: See which images the image proxy has cached and which links members
 type: how-to
 covers:
   - acp-task:XF:view-the-image-and-link-proxy-logs
+  - acp-navigation:XF:imageProxyLog
+  - acp-navigation:XF:linkProxyLog
   - route:XF:admin:logs/image-proxy
   - route:XF:admin:logs/link-proxy
 replaces: []

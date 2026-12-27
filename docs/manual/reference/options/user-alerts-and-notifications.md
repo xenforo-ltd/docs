@@ -30,7 +30,7 @@ If enabled, a user will be able to subscribe to receive their alerts via devices
 **Note:** You can only enable this option if you have the [`gmp`](https://secure.php.net/manual/en/book.gmp.php), [`mbstring`](https://secure.php.net/manual/en/book.mbstring.php) and [`openssl`](https://secure.php.net/manual/en/book.openssl.php) extensions enabled and have HTTPS enabled.
 
 - **Option ID:** `enablePush`
-- **Type:** Its own control, saved as on or off
+- **Type:** On or off
 - **Default:** Off
 - **Also in:** **Setup > Options > PWA options**
 - **Read more:** [Get push notifications on your device](../../using/notifications/push-notifications.md), [Turn on push notifications](../../running/system/board-settings/turn-on-push-notifications.md), [Make the board installable as an app](../../running/system/board-settings/make-the-board-installable.md)

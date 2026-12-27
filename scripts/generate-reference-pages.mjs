@@ -17,7 +17,7 @@ import {
   pageKind,
   related,
 } from "./reference-pages/intros.mjs";
-import { RENDERERS } from "./reference-pages/kinds.mjs";
+import { renderNestedTags, RENDERERS } from "./reference-pages/kinds.mjs";
 import { link, list, stringify } from "./reference-pages/markdown.mjs";
 import {
   isStub,
@@ -69,6 +69,9 @@ function render(page, context) {
           : []),
       ]),
     ),
+    ...(page.path === "docs/manual/reference/templates/tags/index.md"
+      ? renderNestedTags(context)
+      : []),
   ];
 }
 

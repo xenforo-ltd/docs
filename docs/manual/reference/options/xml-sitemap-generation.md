@@ -46,8 +46,8 @@ Once a sitemap is built, if this option is enabled, the updated version will be 
 If you wish to exclude certain content types from the sitemap, that can be done here. Note that content must be guest accessible to be included in the sitemap, regardless of this setting.
 
 - **Option ID:** `sitemapExclude`
-- **Type:** Its own control, saved as several values
-- **Default:** Empty
+- **Type:** Any of the types of content a sitemap can include
+- **Default:** All of them
 - **Read more:** [Set up the XML sitemap](../../running/communication-and-seo/search-engines/set-up-the-xml-sitemap.md)
 
 ## Extra sitemap URLs {#sitemapExtraUrls}

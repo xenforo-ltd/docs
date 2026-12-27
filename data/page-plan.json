@@ -477,8 +477,7 @@
       "type": "how-to",
       "section": "installing/email",
       "covers": [
-        "acp-task:XF:setup-email",
-        "acp-navigation:XF:testOutboundEmail"
+        "acp-task:XF:setup-email"
       ],
       "replaces": [
         "/manual/configuration/email",
@@ -494,7 +493,8 @@
       "type": "how-to",
       "section": "installing/email",
       "covers": [
-        "acp-task:XF:test-outbound-email"
+        "acp-task:XF:test-outbound-email",
+        "acp-navigation:XF:testOutboundEmail"
       ],
       "replaces": [],
       "batch": "installing-05"
@@ -520,8 +520,7 @@
       "type": "how-to",
       "section": "installing/email",
       "covers": [
-        "acp-task:XF:setup-bounce-handling",
-        "acp-navigation:XF:emailBounceLog"
+        "acp-task:XF:setup-bounce-handling"
       ],
       "replaces": [],
       "batch": "installing-05"
@@ -717,8 +716,7 @@
         "config:XF:fsadapters",
         "config:XF:chmodwritablevalue",
         "config:XF:javascripturl",
-        "config:XF:serviceworkerpath",
-        "acp-navigation:XF:pwa"
+        "config:XF:serviceworkerpath"
       ],
       "replaces": [],
       "batch": "installing-07"
@@ -846,10 +844,7 @@
         "config:XF:admincolorhueshift",
         "config:XF:adminloglength",
         "config:XF:enableapi",
-        "config:XF:enablelivepayments",
-        "acp-navigation:XF:adminLog",
-        "acp-navigation:XF:apiKeys",
-        "acp-navigation:XF:paymentProfiles"
+        "config:XF:enablelivepayments"
       ],
       "replaces": [],
       "batch": "installing-08"
@@ -999,8 +994,7 @@
       "type": "explanation",
       "section": "xenforo-cloud",
       "covers": [
-        "concept:XF:xenforo-cloud-differences",
-        "acp-navigation:XF:setup"
+        "concept:XF:xenforo-cloud-differences"
       ],
       "replaces": [],
       "batch": "cloud-01"
@@ -1013,8 +1007,7 @@
       "type": "explanation",
       "section": "xenforo-cloud",
       "covers": [
-        "concept:XF:cloud-managed-software",
-        "acp-navigation:XF:listAddOns"
+        "concept:XF:cloud-managed-software"
       ],
       "replaces": [],
       "batch": "cloud-01"
@@ -1040,8 +1033,7 @@
       "type": "explanation",
       "section": "xenforo-cloud",
       "covers": [
-        "concept:XF:cloud-admin-permissions",
-        "acp-navigation:XF:admins"
+        "concept:XF:cloud-admin-permissions"
       ],
       "replaces": [],
       "batch": "cloud-01"
@@ -1263,8 +1255,7 @@
       "type": "how-to",
       "section": "xenforo-cloud/files",
       "covers": [
-        "acp-task:XF:cloud-set-ads-txt",
-        "acp-navigation:XF:advertising"
+        "acp-task:XF:cloud-set-ads-txt"
       ],
       "replaces": [],
       "batch": "cloud-06"
@@ -1569,8 +1560,7 @@
       "type": "how-to",
       "section": "running/forums-and-content/threads",
       "covers": [
-        "acp-task:XF:apply-prefixes-to-forums",
-        "acp-navigation:XF:threadPrompts"
+        "acp-task:XF:apply-prefixes-to-forums"
       ],
       "replaces": [],
       "batch": "running-04"
@@ -1597,6 +1587,7 @@
       "section": "running/forums-and-content/threads",
       "covers": [
         "acp-task:XF:create-a-thread-prompt",
+        "acp-navigation:XF:threadPrompts",
         "route:XF:admin:thread-prompts",
         "route:XF:admin:thread-prompts/group"
       ],
@@ -1718,8 +1709,7 @@
       "type": "how-to",
       "section": "running/forums-and-content/attachments",
       "covers": [
-        "acp-task:XF:optimize-images",
-        "acp-navigation:XF:rebuildCaches"
+        "acp-task:XF:optimize-images"
       ],
       "replaces": [],
       "batch": "running-06"
@@ -2127,8 +2117,7 @@
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
-        "acp-task:XF:revoke-a-users-authorized-applications",
-        "acp-navigation:XF:oAuthClients"
+        "acp-task:XF:revoke-a-users-authorized-applications"
       ],
       "replaces": [],
       "batch": "running-12"
@@ -2608,6 +2597,7 @@
       "section": "running/members/staff",
       "covers": [
         "acp-task:XF:add-an-administrator",
+        "acp-navigation:XF:admins",
         "route:XF:admin:admins"
       ],
       "replaces": [],
@@ -2692,6 +2682,7 @@
       "section": "running/members/user-upgrades",
       "covers": [
         "acp-task:XF:configure-a-payment-profile",
+        "acp-navigation:XF:paymentProfiles",
         "route:XF:admin:payment-profiles"
       ],
       "replaces": [
@@ -2707,8 +2698,7 @@
       "type": "how-to",
       "section": "running/members/user-upgrades",
       "covers": [
-        "acp-task:XF:set-up-stripe-payments",
-        "acp-navigation:XF:paymentProviderLog"
+        "acp-task:XF:set-up-stripe-payments"
       ],
       "replaces": [],
       "batch": "running-19"
@@ -2821,6 +2811,7 @@
       "section": "running/members/user-upgrades",
       "covers": [
         "acp-task:XF:look-up-a-payment",
+        "acp-navigation:XF:paymentProviderLog",
         "route:XF:admin:logs/payment-provider"
       ],
       "replaces": [],
@@ -2846,9 +2837,7 @@
       "section": "running/spam-and-safety/spam",
       "covers": [
         "concept:XF:spam-management",
-        "concept:XF:spam-cleaner-limits",
-        "acp-navigation:XF:spamCleanerLog",
-        "acp-navigation:XF:spamTriggerLog"
+        "concept:XF:spam-cleaner-limits"
       ],
       "replaces": [
         "/manual/configuration/spam"
@@ -2876,8 +2865,7 @@
       "type": "how-to",
       "section": "running/spam-and-safety/spam",
       "covers": [
-        "acp-task:XF:set-up-captcha",
-        "acp-navigation:XF:qAndACaptcha"
+        "acp-task:XF:set-up-captcha"
       ],
       "replaces": [
         "/manual/configuration/captcha",
@@ -2894,6 +2882,7 @@
       "section": "running/spam-and-safety/spam",
       "covers": [
         "acp-task:XF:add-a-qa-captcha-question",
+        "acp-navigation:XF:qAndACaptcha",
         "route:XF:admin:captcha-questions"
       ],
       "replaces": [],
@@ -2923,6 +2912,7 @@
       "section": "running/spam-and-safety/spam",
       "covers": [
         "acp-task:XF:undo-a-spam-cleaner-action",
+        "acp-navigation:XF:spamCleanerLog",
         "route:XF:admin:logs/spam-cleaner"
       ],
       "replaces": [],
@@ -2937,6 +2927,7 @@
       "section": "running/spam-and-safety/spam",
       "covers": [
         "acp-task:XF:view-the-spam-trigger-log",
+        "acp-navigation:XF:spamTriggerLog",
         "route:XF:admin:logs/spam-trigger"
       ],
       "replaces": [],
@@ -2966,11 +2957,7 @@
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
         "concept:XF:banning",
-        "concept:XF:discouragement",
-        "acp-navigation:XF:bannedEmails",
-        "acp-navigation:XF:bannedIps",
-        "acp-navigation:XF:bannedUsers",
-        "acp-navigation:XF:discouragedIps"
+        "concept:XF:discouragement"
       ],
       "replaces": [
         "/manual/users/discipline",
@@ -2988,6 +2975,7 @@
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
         "acp-task:XF:ban-a-user",
+        "acp-navigation:XF:bannedUsers",
         "route:XF:admin:banning/users"
       ],
       "replaces": [
@@ -3005,6 +2993,7 @@
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
         "acp-task:XF:ban-an-email-address",
+        "acp-navigation:XF:bannedEmails",
         "route:XF:admin:banning"
       ],
       "replaces": [],
@@ -3018,7 +3007,8 @@
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
-        "acp-task:XF:ban-an-ip-address"
+        "acp-task:XF:ban-an-ip-address",
+        "acp-navigation:XF:bannedIps"
       ],
       "replaces": [],
       "batch": "running-23"
@@ -3044,7 +3034,8 @@
       "type": "how-to",
       "section": "running/spam-and-safety/bans-and-warnings",
       "covers": [
-        "acp-task:XF:discourage-an-ip-address"
+        "acp-task:XF:discourage-an-ip-address",
+        "acp-navigation:XF:discouragedIps"
       ],
       "replaces": [],
       "batch": "running-23"
@@ -3096,8 +3087,7 @@
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
-        "acp-task:XF:set-terms-and-privacy-policy",
-        "acp-navigation:XF:helpPages"
+        "acp-task:XF:set-terms-and-privacy-policy"
       ],
       "replaces": [
         "/manual/configuration/terms",
@@ -3142,8 +3132,7 @@
       "type": "how-to",
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
-        "acp-task:XF:set-up-cookie-consent",
-        "acp-navigation:XF:cookieConsentLog"
+        "acp-task:XF:set-up-cookie-consent"
       ],
       "replaces": [],
       "batch": "running-24"
@@ -3157,6 +3146,7 @@
       "section": "running/spam-and-safety/terms-and-privacy",
       "covers": [
         "acp-task:XF:view-the-cookie-consent-log",
+        "acp-navigation:XF:cookieConsentLog",
         "route:XF:admin:logs/cookie-consent"
       ],
       "replaces": [],
@@ -3223,8 +3213,7 @@
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
-        "acp-task:XF:change-the-logo",
-        "acp-navigation:XF:styleProperties"
+        "acp-task:XF:change-the-logo"
       ],
       "replaces": [],
       "batch": "running-26"
@@ -3251,6 +3240,7 @@
       "section": "running/appearance/styles",
       "covers": [
         "acp-task:XF:customize-style-properties",
+        "acp-navigation:XF:styleProperties",
         "route:XF:admin:style-properties"
       ],
       "replaces": [],
@@ -3277,8 +3267,7 @@
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
-        "acp-task:XF:turn-on-style-variations",
-        "acp-navigation:XF:styles"
+        "acp-task:XF:turn-on-style-variations"
       ],
       "replaces": [],
       "batch": "running-26"
@@ -3291,8 +3280,7 @@
       "type": "how-to",
       "section": "running/appearance/styles",
       "covers": [
-        "acp-task:XF:add-custom-css",
-        "acp-navigation:XF:templates"
+        "acp-task:XF:add-custom-css"
       ],
       "replaces": [],
       "batch": "running-27"
@@ -3332,6 +3320,7 @@
       "section": "running/appearance/styles",
       "covers": [
         "acp-task:XF:create-a-style",
+        "acp-navigation:XF:styles",
         "route:XF:admin:styles"
       ],
       "replaces": [],
@@ -3461,8 +3450,7 @@
       "section": "running/appearance/styles/templates",
       "covers": [
         "acp-task:XF:search-templates",
-        "acp-navigation:XF:searchTemplates",
-        "route:XF:admin:templates"
+        "acp-navigation:XF:searchTemplates"
       ],
       "replaces": [],
       "batch": "running-29"
@@ -3475,7 +3463,9 @@
       "type": "how-to",
       "section": "running/appearance/styles/templates",
       "covers": [
-        "acp-task:XF:edit-a-template"
+        "acp-task:XF:edit-a-template",
+        "acp-navigation:XF:templates",
+        "route:XF:admin:templates"
       ],
       "replaces": [],
       "batch": "running-29"
@@ -3799,6 +3789,7 @@
       "section": "running/appearance/navigation-and-widgets",
       "covers": [
         "acp-task:XF:create-an-advertisement",
+        "acp-navigation:XF:advertising",
         "route:XF:admin:advertising"
       ],
       "replaces": [
@@ -3956,8 +3947,7 @@
       "type": "how-to",
       "section": "running/communication-and-seo/search-engines",
       "covers": [
-        "acp-task:XF:set-up-the-xml-sitemap",
-        "acp-navigation:XF:sitemapLog"
+        "acp-task:XF:set-up-the-xml-sitemap"
       ],
       "replaces": [
         "/manual/configuration/sitemap"
@@ -3973,6 +3963,7 @@
       "section": "running/communication-and-seo/search-engines",
       "covers": [
         "acp-task:XF:view-the-sitemap-log",
+        "acp-navigation:XF:sitemapLog",
         "route:XF:admin:logs/sitemap"
       ],
       "replaces": [],
@@ -4018,9 +4009,7 @@
       "covers": [
         "concept:XF:api-keys-and-the-rest-api",
         "concept:XF:oauth2",
-        "concept:XF:webhooks",
-        "acp-navigation:XF:webhooks",
-        "route:XF:public:account/applications"
+        "concept:XF:webhooks"
       ],
       "replaces": [
         "/manual/reference/rest-api"
@@ -4036,6 +4025,7 @@
       "section": "running/communication-and-seo/integrations",
       "covers": [
         "acp-task:XF:create-an-api-key",
+        "acp-navigation:XF:apiKeys",
         "route:XF:admin:api-keys"
       ],
       "replaces": [
@@ -4052,6 +4042,7 @@
       "section": "running/communication-and-seo/integrations",
       "covers": [
         "acp-task:XF:create-an-oauth2-client",
+        "acp-navigation:XF:oAuthClients",
         "route:XF:admin:oauth2/clients"
       ],
       "replaces": [],
@@ -4066,6 +4057,7 @@
       "section": "running/communication-and-seo/integrations",
       "covers": [
         "acp-task:XF:create-a-webhook",
+        "acp-navigation:XF:webhooks",
         "route:XF:admin:webhooks"
       ],
       "replaces": [],
@@ -4110,6 +4102,7 @@
         "acp-navigation:XF:content",
         "acp-navigation:XF:groupsAndPermissions",
         "acp-navigation:XF:logs",
+        "acp-navigation:XF:setup",
         "acp-navigation:XF:tools",
         "acp-navigation:XF:users"
       ],
@@ -4251,6 +4244,7 @@
       "section": "running/system/board-settings",
       "covers": [
         "acp-task:XF:create-a-help-page",
+        "acp-navigation:XF:helpPages",
         "route:XF:admin:help-pages"
       ],
       "replaces": [
@@ -4267,6 +4261,7 @@
       "section": "running/system/board-settings",
       "covers": [
         "acp-task:XF:set-up-the-pwa",
+        "acp-navigation:XF:pwa",
         "route:XF:admin:pwa"
       ],
       "replaces": [
@@ -4295,10 +4290,7 @@
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
-        "acp-task:XF:turn-on-the-image-and-link-proxy",
-        "acp-navigation:XF:imageProxyLog",
-        "acp-navigation:XF:linkProxyLog",
-        "acp-navigation:XF:testImageProxy"
+        "acp-task:XF:turn-on-the-image-and-link-proxy"
       ],
       "replaces": [
         "/manual/configuration/options-list/proxy",
@@ -4317,6 +4309,8 @@
       "section": "running/system/board-settings",
       "covers": [
         "acp-task:XF:view-the-image-and-link-proxy-logs",
+        "acp-navigation:XF:imageProxyLog",
+        "acp-navigation:XF:linkProxyLog",
         "route:XF:admin:logs/image-proxy",
         "route:XF:admin:logs/link-proxy"
       ],
@@ -4346,6 +4340,7 @@
       "covers": [
         "acp-task:XF:install-an-add-on",
         "acp-task:XF:install-an-add-on-from-an-archive",
+        "acp-navigation:XF:listAddOns",
         "route:XF:admin:add-ons"
       ],
       "replaces": [],
@@ -4506,6 +4501,7 @@
       "section": "running/system/logs-and-maintenance",
       "covers": [
         "acp-task:XF:view-the-admin-log",
+        "acp-navigation:XF:adminLog",
         "route:XF:admin:logs/admin"
       ],
       "replaces": [],
@@ -4564,7 +4560,8 @@
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
-        "acp-task:XF:view-the-email-bounce-log"
+        "acp-task:XF:view-the-email-bounce-log",
+        "acp-navigation:XF:emailBounceLog"
       ],
       "replaces": [],
       "batch": "running-42"
@@ -4663,7 +4660,8 @@
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
-        "acp-task:XF:rebuild-caches"
+        "acp-task:XF:rebuild-caches",
+        "acp-navigation:XF:rebuildCaches"
       ],
       "replaces": [
         "/manual/maintenance/rebuild-caches"
@@ -4733,7 +4731,8 @@
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
-        "acp-task:XF:test-image-proxy"
+        "acp-task:XF:test-image-proxy",
+        "acp-navigation:XF:testImageProxy"
       ],
       "replaces": [],
       "batch": "running-44"
@@ -6051,7 +6050,8 @@
       "type": "how-to",
       "section": "using/account",
       "covers": [
-        "feature:XF:authorized-applications"
+        "feature:XF:authorized-applications",
+        "route:XF:public:account/applications"
       ],
       "replaces": [],
       "batch": "using-06"
@@ -8378,7 +8378,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/no-upgrade-permission.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/no-upgrade-permission",
       "title": "You don't have permission to upgrade",
-      "description": "Only super administrators can upgrade.",
+      "description": "Upgrading in the admin control panel needs the \"Upgrade XenForo\" admin permission.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -10178,7 +10178,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/permissions/index.md",
       "url": "/manual/official-add-ons/media-gallery/reference/permissions",
       "title": "Media Gallery permissions",
-      "description": "The permissions the Media Gallery add-on adds, and what each one lets a member do.",
+      "description": "The permissions the Media Gallery add-on adds, with the values and ID of each one.",
       "type": "explanation",
       "section": "official-add-ons/media-gallery/reference/permissions",
       "covers": [],
@@ -10189,7 +10189,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/permissions/album.md",
       "url": "/manual/official-add-ons/media-gallery/reference/permissions/album",
       "title": "Media Gallery album permissions",
-      "description": "The Media Gallery album permissions, and what each one controls.",
+      "description": "The Media Gallery album permissions, with the values and ID of each one.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference/permissions",
       "covers": [
@@ -10225,7 +10225,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/permissions/comment-and-note.md",
       "url": "/manual/official-add-ons/media-gallery/reference/permissions/comment-and-note",
       "title": "Media Gallery comment and note permissions",
-      "description": "The Media Gallery comment and note permissions, and what each one controls.",
+      "description": "The Media Gallery comment and note permissions, with the values and ID of each one.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference/permissions",
       "covers": [
@@ -10262,7 +10262,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/permissions/media-and-upload-quota.md",
       "url": "/manual/official-add-ons/media-gallery/reference/permissions/media-and-upload-quota",
       "title": "Media Gallery media and upload quota permissions",
-      "description": "The Media Gallery media and upload quota permissions, and what each one controls.",
+      "description": "The Media Gallery media and upload quota permissions, with the values and ID of each one.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference/permissions",
       "covers": [
@@ -10305,7 +10305,7 @@
       "path": "docs/manual/official-add-ons/media-gallery/reference/criteria.md",
       "url": "/manual/official-add-ons/media-gallery/reference/criteria",
       "title": "Media Gallery criteria",
-      "description": "The user and page criteria the Media Gallery add-on adds, and what each one matches.",
+      "description": "The user and page criteria the Media Gallery add-on adds, with the rule name of each one.",
       "type": "reference",
       "section": "official-add-ons/media-gallery/reference",
       "covers": [
@@ -10539,7 +10539,8 @@
       "type": "how-to",
       "section": "official-add-ons/resource-manager/using",
       "covers": [
-        "feature:XFRM:read-updates-and-history"
+        "feature:XFRM:read-updates-and-history",
+        "route:XFRM:public:resources/update"
       ],
       "replaces": [],
       "batch": "addons-18"
@@ -10645,8 +10646,7 @@
       "type": "how-to",
       "section": "official-add-ons/resource-manager/using",
       "covers": [
-        "feature:XFRM:report",
-        "route:XFRM:public:resources/update"
+        "feature:XFRM:report"
       ],
       "replaces": [],
       "batch": "addons-19"
@@ -10737,8 +10737,7 @@
       "type": "how-to",
       "section": "official-add-ons/resource-manager/publishing",
       "covers": [
-        "feature:XFRM:prefix-resource",
-        "acp-navigation:XFRM:xfrmPrefixes"
+        "feature:XFRM:prefix-resource"
       ],
       "replaces": [],
       "batch": "addons-20"
@@ -11207,6 +11206,7 @@
       "section": "official-add-ons/resource-manager/running",
       "covers": [
         "acp-task:XFRM:prefixes",
+        "acp-navigation:XFRM:xfrmPrefixes",
         "route:XFRM:admin:resource-manager/prefixes"
       ],
       "replaces": [],
@@ -11497,7 +11497,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/reference/permissions.md",
       "url": "/manual/official-add-ons/resource-manager/reference/permissions",
       "title": "Resource Manager permissions",
-      "description": "The permissions the Resource Manager add-on adds, and what each one lets a member do.",
+      "description": "The permissions the Resource Manager add-on adds, with the values and ID of each one.",
       "type": "reference",
       "section": "official-add-ons/resource-manager/reference",
       "covers": [
@@ -11538,7 +11538,7 @@
       "path": "docs/manual/official-add-ons/resource-manager/reference/criteria.md",
       "url": "/manual/official-add-ons/resource-manager/reference/criteria",
       "title": "Resource Manager criteria",
-      "description": "The user and page criteria the Resource Manager add-on adds, and what each one matches.",
+      "description": "The user and page criteria the Resource Manager add-on adds, with the rule name of each one.",
       "type": "reference",
       "section": "official-add-ons/resource-manager/reference",
       "covers": [
@@ -13321,7 +13321,7 @@
       "path": "docs/manual/reference/permissions/bookmark.md",
       "url": "/manual/reference/permissions/bookmark",
       "title": "Bookmark permissions",
-      "description": "The permissions in the Bookmark permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Bookmark permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13335,7 +13335,7 @@
       "path": "docs/manual/reference/permissions/direct-message-moderator.md",
       "url": "/manual/reference/permissions/direct-message-moderator",
       "title": "Direct message moderator permissions",
-      "description": "The permissions in the Direct message moderator permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Direct message moderator permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13349,7 +13349,7 @@
       "path": "docs/manual/reference/permissions/direct-message.md",
       "url": "/manual/reference/permissions/direct-message",
       "title": "Direct message permissions",
-      "description": "The permissions in the Direct message permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Direct message permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13369,7 +13369,7 @@
       "path": "docs/manual/reference/permissions/forum-moderator.md",
       "url": "/manual/reference/permissions/forum-moderator",
       "title": "Forum moderator permissions",
-      "description": "The permissions in the Forum moderator permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Forum moderator permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13400,7 +13400,7 @@
       "path": "docs/manual/reference/permissions/forum.md",
       "url": "/manual/reference/permissions/forum",
       "title": "Forum permissions",
-      "description": "The permissions in the Forum permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Forum permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13431,7 +13431,7 @@
       "path": "docs/manual/reference/permissions/general-moderator.md",
       "url": "/manual/reference/permissions/general-moderator",
       "title": "General moderator permissions",
-      "description": "The permissions in the General moderator permissions group, and what each one lets a member do.",
+      "description": "The permissions in the General moderator permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13453,7 +13453,7 @@
       "path": "docs/manual/reference/permissions/general.md",
       "url": "/manual/reference/permissions/general",
       "title": "General permissions",
-      "description": "The permissions in the General permissions group, and what each one lets a member do.",
+      "description": "The permissions in the General permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13487,7 +13487,7 @@
       "path": "docs/manual/reference/permissions/profile-post-moderator.md",
       "url": "/manual/reference/permissions/profile-post-moderator",
       "title": "Profile post moderator permissions",
-      "description": "The permissions in the Profile post moderator permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Profile post moderator permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13508,7 +13508,7 @@
       "path": "docs/manual/reference/permissions/profile-post.md",
       "url": "/manual/reference/permissions/profile-post",
       "title": "Profile post permissions",
-      "description": "The permissions in the Profile post permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Profile post permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -13530,7 +13530,7 @@
       "path": "docs/manual/reference/permissions/signature.md",
       "url": "/manual/reference/permissions/signature",
       "title": "Signature permissions",
-      "description": "The permissions in the Signature permissions group, and what each one lets a member do.",
+      "description": "The permissions in the Signature permissions group, with the values and ID of each one.",
       "type": "reference",
       "section": "reference/permissions",
       "covers": [
@@ -14236,7 +14236,7 @@
       "path": "docs/manual/reference/admin-control-panel-pages.md",
       "url": "/manual/reference/admin-control-panel-pages",
       "title": "Admin control panel pages",
-      "description": "The sections that group pages in the admin control panel's menu, and the pages in each one.",
+      "description": "Every entry in the admin control panel's menu, by menu and section.",
       "type": "reference",
       "section": "reference",
       "covers": [
@@ -17498,7 +17498,7 @@
       "path": "docs/devs/reference/admin-control-panel-pages.md",
       "url": "/devs/reference/admin-control-panel-pages",
       "title": "Development pages in the admin control panel",
-      "description": "The sections of the admin control panel's Development menu, and the pages in each one.",
+      "description": "Every entry in the admin control panel's Development menu, by section.",
       "type": "reference",
       "section": "reference",
       "covers": [

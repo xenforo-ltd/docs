@@ -26,7 +26,7 @@ These pages list the parts XenForo comes with, for anyone who runs, styles or ex
 - [Style property groups](./style-properties.md): The groups of style properties in every style, and what each group controls.
 - [Template functions, filters and tags](./templates/index.md): The functions, filters and tags you can use in XenForo's template syntax.
 - [Command line commands](./commands/index.md): The commands of XenForo's command line tool for administrators, one page for each group of commands.
-- [Admin control panel pages](./admin-control-panel-pages.md): The sections that group pages in the admin control panel's menu, and the pages in each one.
+- [Admin control panel pages](./admin-control-panel-pages.md): Every entry in the admin control panel's menu, by menu and section.
 - [Board URLs](./board-urls/index.md): The URLs of your board's pages and of its admin control panel pages.
 
 <!-- lint enable prose maximum-heading-length -->

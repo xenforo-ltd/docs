@@ -1,6 +1,6 @@
 ---
 title: Direct message permissions
-description: The permissions in the Direct message permissions group, and what each one lets a member do.
+description: The permissions in the Direct message permissions group, with the values and ID of each one.
 type: reference
 covers:
   - permission:XF:conversation.editOwnMessage

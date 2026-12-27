@@ -1,6 +1,6 @@
 ---
 title: Media Gallery criteria
-description: The user and page criteria the Media Gallery add-on adds, and what each one matches.
+description: The user and page criteria the Media Gallery add-on adds, with the rule name of each one.
 type: reference
 covers:
   - criteria:XFMG:page.xfmg_categories

@@ -4,7 +4,6 @@ description: Choose a CAPTCHA (Turnstile, hCaptcha, reCAPTCHA, KeyCaptcha, Q&A o
 type: how-to
 covers:
   - acp-task:XF:set-up-captcha
-  - acp-navigation:XF:qAndACaptcha
 replaces:
   - /manual/configuration/captcha
   - /manual/configuration/options-list/captcha

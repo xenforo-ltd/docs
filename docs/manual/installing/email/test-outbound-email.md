@@ -4,6 +4,7 @@ description: Send a test message to check that outgoing email works, and see the
 type: how-to
 covers:
   - acp-task:XF:test-outbound-email
+  - acp-navigation:XF:testOutboundEmail
 replaces: []
 sidebar_position: 3
 ---

@@ -5,7 +5,6 @@ type: how-to
 covers:
   - acp-task:XF:search-templates
   - acp-navigation:XF:searchTemplates
-  - route:XF:admin:templates
 replaces: []
 sidebar_position: 3
 ---

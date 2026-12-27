@@ -55,14 +55,14 @@ Beyond controlling the maximum number of tags on a piece of content, you can lim
 This controls the minimum and maximum length of tags. Use 0 to disable a limit. Tags may never be longer than 100 characters. These limits only apply when a tag is created. Existing tags may always be used.
 
 - **Option ID:** `tagLength`
-- **Type:** Its own control, saved as several values
-- **Default:** `min`: `3`; `max`: `50`
+- **Type:** Several settings
+- **Default:** Minimum: 3; Maximum: 50
 - **Read more:** [Turn on and configure tagging](../../running/forums-and-content/threads/turn-on-tagging.md)
 
 ## Tag validation {#tagValidation}
 
 - **Option ID:** `tagValidation`
-- **Type:** Its own control, saved as several values
+- **Type:** Several settings
 - **Default:** Empty
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Turn on and configure tagging](../../running/forums-and-content/threads/turn-on-tagging.md)

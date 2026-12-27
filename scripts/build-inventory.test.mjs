@@ -47,7 +47,7 @@ const curatedItem = (overrides = {}) => ({
   ...overrides,
 });
 
-const source = { repo: "example/repo", version: "2.3.0" };
+const source = { commit: "0123456", version: "2.3.0" };
 
 const FIXTURE = {
   options: [

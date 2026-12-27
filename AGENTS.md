@@ -52,7 +52,9 @@ Every page is one of five page types: `tutorial`, `how-to`, `troubleshooting`,
     description, type, the inventory items it covers, the old URLs it
     replaces and its writing batch. The curated pages in it are edited by
     hand; `node scripts/plan-reference-pages.mjs` plans the reference pages
-    and the generated items again, and fills `replaces`. It fails when two
+    and the generated items again, and fills `replaces`. When it homes an
+    admin menu entry or a route on the wrong page, name the right one in
+    `HOMES` in that script. It fails when two
     pages share a title (ignoring case and a trailing "s"), a title is over
     40 characters (`reference` and `troubleshooting` pages are exempt) or a
     reference page covers more than 60 items. An optional `sidebarLabel`
@@ -99,7 +101,9 @@ that matter most:
   `replaces` and `verified`. When a page exists as a stub, keep its front
   matter, add `verified: ""` after `replaces`, and write its body from the
   template for its `type`. Stubs come from `data/page-plan.json`, written by
-  `node scripts/scaffold-pages.mjs`, which never changes a written page.
+  `node scripts/scaffold-pages.mjs`, which never changes a written page. It
+  rebuilds a stub's front matter from the plan, so change the plan, not the
+  stub.
 - **Generated lists.** On a reference page, `pnpm generate:reference-pages`
   owns everything between `<!-- generated:start -->` and
   `<!-- generated:end -->`, and replaces it each time. Don't edit that part by

@@ -49,8 +49,8 @@ If enabled, clicking on a media item in a list of media will open it in the ligh
 When adding media to the gallery, a thumbnail is created based on these dimensions. Album thumbnails are built to the same dimensions. If you change this value, you will need to rebuild the thumbnails (**Tools > Data maintenance > Rebuild caches**).
 
 - **Option ID:** `xfmgThumbnailDimensions`
-- **Type:** Its own control, saved as several values
-- **Default:** `width`: `300`; `height`: `300`
+- **Type:** Several settings
+- **Default:** Width: 300 pixels; Height: 300 pixels
 - **Read more:** [Thumbnails and posters](../concepts/thumbnails-and-posters.md)
 
 ## Maximum media/album title length {#xfmgMaxTitleLength}
@@ -117,8 +117,8 @@ If enabled, the count of unviewed media will display above the "Media" navigatio
 The style selected here will be displayed on all Gallery pages instead of the default style.
 
 - **Option ID:** `xfmgOverrideStyle`
-- **Type:** Its own control, saved as a whole number
-- **Default:** 0
+- **Type:** One of your styles
+- **Default:** None
 - **Read more:** [Change how the gallery looks](../running/change-gallery-appearance.md)
 
 ## Only show media added within the last X days {#xfmgMediaIndexLimit}
@@ -144,7 +144,7 @@ List the file extensions that are allowed to be uploaded for images. Use spaces 
 To automatically watermark all uploaded images, enable watermarks and upload an appropriate image with a transparent background. Results will vary depending on the image chosen.
 
 - **Option ID:** `xfmgWatermarking`
-- **Type:** Its own control, saved as several values
+- **Type:** On or off
 - **Default:** Off
 - **Read more:** [Add or remove a watermark on your media](../posting/watermark-your-media.md), [Set up watermarking](../running/set-up-watermarking.md), [Watermarks](../concepts/watermarks.md)
 
@@ -169,7 +169,7 @@ List the file extensions that are allowed to be uploaded for audio. Use spaces o
 ## Enable FFmpeg features {#xfmgFfmpeg}
 
 - **Option ID:** `xfmgFfmpeg`
-- **Type:** Its own control, saved as several values
+- **Type:** On or off, with more settings
 - **Default:** Off
 - **Read more:** [FFmpeg requirements](../running/ffmpeg-requirements.md), [Set up FFmpeg for video and audio](../running/set-up-ffmpeg.md), [Video or audio uploads aren't processed](../running/video-uploads-fail.md)
 

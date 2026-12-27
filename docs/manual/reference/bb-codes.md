@@ -142,6 +142,19 @@ For example:
 [EMAIL]example@example.com[/EMAIL]
 ```
 
+## Linking (Advanced)
+
+**BB codes:** `[URL=link]`, `[EMAIL=address]`
+
+Links the wrapped text to the specified web page or email address.
+
+For example:
+
+```text
+[URL=https://www.example.com]Go to example.com[/URL]
+[EMAIL=example@example.com]Email me[/EMAIL]
+```
+
 ## Headings levels 1 to 3
 
 **BB code:** `[HEADING=level]`
@@ -294,7 +307,7 @@ For example:
 
 ## Tables
 
-**BB code:** `[TABLE]`
+**BB codes:** `[TABLE]`, `[TD]`, `[TH]`, `[TR]`
 
 Special markup to display tables in your content.
 
@@ -338,9 +351,6 @@ XenForo also recognizes these BB codes, but its help page doesn't describe them:
 - `[HTML]`
 - `[JUSTIFY]`
 - `[PHP]`
-- `[TD]`
-- `[TH]`
-- `[TR]`
 
 <!-- lint enable prose maximum-heading-length -->
 

@@ -1,6 +1,6 @@
 ---
 title: Profile post permissions
-description: The permissions in the Profile post permissions group, and what each one lets a member do.
+description: The permissions in the Profile post permissions group, with the values and ID of each one.
 type: reference
 covers:
   - permission:XF:profilePost.comment

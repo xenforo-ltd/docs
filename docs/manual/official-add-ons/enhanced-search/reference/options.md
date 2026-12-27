@@ -13,7 +13,7 @@ verified: ""
 sidebar_position: 2
 ---
 
-XenForo Enhanced Search keeps its settings in these [options](../../../concepts/board/options.md). Administrators change them in the admin control panel at **Setup > Enhanced search**. In [debug mode](../../../../devs/concepts/add-ons/debugging.md), they're also listed at **Setup > Options > Debug options**.
+XenForo Enhanced Search keeps its settings in these [options](../../../concepts/board/options.md). Administrators change them in the admin control panel at **Setup > Enhanced search**. They're also in the list of options, at **Setup > Options > Debug options**, but only in [debug mode](../../../../devs/concepts/add-ons/debugging.md) and with advanced options shown, and you can't change them there.
 
 <!-- generated:start -->
 
@@ -26,7 +26,7 @@ XenForo Enhanced Search keeps its settings in these [options](../../../concepts/
 - **Option ID:** `xfesEnabled`
 - **Type:** On or off
 - **Default:** Off
-- **Shown:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md)
+- **Shown in Setup > Options:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md), when [advanced options](../../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Turn Enhanced Search on or off](../setup/turn-enhanced-search-on-or-off.md), [Search by relevance](../tuning/search-by-relevance.md), [XenForo Enhanced Search](../index.md)
 
 ## Enhanced search config {#xfesConfig}
@@ -34,9 +34,8 @@ XenForo Enhanced Search keeps its settings in these [options](../../../concepts/
 Please edit this via the "Enhanced search" section.
 
 - **Option ID:** `xfesConfig`
-- **Type:** Its own control, saved as several values
-- **Default:** `singleType`: `true`; `maxClauseCount`: `1024`; `maxClauseCountChecked`: `0`
-- **Shown:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md)
+- **Type:** Can't be changed in the list of options
+- **Shown in Setup > Options:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md), when [advanced options](../../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Elasticsearch requirements](../setup/elasticsearch-requirements.md), [The Elasticsearch index](../tuning/elasticsearch-index.md), [Connect XenForo to Elasticsearch](../setup/connect-to-elasticsearch.md)
 
 ## Enhanced search recency relevance {#xfesRecencyRelevance}
@@ -44,9 +43,9 @@ Please edit this via the "Enhanced search" section.
 Please edit this via the "Enhanced search" section.
 
 - **Option ID:** `xfesRecencyRelevance`
-- **Type:** Its own control, saved as several values
-- **Default:** On; `halfLife`: `365`
-- **Shown:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md)
+- **Type:** Can't be changed in the list of options
+- **Default:** On
+- **Shown in Setup > Options:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md), when [advanced options](../../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Favor newer content in search results](../tuning/favor-newer-content.md)
 
 ## Enhanced search similar threads {#xfesSimilarThreads}
@@ -54,9 +53,8 @@ Please edit this via the "Enhanced search" section.
 Please edit this via the "Enhanced search" section.
 
 - **Option ID:** `xfesSimilarThreads`
-- **Type:** Its own control, saved as several values
-- **Default:** `suggestionsEnabled`: `true`; `widgetEnabled`: `true`; `maxResults`: `5`; `forumBoost`: `1.5`
-- **Shown:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md)
+- **Type:** Can't be changed in the list of options
+- **Shown in Setup > Options:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md), when [advanced options](../../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Check similar threads before posting](../similar-threads/check-similar-threads-before-posting.md), [Configure similar threads](../similar-threads/configure-similar-threads.md), [Similar threads](../similar-threads/index.md)
 
 ## Enhanced search similar threads excluded forums {#xfesSimilarThreadsExcludedForums}
@@ -64,9 +62,8 @@ Please edit this via the "Enhanced search" section.
 Please edit this via the "Enhanced search" section.
 
 - **Option ID:** `xfesSimilarThreadsExcludedForums`
-- **Type:** Its own control, saved as several values
-- **Default:** Empty
-- **Shown:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md)
+- **Type:** Can't be changed in the list of options
+- **Shown in Setup > Options:** only in [debug mode](../../../../devs/concepts/add-ons/debugging.md), when [advanced options](../../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Turn off similar threads in some forums](../similar-threads/exclude-forums-from-similar-threads.md)
 
 <!-- lint enable prose maximum-heading-length -->

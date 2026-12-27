@@ -4,6 +4,7 @@ description: Add a page to the help section; built-in help pages allow only some
 type: how-to
 covers:
   - acp-task:XF:create-a-help-page
+  - acp-navigation:XF:helpPages
   - route:XF:admin:help-pages
 replaces:
   - /manual/communication/help

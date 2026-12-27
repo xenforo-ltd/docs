@@ -4,7 +4,6 @@ description: XenForo and official add-ons such as Media Gallery, Resource Manage
 type: explanation
 covers:
   - concept:XF:cloud-managed-software
-  - acp-navigation:XF:listAddOns
 replaces: []
 sidebar_position: 4
 ---

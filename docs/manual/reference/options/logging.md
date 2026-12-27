@@ -65,10 +65,19 @@ The number of days that content activity log records will be kept. The content a
 The trending content weights determine how much each metric counts towards the total score.
 
 - **Option ID:** `trendingContentWeights`
-- **Type:** Its own control, saved as several values
-- **Default:** `view_count`: `1`; `reply_count`: `50`; `reaction_count`: `0`; `reaction_score`: `20`; `vote_count`: `0`; `vote_score`: `0`
+- **Type:** Several settings
+- **Default:** see below
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Add a trending content handler](../../../devs/guides/discovery/add-a-trending-content-handler.md), [Browse trending content](../../using/finding-content/trending-content.md)
+
+The default is:
+
+- View count: 1 point
+- Reply count: 50 points
+- Reaction count: 0 points
+- Reaction score: 20 points
+- Vote count: 0 points
+- Vote score: 0 points
 
 ## Trending content half life {#trendingContentHalfLife}
 
@@ -85,8 +94,8 @@ The trending content half-life determines the point at which logged activity cou
 These options affect how views are counted for content, such as threads. They do not affect how views are counted for page nodes, attachments, or proxied images.
 
 - **Option ID:** `viewCounts`
-- **Type:** Its own control, saved as several values
-- **Default:** `guest`: `1`
+- **Type:** Several settings
+- **Default:** Count views by guests: On; Count views by robots: Off
 - **Read more:** [Read a thread list](../../using/forums/read-a-thread-list.md)
 
 ## Username change recent limit {#usernameChangeRecentLimit}
@@ -165,8 +174,8 @@ Controls how long oEmbed logs are retained after the most recent request for the
 If enabled, whenever oEmbed data is accessed, referrer information will be maintained. This can be viewed in the logs to determine where the embedded media has been mentioned. Use 0 to keep the referrer data forever.
 
 - **Option ID:** `oEmbedRequestReferrer`
-- **Type:** On or off, with a whole number, 0 or more
-- **Default:** On; 60
+- **Type:** On or off, with a whole number, 0 or more, in days
+- **Default:** On; 60 days
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > Media embedding**
 

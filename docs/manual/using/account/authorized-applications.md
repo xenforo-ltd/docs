@@ -4,6 +4,7 @@ description: Allow an outside application to access your account through OAuth, 
 type: how-to
 covers:
   - feature:XF:authorized-applications
+  - route:XF:public:account/applications
 replaces: []
 sidebar_position: 18
 ---

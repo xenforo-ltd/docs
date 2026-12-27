@@ -26,8 +26,8 @@ These [options](../../concepts/board/options.md) are in the **Media embedding** 
 Enable this option to have the system attempt to automatically embed media from URLs posted by visitors that point to registered media sites. If you choose to include a link to the content as well, the media embedding may be duplicated when the message is quoted.
 
 - **Option ID:** `autoEmbedMedia`
-- **Type:** Its own control, saved as several values
-- **Default:** `embedType`: `1`; `linkBbCode`: `[i][size=2][url={$url}]View: {$url}[/url][/size][/i]`
+- **Type:** One of: Do not auto-embed media links; Auto-embed media links; Auto-embed media, and add a link to the content within this BB code
+- **Default:** Auto-embed media links
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > Messages**
 - **Read more:** [Add a BB code media site](../../running/forums-and-content/posting/add-a-media-site.md), [Embed media and links](../../using/editor/embed-media.md), [Media embeds, oEmbed and URL unfurling](../../concepts/content/media-embeds.md)

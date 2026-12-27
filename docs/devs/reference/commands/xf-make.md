@@ -87,7 +87,7 @@ php cmd.php xf-make:admin-navigation [options] <id>
 | `-t`, `--title=<value>` | Navigation title phrase text |
 | `-l`, `--link=<value>` | Route link |
 | `-i`, `--icon=<value>` | FontAwesome icon class (e.g. "fa-cloud") |
-| `-o`, `--order=<value>` | Display order |
+| `-o`, `--order=<value>` | Display order (default: `10`) |
 | `--permission=<value>` | Admin permission ID |
 | `--hide-no-children` | Hide this entry if it has no visible children |
 
@@ -107,7 +107,7 @@ php cmd.php xf-make:admin-permission [options] <id>
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
 | `-t`, `--title=<value>` | Permission title |
-| `-o`, `--order=<value>` | Display order |
+| `-o`, `--order=<value>` | Display order (default: `0`) |
 
 **Read more:** [Add an admin permission](../../guides/options-and-permissions/add-an-admin-permission.md)
 
@@ -166,8 +166,8 @@ php cmd.php xf-make:bb-code [options] <id>
 | `-d`, `--description=<value>` | BB code description |
 | `--example=<value>` | Example input |
 | `--output=<value>` | Example output |
-| `-m`, `--mode=<value>` | Mode: replace or callback |
-| `--has-option=<value>` | Option mode: yes, no, or optional |
+| `-m`, `--mode=<value>` | Mode: replace or callback (default: `replace`) |
+| `--has-option=<value>` | Option mode: yes, no, or optional (default: `no`) |
 | `--replace-html=<value>` | HTML replacement |
 | `--replace-html-file=<value>` | Read HTML replacement from a file |
 | `--replace-text=<value>` | Text replacement |
@@ -270,7 +270,7 @@ php cmd.php xf-make:controller [options] <name>
 | `<name>` | The name of the controller (e.g. "`Demo/Thing:ControllerName`" or "ControllerName" with `--addon`) |
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
-| `-t`, `--type=<value>` | The type of controller: pub, admin, or api |
+| `-t`, `--type=<value>` | The type of controller: pub, admin, or api (default: `pub`) |
 | `--admin-permission=<value>` | Admin permission to assert and create when missing |
 | `--admin-permission-title=<value>` | Title for a created admin permission |
 | `--api-scope=<value>` | Base API scope to assert; the read scope is created when missing |
@@ -291,7 +291,7 @@ php cmd.php xf-make:cron [options] <entry>
 | `<entry>` | The cron entry ID (e.g. "Demo/Thing:myCleanUp" or "myCleanUp" with `--addon`) |
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
-| `-c`, `--class=<value>` | Callback class name relative to add-on namespace |
+| `-c`, `--class=<value>` | Callback class name relative to add-on namespace (default: `Cron`) |
 | `-m`, `--method=<value>` | Callback method name (default: same as `entry_id`) |
 | `-t`, `--title=<value>` | Title phrase text (default: humanized `entry_id`) |
 | `-s`, `--schedule=<value>` | Schedule preset: hourly, daily, weekly, monthly |
@@ -336,7 +336,7 @@ php cmd.php xf-make:extension [options] <base-class>
 | `<base-class>` | The class to extend (e.g. "`Demo/Thing:XF`/Entity/Thread" or "XF/Entity/Thread" with `--addon`) |
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
-| `-o`, `--execute-order=<value>` | Execution priority order |
+| `-o`, `--execute-order=<value>` | Execution priority order (default: `10`) |
 | `--inactive` | Create the extension as inactive |
 
 **Read more:** [Extend a class](../../guides/extending/extend-a-class.md)
@@ -376,7 +376,7 @@ php cmd.php xf-make:help-page [options] <id>
 | `-d`, `--description=<value>` | Page description |
 | `--content=<value>` | Template content |
 | `--content-file=<value>` | Read template content from a file |
-| `-o`, `--order=<value>` | Display order |
+| `-o`, `--order=<value>` | Display order (default: `1`) |
 | `--advanced` | Enable advanced mode |
 | `--inactive` | Create the page as inactive |
 
@@ -408,14 +408,14 @@ php cmd.php xf-make:listener [options] <event>
 
 | Argument or option | Description |
 | --- | --- |
-| `<event>` | The event to listen for (e.g. "Demo/Thing:`app_setup`" or "`app_setup`" with `--addon`) |
+| `<event>` | The event to listen for (e.g. "`Demo/Thing:app_setup`" or "`app_setup`" with `--addon`) |
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
-| `-c`, `--class=<value>` | Callback class name relative to add-on namespace |
+| `-c`, `--class=<value>` | Callback class name relative to add-on namespace (default: `Listener`) |
 | `-m`, `--method=<value>` | Callback method name (default: camelCase of `event_id`) |
 | `-d`, `--description=<value>` | Description of the listener |
 | `--hint=<value>` | Hint for the listener (e.g. class name for `entity_structure` event) |
-| `-o`, `--execute-order=<value>` | Execution priority order |
+| `-o`, `--execute-order=<value>` | Execution priority order (default: `10`) |
 | `--inactive` | Create the listener as inactive |
 | `--event-description=<value>` | Create a missing code event with this description |
 | `--event-argument=<value>` | Repeatable CSV argument for a missing event: name,type,description (can be used more than once) |
@@ -436,11 +436,11 @@ php cmd.php xf-make:member-stat [options] <key>
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
 | `-t`, `--title=<value>` | Statistic title |
-| `--sort=<value>` | Sort field |
-| `--direction=<value>` | Sort direction: asc or desc |
-| `-l`, `--limit=<value>` | User limit |
-| `-o`, `--order=<value>` | Display order |
-| `--cache-lifetime=<value>` | Cache lifetime in minutes |
+| `--sort=<value>` | Sort field (default: `message_count`) |
+| `--direction=<value>` | Sort direction: asc or desc (default: `desc`) |
+| `-l`, `--limit=<value>` | User limit (default: `20`) |
+| `-o`, `--order=<value>` | Display order (default: `10`) |
+| `--cache-lifetime=<value>` | Cache lifetime in minutes (default: `60`) |
 | `--hide-value` | Hide the statistic value |
 | `--hide-overview` | Hide from the member overview |
 | `--inactive` | Create the statistic as inactive |
@@ -462,8 +462,8 @@ php cmd.php xf-make:navigation [options] <id>
 | `-f`, `--force` | Force operation even if target exists |
 | `-t`, `--title=<value>` | Navigation title |
 | `-p`, `--parent=<value>` | Parent navigation ID |
-| `-o`, `--order=<value>` | Display order |
-| `--type=<value>` | Navigation type: basic, callback, or node |
+| `-o`, `--order=<value>` | Display order (default: `1`) |
+| `--type=<value>` | Navigation type: basic, callback, or node (default: `basic`) |
 | `-l`, `--link=<value>` | Basic navigation link |
 | `--display-condition=<value>` | Basic navigation display condition |
 | `--callback=<value>` | Callback navigation Class::method |
@@ -491,12 +491,12 @@ php cmd.php xf-make:option [options] <id>
 | `-f`, `--force` | Force operation even if target exists |
 | `-t`, `--title=<value>` | Option title text (default: humanized from ID) |
 | `-e`, `--explain=<value>` | Option explanation/description text |
-| `--type=<value>` | Data type: string, integer, boolean, array, `positive_integer`, `unsigned_integer`, numeric, `unsigned_numeric` |
+| `--type=<value>` | Data type: string, integer, boolean, array, `positive_integer`, `unsigned_integer`, numeric, `unsigned_numeric` (default: `string`) |
 | `--format=<value>` | Edit format: textbox, textarea, spinbox, onoff, radio, select, checkbox, template, callback, username |
 | `--format-params=<value>` | Edit format parameters (e.g. key=value pairs for select, or template name) |
 | `-d`, `--default=<value>` | Default value (type-appropriate) |
 | `-g`, `--group=<value>` | Option group ID to add this option to |
-| `--group-order=<value>` | Display order within the group |
+| `--group-order=<value>` | Display order within the group (default: `100`) |
 | `--group-title=<value>` | Create a missing option group with this title |
 | `--validation=<value>` | Validation callback (Class::method format) |
 | `--sub-options=<value>` | Sub-options for array type (comma-separated, or \* for any) |
@@ -520,7 +520,7 @@ php cmd.php xf-make:option-group [options] <id>
 | `-t`, `--title=<value>` | Group title |
 | `-d`, `--description=<value>` | Group description |
 | `-i`, `--icon=<value>` | Font Awesome 5 Pro icon class |
-| `-o`, `--order=<value>` | Display order |
+| `-o`, `--order=<value>` | Display order (default: `1`) |
 | `--advanced` | Mark the group as advanced |
 | `--debug-only` | Show the group only in debug mode |
 
@@ -541,13 +541,13 @@ php cmd.php xf-make:permission [options] <group> <id>
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
 | `-t`, `--title=<value>` | Permission title |
-| `--type=<value>` | Permission type: flag or integer |
+| `--type=<value>` | Permission type: flag or integer (default: `flag`) |
 | `-i`, `--interface-group=<value>` | Permission interface group ID |
-| `-o`, `--order=<value>` | Display order |
+| `-o`, `--order=<value>` | Display order (default: `1`) |
 | `--depends-on=<value>` | Permission ID this permission depends on |
 | `--create-interface-group` | Create the interface group if missing |
 | `--interface-group-title=<value>` | Title for a created interface group |
-| `--interface-group-order=<value>` | Order for a created interface group |
+| `--interface-group-order=<value>` | Order for a created interface group (default: `1`) |
 | `--interface-group-moderator` | Create a moderator interface group |
 
 **Read more:** [Add a permission](../../guides/options-and-permissions/add-a-permission.md)
@@ -566,7 +566,7 @@ php cmd.php xf-make:permission-interface-group [options] <id>
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
 | `-t`, `--title=<value>` | Group title |
-| `-o`, `--order=<value>` | Display order |
+| `-o`, `--order=<value>` | Display order (default: `1`) |
 | `--moderator` | Mark as a moderator permission group |
 
 **Read more:** [Add a permission interface group](../../guides/options-and-permissions/add-a-permission-interface-group.md)
@@ -581,7 +581,7 @@ php cmd.php xf-make:phrase [options] <title>
 
 | Argument or option | Description |
 | --- | --- |
-| `<title>` | The phrase title (e.g. "`my_addon_welcome`" or "`my_group`.`welcome_message`") |
+| `<title>` | The phrase title (e.g. "`my_addon_welcome`" or "`my_group.welcome_message`") |
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
 | `-t`, `--text=<value>` | The phrase text content |
@@ -619,7 +619,7 @@ php cmd.php xf-make:route [options] <prefix>
 | `<prefix>` | Route prefix (e.g. "articles" or "Demo/Blog:articles") |
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
-| `-t`, `--type=<value>` | Route type: public, admin, or api |
+| `-t`, `--type=<value>` | Route type: public, admin, or api (default: `public`) |
 | `-s`, `--sub-name=<value>` | Sub-route name |
 | `--format=<value>` | URL format pattern (e.g. "`:int<article_id>/`") |
 | `-c`, `--controller=<value>` | Controller class name (relative to type namespace) |
@@ -688,11 +688,11 @@ php cmd.php xf-make:style-property [options] <name>
 | `--group-title=<value>` | Create a missing group with this title |
 | `-t`, `--title=<value>` | Property title |
 | `-d`, `--description=<value>` | Property description |
-| `--type=<value>` | Property type: value or css |
-| `--value-type=<value>` | Value editor type |
+| `--type=<value>` | Property type: value or css (default: `value`) |
+| `--value-type=<value>` | Value editor type (default: `string`) |
 | `--value=<value>` | Default value |
 | `--css-components=<value>` | Comma-separated CSS components |
-| `-o`, `--order=<value>` | Display order |
+| `-o`, `--order=<value>` | Display order (default: `0`) |
 | `--variations` | Enable style variations |
 
 **Read more:** [Ship a style property](../../guides/templates/add-a-style-property.md)
@@ -712,7 +712,7 @@ php cmd.php xf-make:style-property-group [options] <id>
 | `-f`, `--force` | Force operation even if target exists |
 | `-t`, `--title=<value>` | Group title |
 | `-d`, `--description=<value>` | Group description |
-| `-o`, `--order=<value>` | Display order |
+| `-o`, `--order=<value>` | Display order (default: `0`) |
 
 **Read more:** [Ship a style property](../../guides/templates/add-a-style-property.md)
 
@@ -729,7 +729,7 @@ php cmd.php xf-make:template [options] <title>
 | `<title>` | The template title (e.g. "`my_addon_page`" or "`widget_sidebar`") |
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
-| `-t`, `--type=<value>` | Template type: public, admin, email |
+| `-t`, `--type=<value>` | Template type: public, admin, email (default: `public`) |
 | `-c`, `--content=<value>` | Template content (optional) |
 | `--content-file=<value>` | Read template content from a file |
 
@@ -748,15 +748,15 @@ php cmd.php xf-make:template-modification [options] <key>
 | `<key>` | Modification key |
 | `-a`, `--addon=<value>` | Add-on ID (not required if using `AddOn:Name` format) |
 | `-f`, `--force` | Force operation even if target exists |
-| `-t`, `--type=<value>` | Template type: public, admin, or email |
+| `-t`, `--type=<value>` | Template type: public, admin, or email (default: `public`) |
 | `--template=<value>` | Target template title |
 | `-d`, `--description=<value>` | Modification description |
-| `--action=<value>` | Action: `str_replace`, `preg_replace`, or callback |
+| `--action=<value>` | Action: `str_replace`, `preg_replace`, or callback (default: `str_replace`) |
 | `--find=<value>` | Find expression |
 | `--find-file=<value>` | Read the find expression from a file |
 | `--replace=<value>` | Replacement text or callback |
 | `--replace-file=<value>` | Read replacement text from a file |
-| `-o`, `--order=<value>` | Execution order |
+| `-o`, `--order=<value>` | Execution order (default: `10`) |
 | `--disabled` | Create the modification as disabled |
 
 **Read more:** [Ship a template modification](../../guides/templates/modify-a-template.md)

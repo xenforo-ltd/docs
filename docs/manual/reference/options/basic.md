@@ -76,7 +76,7 @@ Enter a description for your board. This will be placed inside the meta descript
 The primary URL to your board should not include a trailing "/", a query string, hash fragment or a filename such as "`index.php`".
 
 - **Option ID:** `boardUrl`
-- **Type:** Its own control, saved as text
+- **Type:** Web address
 - **Default:** Empty
 - **Read more:** [Connect your own domain to a Cloud site](../../xenforo-cloud/subscription/connect-your-own-domain.md), [Change your board's domain or folder](../../installing/back-up-and-move/change-url.md), [The upgrade check fails](../../troubleshooting/installing-and-upgrading/upgrade-check-fails.md)
 
@@ -125,8 +125,8 @@ If you wish to change the default index page of the forums, you may enter the ro
 When entering the forums section, this will be the default page users will be taken to. They will be able to access the alternative page via sub-navigation options.
 
 - **Option ID:** `forumsDefaultPage`
-- **Type:** Its own control, saved as text
-- **Default:** `forums`
+- **Type:** One of: Forums; New posts
+- **Default:** Forums
 - **Also in:** **Setup > Options > Node & forum list**
 - **Read more:** [Read the forum list](../../using/forums/read-the-forum-list.md), [Choose the board's index page](../../running/system/board-settings/choose-the-index-page.md)
 
@@ -135,8 +135,8 @@ When entering the forums section, this will be the default page users will be ta
 Specify the navigation item that will serve as the 'root' of your breadcrumb list.
 
 - **Option ID:** `rootBreadcrumb`
-- **Type:** Its own control, saved as text
-- **Default:** `home`
+- **Type:** One of the top-level entries in your public navigation
+- **Default:** Home
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Choose the board's index page](../../running/system/board-settings/choose-the-index-page.md)
 
@@ -163,13 +163,13 @@ If a home URL is provided, select this option to link the main page logo to that
 This link will be shown in the footer and users will have to agree to the policy during registration.
 
 - **Option ID:** `privacyPolicyUrl`
-- **Type:** Its own control, saved as several values
-- **Default:** `type`: `default`
+- **Type:** One of: No privacy policy; Default URL; Custom URL
+- **Default:** Default URL
 - **Read more:** [Read the help pages](../../using/getting-around/help-pages.md), [Set the terms and privacy policy](../../running/spam-and-safety/terms-and-privacy/set-terms-and-privacy-policy.md), [Privacy and GDPR tools](../../concepts/members/privacy-tools.md)
 
 ## Force privacy policy agreement route whitelist {#privacyPolicyForceWhitelist}
 
-If you decide to **Communication > Help > Force privacy policy agreement** then the routes listed here will bypass being redirected to the force agreement page. The route path is the section of the URL to a page after your main forum directory URL, such as forums/ or pages/page-name/. Do not reference a route filter here.
+If you decide to Force privacy policy agreement (**Communication > Help > Force privacy policy agreement**) then the routes listed here will bypass being redirected to the force agreement page. The route path is the section of the URL to a page after your main forum directory URL, such as forums/ or pages/page-name/. Do not reference a route filter here.
 
 - **Option ID:** `privacyPolicyForceWhitelist`
 - **Type:** Text, on several lines
@@ -182,13 +182,13 @@ If you decide to **Communication > Help > Force privacy policy agreement** then 
 This link will be shown in the footer and users will have to agree to the terms and rules during registration.
 
 - **Option ID:** `tosUrl`
-- **Type:** Its own control, saved as several values
-- **Default:** `type`: `default`
+- **Type:** One of: No terms and rules; Default URL; Custom URL
+- **Default:** Default URL
 - **Read more:** [Read the help pages](../../using/getting-around/help-pages.md), [Set the terms and privacy policy](../../running/spam-and-safety/terms-and-privacy/set-terms-and-privacy-policy.md)
 
 ## Force terms and rules agreement route whitelist {#tosForceWhitelist}
 
-If you decide to **Communication > Help > Force terms and rules agreement** then the routes listed here will bypass being redirected to the force agreement page. The route path is the section of the URL to a page after your main forum directory URL, such as forums/ or pages/page-name/. Do not reference a route filter here.
+If you decide to Force terms and rules agreement (**Communication > Help > Force terms and rules agreement**) then the routes listed here will bypass being redirected to the force agreement page. The route path is the section of the URL to a page after your main forum directory URL, such as forums/ or pages/page-name/. Do not reference a route filter here.
 
 - **Option ID:** `tosForceWhitelist`
 - **Type:** Text, on several lines
@@ -201,8 +201,8 @@ If you decide to **Communication > Help > Force terms and rules agreement** then
 This is the URL to the page where users will be able to contact you. Please note that the overlay option will only work with XenForo URLs, so if you specify an external URL, it most likely will not work with an overlay.
 
 - **Option ID:** `contactUrl`
-- **Type:** Its own control, saved as several values
-- **Default:** `type`: `default`
+- **Type:** One of: No contact URL; Default URL; Custom URL
+- **Default:** Default URL
 - **Read more:** [Contact the board](../../using/getting-around/contact-the-board.md), [Set the board title and URL](../../running/system/board-settings/set-the-board-title-and-url.md)
 
 ## Cookie consent {#cookieConsent}
@@ -214,8 +214,8 @@ When simple is selected, guests will see a panel stating that cookies are used b
 When advanced is selected, all visitors will see a panel providing the ability to give or withdraw consent to cookies on a group-by-group basis. This panel will continue to display until choices are saved. Visitors may re-open the panel at any time to modify their choices. Consent to certain cookie groups may be required in order for visitors to use certain functionality, including but not limited to registration, analytics, and media embeds.
 
 - **Option ID:** `cookieConsent`
-- **Type:** Its own control, saved as several values
-- **Default:** `type`: `disabled`
+- **Type:** One of: Disabled; Simple; Advanced (Beta)
+- **Default:** Disabled
 - **Read more:** [Manage cookie consent](../../using/settings/manage-cookie-consent.md), [Register cookies with cookie consent](../../../devs/guides/payments-captcha-and-spam/register-cookies.md), [Set up cookie consent](../../running/spam-and-safety/terms-and-privacy/set-up-cookie-consent.md)
 
 ## Guests' time zone {#guestTimeZone}
@@ -223,8 +223,8 @@ When advanced is selected, all visitors will see a panel providing the ability t
 All dates and times will be displayed to guests in this time zone.
 
 - **Option ID:** `guestTimeZone`
-- **Type:** Its own control, saved as text
-- **Default:** `Europe/London`
+- **Type:** One of the time zones
+- **Default:** (UTC) Dublin, Edinburgh, Lisbon, London
 - **Also in:** **Setup > Options > User registration**
 - **Read more:** [Change your preferences](../../using/settings/change-your-preferences.md)
 
@@ -233,15 +233,15 @@ All dates and times will be displayed to guests in this time zone.
 CAPTCHAs help prevent spammers from registering or posting.
 
 - **Option ID:** `captcha`
-- **Type:** Its own control, saved as text
-- **Default:** `HCaptcha`
+- **Type:** One of: None; Use hCaptcha; Use Cloudflare Turnstile; Use reCAPTCHA v2; Use question & answer CAPTCHA; Use textCAPTCHA; Use KeyCAPTCHA
+- **Default:** Use hCaptcha
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > Spam management**, **Setup > Options > User registration**
 - **Read more:** [Add a CAPTCHA provider](../../../devs/guides/payments-captcha-and-spam/add-a-captcha-provider.md), [Add a Q\&A CAPTCHA question](../../running/spam-and-safety/spam/add-a-qa-captcha-question.md), [Set up CAPTCHA](../../running/spam-and-safety/spam/set-up-captcha.md)
 
 ## Use full friendly URLs {#useFriendlyUrls}
 
-If you enable this option, the links generated by the system will not include "`index.php`?". However, to enable this, `mod_rewrite` must be available and an appropriate `.htaccess` file (or the equivalent for your web server) must be in place.
+If you enable this option, the links generated by the system will not include "`index.php?`". However, to enable this, `mod_rewrite` must be available and an appropriate `.htaccess` file (or the equivalent for your web server) must be in place.
 
 - **Option ID:** `useFriendlyUrls`
 - **Type:** On or off
@@ -271,8 +271,8 @@ With this disabled, a URL such as `/threads/my-thread.128/` would exclude the ti
 If 'Romanize titles in URLs' and 'Include content title in URLs' options are both enabled, you can control the behaviour of emoji used in titles with this option.
 
 - **Option ID:** `includeEmojiInTitles`
-- **Type:** Its own control, saved as text
-- **Default:** `convert`
+- **Type:** One of: Convert emoji to text; Keep emoji in title; Remove emoji from title
+- **Default:** Convert emoji to text
 - **Also in:** **Setup > Options > Search engine optimization (SEO)**
 
 ## Only check for stable upgrades {#upgradeCheckStableOnly}

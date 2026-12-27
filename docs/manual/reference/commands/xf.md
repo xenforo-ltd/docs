@@ -268,7 +268,7 @@ php cmd.php xf:run-jobs [options]
 
 | Option | Description |
 | --- | --- |
-| `--max-execution-time[=<value>]` | Sets a max execution time in seconds. Use 0 to run until all jobs have completed. |
+| `--max-execution-time[=<value>]` | Sets a max execution time in seconds. Use 0 to run until all jobs have completed. (default: `55`) |
 | `--wait` | Waits for more jobs until the max execution time has been reached. This option has no effect if the max execution time is 0. |
 | `--manual-only` | Ensures that only manually triggered jobs are run |
 
@@ -302,8 +302,8 @@ php cmd.php xf:style-archive-import [options] <archive>
 | Argument or option | Description |
 | --- | --- |
 | `<archive>` | Path to valid style archive (Zip). |
-| `-t`, `--target=<value>` | Import the style as a child or overwrite an existing style. |
-| `-p`, `--parent-style-id=<value>` | Import as a child of the specified style. Set to 0 for "No parent". |
+| `-t`, `--target=<value>` | Import the style as a child or overwrite an existing style. (default: `child`) |
+| `-p`, `--parent-style-id=<value>` | Import as a child of the specified style. Set to 0 for "No parent". (default: `0`) |
 | `-o`, `--overwrite-style-id=<value>` | Import and overwrite the specified style. |
 | `-f`, `--force` | Skip import checks. |
 

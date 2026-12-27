@@ -4,6 +4,7 @@ description: Search the payment provider log for a payment, subscription or call
 type: how-to
 covers:
   - acp-task:XF:look-up-a-payment
+  - acp-navigation:XF:paymentProviderLog
   - route:XF:admin:logs/payment-provider
 replaces: []
 sidebar_position: 11

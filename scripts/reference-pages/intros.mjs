@@ -15,7 +15,11 @@ const ADMIN_PANEL = "docs/manual/running/system/admin-control-panel/index.md";
 const COMMAND_LINE =
   "docs/manual/installing/command-line/use-the-command-line.md";
 const DEVELOPMENT_MODE = "docs/devs/concepts/add-ons/development-mode.md";
+const DEVELOPMENT_PAGES = "docs/devs/reference/admin-control-panel-pages.md";
+const DEVELOPMENT_ROUTES = "docs/devs/reference/routes.md";
 const FRIENDLY_URLS = "docs/manual/installing/server/set-up-friendly-urls.md";
+const NODE_PERMISSIONS =
+  "docs/manual/running/members/groups-and-permissions/set-node-permissions.md";
 const PERMISSION_VALUES =
   "docs/manual/concepts/groups-and-permissions/permission-values.md";
 const TEMPLATE_SYNTAX =
@@ -150,7 +154,7 @@ const LANDING_INTROS = {
   "docs/manual/reference/templates/functions/index.md": (link) =>
     `Template functions work out a value inside a template, such as \`{{ count($items) }}\`. These pages list every function XenForo includes, in alphabetical order, for anyone who edits templates. ${link(TEMPLATE_SYNTAX, "Template syntax")} explains where you can use them.`,
   "docs/manual/reference/templates/tags/index.md": (link) =>
-    `Template tags, such as \`<xf:if>\` and \`<xf:avatar>\`, add logic and ready-made parts of a page to a template. These pages list every tag XenForo includes, in alphabetical order, for anyone who edits templates. ${link(TEMPLATE_SYNTAX, "Template syntax")} explains how they work.`,
+    `Template tags, such as \`<xf:if>\` and \`<xf:avatar>\`, add logic and ready-made parts of a page to a template. These pages list the tags XenForo includes, in alphabetical order, for anyone who edits templates. The tags that only work inside another tag, such as \`<xf:else>\`, are in a list of their own after the links. ${link(TEMPLATE_SYNTAX, "Template syntax")} explains how they work.`,
   "docs/manual/reference/commands/index.md": (link) =>
     `XenForo includes commands you run on your server from the folder XenForo is installed in, with \`php cmd.php\`. They're for administrators who have shell access. These pages list the commands for running a board. ${link(COMMAND_LINE, "Use the command line tools")} explains how to run one, and ${link("docs/devs/reference/commands/index.md", "Development commands")} lists those for building add-ons.`,
   "docs/manual/reference/board-urls/index.md": (link) =>
@@ -185,6 +189,24 @@ const COMMAND_GROUPS = {
   other:
     "These commands generate code, check it, and rebuild templates, phrases and metadata during development. They're for add-on developers, and most run only when development mode is on.",
 };
+
+/**
+ * @param {Page} page One that lists permissions.
+ * @param {Context} context
+ * @returns {boolean} Whether any of them is in a group for moderators.
+ */
+function hasModeratorGroup(page, context) {
+  const { groupTitles = {} } = context.reference("permission");
+  return page.covers.some((id) =>
+    /moderator/iu.test(
+      groupTitles[
+        /** @type {{ interfaceGroup: string } & import("./context.mjs").Item} */ (
+          context.item(id)
+        ).interfaceGroup
+      ] ?? "",
+    ),
+  );
+}
 
 /**
  * The opening paragraph: what the page lists, who uses it, and where in
@@ -232,7 +254,7 @@ export function intro(page, context) {
       const group = pageGroup(page, context)?.title;
       const debugOnly = context.reference("option").debugOnlyGroups ?? [];
       if (addOn === "XFES") {
-        return `XenForo Enhanced Search keeps its settings in these ${concept}. Administrators change them in the admin control panel at **Setup > Enhanced search**. In ${link("docs/devs/concepts/add-ons/debugging.md", "debug mode")}, they're also listed at **Setup > Options > Debug options**.`;
+        return `XenForo Enhanced Search keeps its settings in these ${concept}. Administrators change them in the admin control panel at **Setup > Enhanced search**. They're also in the list of options, at **Setup > Options > Debug options**, but only in ${link("docs/devs/concepts/add-ons/debugging.md", "debug mode")} and with advanced options shown, and you can't change them there.`;
       }
       if (addOn !== "XF") {
         const { groupTitles = {} } = context.reference("option");
@@ -253,11 +275,21 @@ export function intro(page, context) {
         "docs/manual/concepts/groups-and-permissions/permissions.md",
         "permissions",
       );
+      const elsewhere = /moderator/iu.test(page.title)
+        ? ` They also set them for each moderator at **Groups & permissions > Staff > Moderators**.`
+        : hasModeratorGroup(page, context)
+          ? ` They also set those in the moderator groups for each moderator at **Groups & permissions > Staff > Moderators**.`
+          : page.title === "Forum permissions"
+            ? ` ${link(
+                NODE_PERMISSIONS,
+                context.page(NODE_PERMISSIONS).title,
+              )} explains how to give a group or member different values in one forum.`
+            : "";
       return `${
         addOn === "XF"
           ? `These ${concept} are in XenForo's **${page.title}** group.`
           : `The ${owner} add-on adds these ${concept}.`
-      } Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. ${link(PERMISSION_VALUES, context.page(PERMISSION_VALUES).title)} explains what happens when a member's groups have different values.`;
+      } Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**.${elsewhere} ${link(PERMISSION_VALUES, context.page(PERMISSION_VALUES).title)} explains what happens when a member's groups have different values.`;
     }
     case "criteria":
       return `${link("docs/manual/concepts/board/criteria.md", "Criteria")} decide which members, or which pages, something applies to. Administrators choose them in the admin control panel when they edit a notice, a trophy or a user group promotion${addOn === "XF" ? "" : `, and these are the ones the ${owner} add-on adds`}. The rule is the name XenForo stores the criterion under.`;
@@ -287,14 +319,14 @@ export function intro(page, context) {
       return `Add-on developers give each column of an ${link("docs/devs/concepts/data/entities-finders-repositories.md", "entity")} one of these types in its \`getStructure()\` method. They're constants of the \`XF\\Mvc\\Entity\\Entity\` class.`;
     case "acp-navigation":
       return isDevs
-        ? `These sections are in the **Development** menu of the admin control panel, for add-on developers. XenForo shows that menu only when ${link(DEVELOPMENT_MODE, "development mode")} is on.`
-        : `The menu of the ${link(ADMIN_PANEL, "admin control panel")} groups its pages in sections. This list shows administrators which pages are in each section, and links to a page that covers it. An administrator sees only the pages their permissions allow.`;
+        ? `This list has every entry in the **Development** menu of the admin control panel, for add-on developers, with a link to the page that covers it. XenForo shows that menu only when ${link(DEVELOPMENT_MODE, "development mode")} is on.`
+        : `This list has every entry in the menu of the ${link(ADMIN_PANEL, "admin control panel")}, for administrators, with a link to the page that covers it. Each menu has a row for the entries straight under it and one for each of its sections. The list includes the entries the official add-ons add. An administrator sees only the entries their permissions allow. The **Development** menu is in ${link(DEVELOPMENT_PAGES, "a list for add-on developers")}.`;
     case "route":
       return isDevs
-        ? `This is the route of the **Development** menu in the admin control panel, for add-on developers. XenForo shows that menu only when ${link(DEVELOPMENT_MODE, "development mode")} is on.`
+        ? `This list has every route of the development pages in the admin control panel, for add-on developers. XenForo shows their menu only when ${link(DEVELOPMENT_MODE, "development mode")} is on. The URLs start from the folder XenForo is installed in. Replace each part in angle brackets with the value it names, such as the ID of an item.`
         : file === "admin-control-panel"
-          ? "These are routes of the admin control panel, for administrators who link to one of its pages. The URLs start from the folder XenForo is installed in. Replace each part in angle brackets with the value it names, such as the ID of an item."
-          : `These are routes of the public side of your board, for administrators who write route filters, menu links or redirects. The URLs start from your board's own URL. Replace each part in angle brackets with the value it names, such as the title or ID of a thread. Without ${link(FRIENDLY_URLS, "friendly URLs")}, \`index.php?\` comes before the route, and XenForo leaves titles out when [Include content title in URLs](${relativeLink(page.path, context.home.get("option:XF:includeTitleInUrls")?.path ?? "")}#includeTitleInUrls) is off.`;
+          ? `This list has every route of the admin control panel, by menu, for administrators who link to one of its pages. It includes the routes the official add-ons add, and a few that only answer requests from XenForo's own pages. ${link(DEVELOPMENT_ROUTES, context.page(DEVELOPMENT_ROUTES).title)} lists those of the **Development** menu. The URLs start from the folder XenForo is installed in. Replace each part in angle brackets with the value it names, such as the ID of an item.`
+          : `This list has every route of the public side of your board for ${file === "members-and-accounts" ? "members, accounts and messages" : "forums, content and the official add-ons"}, for administrators who write route filters, menu links or redirects. It includes a few that only answer requests from XenForo's own pages. The URLs start from your board's own URL. Replace each part in angle brackets with the value it names, such as the title or ID of a thread. Without ${link(FRIENDLY_URLS, "friendly URLs")}, \`index.php?\` comes before the route, and XenForo leaves titles out when [Include content title in URLs](${relativeLink(page.path, context.home.get("option:XF:includeTitleInUrls")?.path ?? "")}#includeTitleInUrls) is off.`;
     default:
       throw new Error(`${page.path} has no opening paragraph`);
   }

@@ -83,20 +83,20 @@ If enabled, an avatar will be dynamically created for users without a custom ava
 
 ## Enable trophies {#enableTrophies}
 
-If enabled, your users can be awarded **Users > User customization > Trophies** for completing certain actions or reaching certain milestones. If disabled, the **Users > User customization > User title ladder** will no longer be able to use trophy points.
+If enabled, your users can be awarded trophies (**Users > User customization > Trophies**) for completing certain actions or reaching certain milestones. If disabled, the user title ladder (**Users > User customization > User title ladder**) will no longer be able to use trophy points.
 
 - **Option ID:** `enableTrophies`
-- **Type:** Its own control, saved as on or off
+- **Type:** On or off
 - **Default:** On
 - **Read more:** [Reaction score, trophies and points](../../using/profiles/reaction-score-trophies-and-points.md), [Create a trophy](../../running/members/profiles-and-trophies/create-a-trophy.md), [Trophies and trophy points](../../concepts/members/trophies.md)
 
 ## User title ladder field {#userTitleLadderField}
 
-The **Users > User customization > User title ladder** will use this field to determine how people move up the ladder.
+The user title ladder (**Users > User customization > User title ladder**) will use this field to determine how people move up the ladder.
 
 - **Option ID:** `userTitleLadderField`
-- **Type:** Its own control, saved as text
-- **Default:** `trophy_points`
+- **Type:** One of: Trophy points; Messages; Reaction score
+- **Default:** Trophy points
 - **Read more:** [Reaction score, trophies and points](../../using/profiles/reaction-score-trophies-and-points.md), [Edit the user title ladder](../../running/members/profiles-and-trophies/edit-the-user-title-ladder.md), [User titles](../../concepts/members/user-titles.md)
 
 ## Require reason for username changes {#usernameChangeRequireReason}
@@ -161,9 +161,16 @@ If a user fails to log in 4 or more times in a 15 minute period, this method wil
 ## User banners {#userBanners}
 
 - **Option ID:** `userBanners`
-- **Type:** Its own control, saved as several values
-- **Default:** `showStaff`: `1`; `displayMultiple`: `1`
+- **Type:** Several settings
+- **Default:** see below
 - **Read more:** [Style a user group's names and banners](../../running/members/groups-and-permissions/style-a-user-group.md)
+
+The default is:
+
+- Show staff banner: On
+- Allow banner stacking: On
+- Show staff and group banner: Off
+- Hide standard user title: Off
 
 ## Options in this group on other pages {#other-options}
 

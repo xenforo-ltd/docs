@@ -12287,7 +12287,7 @@
     "kind": "troubleshooting",
     "addOn": "XF",
     "title": "You do not have permission to upgrade",
-    "description": "Only super administrators can upgrade.",
+    "description": "Upgrading in the admin control panel needs the \"Upgrade XenForo\" admin permission.",
     "audience": "manual",
     "cloud": null,
     "related": []

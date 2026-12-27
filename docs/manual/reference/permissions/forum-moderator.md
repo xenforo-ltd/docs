@@ -1,6 +1,6 @@
 ---
 title: Forum moderator permissions
-description: The permissions in the Forum moderator permissions group, and what each one lets a member do.
+description: The permissions in the Forum moderator permissions group, with the values and ID of each one.
 type: reference
 covers:
   - permission:XF:forum.approveUnapprove
@@ -27,7 +27,7 @@ verified: ""
 sidebar_position: 5
 ---
 
-These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Forum moderator permissions** group. Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+These [permissions](../../concepts/groups-and-permissions/permissions.md) are in XenForo's **Forum moderator permissions** group. Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. They also set them for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 

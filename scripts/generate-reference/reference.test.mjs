@@ -52,10 +52,18 @@ function item(file, id) {
 }
 
 /**
+ * @param {object} option
+ * @returns {import("./option-form.mjs").Part[]}
+ */
+const readForm = (option) =>
+  /** @type {{ form?: import("./option-form.mjs").Part[] }} */ (option).form ??
+  [];
+
+/**
  * @typedef {object} Written
  * @property {string} generated
  * @property {{ id: string, newSince2314: boolean }[]} items
- * @property {{ name: string, multiple: boolean }[]} options
+ * @property {{ name: string, multiple: boolean, default: string | null }[]} options
  */
 
 /** @type {(json: string) => Written} */
@@ -142,6 +150,44 @@ describe("options", () => {
       { value: "all", label: "Show all..." },
       { value: "none", label: "Nothing" },
     ]);
+  });
+
+  it("reads the labels on an option's own control", () => {
+    const file = build(options);
+    const enabled = [{ key: "enabled" }];
+    assert.deepEqual(readForm(item(file, "option:XF:activitySummaryEmail")), [
+      { key: "enabled", type: "switch", label: "", units: "", within: [] },
+      {
+        key: "last_activity_min_days",
+        type: "value",
+        label: "Inactive for",
+        units: "Days",
+        within: enabled,
+      },
+      {
+        key: "format",
+        type: "choice",
+        label: "",
+        units: "",
+        choices: [
+          { value: "html", label: "HTML (Beta)" },
+          { value: "", label: "Nothing" },
+        ],
+        within: enabled,
+      },
+    ]);
+    assert.deepEqual(
+      readForm(item(file, "option:XF:nameLength")).map(
+        ({ label, units }) => `${label} ${units}`,
+      ),
+      ["Minimum Days", "Maximum Days"],
+    );
+    assert.equal(
+      /** @type {{ editable?: boolean }} */ (
+        item(file, "option:XF:setElsewhere")
+      ).editable,
+      false,
+    );
   });
 
   it("lists the groups shown only in debug mode", () => {
@@ -255,6 +301,17 @@ describe("other kinds", () => {
     );
     assert.equal(item(file, "bb-code:XF:b").example, "This is [B]bold[/B].");
     assert.equal(item(file, "bb-code:XFMG:gallery").title, "Gallery");
+    assert.deepEqual(
+      /** @type {{ moreHelp?: object[] }} */ (item(file, "bb-code:XF:url"))
+        .moreHelp,
+      [
+        {
+          title: "[URL=link] - Linking (Advanced)",
+          description: null,
+          example: "[URL=https://www.example.com]Example[/URL]",
+        },
+      ],
+    );
     assert.deepEqual(file.missingPhrases, []);
   });
 
@@ -352,6 +409,14 @@ describe("template syntax", () => {
     assert.deepEqual(tag.requiredAttributes, ["name", "value"]);
     assert.equal(tag.empty, true);
   });
+
+  it("reads the tags that only work inside others", () => {
+    // Not `if`, which is a tag of its own
+    assert.deepEqual(build(templateTags).nestedTags, [
+      { name: "xf:dependent", parents: ["xf:option"] },
+      { name: "xf:option", parents: ["xf:checkbox", "xf:checkboxrow"] },
+    ]);
+  });
 });
 
 describe("entity column types", () => {
@@ -399,6 +464,7 @@ describe("cli", () => {
         value: "required",
         multiple: false,
         description: "Add-on ID",
+        default: null,
       },
       {
         name: "--force",
@@ -407,6 +473,7 @@ describe("cli", () => {
         value: "none",
         multiple: false,
         description: "Skip checks",
+        default: null,
       },
     ]);
     assert.equal(
@@ -427,6 +494,11 @@ describe("cli", () => {
         JSON.stringify(item(file, "cli:XF:xf-rebuild:threads")),
       ).options.map((option) => option.multiple),
       [false, false, true],
+    );
+    assert.equal(
+      readJson(JSON.stringify(item(file, "cli:XF:xf-rebuild:threads")))
+        .options[0].default,
+      "500",
     );
     assert.deepEqual(optionNames(item(file, "cli:XF:xf-addon:install-step")), [
       "id",
@@ -508,7 +580,6 @@ describe("generateReference", () => {
     assert.deepEqual(
       { ...source, generated: "" },
       {
-        repo: "xenforo-ltd/xenforo",
         commit: git("rev-parse", "HEAD").trim(),
         version: "2.3.15",
         baseTag: "2314",

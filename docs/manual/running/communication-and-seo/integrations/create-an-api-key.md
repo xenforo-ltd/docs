@@ -4,6 +4,7 @@ description: Create a guest, user or super user API key with the scopes an integ
 type: how-to
 covers:
   - acp-task:XF:create-an-api-key
+  - acp-navigation:XF:apiKeys
   - route:XF:admin:api-keys
 replaces:
   - /manual/configuration/api-keys

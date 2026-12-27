@@ -149,7 +149,11 @@ const CODE = new RegExp(
     String.raw`https?://[^\s"'<>)]*[\w/]`,
     String.raw`[\w.+=-]+@[\w-]+(?:\.[\w-]+)+`, // Email addresses
     String.raw`\{\$?\w[\w.]*\}`,
-    String.raw`\$\w+`,
+    String.raw`\$\w+(?:\['[^'\]]*'\])*`,
+    String.raw`\bindex\.php\?`,
+    String.raw`\b[A-Z]\w*(?:/\w+)?:[a-z]+(?:_[a-z]+)+\b`, // Add-on templates
+    String.raw`\b(?:admin|email|public):\w+(?::\w+)*\b`, // Template names
+    String.raw`\b[a-z]+(?:_[a-z]+)+\.[a-z]+(?:_[a-z]+)*\b`, // Phrase names
     String.raw`\\?\b[A-Z]\w*(?:\\\w+)+(?:::\w+(?:\(\))?)?`, // Classes
     String.raw`\b[A-Z]\w+(?:/\w+)?:[A-Z]\w+(?:\\\w+)*`, // Short class names
     String.raw`(?<![\w-])--[a-z][\w-]*(?:=[\w-]+)?`, // Command line options
@@ -195,7 +199,8 @@ const decode = (value) =>
   );
 
 /**
- * @typedef {(href: string, content: Phrasing[]) => Phrasing[]} ResolveLink
+ * @typedef {(href: string, content: Phrasing[], before: string) => Phrasing[]} ResolveLink
+ *   `before` is the text in front of the link.
  */
 
 /**
@@ -263,7 +268,10 @@ export function fromHtml(html, resolveLink) {
       if (current.tag !== tag) {
         throw new Error(`${token} closes nothing in: ${html}`);
       }
-      open[open.length - 1].children.push(...close(current, resolveLink));
+      const before = open.map((element) => plain(element.children)).join("");
+      open[open.length - 1].children.push(
+        ...close(current, resolveLink, before),
+      );
     }
   }
   if (verbatim) {
@@ -277,11 +285,12 @@ export function fromHtml(html, resolveLink) {
 /**
  * @param {{ tag: string, href: string, children: Phrasing[] }} element
  * @param {ResolveLink} resolveLink
+ * @param {string} before
  * @returns {Phrasing[]}
  */
-function close({ tag, href, children }, resolveLink) {
+function close({ tag, href, children }, resolveLink, before) {
   if (tag === "a") {
-    return resolveLink(href, children);
+    return resolveLink(href, children, before);
   }
   // Code needs no emphasis as well
   if (children.every((child) => child.type === "inlineCode")) {

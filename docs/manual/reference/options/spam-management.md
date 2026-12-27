@@ -32,19 +32,29 @@ These [options](../../concepts/board/options.md) are in the **Spam management** 
 ## Stop Forum Spam {#stopForumSpam}
 
 - **Option ID:** `stopForumSpam`
-- **Type:** Its own control, saved as several values
-- **Default:** On; `denyThreshold`: `3`; `moderateThreshold`: `1`; `frequencyCutOff`: `5`; `lastSeenCutOff`: `7`
+- **Type:** Several settings
+- **Default:** see below
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > User registration**
 - **Read more:** [Set up spam checks](../../running/spam-and-safety/spam/set-up-spam-checks.md), [Stop spam](../../running/spam-and-safety/spam/index.md), [Approvals](../../moderating/approvals/index.md)
+
+The default is:
+
+- Check new registrations against the StopForumSpam database: On
+- Moderate registrations when this many warning flags are detected: 1
+- Reject registrations when this many warning flags are detected: 3
+- Only count flags recorded within the last: 7 days
+- Only count flags recorded at least this many times: 5
+- Hash emails before submission: Off
+- Submit spammer information to StopForumSpam using API key: Off
 
 ## DNS Blacklist & Project Honey Pot {#registrationCheckDnsBl}
 
 Check IP addresses in DNS block lists when a new user registers to help prevent spam. If the StopForumSpam integration is not enabled, the Tornevall DNSBL will be checked.
 
 - **Option ID:** `registrationCheckDnsBl`
-- **Type:** Its own control, saved as several values
-- **Default:** `check`: `1`; `action`: `moderate`
+- **Type:** Several settings
+- **Default:** Check DNSBL on registration: On; Project Honey Pot key: Empty; Action: Require the registration to be manually approved by an admin
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Also in:** **Setup > Options > User registration**
 - **Read more:** [Set up spam checks](../../running/spam-and-safety/spam/set-up-spam-checks.md)
@@ -85,8 +95,8 @@ Users will only have their messages checked as spam until they have successfully
 When any of these phrases are entered in a message, the action below will be taken. Enter one phrase per line. You may use a \* as a wild card to match any words. If you start the line with /, the line will be treated as a regular expression (example: /test/i).
 
 - **Option ID:** `spamPhrases`
-- **Type:** Its own control, saved as several values
-- **Default:** `action`: `moderate`
+- **Type:** Several settings
+- **Default:** Action: Manually approve
 - **Read more:** [Set up spam checks](../../running/spam-and-safety/spam/set-up-spam-checks.md), [Stop spam](../../running/spam-and-safety/spam/index.md), [Approvals](../../moderating/approvals/index.md)
 
 ## Akismet API key {#akismetKey}
@@ -103,8 +113,8 @@ When any of these phrases are entered in a message, the action below will be tak
 The spam cleaner will only be available to act against users who meet these criteria. If any of these criteria are set to 0 (zero) they will be ignored.
 
 - **Option ID:** `spamUserCriteria`
-- **Type:** Its own control, saved as several values
-- **Default:** `message_count`: `30`; `register_date`: `30`; `reaction_score`: `5`
+- **Type:** Several settings
+- **Default:** Maximum message count: 30; Maximum days since registration: 30; Maximum reaction score received: 5
 - **Read more:** [Configure the spam cleaner](../../running/spam-and-safety/spam/configure-the-spam-cleaner.md), [Stop spam](../../running/spam-and-safety/spam/index.md)
 
 ## Spam cleaner default options {#spamDefaultOptions}
@@ -121,8 +131,8 @@ These are the default options that will be checked when running the spam cleaner
 This controls what happens to threads started by spammers when the spam cleaner is applied against them.
 
 - **Option ID:** `spamThreadAction`
-- **Type:** Its own control, saved as several values
-- **Default:** `action`: `soft-delete`; `node_id`: `0`
+- **Type:** One of: Permanently delete; Remove from public view; Move to forum
+- **Default:** Remove from public view
 - **Read more:** [Clean up a spammer](../../moderating/members/clean-up-a-spammer.md), [Configure the spam cleaner](../../running/spam-and-safety/spam/configure-the-spam-cleaner.md)
 
 ## Spam cleaner message action {#spamMessageAction}

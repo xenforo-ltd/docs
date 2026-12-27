@@ -1,5 +1,7 @@
 // How each kind of item is shown: a table when its fields are short, a heading
 // for each item when they aren't.
+import path from "node:path";
+
 import { addOnName, relativeLink } from "./context.mjs";
 import {
   code,
@@ -16,6 +18,7 @@ import {
   table,
 } from "./markdown.mjs";
 import { renderOptions } from "./options.mjs";
+import { boardUrlPage } from "../plan-reference-pages.mjs";
 
 /**
  * @typedef {import("./context.mjs").Context} Context
@@ -31,7 +34,6 @@ import { renderOptions } from "./options.mjs";
  */
 
 const DEBUG_MODE = "docs/devs/concepts/add-ons/debugging.md";
-const DEVELOPMENT_MODE = "docs/devs/concepts/add-ons/development-mode.md";
 
 /**
  * The items a page covers. The caller names the fields its kind adds.
@@ -76,9 +78,16 @@ function groupBy(items, key) {
  * @param {Context} context
  * @param {T[]} items
  * @param {Column<T>[]} columns
+ * @param {(item: T) => Page[]} [more] The pages to read about an item.
  * @returns {Block}
  */
-function itemTable(page, context, items, columns) {
+function itemTable(
+  page,
+  context,
+  items,
+  columns,
+  more = (item) => context.tasks(page, item.id, 2),
+) {
   /** @type {Column<T>[]} */
   const shared = [
     {
@@ -93,9 +102,7 @@ function itemTable(page, context, items, columns) {
       head: "Read more",
       cell: (item) =>
         join(
-          context
-            .tasks(page, item.id, 2)
-            .map((task) => context.linkTo(page, task)),
+          more(item).map((task) => context.linkTo(page, task)),
           ", ",
         ),
       optional: true,
@@ -218,23 +225,45 @@ function renderCriteria(page, context) {
 
 /** @type {Render} */
 function renderBbCodes(page, context) {
-  /** @type {(Item & { example: string | null })[]} */
+  /**
+   * @typedef {object} Help
+   * @property {string} title
+   * @property {string | null} description
+   * @property {string | null} example
+   */
+  /** @type {(Item & Help & { moreHelp?: Help[] })[]} */
   const items = covered(page, context);
   // BB codes that share a help entry, such as [B] and [I], share a section
   const described = groupBy(
-    items.filter((item) => item.description !== null),
-    (item) => item.title,
+    items
+      .filter((item) => item.description !== null)
+      .flatMap((item) => [
+        { item, help: /** @type {Help} */ (item), first: true },
+        ...(item.moreHelp ?? []).map((help) => ({ item, help, first: false })),
+      ]),
+    ({ help }) => help.title,
   );
   const others = items.filter((item) => item.description === null);
 
   return [
     ...[...described].flatMap(([title, members]) => {
       const separator = title.indexOf(" - ");
-      const tags =
-        separator === -1
-          ? members.map((item) => `[${item.nativeId.toUpperCase()}]`)
-          : title.slice(0, separator).split(/, (?=\[)/u);
-      const { description, example } = members[0];
+      const own = members.map(({ item }) => item.nativeId.toUpperCase());
+      const titled =
+        separator === -1 ? [] : title.slice(0, separator).split(/, (?=\[)/u);
+      const tags = [
+        ...titled,
+        ...own
+          .filter(
+            (tag) =>
+              !titled.some((written) =>
+                new RegExp(`^\\[${tag}\\b`, "u").test(written),
+              ),
+          )
+          .map((tag) => `[${tag}]`),
+      ];
+      const [{ item, help, first }] = members;
+      const { description, example } = help;
       return [
         heading(2, separator === -1 ? title : title.slice(separator + 3)),
         paragraph([
@@ -244,7 +273,7 @@ function renderBbCodes(page, context) {
         ]),
         ...fromHtml(description ?? "", context.linkResolver(page)),
         ...(example ? [paragraph("For example:"), fence("text", example)] : []),
-        ...itemNotes(page, context, members[0]),
+        ...(first ? itemNotes(page, context, item) : []),
       ];
     }),
     ...(others.length
@@ -445,6 +474,7 @@ function renderTags(page, context) {
  * @property {"none" | "optional" | "required"} value
  * @property {boolean} multiple
  * @property {string | null} description
+ * @property {string | null} default
  */
 
 /**
@@ -462,6 +492,15 @@ function usage({ name, type, value, multiple }) {
     required: `${name}=<value>`,
   }[value];
 }
+
+/**
+ * @param {CommandInput} input
+ * @returns {Phrasing[]} Its default, unless the description says it.
+ */
+const defaultNote = ({ default: value, description }) =>
+  value === null || /\bdefault\b/iu.test(description ?? "")
+    ? []
+    : inline([" (default: ", code(value), ")"]);
 
 /** @type {Render} */
 function renderCommands(page, context) {
@@ -504,6 +543,7 @@ function renderCommands(page, context) {
                 ),
                 [
                   ...fromText(input.description ?? ""),
+                  ...defaultNote(input),
                   ...inline(
                     input.multiple && input.type === "option"
                       ? " (can be used more than once)"
@@ -575,11 +615,55 @@ function renderColumnTypes(page, context) {
   ];
 }
 
+/** Tags for forms: more of them than a reader can use in one cell. */
+const MANY_PARENTS = 10;
+
+/**
+ * The tags that aren't in the tables of tags, as they only work inside
+ * others.
+ *
+ * @param {Context} context
+ * @returns {Block[]}
+ */
+export function renderNestedTags(context) {
+  const { nestedTags = [] } = context.reference("template-tag");
+  /** @param {string[]} parents */
+  const where = (parents) => {
+    const common = parents.filter(
+      (name) => parents.includes(`${name}row`) || name.endsWith("row"),
+    );
+    if (parents.length <= MANY_PARENTS) {
+      return join(parents.map(code), ", ");
+    }
+    const others = parents.filter(
+      (name) => name === "xf:datarow" || !common.includes(name),
+    );
+    return inline([
+      "The tags for form inputs, such as ",
+      code("xf:textbox"),
+      " and ",
+      code("xf:textboxrow"),
+      ...others.flatMap((name) => ["; ", code(name)]),
+    ]);
+  };
+
+  return [
+    heading(2, "Tags that go inside other tags", "nested-tags"),
+    paragraph(
+      "These tags only work inside the tags in the second column, so the pages above don't list them.",
+    ),
+    table(
+      ["Tag", "Goes inside"],
+      nestedTags.map(({ name, parents }) => [code(name), where(parents)]),
+    ),
+  ];
+}
+
 /**
  * @typedef {Item & {
  *   parent: string | null,
  *   path: string[],
- *   developmentOnly: boolean,
+ *   link: string | null,
  *   debugOnly: boolean,
  * }} Navigation
  */
@@ -587,75 +671,72 @@ function renderColumnTypes(page, context) {
 /** @param {Navigation} item */
 const menuPath = (item) => item.path.join(" > ");
 
-/** @type {Render} */
+/**
+ * Whether an item belongs in this page's part of the documentation.
+ *
+ * @param {Page} page
+ * @param {Context} context
+ * @param {Item} item
+ */
+const isFor = (page, context, item) =>
+  context.forDevelopers.has(item.id) === page.path.startsWith("docs/devs/");
+
+/**
+ * Every entry of the menu, including those that other pages cover: a row for
+ * the entries straight under each menu, then one for each of its sections.
+ *
+ * @type {Render}
+ */
 function renderNavigation(page, context) {
   const all = /** @type {Navigation[]} */ (
     context.reference("acp-navigation").items
-  );
-  const items = /** @type {Navigation[]} */ (covered(page, context)).sort(
-    (a, b) => menuPath(a).localeCompare(menuPath(b), "en"),
-  );
-  const byId = new Map(all.map((item) => [item.nativeId, item]));
+  ).filter((item) => isFor(page, context, item));
 
   /**
    * @param {Navigation} item
-   * @param {"developmentOnly" | "debugOnly"} flag
-   * @returns {boolean} An entry is hidden with the entry it's under.
+   * @param {string} text
+   * @returns {Inline}
    */
-  const has = (item, flag) => {
-    const parent = item.parent === null ? undefined : byId.get(item.parent);
-    return item[flag] || (parent !== undefined && has(parent, flag));
+  const linked = (item, text) => {
+    const home = context.home.get(item.id);
+    return home && home !== page
+      ? link(relativeLink(page.path, home.path), text)
+      : text;
   };
+  /** @param {Navigation} item */
+  const childrenOf = (item) =>
+    all.filter((child) => child.parent === item.nativeId);
+  const sections = all
+    .filter((item) => item.parent === null || childrenOf(item).length)
+    .sort((a, b) => menuPath(a).localeCompare(menuPath(b), "en"));
 
   return [
-    itemTable(page, context, items, [
-      { head: "Section", cell: (item) => strong(menuPath(item)) },
-      {
-        head: "Pages in it",
-        cell: (item) =>
-          join(
-            all
-              .filter((child) => child.parent === item.nativeId)
-              .map((child) => {
-                const home = context.home.get(child.id);
-                /** @type {Phrasing[]} */
-                const notes = [];
-                if (has(child, "debugOnly")) {
-                  notes.push(
+    table(
+      ["Section", "Pages in it"],
+      sections.map((section) => [
+        strong(linked(section, menuPath(section))),
+        join(
+          childrenOf(section)
+            .filter((child) => !sections.includes(child))
+            .map((child) => [
+              ...inline(linked(child, child.title)),
+              ...inline(
+                child.addOn === "XF" || child.addOn === section.addOn
+                  ? ""
+                  : ` (${addOnName(child.addOn)})`,
+              ),
+              ...(child.debugOnly
+                ? inline([
+                    " (only in ",
                     link(relativeLink(page.path, DEBUG_MODE), "debug mode"),
-                  );
-                }
-                if (
-                  has(child, "developmentOnly") &&
-                  !has(item, "developmentOnly")
-                ) {
-                  notes.push(
-                    link(
-                      relativeLink(page.path, DEVELOPMENT_MODE),
-                      "development mode",
-                    ),
-                  );
-                }
-                return [
-                  ...inline(
-                    home && home !== page
-                      ? link(relativeLink(page.path, home.path), child.title)
-                      : child.title,
-                  ),
-                  ...inline(
-                    child.addOn === "XF" || child.addOn === item.addOn
-                      ? ""
-                      : ` (${addOnName(child.addOn)})`,
-                  ),
-                  ...(notes.length
-                    ? inline([" (only in ", ...join(notes, " and "), ")"])
-                    : []),
-                ];
-              }),
-            ", ",
-          ),
-      },
-    ]),
+                    ")",
+                  ])
+                : []),
+            ]),
+          ", ",
+        ),
+      ]),
+    ),
   ];
 }
 
@@ -696,27 +777,104 @@ export function routeUrls(nativeId, format) {
   return urls.map((url) => start + url + path.slice(end));
 }
 
+/** The menus of the admin pages that no menu entry leads to. */
+const MENU_OF_ROUTE = /** @type {Record<string, string>} */ ({
+  categories: "Forums",
+  "link-forums": "Forums",
+  pages: "Forums",
+  "search-forums": "Forums",
+  "smilie-categories": "Content",
+});
+
+const NO_MENU = "Other pages";
+
+/**
+ * @param {Item} route One of the admin control panel's.
+ * @param {Context} context
+ * @returns {string} The menu its pages are in.
+ */
+function menuOf(route, context) {
+  const name = route.nativeId.slice("admin:".length);
+  const [prefix] = name.split("/");
+  if (Object.hasOwn(MENU_OF_ROUTE, prefix)) {
+    return MENU_OF_ROUTE[prefix];
+  }
+  /**
+   * @param {string} longer
+   * @param {string} shorter
+   */
+  const isWithin = (longer, shorter) =>
+    longer === shorter || longer.startsWith(`${shorter}/`);
+  const entries = /** @type {Navigation[]} */ (
+    context.reference("acp-navigation").items
+  )
+    .map((entry) => ({ entry, link: (entry.link ?? "").replace(/\/$/u, "") }))
+    .filter(({ link }) => link)
+    .sort((a, b) => b.link.length - a.link.length);
+  const match =
+    entries.find(({ link }) => isWithin(name, link)) ??
+    entries.find(({ link }) => isWithin(link, name));
+  return match?.entry.path[0] ?? NO_MENU;
+}
+
+/**
+ * @param {Page} page
+ * @param {Context} context
+ * @returns {Item[]} Every route of the part of the board the page is about,
+ *   including those that other pages cover.
+ */
+export function routesOf(page, context) {
+  const own = path.posix.basename(page.path, ".md");
+  return context
+    .reference("route")
+    .items.filter(
+      (item) =>
+        /^(?:admin|public):/u.test(item.nativeId) &&
+        isFor(page, context, item) &&
+        (own === "routes" ||
+          own === "board-urls" ||
+          boardUrlPage(item.id) === own),
+    );
+}
+
 /** @type {Render} */
 function renderRoutes(page, context) {
-  /** @type {(Item & { format: string | null })[]} */
-  const items = covered(page, context);
-  /** @param {Item[]} members */
-  const add = (members) =>
-    itemTable(page, context, /** @type {typeof items} */ (members), [
-      { head: "Route", cell: (item) => code(item.title) },
-      {
-        head: "URL",
-        cell: (item) =>
-          join(routeUrls(item.nativeId, item.format).map(code), " or "),
-      },
-    ]);
+  const items = /** @type {(Item & { format: string | null })[]} */ (
+    routesOf(page, context)
+  );
+  const isAdmin = items.every((item) => item.nativeId.startsWith("admin:"));
+  const groups = groupBy(items, (item) =>
+    isAdmin && !page.path.startsWith("docs/devs/")
+      ? menuOf(item, context)
+      : item.addOn === "XF"
+        ? "XenForo"
+        : addOnName(item.addOn),
+  );
+  const order = [...groups.keys()].sort(
+    (a, b) =>
+      Number(a === NO_MENU) - Number(b === NO_MENU) ||
+      (isAdmin ? a.localeCompare(b, "en") : 0),
+  );
 
-  const groups = groupBy(items, (item) => item.addOn);
-  return [...groups].flatMap(([addOn, members]) => [
-    ...(groups.size > 1
-      ? [heading(2, addOn === "XF" ? "XenForo" : addOnName(addOn))]
-      : []),
-    add(members),
+  return order.flatMap((title) => [
+    ...(groups.size > 1 ? [heading(2, title)] : []),
+    itemTable(
+      page,
+      context,
+      groups.get(title) ?? [],
+      [
+        { head: "Route", cell: (item) => code(item.title) },
+        {
+          head: "URL",
+          cell: (item) =>
+            join(routeUrls(item.nativeId, item.format).map(code), " or "),
+        },
+      ],
+      (item) => {
+        const home = context.home.get(item.id);
+        return home && home !== page ? [home] : context.tasks(page, item.id, 2);
+      },
+    ),
   ]);
 }
 

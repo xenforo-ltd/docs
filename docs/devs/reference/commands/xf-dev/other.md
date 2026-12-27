@@ -128,7 +128,7 @@ php cmd.php xf-dev:file-phraser [options]
 | `--dry-run` | Analyze and preview only; do not apply changes |
 | `--yes` | Skip confirmation prompts |
 | `--json` | Output as JSON |
-| `--preview-lines=<value>` | Context lines around each change |
+| `--preview-lines=<value>` | Context lines around each change (default: `2`) |
 
 **Read more:** [Ship a phrase](../../../guides/templates/add-a-phrase.md)
 
@@ -190,7 +190,7 @@ php cmd.php xf-dev:generate-options-stub [options] [<path>]
 
 | Argument or option | Description |
 | --- | --- |
-| `[<path>]` | Path to save the generated stub file |
+| `[<path>]` | Path to save the generated stub file (default: `Options.stub`) |
 | `--print` | If enabled, the stub is printed instead of written to a file |
 | `--addon=<value>` | Limit the stub to options owned by the given add-on(s). Defaults to core only. (can be used more than once) |
 
@@ -206,7 +206,7 @@ php cmd.php xf-dev:generate-phpstorm-meta [options] [<path>]
 
 | Argument or option | Description |
 | --- | --- |
-| `[<path>]` | Path to save the generated .phpstorm.meta.php file. |
+| `[<path>]` | Path to save the generated .phpstorm.meta.php file. (default: `.phpstorm.meta.php`) |
 | `--print` | If enabled, prints instead of writing |
 
 **Read more:** [Set up IDE helpers](../../../guides/development-tools/set-up-ide-helpers.md)
@@ -380,7 +380,7 @@ php cmd.php xf-dev:template-modification-phraser [options]
 | `--dry-run` | Analyze and preview only; do not apply changes |
 | `--yes` | Skip confirmation prompts |
 | `--json` | Output as JSON |
-| `--preview-lines=<value>` | Context lines around each change |
+| `--preview-lines=<value>` | Context lines around each change (default: `2`) |
 
 **Read more:** [Ship a template modification](../../../guides/templates/modify-a-template.md)
 
@@ -401,7 +401,7 @@ php cmd.php xf-dev:template-phraser [options]
 | `--dry-run` | Analyze and preview only; do not apply changes |
 | `--yes` | Skip confirmation prompts |
 | `--json` | Output as JSON |
-| `--preview-lines=<value>` | Context lines around each change |
+| `--preview-lines=<value>` | Context lines around each change (default: `2`) |
 
 **Read more:** [Ship a phrase](../../../guides/templates/add-a-phrase.md)
 

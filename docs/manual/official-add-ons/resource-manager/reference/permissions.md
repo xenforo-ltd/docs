@@ -1,6 +1,6 @@
 ---
 title: Resource Manager permissions
-description: The permissions the Resource Manager add-on adds, and what each one lets a member do.
+description: The permissions the Resource Manager add-on adds, with the values and ID of each one.
 type: reference
 covers:
   - permission:XFRM:resource.add
@@ -37,7 +37,7 @@ verified: ""
 sidebar_position: 3
 ---
 
-The XenForo Resource Manager add-on adds these [permissions](../../../concepts/groups-and-permissions/permissions.md). Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. [Permission values: Yes, No and Never](../../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
+The XenForo Resource Manager add-on adds these [permissions](../../../concepts/groups-and-permissions/permissions.md). Administrators set them for user groups and members in the admin control panel at **Groups & permissions > Permissions**. They also set those in the moderator groups for each moderator at **Groups & permissions > Staff > Moderators**. [Permission values: Yes, No and Never](../../../concepts/groups-and-permissions/permission-values.md) explains what happens when a member's groups have different values.
 
 <!-- generated:start -->
 

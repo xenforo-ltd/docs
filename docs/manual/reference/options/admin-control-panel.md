@@ -53,8 +53,8 @@ If enabled, admins will not be able to access the control panel until they have 
 When using the quick search facility in the control panel, content from the following types will be searched. Disabling content types here may speed-up searching slightly.
 
 - **Option ID:** `acpSearchExclude`
-- **Type:** Its own control, saved as several values
-- **Default:** Empty
+- **Type:** Any of the types of content the quick search can find
+- **Default:** All of them
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Add a control panel search handler](../../../devs/guides/search/add-a-control-panel-search-handler.md), [Search the admin control panel](../../running/system/admin-control-panel/search-the-admin-control-panel.md)
 

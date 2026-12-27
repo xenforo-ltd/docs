@@ -1,6 +1,6 @@
 ---
 title: You don't have permission to upgrade
-description: Only super administrators can upgrade.
+description: Upgrading in the admin control panel needs the "Upgrade XenForo" admin permission.
 type: troubleshooting
 covers:
   - troubleshooting:XF:no-upgrade-permission

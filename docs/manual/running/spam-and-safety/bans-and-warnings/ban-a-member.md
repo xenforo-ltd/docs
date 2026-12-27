@@ -4,6 +4,7 @@ description: Ban a user permanently or until a date, with a reason they'll see.
 type: how-to
 covers:
   - acp-task:XF:ban-a-user
+  - acp-navigation:XF:bannedUsers
   - route:XF:admin:banning/users
 replaces:
   - /manual/users/banning

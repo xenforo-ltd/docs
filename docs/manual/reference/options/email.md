@@ -52,8 +52,8 @@ If specified, emails sent by XenForo will default to being from this name. If no
 ## Email transport method {#emailTransport}
 
 - **Option ID:** `emailTransport`
-- **Type:** Its own control, saved as several values
-- **Default:** `emailTransport`: `sendmail`
+- **Type:** One of: PHP built-in mail system; SMTP
+- **Default:** PHP built-in mail system
 - **Read more:** [Test outbound email](../../installing/email/test-outbound-email.md), [Email settings in config.php](../../installing/config/email.md), [Email isn't sending](../../troubleshooting/email/email-not-sending.md)
 
 ## DKIM email authentication {#emailDkim}
@@ -63,7 +63,7 @@ DomainKeys Identified Mail (DKIM) is a method of email authentication to detect 
 **Note:** You can only enable this option if you have the [`openssl`](https://secure.php.net/manual/en/book.openssl.php) extension installed and enabled.
 
 - **Option ID:** `emailDkim`
-- **Type:** Its own control, saved as several values
+- **Type:** On or off
 - **Default:** Off
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Set up DKIM email authentication](../../installing/email/set-up-dkim.md), [Email goes to spam](../../troubleshooting/email/email-goes-to-spam.md), [Server requirements](../../installing/install/server-requirements.md)
@@ -129,7 +129,7 @@ This option allows the "Bounced email address" account to be automatically read 
 This option will read and remove emails from the specified account when processing. It MUST be directed to an account whose sole purpose is collecting bounce emails from this XenForo installation. A value must be entered for the "Bounced email address" option.
 
 - **Option ID:** `emailBounceHandler`
-- **Type:** Its own control, saved as several values
+- **Type:** On or off, with more settings
 - **Default:** Off
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Fix a bouncing email address](../../using/account/fix-a-bouncing-email.md), [View the email bounce log](../../running/system/logs-and-maintenance/view-the-email-bounce-log.md), [Email to a member is bouncing](../../troubleshooting/email/email-bouncing.md)
@@ -141,7 +141,7 @@ If set to "Email" this allows the "Unsubscribe email handling" email account to 
 This option will read and remove emails from the specified account when processing. It MUST be directed to an account whose sole purpose is collecting unsubscribe request emails from this XenForo installation. A value must be entered for the email address in the "Unsubscribe email handling" option.
 
 - **Option ID:** `emailUnsubscribeHandler`
-- **Type:** Its own control, saved as several values
+- **Type:** On or off, with more settings
 - **Default:** Off
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Stop emails from the links inside them](../../using/notifications/stop-emails.md), [Email bounce and unsubscribe handling](../../concepts/system/email-bounces.md), [Handle bounced and unsubscribe emails](../../installing/email/handle-bounced-email.md)
@@ -153,8 +153,8 @@ If automated bounce processing is enabled, this criteria will be used to determi
 All threshold values are limited to bounces generated in the last 30 days.
 
 - **Option ID:** `emailSoftBounceThreshold`
-- **Type:** Its own control, saved as several values
-- **Default:** `bounce_total`: `3`; `unique_days`: `3`; `days_between`: `5`
+- **Type:** Several settings
+- **Default:** Minimum number of bounces: 3; Minimum number of days with bounces: 3; Min. days between oldest and newest bounce: 5
 - **Shown:** only when [advanced options](../../running/system/admin-control-panel/show-advanced-options.md) are shown
 - **Read more:** [Email to a member is bouncing](../../troubleshooting/email/email-bouncing.md), [Email bounce and unsubscribe handling](../../concepts/system/email-bounces.md), [Handle bounced and unsubscribe emails](../../installing/email/handle-bounced-email.md)
 
@@ -174,9 +174,16 @@ If enabled, users who have not visited for a while will receive an email to keep
 Note: Users can decide to opt-in/opt-out of receiving the activity summary email in their account preferences.
 
 - **Option ID:** `activitySummaryEmail`
-- **Type:** Its own control, saved as several values
-- **Default:** On; `last_activity_min_days`: `14`; `email_frequency_days`: `14`; `last_activity_max_days`: `180`
+- **Type:** On or off, with more settings
+- **Default:** see below
 - **Read more:** [Choose which emails you receive](../../using/notifications/email-preferences.md), [Set up the activity summary email](../../running/communication-and-seo/communication/set-up-the-activity-summary-email.md)
+
+The default is:
+
+- On
+- Start sending summary email when user has been inactive for: 14 days
+- Send summary email while user is inactive every: 14 days
+- Stop sending summary email when user has been inactive for: 180 days
 
 ## Activity summary email batch limit {#activitySummaryEmailBatchLimit}
 

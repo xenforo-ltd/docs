@@ -115,9 +115,16 @@ If selected, users that cannot download resources will only see this number of c
 When a resource is deleted, take this action with any automatically created thread.
 
 - **Option ID:** `xfrmResourceDeleteThreadAction`
-- **Type:** Its own control, saved as several values
-- **Default:** `action`: `close`; `update_title`: `1`; `title_template`: `{title} [Deleted]`; `add_post`: `1`
+- **Type:** Several settings
+- **Default:** see below
 - **Read more:** [Delete your resource](../publishing/delete-a-resource.md), [Create discussion threads automatically](../running/create-discussion-threads-automatically.md), [Resource discussion threads](../concepts/discussion-threads.md)
+
+The default is:
+
+- Close thread
+- Update thread title on resource deletion: On
+- Update thread title on resource deletion: `{title} [Deleted]`
+- Automatically post in the resource thread on resource deletion: On
 
 ## Default resource list order {#xfrmListDefaultOrder}
 

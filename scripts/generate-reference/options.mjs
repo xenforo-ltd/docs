@@ -1,3 +1,4 @@
+import { loadForms, readForm } from "./option-form.mjs";
 import { readRows, text } from "./xml.mjs";
 
 export const kind = "option";
@@ -33,6 +34,9 @@ const PHRASE = /\{\{\s*phrase\('([^']+)'\)\s*\}\}/g;
 /** Edit formats whose parameters are the choices on offer. */
 const CHOICE_FORMATS = new Set(["radio", "select", "checkbox"]);
 
+/** Edit formats that draw the option with code or a template of its own. */
+const OWN_CONTROL = new Set(["callback", "template"]);
+
 /** Edit formats whose parameters set up a number or text box. */
 const BOX_FORMATS = new Set(["spinbox", "textbox", "onofftextbox"]);
 
@@ -64,6 +68,7 @@ function formatParams(params, lookup) {
 
 /** @type {import("./index.mjs").Extract} */
 export function extract(source, addOns, lookup) {
+  const templates = loadForms(source, addOns);
   return addOns.flatMap((addOn) =>
     readRows(source, addOn, "options", "option").map((row) => {
       const nativeId = text(row.option_id);
@@ -77,6 +82,16 @@ export function extract(source, addOns, lookup) {
 
       const editFormat = text(row.edit_format);
       const params = formatParams(text(row.edit_format_params), lookup);
+      /** @type {{ [name: string]: string | undefined }} */
+      const settings = Object.fromEntries(params);
+      const template =
+        settings.template ??
+        (editFormat === "template"
+          ? text(row.edit_format_params).trim()
+          : `option_template_${nativeId}`);
+      const form = OWN_CONTROL.has(editFormat)
+        ? readForm(nativeId, template, settings.units ?? "", templates, lookup)
+        : [];
 
       return {
         addOn,
@@ -97,6 +112,8 @@ export function extract(source, addOns, lookup) {
         choices: CHOICE_FORMATS.has(editFormat)
           ? params.map(([value, label]) => ({ value, label }))
           : [],
+        ...(form.length && { form }),
+        ...(template === "option_template_uneditable" && { editable: false }),
         dataType,
         default: raw === null ? null : typedDefault(raw, dataType),
         defaultRaw: raw,
