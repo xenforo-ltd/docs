@@ -4777,7 +4777,7 @@
       "path": "docs/manual/moderating/basics/staff-bar.md",
       "url": "/manual/moderating/basics/staff-bar",
       "title": "Use the staff bar",
-      "description": "The staff bar badges show how many reports (assigned/total) and unapproved items are waiting.",
+      "description": "See how many reports and items awaiting approval are waiting for you, and open them from the bar at the top of the board.",
       "type": "how-to",
       "section": "moderating/basics",
       "covers": [
@@ -4817,7 +4817,7 @@
       "path": "docs/manual/moderating/basics/notify-members.md",
       "url": "/manual/moderating/basics/notify-members",
       "title": "Notify members about moderation actions",
-      "description": "Moderator forms can send an alert with a reason to the content author or thread starter.",
+      "description": "Tell a member what you did to their thread or post, and why, by sending an alert from the moderation form.",
       "type": "how-to",
       "section": "moderating/basics",
       "covers": [
@@ -4841,7 +4841,7 @@
       "path": "docs/manual/moderating/threads/index.md",
       "url": "/manual/moderating/threads",
       "title": "Thread moderation",
-      "description": "Lock, stick, feature, move, merge and delete threads, and change their type, prefixes and tags.",
+      "description": "What moderators can do with a whole thread, such as locking, moving, merging or deleting it, and the guide for each task.",
       "type": "explanation",
       "section": "moderating/threads",
       "covers": [],
@@ -4852,7 +4852,7 @@
       "path": "docs/manual/moderating/threads/lock-a-thread.md",
       "url": "/manual/moderating/threads/lock-a-thread",
       "title": "Lock or unlock a thread",
-      "description": "Close a thread to new replies, or reopen it, from the thread menu, edit form or inline moderation.",
+      "description": "Close a thread to replies, or reopen it, from the thread itself or for several threads at once.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4865,7 +4865,7 @@
       "path": "docs/manual/moderating/threads/stick-a-thread.md",
       "url": "/manual/moderating/threads/stick-a-thread",
       "title": "Stick or unstick a thread",
-      "description": "Pin a thread to the top of its forum, or unpin it.",
+      "description": "Keep a thread at the top of its forum's thread list, such as rules or an announcement, or let it go back to its normal place.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4878,7 +4878,7 @@
       "path": "docs/manual/moderating/threads/feature-a-thread.md",
       "url": "/manual/moderating/threads/feature-a-thread",
       "title": "Feature or unfeature threads",
-      "description": "Highlight threads as featured content, and edit or remove that feature.",
+      "description": "Show a thread in the board's featured content, give it its own title, text and image, or take it out again.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4891,7 +4891,7 @@
       "path": "docs/manual/moderating/threads/edit-a-thread.md",
       "url": "/manual/moderating/threads/edit-a-thread",
       "title": "Edit a member's thread",
-      "description": "Change the title, prefix, custom fields, lock and sticky state of a thread.",
+      "description": "Correct the title, prefix or custom fields of someone else's thread, and control voting on a question or suggestion.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4904,7 +4904,7 @@
       "path": "docs/manual/moderating/threads/change-thread-type.md",
       "url": "/manual/moderating/threads/change-thread-type",
       "title": "Change a thread's type",
-      "description": "Convert threads between types such as discussion, poll, question, article or suggestion.",
+      "description": "Turn a discussion into a question, poll or article, or back again, and what's deleted when you do.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4917,7 +4917,7 @@
       "path": "docs/manual/moderating/threads/apply-a-prefix.md",
       "url": "/manual/moderating/threads/apply-a-prefix",
       "title": "Change the prefix on several threads",
-      "description": "Set the same prefix on the selected threads.",
+      "description": "Put the same prefix on a group of threads, or remove their prefixes, from a forum's thread list.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4930,7 +4930,7 @@
       "path": "docs/manual/moderating/threads/edit-thread-tags.md",
       "url": "/manual/moderating/threads/edit-thread-tags",
       "title": "Edit or remove tags on any thread",
-      "description": "Add or remove tags on other members' threads.",
+      "description": "Correct, add or remove tags on threads that other members started.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4943,7 +4943,7 @@
       "path": "docs/manual/moderating/threads/edit-a-members-poll.md",
       "url": "/manual/moderating/threads/edit-a-members-poll",
       "title": "Edit or delete a member's poll",
-      "description": "Change or remove the poll attached to another member's thread.",
+      "description": "Correct, reset or remove the poll on another member's thread.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4956,7 +4956,7 @@
       "path": "docs/manual/moderating/threads/mark-a-solution.md",
       "url": "/manual/moderating/threads/mark-a-solution",
       "title": "Mark a solution as a moderator",
-      "description": "Choose or remove the solution on any question thread.",
+      "description": "Choose or remove the solution on any member's question.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4969,7 +4969,7 @@
       "path": "docs/manual/moderating/threads/move-threads.md",
       "url": "/manual/moderating/threads/move-threads",
       "title": "Move threads",
-      "description": "Move one or more threads to another forum, optionally applying a prefix and notifying watchers.",
+      "description": "Move one or more threads to another forum, and choose who's told about it.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4982,7 +4982,7 @@
       "path": "docs/manual/moderating/threads/merge-threads.md",
       "url": "/manual/moderating/threads/merge-threads",
       "title": "Merge threads",
-      "description": "Combine several threads into one target thread.",
+      "description": "Combine two or more threads into one, with their posts in date order.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -4995,7 +4995,7 @@
       "path": "docs/manual/moderating/threads/thread-redirects.md",
       "url": "/manual/moderating/threads/thread-redirects",
       "title": "Leave a thread redirect",
-      "description": "Choose no redirect, a permanent one or an expiring one in the old location.",
+      "description": "Leave a link in a thread's old place when you move or merge it, for good or for a set time.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -5008,7 +5008,7 @@
       "path": "docs/manual/moderating/threads/delete-threads.md",
       "url": "/manual/moderating/threads/delete-threads",
       "title": "Delete threads",
-      "description": "Soft or hard delete one or more threads, with a reason and an optional alert.",
+      "description": "Hide one or more threads from members, or delete them permanently.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -5021,7 +5021,7 @@
       "path": "docs/manual/moderating/threads/undelete.md",
       "url": "/manual/moderating/threads/undelete",
       "title": "Undelete threads and posts",
-      "description": "Restore soft-deleted threads or posts.",
+      "description": "Bring back threads and posts that were hidden with Remove from public view, one at a time or several at once.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -5034,7 +5034,7 @@
       "path": "docs/manual/moderating/threads/reply-ban-a-member.md",
       "url": "/manual/moderating/threads/reply-ban-a-member",
       "title": "Ban a member from replying to a thread",
-      "description": "Stop one member replying to a thread, temporarily or permanently, with a reason and optional alert.",
+      "description": "Stop one member replying to one thread, for a set time or permanently, and tell them why if you want to.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -5047,7 +5047,7 @@
       "path": "docs/manual/moderating/threads/manage-reply-bans.md",
       "url": "/manual/moderating/threads/manage-reply-bans",
       "title": "Review and remove thread reply bans",
-      "description": "See who is banned from replying to a thread, or every reply ban on the board, and lift a ban.",
+      "description": "See who is banned from replying to a thread, or every reply ban on the board, and lift a ban early.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -5063,7 +5063,7 @@
       "path": "docs/manual/moderating/threads/search-engine-indexing.md",
       "url": "/manual/moderating/threads/search-engine-indexing",
       "title": "Control indexing of a thread",
-      "description": "Set a thread to follow the forum setting, or to always or never be indexed by search engines.",
+      "description": "Choose whether search engines may list one thread in their results, whatever the forum's own setting is.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -5076,7 +5076,7 @@
       "path": "docs/manual/moderating/threads/moderator-log.md",
       "url": "/manual/moderating/threads/moderator-log",
       "title": "View a thread's moderator actions",
-      "description": "See the history of moderator actions on a thread.",
+      "description": "See what moderators have done to a thread and its posts, who did it and when.",
       "type": "how-to",
       "section": "moderating/threads",
       "covers": [
@@ -5100,7 +5100,7 @@
       "path": "docs/manual/moderating/posts/edit-a-post.md",
       "url": "/manual/moderating/posts/edit-a-post",
       "title": "Edit another member's post",
-      "description": "Change a member's post and attachments, inline or in the full editor.",
+      "description": "Change what another member wrote, and add or remove files, without leaving the thread or on a full page.",
       "type": "how-to",
       "section": "moderating/posts",
       "covers": [
@@ -5113,7 +5113,7 @@
       "path": "docs/manual/moderating/posts/silent-edits.md",
       "url": "/manual/moderating/posts/silent-edits",
       "title": "Edit a post silently",
-      "description": "Edit silently, and optionally clear the existing edit notice.",
+      "description": "Change a post without adding a \"Last edited\" note, or remove a note that's already there.",
       "type": "how-to",
       "section": "moderating/posts",
       "covers": [
@@ -5126,7 +5126,7 @@
       "path": "docs/manual/moderating/posts/edit-history.md",
       "url": "/manual/moderating/posts/edit-history",
       "title": "View and compare edit history",
-      "description": "See earlier versions of edited content and compare any two.",
+      "description": "Read what a post said before it was edited, and compare any two versions.",
       "type": "how-to",
       "section": "moderating/posts",
       "covers": [
@@ -5139,7 +5139,7 @@
       "path": "docs/manual/moderating/posts/revert-an-edit.md",
       "url": "/manual/moderating/posts/revert-an-edit",
       "title": "Revert content to an earlier version",
-      "description": "Restore a previous version from the edit history.",
+      "description": "Put back the text a post had before an edit, using the post's edit history.",
       "type": "how-to",
       "section": "moderating/posts",
       "covers": [
@@ -5220,7 +5220,7 @@
       "path": "docs/manual/moderating/approvals/approval-queue.md",
       "url": "/manual/moderating/approvals/approval-queue",
       "title": "Work through the approval queue",
-      "description": "Review held items and approve, delete, spam clean or ignore each one, then process them together.",
+      "description": "Approve, delete, reject or spam clean each held item, or leave it waiting, then process your choices together.",
       "type": "how-to",
       "section": "moderating/approvals",
       "covers": [
@@ -5233,7 +5233,7 @@
       "path": "docs/manual/moderating/approvals/filter-the-approval-queue.md",
       "url": "/manual/moderating/approvals/filter-the-approval-queue",
       "title": "Filter and sort the approval queue",
-      "description": "Show one content type and change the sort order.",
+      "description": "Show only one kind of waiting item, or list the newest ones first.",
       "type": "how-to",
       "section": "moderating/approvals",
       "covers": [
@@ -5300,7 +5300,7 @@
       "path": "docs/manual/moderating/reports/review-reports.md",
       "url": "/manual/moderating/reports/review-reports",
       "title": "Find and review reports",
-      "description": "Browse open and recently closed reports and open one to see the content and history.",
+      "description": "Browse open and recently closed reports, and open one to see the reported content, the reasons and the history.",
       "type": "how-to",
       "section": "moderating/reports",
       "covers": [
@@ -5326,7 +5326,7 @@
       "path": "docs/manual/moderating/reports/comment-on-a-report.md",
       "url": "/manual/moderating/reports/comment-on-a-report",
       "title": "Comment on a report",
-      "description": "Discuss a report with other moderators, including mentions.",
+      "description": "Discuss a report with other moderators where members can't see it, and mention a moderator to alert them.",
       "type": "how-to",
       "section": "moderating/reports",
       "covers": [
@@ -5339,7 +5339,7 @@
       "path": "docs/manual/moderating/reports/resolve-a-report.md",
       "url": "/manual/moderating/reports/resolve-a-report",
       "title": "Resolve, reject or reopen a report",
-      "description": "Change a report's status and optionally alert the reporters with a message.",
+      "description": "Close a report as resolved or rejected, alert the members who reported it with a message, or reopen it.",
       "type": "how-to",
       "section": "moderating/reports",
       "covers": [
@@ -5352,7 +5352,7 @@
       "path": "docs/manual/moderating/reports/reports-in-a-forum.md",
       "url": "/manual/moderating/reports/reports-in-a-forum",
       "title": "Handle reports as threads in a forum",
-      "description": "Send reports into a forum instead of the report centre.",
+      "description": "Turn each report into a thread in a forum for your staff, instead of using the report center.",
       "type": "how-to",
       "section": "moderating/reports",
       "covers": [
@@ -5365,7 +5365,7 @@
       "path": "docs/manual/moderating/reports/reports-about-a-member.md",
       "url": "/manual/moderating/reports/reports-about-a-member",
       "title": "Find past reports about a member",
-      "description": "Search reports made against a member's content.",
+      "description": "List every report made against a member or their content, open or closed, to see whether there's a pattern.",
       "type": "how-to",
       "section": "moderating/reports",
       "covers": [
@@ -5507,7 +5507,7 @@
       "path": "docs/manual/moderating/warnings/index.md",
       "url": "/manual/moderating/warnings",
       "title": "Warnings",
-      "description": "How warnings and warning points work, then how to warn members for content or behavior and view, expire or delete warnings.",
+      "description": "How warnings and warning points work, what the member sees, and the guides for giving, viewing and ending warnings.",
       "type": "explanation",
       "section": "moderating/warnings",
       "covers": [
@@ -5549,7 +5549,7 @@
       "path": "docs/manual/moderating/warnings/delete-or-annotate-warned-content.md",
       "url": "/manual/moderating/warnings/delete-or-annotate-warned-content",
       "title": "Delete or annotate warned content",
-      "description": "While warning, delete the content or post a public warning notice on it.",
+      "description": "While warning a member for content, delete it or put a public notice on it.",
       "type": "how-to",
       "section": "moderating/warnings",
       "covers": [
@@ -5662,7 +5662,7 @@
       "path": "docs/manual/moderating/concepts/moderators.md",
       "url": "/manual/moderating/concepts/moderators",
       "title": "Moderators",
-      "description": "What super moderators and content moderators can do, where their tools appear, and how their permissions combine with groups.",
+      "description": "What super moderators and forum moderators can do, where their tools appear, and how their permissions combine with groups.",
       "type": "explanation",
       "section": "moderating/concepts",
       "covers": [
@@ -5675,7 +5675,7 @@
       "path": "docs/manual/moderating/concepts/moderator-tools.md",
       "url": "/manual/moderating/concepts/moderator-tools",
       "title": "Moderator tools on the front end",
-      "description": "Where moderators find their tools: the staff bar, item action links, menus and member tooltips.",
+      "description": "Where moderators find their tools: the staff bar, action links, menus and member cards.",
       "type": "explanation",
       "section": "moderating/concepts",
       "covers": [
@@ -5736,7 +5736,7 @@
       "path": "docs/manual/using/getting-around/account-menu.md",
       "url": "/manual/using/getting-around/account-menu",
       "title": "Find your way around your account",
-      "description": "Use the visitor menu and account pages to reach your profile, settings, content and alerts.",
+      "description": "Use the account menu and account pages to reach your profile, settings, content and alerts.",
       "type": "how-to",
       "section": "using/getting-around",
       "covers": [
@@ -5801,7 +5801,7 @@
       "path": "docs/manual/using/getting-around/contact-the-board.md",
       "url": "/manual/using/getting-around/contact-the-board",
       "title": "Contact the board",
-      "description": "Send a message with the Contact us form.",
+      "description": "Send a message to the people who run the board with the Contact us form.",
       "type": "how-to",
       "section": "using/getting-around",
       "covers": [
@@ -5814,7 +5814,7 @@
       "path": "docs/manual/using/getting-around/subscribe-with-rss.md",
       "url": "/manual/using/getting-around/subscribe-with-rss",
       "title": "Subscribe with RSS",
-      "description": "Follow a forum, search forum, forum list or featured content in a feed reader.",
+      "description": "Follow the whole board, a forum, a search forum or featured content in a feed reader.",
       "type": "how-to",
       "section": "using/getting-around",
       "covers": [
@@ -5955,7 +5955,7 @@
       "path": "docs/manual/using/account/required-password-change.md",
       "url": "/manual/using/account/required-password-change",
       "title": "Respond to a required password change",
-      "description": "Reset your password when the board locks your account for security, or confirm it before sensitive pages.",
+      "description": "Change or reset your password when the board security locks your account, or confirm it before sensitive pages.",
       "type": "how-to",
       "section": "using/account",
       "covers": [
@@ -6316,7 +6316,7 @@
       "path": "docs/manual/using/settings/choose-a-style.md",
       "url": "/manual/using/settings/choose-a-style",
       "title": "Choose a style",
-      "description": "Switch the board to another design that the administrator offers.",
+      "description": "Change how the board looks to you by picking another design that its administrators offer.",
       "type": "how-to",
       "section": "using/settings",
       "covers": [
@@ -6329,7 +6329,7 @@
       "path": "docs/manual/using/settings/light-and-dark-mode.md",
       "url": "/manual/using/settings/light-and-dark-mode",
       "title": "Switch between light and dark mode",
-      "description": "Choose a style variation or follow your device setting.",
+      "description": "Show the board in light or dark colors, or let it follow your device's setting.",
       "type": "how-to",
       "section": "using/settings",
       "covers": [
@@ -6355,7 +6355,7 @@
       "path": "docs/manual/using/settings/manage-cookie-consent.md",
       "url": "/manual/using/settings/manage-cookie-consent",
       "title": "Manage cookie consent",
-      "description": "Respond to the cookie notice and choose which optional and third party cookies to allow.",
+      "description": "Accept or reject optional and third-party cookies when the board asks, and change your mind later.",
       "type": "how-to",
       "section": "using/settings",
       "covers": [
@@ -6392,7 +6392,7 @@
       "path": "docs/manual/using/notifications/mark-alerts-read.md",
       "url": "/manual/using/notifications/mark-alerts-read",
       "title": "Mark alerts read or unread",
-      "description": "Clear all alerts or change the read state of a single one.",
+      "description": "Mark all your alerts read at once, or switch a single one between read and unread.",
       "type": "how-to",
       "section": "using/notifications",
       "covers": [
@@ -6739,7 +6739,7 @@
       "path": "docs/manual/using/posting/reply-to-a-thread.md",
       "url": "/manual/using/posting/reply-to-a-thread",
       "title": "Reply to a thread",
-      "description": "Write a reply with the quick reply box or the full editor and preview it.",
+      "description": "Answer from the box under a thread or from a separate page, quote a post and preview what you wrote.",
       "type": "how-to",
       "section": "using/posting",
       "covers": [
@@ -6791,7 +6791,7 @@
       "path": "docs/manual/using/posting/tag-a-thread.md",
       "url": "/manual/using/posting/tag-a-thread",
       "title": "Tag a thread",
-      "description": "Add tags when posting or edit them afterwards.",
+      "description": "Add tags when you start a thread, or change them afterwards.",
       "type": "how-to",
       "section": "using/posting",
       "covers": [
@@ -6804,7 +6804,7 @@
       "path": "docs/manual/using/posting/save-drafts.md",
       "url": "/manual/using/posting/save-drafts",
       "title": "Save and restore drafts",
-      "description": "Rely on automatic draft saving and save, load or delete a draft yourself.",
+      "description": "Let XenForo save what you write as you type, get it back later, and save or delete a draft yourself.",
       "type": "how-to",
       "section": "using/posting",
       "covers": [
@@ -6817,7 +6817,7 @@
       "path": "docs/manual/using/posting/add-a-poll.md",
       "url": "/manual/using/posting/add-a-poll",
       "title": "Add a poll",
-      "description": "Create a poll with choices, voting limits, public votes and a closing date on a new or existing thread.",
+      "description": "Ask a question with a list of choices, in a new thread or one you have already started, and decide how voting works.",
       "type": "how-to",
       "section": "using/posting",
       "covers": [
@@ -6830,7 +6830,7 @@
       "path": "docs/manual/using/posting/vote-in-a-poll.md",
       "url": "/manual/using/posting/vote-in-a-poll",
       "title": "Vote in a poll",
-      "description": "Cast or change a vote and view the results and voters.",
+      "description": "Cast your vote, change it, and see the results and who voted for each choice.",
       "type": "how-to",
       "section": "using/posting",
       "covers": [
@@ -6843,7 +6843,7 @@
       "path": "docs/manual/using/posting/edit-your-poll.md",
       "url": "/manual/using/posting/edit-your-poll",
       "title": "Edit or delete your poll",
-      "description": "Change a poll's question and options, reset votes or remove it.",
+      "description": "Change your poll's question, choices, settings or closing date, or delete it and keep the thread.",
       "type": "how-to",
       "section": "using/posting",
       "covers": [
@@ -6856,7 +6856,7 @@
       "path": "docs/manual/using/posting/react-to-content.md",
       "url": "/manual/using/posting/react-to-content",
       "title": "React to content",
-      "description": "Like or react to a post, change or remove the reaction, and see who reacted.",
+      "description": "Like a post or choose another reaction, change or remove it, and see who else reacted.",
       "type": "how-to",
       "section": "using/posting",
       "covers": [
@@ -6895,7 +6895,7 @@
       "path": "docs/manual/using/posting/report-content.md",
       "url": "/manual/using/posting/report-content",
       "title": "Report content or a member",
-      "description": "Send a post, profile post, comment, direct message or member to the moderators and receive the outcome.",
+      "description": "Send a post, profile post, comment, direct message or member to the moderators and learn what happens next.",
       "type": "how-to",
       "section": "using/posting",
       "covers": [
@@ -7049,7 +7049,7 @@
       "path": "docs/manual/using/editor/emoji-and-smilies.md",
       "url": "/manual/using/editor/emoji-and-smilies",
       "title": "Insert emoji, smilies and GIFs",
-      "description": "Pick from the emoji and smilie menu, type shortcodes or search for a GIF.",
+      "description": "Pick from the emoji and smilie menu, type short codes or search for a GIF.",
       "type": "how-to",
       "section": "using/editor",
       "covers": [
@@ -7125,7 +7125,7 @@
       "path": "docs/manual/using/finding-content/browse-tags.md",
       "url": "/manual/using/finding-content/browse-tags",
       "title": "Browse and search tags",
-      "description": "Use the tag cloud and a tag's page to find content with that tag.",
+      "description": "Open a tag from a thread, browse popular tags, or search for content that has several tags.",
       "type": "how-to",
       "section": "using/finding-content",
       "covers": [
@@ -7191,7 +7191,7 @@
       "path": "docs/manual/using/finding-content/trending-content.md",
       "url": "/manual/using/finding-content/trending-content",
       "title": "Browse trending content",
-      "description": "Find content that is currently popular where the board shows a trending content block.",
+      "description": "Find what's popular on the board, where it shows a Trending content block.",
       "type": "how-to",
       "section": "using/finding-content",
       "covers": [
@@ -7204,7 +7204,7 @@
       "path": "docs/manual/using/finding-content/latest-activity.md",
       "url": "/manual/using/finding-content/latest-activity",
       "title": "Browse latest activity",
-      "description": "See recent activity from across the board.",
+      "description": "See recent threads, posts, profile posts and reactions from across the board in one list.",
       "type": "how-to",
       "section": "using/finding-content",
       "covers": [
@@ -7217,7 +7217,7 @@
       "path": "docs/manual/using/finding-content/news-feed.md",
       "url": "/manual/using/finding-content/news-feed",
       "title": "Read your news feed",
-      "description": "See recent activity from members you follow.",
+      "description": "See recent threads, posts and reactions from the members you follow.",
       "type": "how-to",
       "section": "using/finding-content",
       "covers": [
@@ -7319,7 +7319,7 @@
       "path": "docs/manual/using/direct-messages/organize-direct-messages.md",
       "url": "/manual/using/direct-messages/organize-direct-messages",
       "title": "Star, filter and mark direct messages",
-      "description": "Star messages, mark them unread and filter the inbox by starter, recipient, starred or unread.",
+      "description": "Star direct messages, mark them unread and filter the inbox by starter, recipient, starred or unread.",
       "type": "how-to",
       "section": "using/direct-messages",
       "covers": [
