@@ -1,13 +1,13 @@
 ---
 title: Create a language
-description: Add a language, usually to translate the forum, with its date and number formats and text direction.
+description: Add a language, usually to translate your board, with its date and number formats and text direction.
 type: how-to
 covers:
   - acp-task:XF:create-a-language
   - acp-navigation:XF:languages
   - route:XF:admin:languages
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -35,7 +35,7 @@ Create a [language](../../../concepts/styles-and-languages/languages.md) when yo
 
 The language's text is the same as its parent's until you change it. To start, [translate its phrases](./translate-phrases.md).
 
-To change the settings later, select the language in the list. Its page then also has a **Commonly edited phrases** tab, with longer texts such as the privacy policy. Set the wording of abbreviated dates, on the **Short date format** tab, at this point too: what you type there while adding a language isn't saved.
+To change the settings later, select the language in the list. Its page then also has a **Commonly edited phrases** tab, with longer texts such as the privacy policy. Set the wording of abbreviated dates, in the **Short date minutes format**, **Short date hours format** and **Short date days format** boxes on the **Short date format** tab, after you've saved the language: XenForo doesn't save what you type in those boxes while you're adding it.
 
 ## Check that it worked
 

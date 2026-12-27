@@ -7,11 +7,11 @@ covers:
   - acp-navigation:XF:batchUpdateUsers
 replaces:
   - /manual/users/user-batch-update
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 12
 ---
 
-A batch update makes the same change to many members at once. You describe the members, for example everyone who joined last week and has never posted, and XenForo changes every account that matches. You can move them to another [user group](../../../concepts/groups-and-permissions/user-groups.md), ban them, delete them and more. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+A batch update makes the same change to many members at once. You describe the members, for example everyone who joined last week and has never [posted](../../../concepts/content/threads-and-posts.md), and XenForo changes every account that matches. You can move them to another [user group](../../../concepts/groups-and-permissions/user-groups.md), ban them, delete them and more. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
@@ -28,7 +28,7 @@ First choose the members, then either update or delete them.
 2. Fill in the criteria. An account must match all of them. As it opens, the form matches every account on the board, so change at least one field. In a group of boxes such as **User state**, clear the ones you don't want. If you clear them all, XenForo ignores that group.
 3. Select **Proceed...**.
 4. Check the number beside **Matched users**. If it isn't what you expected, go back and change the criteria.
-5. To see who matched, select **View or filter matches**. To leave some of them out, clear their checkboxes in that list, then select **Batch update** at the bottom. The list shows up to 5,000 accounts.
+5. To see who matched, select **View or filter matches**. To leave some of them out, clear their checkboxes in that list, then select **Batch update** at the bottom. The list shows up to 5,000 accounts. Keep at least one selected: with none selected, **Batch update** matches every account on the board.
 
 ### Update the members
 
@@ -54,7 +54,7 @@ First choose the members, then either update or delete them.
 
 ### Delete the members
 
-Deleted members' posts stay, under their usernames. A batch update can't rename them. See [Delete a member](./delete-a-member.md) for what else goes and stays.
+Deleted members' posts stay, under their usernames. A batch update can't rename them. Deleting doesn't stop recurring payments for [user upgrades](../../../concepts/members/user-upgrades-and-payments.md). See [Delete a member](./delete-a-member.md) for what to cancel first, and what else goes and stays.
 
 1. Under **Delete users**, select the **Confirm deletion of** checkbox. Its label ends with the number of matched accounts.
 
@@ -66,7 +66,7 @@ Deleted members' posts stay, under their usernames. A batch update can't rename 
 
 ## Check that it worked
 
-XenForo shows "The batch update was completed successfully." Open one of the members to check the change.
+XenForo shows "The batch update was completed successfully." After an update, open one of the members to check the change. After a deletion, search for one of them: XenForo no longer finds the account.
 
 Some staff accounts are skipped, even if they matched:
 
@@ -76,7 +76,7 @@ Some staff accounts are skipped, even if they matched:
 
 ## Undo the change
 
-To reverse a change of group, state, ban or discouragement, run another batch update with the opposite choice. Choose the members carefully: some may have had that group or state before. The [user change log](../../system/logs-and-maintenance/view-the-user-change-log.md) shows what changed on each account, including removed signatures, websites and titles. It keeps entries for 60 days by default.
+To reverse a change of group, state, security lock, ban, discouragement or summary email, run another batch update with the opposite choice. Choose the members carefully: some may have had that group or state before. The [user change log](../../system/logs-and-maintenance/view-the-user-change-log.md) shows what changed on each account, including removed signatures, websites and titles. It keeps entries for 60 days by default.
 
 Removed avatars and deleted accounts can't be brought back from within XenForo. You'd have to [restore the whole board from a backup](../../../installing/back-up-and-move/restore.md), which also loses everything posted since.
 

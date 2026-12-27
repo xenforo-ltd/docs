@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:change-the-colors
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -16,6 +16,8 @@ Change your [board's](../../../concepts/board/index.md) color scheme by setting 
 If your board is busy, consider making your changes in a [new style](./create-a-style.md) that only administrators can select. Changes to a style that's in use show as soon as you save.
 
 ## Steps
+
+Change the color palette to recolor the whole style, or a basic color to change one kind of element.
 
 ### Change the whole color scheme
 
@@ -35,13 +37,13 @@ If your board is busy, consider making your changes in a [new style](./create-a-
 
    Keep each set in order from lightest to darkest. XenForo puts light colors on top of dark ones, such as **Color 1** for the text of a **Color 4** button, so text can become unreadable if you mix them up.
 
-5. If each color has two fields, **Default** and **Alternate**, the style has light and dark [variations](../../../concepts/styles-and-languages/style-variations.md). Set both, because changing one doesn't change the other. Keep the order from lightest to darkest in the dark set too: XenForo already uses the dark neutral colors for its backgrounds and the light ones for its text.
+5. If each color has two fields, **Default** and **Alternate**, the style has light and dark [variations](../../../concepts/styles-and-languages/style-variations.md). Set both, because changing one doesn't change the other. Keep the same order in the dark set, with **Neutral 1** lightest and **Neutral 3** darkest: don't reverse it to get a dark background. In the dark variation, XenForo already uses the dark neutral colors for backgrounds and the light ones for text.
 
 6. Select **Save**.
 
 ### Change one color only
 
-The **Basic colors** group gives each palette color its jobs, such as **Link color** and **Page background color**. Change a color there when you want to leave the rest of the scheme alone.
+The **Basic colors** group sets the color of each kind of element, in fields such as **Link color** and **Page background color**. Change a color there when you want to leave the rest of the scheme alone.
 
 1. Go to **Appearance > Styles & templates > Style properties**, choose the style, and select **Basic colors**.
 2. Select the color box at the end of the field you want to change.
@@ -52,7 +54,7 @@ Some fields hold a calculation, such as `darken(@xf-contentBg, 8%)`, which means
 
 ## Check that it worked
 
-Open the board in the style you changed. Look at a forum's thread list and a thread, and check that you can read the text on buttons, in the header and in links. If the style has variations, select the **Style variation** icon at the bottom of the page and check both.
+Open the board in the style you changed. If you use a different style yourself, [choose this one](../../../using/settings/choose-a-style.md) first. Look at a forum's thread list and a thread, and check that you can read the text on buttons, in the header and in links. If the style has variations, select the **Style variation** icon at the bottom of the page and check both.
 
 If something kept its old color, it may have its own setting in another group, or in [custom CSS](./add-custom-css.md). See [Customize style properties](./customize-style-properties.md).
 

@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:admins
   - route:XF:admin:admins
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -23,9 +23,9 @@ An [administrator](../../../concepts/groups-and-permissions/administrators.md) i
 1. In the admin control panel, go to **Groups & permissions > Staff > Administrators**.
 2. Select **Add administrator**.
 3. Enter your own password in **Your password**.
-4. In **User**, enter the member's username. If they log in through another service, such as Google, and have no password on your board, a message says that XenForo will email them a password reset. They need a password to log in to the control panel.
+4. In **User**, enter the member's username. If they log in through another service, such as Google (a [connected account](../../../concepts/members/connected-accounts.md)), and have no password on your board, a message says that XenForo will email them a password reset. They need a password or a [passkey](../../../using/account/passkeys.md) to log in to the control panel.
 5. In **Add user to user groups**, you can select [user groups](../../../concepts/groups-and-permissions/user-groups.md) to put them in for as long as they're an administrator, such as **Administrative**. This is optional: the groups change what they can do on the board, not in the control panel.
-6. Select **Show advanced control panel options** if they should see the less common settings. They can [change this themselves](../../system/admin-control-panel/show-advanced-options.md) later.
+6. Select **Show advanced control panel options** if they should see the less common settings. If they have the **Manage options** permission, they can [change this themselves](../../system/admin-control-panel/show-advanced-options.md) later.
 7. In **Administrator type**, choose one:
    - **Regular administrator** can use only the areas you select under **Permissions**. To decide what to select, see [Set an administrator's permissions](./set-administrator-permissions.md).
    - **Super administrator** can use everything, and can add, change and remove other administrators, including you.

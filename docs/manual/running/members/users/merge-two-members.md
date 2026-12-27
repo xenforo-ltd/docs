@@ -5,19 +5,19 @@ type: how-to
 covers:
   - acp-task:XF:merge-two-users
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 11
 ---
 
-Merging combines two accounts into one, for example when a member forgot their login and registered again. XenForo calls the account that goes away the source user, and the one that stays the target user. The source's posts move to the target, then the source is deleted. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+Merging combines two accounts into one, for example when a member forgot their login and registered again. XenForo calls the account that goes away the source user, and the one that stays the target user. The source's [posts](../../../concepts/content/threads-and-posts.md) move to the target, then the source is deleted. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
 - [Back up your board](../../../installing/back-up-and-move/back-up.md). On XenForo Cloud, [start a backup](../../../xenforo-cloud/backups/back-up-now.md) instead.
 - Make sure both accounts belong to the same person. The target gets the source's private direct messages.
-- Decide which account stays, and note its exact username. It keeps its own username, email address, password, avatar, profile and [user groups](../../../concepts/groups-and-permissions/user-groups.md). Copy anything you want from the source's profile first, because it isn't moved.
+- Decide which account stays, and note its exact username. It keeps its own username, email address, password, avatar, profile and [user groups](../../../concepts/groups-and-permissions/user-groups.md), and also gains any groups that a warning gave the source. Copy anything you want from the source's profile details, such as the about text or signature, first, because they aren't moved. Messages on the source's profile do move.
 - The source can't be an [administrator](../../../concepts/groups-and-permissions/administrators.md) or [moderator](../../../moderating/concepts/moderators.md). Merge the other way round, or remove the role first.
-- If the source has an active [user upgrade](../../../concepts/members/user-upgrades-and-payments.md), note its name and [end date](../user-upgrades/manage-active-upgrades.md). The upgrade moves to the target, but its user groups don't.
+- If the source has an active [user upgrade](../../../concepts/members/user-upgrades-and-payments.md), note its name and end date from the [list of active upgrades](../user-upgrades/manage-active-upgrades.md). The upgrade moves to the target, but its user groups don't. Adding them afterward needs the **Manage user upgrades** admin permission.
 
 ## Steps
 
@@ -37,13 +37,13 @@ Merging combines two accounts into one, for example when a member forgot their l
 
 6. If the source had an active user upgrade, [give the target the same upgrade](../user-upgrades/give-a-member-an-upgrade.md) with the same end date. This adds the upgrade's user groups.
 
-The target's message count, [reaction](../../../concepts/content/reactions.md) score and warning points become the total of both accounts, and it takes the earlier join date. Reactions that the two accounts gave each other are removed. A ban on the source isn't carried over.
+The target's message count, [reaction](../../../concepts/content/reactions.md) score and [warning](../../spam-and-safety/bans-and-warnings/index.md) points become the total of both accounts, and it takes the earlier join date. Reactions that the two accounts gave each other are removed. A ban on the source isn't carried over.
 
 ## Check that it worked
 
-XenForo opens the target's page with the message "Your changes have been saved." Under **Profile info**, **Messages** shows the combined number. If you search for the source's username under **Users > Search for users**, XenForo no longer finds that account.
+XenForo opens the target's page with the message "Your changes have been saved." On the **User details** tab, under **Profile info**, **Messages** shows the combined number. If you go to **Users > Search for users** and search for the source's username with **Exact match** selected, XenForo shows "No records matched."
 
-The source's username is added to the target's [previous usernames](../../../moderating/members/username-history.md), which other members may be able to see on their profile.
+The source's username is added to the target's [previous usernames](../../../moderating/members/username-history.md), which other members may be able to see on the target's profile.
 
 ## Undo the change
 

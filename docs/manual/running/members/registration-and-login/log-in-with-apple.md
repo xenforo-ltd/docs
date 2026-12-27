@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:set-up-apple-connected-account
 replaces:
   - /manual/configuration/connected-accounts/apple
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -15,15 +15,15 @@ Sign in with Apple lets people register and log in to your board with their Appl
 ## Before you start
 
 - Join the [Apple Developer Program](https://developer.apple.com/programs/enroll/), which is a paid membership.
-- Your board needs a public domain name and an `https://` address.
-- Work out your return URL, the address Apple sends people back to. It's your **Board URL** (from **Setup > Options > Basic options**) followed by `/connected_account.php`, such as `https://example.com/community/connected_account.php`.
+- Your board needs a public domain name.
+- Work out your redirect URL, which Apple calls a return URL: the address Apple sends people back to. It's your **Board URL** (from **Setup > Options > Basic options**) followed by `/connected_account.php`, such as `https://example.com/community/connected_account.php`.
 
 ## Steps
 
 ### Set up your board with Apple
 
 1. In your Apple developer account, create an App ID with Sign in with Apple enabled. Apple requires one, even if you have no app.
-2. [Create a Services ID for the web](https://developer.apple.com/help/account/capabilities/configure-sign-in-with-apple-for-the-web/) that uses this App ID. Enter your board's domain and your return URL.
+2. [Create a Services ID for the web](https://developer.apple.com/help/account/capabilities/configure-sign-in-with-apple-for-the-web/) that uses this App ID. Enter your board's domain, and your redirect URL as the return URL.
 3. [Create a private key](https://developer.apple.com/help/account/keys/create-a-private-key/) with Sign in with Apple enabled for the same App ID, and download it. Apple lets you download it only once, so keep a copy somewhere safe.
 
 ### Enter the details in XenForo

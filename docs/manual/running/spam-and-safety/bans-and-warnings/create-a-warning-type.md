@@ -7,11 +7,11 @@ covers:
   - acp-navigation:XF:userWarnings
   - route:XF:admin:warnings
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
-A warning tells a member that they broke the rules, and can add points to their account. A warning type is a ready-made one, such as "Inappropriate language", with its points and message already filled in, so that every moderator treats the same offense in the same way. [Warnings](../../../moderating/warnings/index.md) explains how points work. You need to be an administrator with the **Manage warnings** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+A [warning](../../../moderating/warnings/index.md) records that a member broke the rules, and can add points to their account. A warning type is a ready-made one, such as "Inappropriate language", with its points and message already filled in, so that every moderator treats the same offense in the same way. You need to be an administrator with the **Manage warnings** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 A new board has four types, for inappropriate content, behavior, language and advertising. Each gives 1 point for 1 month. You can edit these instead of adding your own.
 
@@ -22,9 +22,9 @@ A new board has four types, for inappropriate content, behavior, language and ad
 3. In **Title**, name the offense. Moderators choose the type by this name, and it's recorded on the member's account.
 4. In **Warning points**, enter how serious the offense is. Points do nothing by themselves until you [create a warning action](./create-a-warning-action.md). Enter `0` to record a warning without points.
 5. Under **Points expiry**, select **Never**, or select **After time** and enter how long the warning counts for.
-6. To keep moderators to those values, clear **Points and expiry time are editable when giving warning**.
+6. To stop moderators changing those values, clear **Points and expiry time are editable when giving warning**.
 7. To add the member to [user groups](../../../concepts/groups-and-permissions/user-groups.md) until the warning expires, select them under **Extra user groups**. For example, a group with posting permissions set to [Never](../../../concepts/groups-and-permissions/permission-values.md) stops the member posting. If the warning never expires, they stay in the group until someone expires or deletes it.
-8. Under **Direct message settings**, write the message in **Default title** and **Default text**. If you fill in both, the option to send it is already selected when a moderator chooses this type. They can edit the message or decide not to send it.
+8. Under **Direct message settings**, write the [direct message](../../../using/direct-messages/index.md) to the member in **Default title** and **Default text**. If you fill in both, the option to send it is already selected when a moderator chooses this type. They can edit the message or decide not to send it.
 9. Select **Save**.
 
 ### Placeholders for the message

@@ -56,7 +56,7 @@ In a [suggestion forum](../forums/suggestion-forums.md), prefixes do more than l
 ## Related
 
 - [Create a thread prefix](../../running/forums-and-content/threads/create-a-thread-prefix.md)
-- [Add prefixes to several forums](../../running/forums-and-content/threads/make-prefixes-available-in-forums.md)
+- [Set forums for several prefixes](../../running/forums-and-content/threads/make-prefixes-available-in-forums.md)
 - [Use thread prefixes](../../using/forums/thread-prefixes.md): how members pick and filter by them
 - [Change the prefix on several threads](../../moderating/threads/apply-a-prefix.md)
 - [Create resource prefixes](../../official-add-ons/resource-manager/running/create-resource-prefixes.md): the same idea in XenForo Resource Manager

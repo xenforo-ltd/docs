@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:moderators
   - route:XF:admin:moderators/super
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -25,20 +25,20 @@ The person needs an account on your board. If they don't have one, ask them to r
 3. In **Moderator username**, enter the member's username.
 4. In **Type of moderator**, leave **Super moderator** selected.
 5. Select **Add moderator...**. A form opens for this moderator. They aren't added until you save it.
-6. Leave **Display user as staff** selected to show the member publicly as staff, for example in the **Staff members** list on the members page. It gives them no extra powers.
+6. Leave **Display user as staff** selected to show the member publicly as staff, for example in the **Staff members** list on the [members page](../../../using/profiles/members-list.md), which the **Members** tab at the top of the board opens. It gives them no extra powers.
 7. In **Add moderator to user groups**, you can select [user groups](../../../concepts/groups-and-permissions/user-groups.md) to put them in for as long as they're a moderator, such as **Moderating**. This is optional.
 8. Select the [permissions](../../../concepts/groups-and-permissions/permissions.md) they need. None is selected for you. To give them every moderation tool, use the **Select all** checkbox that's on its own above **General moderator permissions**. Otherwise, choose from each group:
    - [**General moderator permissions**](../../../reference/permissions/general-moderator.md): dealing with members, such as banning them, giving warnings and cleaning up spam
    - [**Forum moderator permissions**](../../../reference/permissions/forum-moderator.md): threads and posts
-   - [**Direct message moderator permissions**](../../../reference/permissions/direct-message-moderator.md)
-   - [**Profile post moderator permissions**](../../../reference/permissions/profile-post-moderator.md)
+   - [**Direct message moderator permissions**](../../../reference/permissions/direct-message-moderator.md): [direct messages](../../../using/direct-messages/index.md), such as editing any message
+   - [**Profile post moderator permissions**](../../../reference/permissions/profile-post-moderator.md): [profile posts](../../../using/profiles/post-on-profiles.md), the posts on members' profiles
 9. Select **Save**.
 
-Add-ons can put more groups in the form. For example, the [Media Gallery](../../../official-add-ons/media-gallery/index.md) has its own moderator permissions.
+[Add-ons](../../../concepts/board/add-ons.md) can put more groups in the form. For example, the [Media Gallery](../../../official-add-ons/media-gallery/index.md) has its own moderator permissions.
 
 ## Check that it worked
 
-The member is listed under **Super moderators**. When they next open the board, they see a **Moderator** menu in a bar at the top of the page, with links to the [approval queue](../../../moderating/approvals/index.md) and [reports](../../../moderating/reports/index.md).
+On the **Moderators** page, the member is listed under **Super moderators**. When they next open the board, they see a **Moderator** menu in a bar at the top of the page, with links to the [approval queue](../../../moderating/approvals/index.md) and [reports](../../../moderating/reports/index.md).
 
 If they can't see a private forum, being a moderator doesn't change that. [Give them access to the forum](../groups-and-permissions/set-node-permissions.md), on their own or through one of their groups.
 

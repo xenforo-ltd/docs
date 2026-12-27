@@ -6,18 +6,18 @@ covers:
   - acp-task:XF:set-up-the-xml-sitemap
 replaces:
   - /manual/configuration/sitemap
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
 An XML sitemap is a list of your board's pages, written for search engines such as Google to help them find your content. XenForo builds one and keeps it up to date without any setup. Use this page to choose what goes in it, tell search engines where it is, or rebuild it straight away. You need to be an administrator with the **Manage options** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
-The sitemap lists only what guests (visitors who aren't logged in) can view. It leaves out threads and forums that you've [asked search engines not to index](./control-search-engine-indexing-for-a-forum.md).
+The sitemap lists only what guests (visitors who aren't logged in) can view. It leaves out [threads](../../../concepts/content/threads-and-posts.md) and [forums](../../../concepts/forums/index.md) that you've [asked search engines not to index](./control-search-engine-indexing-for-a-forum.md).
 
 ## Before you start
 
 - To rebuild the sitemap yourself, you also need the **Rebuild caches** admin permission.
-- To add extra pages, first [show advanced options](../../system/admin-control-panel/show-advanced-options.md). That option is hidden until you do.
+- To add extra pages with the **Extra sitemap URLs** option, first [show advanced options](../../system/admin-control-panel/show-advanced-options.md). The option is hidden until you do.
 
 ## Steps
 
@@ -36,26 +36,26 @@ The sitemap lists only what guests (visitors who aren't logged in) can view. It 
    | **User** | Member profiles |
    | **Tag** | The page for each [tag](../../forums-and-content/threads/turn-on-tagging.md) in use, if tagging is on |
 
-   Add-ons can add their own, such as **Album** from XenForo Media Gallery.
+   [Add-ons](../../../concepts/board/add-ons.md) can add their own, such as **Album** from XenForo Media Gallery.
 
 4. To list other pages, enter their full addresses in **Extra sitemap URLs**, one on each line. Each must start with your **Board URL**, or XenForo leaves it out.
 
 5. Select **Save**. The changes take effect the next time the sitemap is built.
 
-Leave **Automatically submit sitemap to search engines** off. It's an older method that most search engines no longer support, and XenForo skips Google and Bing addresses entered there.
+Leave **Automatically submit sitemap to search engines**, an advanced option, off. Most search engines no longer support it.
 
 ### Tell search engines where it is
 
 Your sitemap is at `<board-url>/sitemap.php`, with your board's address in place of `<board-url>`. Do either or both of these:
 
 - Submit the address in the search engine's own tools for website owners. For Google, see [Build and submit a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).
-- Add the line `Sitemap: <board-url>/sitemap.php` to the `robots.txt` file in the main folder of your website. If you don't have that file, create it as a plain text file.
+- Add the line `Sitemap: <board-url>/sitemap.php` to your website's `robots.txt`, a small text file that search engines and other crawlers read. It goes in the main folder of the website. If you don't have that file, create it as a plain text file.
 
 :::note[XenForo Cloud]
-XenForo Cloud's `robots.txt` file already gives your sitemap's address, so you can skip the second method.
+XenForo Cloud's default `robots.txt` file already gives your sitemap's address, so you can skip the second method unless you've customized the file.
 :::
 
-A sitemap with more than 50,000 addresses is split into several files. Search engines can reach those only if your web server has the rules from [Set up friendly URLs](../../../installing/server/set-up-friendly-urls.md).
+A very large sitemap, such as one with more than 50,000 addresses, is split into several files. Search engines can reach those only if your web server has the rules from [Set up friendly URLs](../../../installing/server/set-up-friendly-urls.md).
 
 ### Turn on IndexNow
 

@@ -5,7 +5,7 @@ type: explanation
 covers: []
 replaces:
   - /manual/users
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -24,14 +24,14 @@ Most tasks start the same way: find the member, then open their account. The pag
 ## Create or change an account
 
 - [Create a member account](./create-a-member.md): for someone who can't register themselves, or for testing
-- [Edit a member](./edit-a-member.md): username, email address, user groups, profile and preferences
+- [Edit a member](./edit-a-member.md): username, email address, [user groups](../../../concepts/groups-and-permissions/user-groups.md), profile and preferences
 - [Change a member's avatar or banner](./change-a-members-avatar-or-banner.md)
 - [Batch update members](./batch-update-members.md): make the same change to many accounts at once
 
 ## Help a member who can't log in
 
 - [Change a member's password](./change-a-members-password.md): set one, email a reset link, or lock the account until they choose a new one
-- [Turn off two-step for a member](./turn-off-two-step-verification.md): for a member who has lost the device they confirm logins with
+- [Turn off two-step for a member](./turn-off-two-step-verification.md): for a member who has lost the device they use for the [second check at login](../../../concepts/members/two-step-verification.md)
 - [Resend a member's confirmation email](./resend-a-confirmation-email.md)
 
 ## Clean up what a member did

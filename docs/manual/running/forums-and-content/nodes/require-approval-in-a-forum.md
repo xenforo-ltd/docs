@@ -5,11 +5,11 @@ type: how-to
 covers:
   - acp-task:XF:require-approval-in-a-forum
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 12
 ---
 
-You can make new [threads](../../../concepts/content/threads-and-posts.md), replies or both wait for a moderator before other members see them. This suits a forum where everything posted should be checked first, such as event listings that members send in. You need to be an administrator with the **Manage nodes** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+You can make new [threads](../../../concepts/content/threads-and-posts.md), replies or both wait in the [approval queue](../../../moderating/approvals/approval-queue.md) until a [moderator](../../../moderating/concepts/moderators.md) approves them. Until then, other members can't see them. This suits a forum where everything posted should be checked first, such as event listings that members send in. You need to be an administrator with the **Manage nodes** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 The setting applies to nearly everyone who posts in the [forum](../../../concepts/forums/index.md). Only members with the **Approve / unapprove threads / posts** [permission](../../../concepts/groups-and-permissions/permissions.md) there, who are normally its moderators, skip the wait.
 
@@ -17,7 +17,7 @@ To check everything certain members post, across the whole board, put them in a 
 
 ## Before you start
 
-Make sure someone can approve what's posted. [Moderators](../../../moderating/concepts/moderators.md) need permission to approve content in this forum, and should check the approval queue often, or posts stay hidden.
+Make sure someone can approve what's posted. Moderators need permission to approve content in this forum, and should check the approval queue often, or posts stay hidden.
 
 ## Steps
 
@@ -28,7 +28,7 @@ Make sure someone can approve what's posted. [Moderators](../../../moderating/co
    - **Moderate replies posted in this forum** holds each reply.
 4. Select **Save**.
 
-The setting doesn't affect threads and posts that are already there, or the forums inside this one.
+The setting doesn't affect threads and posts that are already there, including later edits to them, or the forums inside this one.
 
 ## Check that it worked
 

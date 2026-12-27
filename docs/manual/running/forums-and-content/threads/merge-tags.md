@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:merge-tags
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 

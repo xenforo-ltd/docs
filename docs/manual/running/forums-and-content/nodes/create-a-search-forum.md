@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:create-a-search-forum
   - route:XF:admin:search-forums
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -16,10 +16,10 @@ Visitors see only the threads they have permission to view.
 
 ## Steps
 
-1. In the admin control panel, go to **Forums > Nodes**, then select **Add node**.
+1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Forums > Nodes**, then select **Add node**.
 2. Under **Node type**, select **Search forum**, then select **Proceed...**.
 3. Enter a **Title** of up to 50 characters and, if you want, a **Description** of what the list shows.
-4. In **Parent node** and **Display order**, choose [where it appears](./reorder-nodes.md) on the forum list.
+4. In **Parent node**, select the category or other node the search forum goes in, and set **Display order**. Among nodes with the same parent, [lower numbers come first](../../../concepts/board/display-order.md).
 5. Under **Search results**, choose how the list works:
    - **Sort order**: **Last message**, **Start date**, **Title**, **Replies** or **Views**.
    - **Maximum results**: the most threads to list, from 20 to 1000. The default is 200.
@@ -27,7 +27,7 @@ Visitors see only the threads they have permission to view.
 6. Under **Thread criteria**, fill in only the criteria you need. See [Choose the criteria](#choose-the-criteria).
 7. Select **Save**.
 
-## Choose the criteria
+### Choose the criteria
 
 A thread must match every criterion you fill in. Those you leave empty have no effect. The most useful are:
 
@@ -41,11 +41,11 @@ A thread must match every criterion you fill in. Those you leave empty have no e
 | **Created in last**, **Last post in last** | Threads started, or last replied to, within this time |
 | **State** | **Visible** is already selected. Leave it that way to keep deleted threads, and threads waiting for approval, off the list. |
 
-You can also match the title, the number of replies or views, scores, locked, sticky or featured threads, the user groups of the person who started the thread, and your [custom thread fields](../threads/add-a-custom-thread-field.md).
+You can also match the title, the number of replies or views, scores, [locked](../../../moderating/threads/lock-a-thread.md), [sticky](../../../moderating/threads/stick-a-thread.md) or [featured](../../../moderating/threads/feature-a-thread.md) threads, the [user groups](../../../concepts/groups-and-permissions/user-groups.md) of the person who started the thread, and your [custom thread fields](../threads/add-a-custom-thread-field.md).
 
 ## Check that it worked
 
-Open the forum list on your board and select the search forum. The matching threads are listed. If you see "There are no threads matching this search forum.", go back and remove criteria one at a time.
+Open the forum list on your board and select the search forum. The matching threads are listed. If you see "There are no threads matching this search forum.", [edit the search forum](./edit-a-node.md) and remove criteria one at a time.
 
 Later on, a thread that starts to match appears only when the **Cache length** has passed and XenForo has searched again.
 

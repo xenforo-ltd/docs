@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:userGroups
   - route:XF:admin:user-groups
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -22,20 +22,22 @@ Decide what the group's members should have that others don't. Members stay in t
 1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Groups & permissions > User groups**.
 2. Select **Add user group**.
 3. Enter a **Title** of up to 50 characters.
-4. In **Display styling priority**, enter a number. A member's title and name styling come from whichever of their groups has the highest number. **Registered** has 0, **Moderating** has 900 and **Administrative** has 1000 on a new board, so a number such as 100 puts your group above ordinary members and below your staff.
-5. If you want the group's members to look different, fill in the title, username and banner settings. See [Style a user group's names and banners](./style-a-user-group.md). You can also leave these and come back later.
+4. In **Display styling priority**, enter a number. A member's title and name styling come from whichever of their groups has the highest number, although a custom title set for that one member shows instead of a group's. **Registered** has 0, **Moderating** has 900 and **Administrative** has 1000 on a new board, so a number such as 100 puts your group above ordinary members and below your staff.
+5. If you want the group's members to look different, fill in the title, username and banner settings. A banner is a small label under a member's name. See [Style a user group's names and banners](./style-a-user-group.md). You can also leave these and come back later.
 6. Set the group's permissions, further down the same page. They all start at **No**, or 0 for a limit, which means the group adds nothing. Choose **Yes** for what the group should add, or [**Never**](../../../concepts/groups-and-permissions/permission-values.md) for what its members must not do, whatever their other groups allow. [Set user group permissions](./set-user-group-permissions.md) explains each control.
 7. Select **Save**.
 
 The group has no members yet. Add them in one of these ways, as a secondary group so that they stay in **Registered**:
 
-- one at a time, when you [edit a member](../users/edit-a-member.md)
-- many at once, with a [batch update](../users/batch-update-members.md)
+- one at a time: [edit a member](../users/edit-a-member.md) and select the group under **Secondary user groups**
+- many at once: in a [batch update](../users/batch-update-members.md), set **Add secondary user group**
 - automatically, with a [user group promotion](./promote-members-automatically.md) or a [user upgrade](../user-upgrades/create-a-user-upgrade.md) that members pay for
+
+Adding members by hand, one at a time or in a batch, needs the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Check that it worked
 
-The new group is in the list at **Groups & permissions > User groups**. Once it has a member, [analyze that member's permissions](./analyze-permissions.md) to see that they get what you set.
+The new group is in the list at **Groups & permissions > User groups**. Once it has a member, [analyze that member's permissions](./analyze-permissions.md) to see that they get what you set. That also needs **Manage users and moderators**.
 
 ## Undo the change
 

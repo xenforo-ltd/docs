@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:reorder-the-navigation
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -17,7 +17,7 @@ XenForo doesn't keep the old order. If you're making large changes, take a scree
 
 ## Steps
 
-1. In the admin control panel, go to **Setup > Navigation > Public navigation**.
+1. In the [admin control panel](../../../concepts/board/index.md), go to **Setup > Navigation > Public navigation**.
 2. Select **Sort**, next to **Add navigation**.
 3. Drag an entry by the icon at its left:
    - **To change its order**, drag it up or down.
@@ -29,7 +29,7 @@ When you drag an entry, everything under it moves too.
 
 Entries at the top level are tabs, except **Default (no selected tab)**. That one isn't shown as a tab. It holds the links that appear on pages that don't belong to any tab, so leave it at the top level.
 
-If you move a tab under another entry, it stops being a tab, and no tab is selected on the pages it used to stand for.
+If you move a tab under another entry, it stops being a tab, and no tab is selected on the pages where it used to be the selected tab.
 
 ## Check that it worked
 

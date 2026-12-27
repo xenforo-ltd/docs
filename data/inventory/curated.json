@@ -693,7 +693,7 @@
     "kind": "acp-task",
     "addOn": "XF",
     "title": "Configure two-step verification methods",
-    "description": "Turn on or off the two-step methods members can use (authenticator app, email, passkeys, backup codes) and change their settings.",
+    "description": "Change the order in which members are offered passkeys, app codes, email codes and backup codes at the second login step.",
     "audience": "manual",
     "cloud": null,
     "related": ["acp-navigation:XF:twoStepProviders", "route:XF:admin:two-step"]
@@ -1424,7 +1424,7 @@
     "kind": "acp-task",
     "addOn": "XF",
     "title": "Find which template renders a page",
-    "description": "Turn on \"Embed template names in HTML\" to see which templates a page uses before you edit one.",
+    "description": "Use the browser's developer tools to see which template renders any part of a page, before you edit it.",
     "audience": "manual",
     "cloud": null,
     "related": ["option:XF:embedTemplateNames"]
@@ -1659,8 +1659,8 @@
     "id": "acp-task:XF:manage-a-users-watched-content",
     "kind": "acp-task",
     "addOn": "XF",
-    "title": "Manage a user's watched threads and forums",
-    "description": "Turn off email notifications for, or stop watching, all of a user's watched threads or forums.",
+    "title": "Manage a user's watched threads",
+    "description": "Turn off email notifications for, or stop watching, all of a user's watched threads.",
     "audience": "manual",
     "cloud": null,
     "related": ["acp-navigation:XF:listAllUsers"]
@@ -2852,7 +2852,7 @@
     "kind": "acp-task",
     "addOn": "XF",
     "title": "See what a style has customized",
-    "description": "List the templates, style properties and phrases a style has changed from its parent.",
+    "description": "List the templates and style properties a style has changed from its parent.",
     "audience": "manual",
     "cloud": null,
     "related": ["acp-navigation:XF:styles"]
@@ -3001,7 +3001,7 @@
     "kind": "acp-task",
     "addOn": "XF",
     "title": "View the oEmbed log",
-    "description": "See the media embeds fetched through oEmbed and whether they succeeded.",
+    "description": "See which embedded media XenForo has fetched through oEmbed, how often it was shown, and on which pages.",
     "audience": "manual",
     "cloud": null,
     "related": [
@@ -3015,7 +3015,7 @@
     "kind": "acp-task",
     "addOn": "XF",
     "title": "View the rejected user log",
-    "description": "See the registrations moderators rejected, and the reasons.",
+    "description": "See whose registrations moderators or the spam checks rejected, and why.",
     "audience": "manual",
     "cloud": null,
     "related": [

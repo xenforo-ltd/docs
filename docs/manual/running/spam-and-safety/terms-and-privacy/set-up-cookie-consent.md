@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:set-up-cookie-consent
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -23,8 +23,18 @@ You need the **Manage options** [admin permission](../../../concepts/groups-and-
 2. For **Cookie consent**, choose one:
    - **Disabled**: visitors aren't asked. This is the default.
    - **Simple**: guests see a message saying that by using the board they agree to cookies, until they select **Accept**. It doesn't block any cookies, and members don't see it.
-   - **Advanced (Beta)**: everyone, including members, sees a panel where they can accept all cookies, reject the optional ones, or choose by type.
+   - **Advanced (Beta)**: everyone, including members, sees a panel where they can accept all cookies, reject the optional ones, or choose by type. It holds some features back until they agree: see [What Advanced (Beta) holds back](#what-advanced-beta-holds-back).
 3. Select **Save**.
+
+## Check that it worked
+
+Open your board in a private browser window, where you're not logged in. With **Simple**, the message at the bottom of the page starts "This site uses cookies". With **Advanced (Beta)**, a panel headed "We value your privacy" has the buttons **Accept all cookies** and **Reject optional cookies**, and a link to choose by type. Once you've chosen, **Cookies** at the bottom of any page opens the panel again.
+
+The board's **Cookie usage** page, under **Help**, lists the cookies your board can set. Its introduction says that using the board means agreeing to cookies, whichever choice you make here. If that's not true for your board, change the [phrase](../../appearance/languages/customize-a-phrase.md) `help_cookies_description`.
+
+## Undo the change
+
+Set **Cookie consent** back to **Disabled**. Visitors are no longer asked, and nothing is held back.
 
 ## What Advanced (Beta) holds back
 
@@ -41,18 +51,8 @@ Until a visitor allows third-party cookies:
 - The page where members buy [user upgrades](../../../concepts/members/user-upgrades-and-payments.md) asks first if a payment provider sets cookies, as Stripe and Braintree do.
 
 :::warning
-XenForo doesn't hold back code you've added yourself, such as advertising or tracking scripts in a template or an advertisement. Those can set cookies before the visitor agrees.
+XenForo doesn't hold back code you've added yourself, such as advertising or tracking scripts in a [template](../../../concepts/styles-and-languages/templates.md) or an [advertisement](../../appearance/navigation-and-widgets/create-an-advertisement.md). Those can set cookies before the visitor agrees.
 :::
-
-## Check that it worked
-
-Open your board in a private browser window, where you're not logged in. With **Simple**, the message at the bottom of the page starts "This site uses cookies". With **Advanced (Beta)**, a panel headed "We value your privacy" has the buttons **Accept all cookies** and **Reject optional cookies**, and a link to choose by type. Once you've chosen, **Cookies** at the bottom of any page opens the panel again.
-
-The board's **Cookie usage** page, under **Help**, lists the cookies your board can set. Its introduction says that using the board means agreeing to cookies, whichever choice you make here. If that's not true for your board, change the [phrase](../../appearance/languages/customize-a-phrase.md) `help_cookies_description`.
-
-## Undo the change
-
-Set **Cookie consent** back to **Disabled**. Visitors are no longer asked, and nothing is held back.
 
 ## Related
 

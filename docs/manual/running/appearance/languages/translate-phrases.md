@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:translate-phrases
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
@@ -29,7 +29,13 @@ The translation view puts many [phrases](../../../concepts/styles-and-languages/
 8. To leave a phrase for later, move on to the next one, or select **Skip** to fold it away.
 9. At the bottom of the page, select **More** to load the next 50.
 
-To translate in another program instead, [export the language](./export-a-language.md) with **Get unmodified phrases** selected, edit the XML file, then import it over the language.
+To translate in another program instead, [export the language](./export-a-language.md) with **Get unmodified phrases** selected, then edit the XML file.
+
+:::danger
+Importing a file over a language first deletes the phrases it has, even those that aren't in the file. For a file exported for one add-on, only that add-on's phrases are deleted. You can't get them back without a copy.
+:::
+
+[Import the file](./install-a-language-pack.md) over the language. XenForo then treats every phrase in the file as changed, including any you didn't translate.
 
 ## Check that it worked
 
@@ -37,7 +43,7 @@ When you save a phrase, it folds up to show your text, with **Edit** and **Rever
 
 ## Undo the change
 
-Select **Revert** on the phrase to delete your translation and go back to the parent language's text or the original. If you've left the page, open the phrase from **Appearance > Languages & phrases > Phrases** and select **Revert** there. XenForo doesn't keep the translation you revert.
+Select **Revert** on the phrase to delete your translation and go back to the parent language's text or the original. XenForo doesn't ask you to confirm. If you've left the page, open the phrase in the same language from **Appearance > Languages & phrases > Phrases** and select **Revert** there. XenForo doesn't keep the translation you revert.
 
 ## Related
 

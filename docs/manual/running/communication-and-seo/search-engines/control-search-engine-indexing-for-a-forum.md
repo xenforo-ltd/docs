@@ -5,13 +5,13 @@ type: how-to
 covers:
   - acp-task:XF:control-search-engine-indexing-for-a-forum
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
 Indexing is how a search engine such as Google stores a page so that it can appear in search results. By default, search engines may index every [thread](../../../concepts/content/threads-and-posts.md) that guests can view. For each [forum](../../../concepts/forums/index.md), you can ask them to leave out all its threads, or only some, such as those with no replies. You need to be an administrator with the **Manage nodes** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
-This doesn't hide anything on the board. Anyone who could read the forum still can. To stop that, [make the forum private](../../members/groups-and-permissions/make-a-forum-private.md) instead.
+This doesn't hide anything on the [board](../../../concepts/board/index.md). Anyone who could read the forum still can. To stop that, [make the forum private](../../members/groups-and-permissions/make-a-forum-private.md) instead.
 
 ## Steps
 
@@ -35,7 +35,7 @@ This doesn't hide anything on the board. Anyone who could read the forum still c
    | **Thread has at least X reaction score** | The [reaction](../../../concepts/content/reactions.md) score of the first post |
    | **Thread has at least X words in the first post** | Words in the first post |
 
-5. Under **Search engine index exceptions**, select any kind of thread to index even if it doesn't meet the criteria: sticky threads, articles, solved questions, or threads started by a staff member. Leave **Thread was posted by a member of user group** clear: in XenForo 2.3 it doesn't match any threads.
+5. If you chose criteria, you can also select, under **Search engine index exceptions**, any kind of thread to index even if it doesn't meet them: [sticky threads](../../../moderating/threads/stick-a-thread.md), [articles](../../../concepts/forums/article-forums.md), [solved questions](../../../concepts/forums/question-forums.md), or threads started by a staff member. Leave **Thread was posted by a member of user group** clear: in XenForo 2.3 it doesn't match any threads.
 
 6. Select **Save**.
 

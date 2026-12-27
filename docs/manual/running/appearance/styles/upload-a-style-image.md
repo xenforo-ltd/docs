@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:upload-a-style-asset
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -19,6 +19,8 @@ These properties of XenForo have an upload button:
 | **Avatars** | **Default avatar image URL** |
 | **Emails** | **Email logo URL** |
 
+Style properties with a **Background** section also have the button, beside their **Image** field.
+
 For an image that no property asks for, such as a background in your own CSS, [set an asset location](./set-a-styles-asset-locations.md) instead.
 
 ## Before you start
@@ -31,7 +33,7 @@ For an image that no property asks for, such as a background in your own CSS, [s
 1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Appearance > Styles & templates > Style properties**.
 2. Open the **Style:** menu above the list and choose the style to change.
 3. Select the group, such as **Basic options**, and find the property.
-4. Select the upload button at the end of the field. Its tooltip is **Upload file**. The logo properties have two fields when the style has light and dark [variations](../../../concepts/styles-and-languages/style-variations.md) turned on. Upload an image in each, or clear the **Alternate** field to use the same one for both. If you leave that field alone, it keeps the old image.
+4. Select the upload button at the end of the field. Its tooltip is **Upload file**. **Logo URL** and **2x logo URL** have two fields when the style has light and dark [variations](../../../concepts/styles-and-languages/style-variations.md) turned on. Upload an image in each, or clear the **Alternate** field to use the same one for both. If you leave **Alternate** as it is, it keeps the old image.
 5. Choose the image on your computer. When the upload finishes, the field shows the image's path, such as `data/assets/logo_default/logo-2026.png`.
 6. Select **Save**. The style doesn't use the image until you do.
 

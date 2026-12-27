@@ -9,11 +9,11 @@ covers:
 replaces:
   - /manual/content/attributes/reactions
   - /manual/content/reactions
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
-[Reactions](../../../concepts/content/reactions.md), such as **Like** and **Love**, let members respond to a post with one click. Each has a picture and a score, which counts toward the reaction score of the member who wrote the post. A new board has six reactions. You can add your own, and change, reorder or turn off the ones you have. You need to be an administrator with the **Manage reactions** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+[Reactions](../../../concepts/content/reactions.md), such as **Like** and **Love**, let members respond to a [post](../../../concepts/content/threads-and-posts.md) with one click. Each has a picture and a score, which counts toward the reaction score of the member who wrote the post. A new board has six reactions. You can add your own, and change, reorder or turn off the ones you have. You need to be an administrator with the **Manage reactions** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
@@ -50,7 +50,7 @@ sidebar_position: 8
 ### Change or reorder reactions
 
 - **To change a reaction,** select it in the list, edit it and select **Save**. If you change its score, XenForo recalculates every member's reaction score, including for reactions already given.
-- **To reorder reactions,** select **Sort**, drag them into order and select **Save**.
+- **To reorder reactions,** select **Sort** at the top of the page, drag them into order and select **Save**.
 
 ### Turn off or delete a reaction
 

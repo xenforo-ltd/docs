@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:sitemapLog
   - route:XF:admin:logs/sitemap
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -35,11 +35,11 @@ The log doesn't show whether a search engine has read the sitemap. For that, use
 
 ## Check that it worked
 
-On a board with the default settings, the highlighted entry is no more than a few days old, because the sitemap is rebuilt three times a week. If something looks wrong:
+On a board with the default settings, the highlighted entry is no more than a few days old, because the sitemap is rebuilt three times a week. If something looks wrong, work through these. Changing the sitemap options needs the **Manage options** admin permission, and rebuilding the sitemap also needs **Rebuild caches**.
 
 - **There are no recent entries, or you see "There are no sitemap logs to display."** Check that **Automatically build sitemap** is selected in **Setup > Options > XML sitemap generation**. If it is, [scheduled jobs may not be running](../../../troubleshooting/errors/jobs-not-running.md).
 - **The latest entry has stayed at N/A for hours.** Look for an error in the [server error log](../../system/logs-and-maintenance/review-server-error-log.md), then [rebuild the sitemap](./set-up-the-xml-sitemap.md#rebuild-the-sitemap-now). Until a build finishes, search engines get the previous sitemap.
-- **Total URLs is 1.** Only the board's home page is listed, which usually means guests can't view the board. If that isn't what you want, check the [permissions](../../../concepts/groups-and-permissions/permissions.md) of the **Unregistered / Unconfirmed** user group.
+- **Total URLs is 1.** Only the board's home page is listed, which usually means guests can't view the board. If that isn't what you want, check the [permissions](../../../concepts/groups-and-permissions/permissions.md) of the **Unregistered / Unconfirmed** [user group](../../../concepts/groups-and-permissions/user-groups.md).
 
 ## Related
 

@@ -1,11 +1,11 @@
 ---
 title: Change a member's password
-description: Set a new password for a user, or lock the account until they change or reset their password.
+description: Set a new password for a member, email them a reset link, or lock the account until they choose a new one.
 type: how-to
 covers:
   - acp-task:XF:change-a-users-password
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -13,7 +13,7 @@ You can replace a member's password, or make them choose a new one, from the adm
 
 ## Before you start
 
-- If the member's password is right but they can't pass the second login step, [turn off two-step verification](./turn-off-two-step-verification.md) instead. A new password doesn't turn it off.
+- If the member's password is right but they can't pass [two-step verification](../../../concepts/members/two-step-verification.md), the second check at login, [turn it off](./turn-off-two-step-verification.md) instead. A new password doesn't turn it off.
 - Only a super administrator can edit another super administrator, and has to enter their own password in **Your password** at the top of the form.
 
 ## Steps
@@ -55,7 +55,7 @@ The member can't use the board until they have a new password. You can't lock yo
 
 ## Check that it worked
 
-The **Search for users** page opens with **Changes saved** at the top. Select **Edit** and the member's name there to open the account again, then select the **Change log** tab. The latest entry shows a change to **Password** or **Security lock**.
+The **Search for users** page opens with **Changes saved** at the top. Below that message is a link made of **Edit**, the member's name and **again**. Select it to open the account again, then select the **Change log** tab. The latest entry shows a change to **Password** or **Security lock**.
 
 ## Undo the change
 

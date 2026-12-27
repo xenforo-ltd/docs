@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:email-users
   - acp-navigation:XF:emailUsers
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -31,7 +31,7 @@ You can send the email from XenForo, or only collect the addresses.
 
 4. In **Email format**, choose **Plain text** or **HTML**.
 
-5. Write the message in **Email body**. XenForo replaces `{name}` with the member's username, `{email}` with their address and `{id}` with their ID number. `{phrase:phrase_title}`, with the title of a [phrase](../../../concepts/styles-and-languages/phrases.md) in place of `phrase_title`, adds that text in the member's language.
+5. Write the message in **Email body**. XenForo replaces `{name}` with the member's username, `{email}` with their address and `{id}` with their ID number. You can also use `{phrase:phrase_title}`, which becomes that phrase in each recipient's language, if the phrase's title has no dot in it.
 
 6. Keep **Include default email wrapper** selected to add the header and footer that your board's other emails have.
 
@@ -62,7 +62,7 @@ The list holds personal data, so store it somewhere private and delete it when y
 
 ## Check that it worked
 
-XenForo shows "Your email was sent to", followed by the number of members who matched. It counts emails that failed too. For those, go to **Logs > Errors > Server error log** and look for entries that start "Email to". XenForo doesn't try them again.
+XenForo shows "Your email was sent to", followed by the number of members who matched. It counts emails that failed too. To find the failures, go to **Logs > Errors > Server error log** and look for entries that start "Email to". Opening that log needs the **View logs** admin permission. XenForo doesn't try them again.
 
 If you closed the page too early, [run the outstanding job](../../system/logs-and-maintenance/run-outstanding-jobs.md) to send the rest.
 

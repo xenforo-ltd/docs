@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:customBbCodes
   - route:XF:admin:bb-codes
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -49,21 +49,29 @@ These steps create a `[BOX]` tag that puts a border around text.
 
 9. To keep the tag out of [signatures](../../../using/profiles/edit-your-signature.md), clear **Allow this BB code in signatures**.
 
-10. Select **Save**.
+10. For a tag that makes a block, like this one, select **Advanced options** and set **Trim line breaks after** to `1`, so that a line break after the closing tag doesn't add an empty line.
 
-11. If you chose an icon, [add the button to the editor's toolbars](./customize-the-editor-toolbar.md). It isn't added for you.
+11. Select **Save**.
 
-For a tag that makes a block, like this one, also select **Advanced options** and set **Trim line breaks after** to `1`, so that a line break after the closing tag doesn't add an empty line.
+12. If you chose an icon, [add the button to the editor's toolbars](./customize-the-editor-toolbar.md). It isn't added for you.
+
+To change a BB code later, select it in the **Custom BB codes** list, make your changes and select **Save**.
 
 ### Import or export BB codes
 
-To export, go to **Content > BB code > Custom BB codes** and select **Export**. Select the BB codes you want, then select **Export** at the bottom of the list. Your browser downloads a file called `bb_codes.xml`. You can't export a BB code that belongs to an [add-on](../../../concepts/board/add-ons.md).
+To export:
+
+1. In the admin control panel, go to **Content > BB code > Custom BB codes**, then select **Export**.
+2. Select the BB codes you want.
+3. Select **Export** at the bottom of the list. Your browser downloads a file called `bb_codes.xml`.
+
+You can't export a BB code that belongs to an [add-on](../../../concepts/board/add-ons.md).
 
 To import a file:
 
 1. Export your own BB codes first, so you have a copy.
 
-2. On the same page, select **Import** and choose the XML file.
+2. Go to **Content > BB code > Custom BB codes**, select **Import** and choose the XML file.
 
    :::danger
    If your board has a BB code with the same tag as one in the file, the import replaces it. This can't be undone, except by importing your own copy.
@@ -81,7 +89,7 @@ On the board, write a post that contains `[BOX]Hello[/BOX]` and select **Preview
 
 Turn off the switch next to the BB code in the **Custom BB codes** list. Messages that use it show the tags as text until you turn it on again.
 
-To remove it for good, select the delete icon next to it. Export it first if you might want it back. A BB code that belongs to an add-on can only be turned off.
+To remove it for good, select the delete icon next to it, then select **Delete**. Messages that use it show the tags as text, with the text between them intact. Export it first if you might want it back. A BB code that belongs to an add-on can only be turned off.
 
 ## Related
 

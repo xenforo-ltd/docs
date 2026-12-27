@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:custom-user-fields
 replaces:
   - /manual/users/user-fields
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -27,7 +27,7 @@ A [custom user field](../../../concepts/content/custom-fields.md) asks members f
 5. In **Display location**, choose where members fill the field in:
 
    - **Personal details**: their **Account details** page.
-   - **Contact details**: the same page, under **Identities**. Members' privacy settings can hide these answers.
+   - **Contact details**: the same page, under **Identities**. Members' [privacy settings](../../../using/settings/control-your-privacy.md) can hide these answers.
    - **Preferences**: their **Preferences** page. The answer never appears on their profile or posts.
 
 6. Set **Display order**. Fields with lower numbers come first in their location.
@@ -43,12 +43,12 @@ A [custom user field](../../../concepts/content/custom-fields.md) asks members f
 
    - **Field is required**: members must answer when they register, and when they next save the page the field is on.
    - **User editable**: members can answer the field themselves. With **Editable only once**, they can't change their answer afterwards. Clear **User editable** for a field that only staff fill in. Members are then never asked for it, even if it's required.
-   - **Moderator editable**: moderators who can edit members can change the answer.
+   - **Moderator editable**: [moderators](../../../moderating/concepts/moderators.md) who can edit members can change the answer.
    - **Show during registration**: the field is on the registration form even if it isn't required.
    - **Viewable on profile pages**: the answer is on the member's profile.
    - **Viewable in message user info**: the answer is beside the member's posts. For this, also select **Custom fields** in the **Message user info elements** [style property](../../appearance/styles/customize-style-properties.md).
 
-10. Leave **Value display HTML** and **Wrapper display HTML** empty, unless you want to add HTML around the answer, for example to make it a link.
+10. Leave **Value display HTML** and **Wrapper display HTML** empty, unless you want to add HTML around the answer, for example to make it a link. In that HTML, `{$value}` stands for the member's answer.
 
 11. Select **Save**.
 

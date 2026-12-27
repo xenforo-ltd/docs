@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:manage-a-users-watched-content
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 14
 ---
 
@@ -20,7 +20,7 @@ This covers threads only. The admin control panel can't change the forums a memb
 2. At the top of the page, select **Actions**, then **Manage watched threads**. The option isn't there for a super administrator.
 
 3. Choose an **Action**:
-   - **Disable email notification** stops the emails. The member still watches the threads and still gets alerts about replies.
+   - **Disable email notification** stops the emails. The member still watches the threads and still gets [alerts](../../../using/notifications/index.md), notices on the board, about replies.
    - **Stop watching threads** stops both the emails and the alerts, by clearing the member's whole list of watched threads.
 
    :::danger

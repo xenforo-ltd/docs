@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:compare-a-template-with-its-parent
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -14,7 +14,7 @@ When you customize a [template](../../../../concepts/styles-and-languages/templa
 ## Steps
 
 1. In the admin control panel, go to **Appearance > Styles & templates > Templates**.
-2. Check the style named in the **Style:** menu above the list. To look at another style, choose it there.
+2. Check the style named in the **Style:** menu above the list. To look at another style, choose it there. For an email template, also select the **Email** tab.
 3. Select the template. Those customized in this style are shown in red. If the one you want is orange, the change was made in a parent style, so choose that style first.
 4. Select **View custom changes** at the top of the page. The button is there only when this style has its own copy.
 

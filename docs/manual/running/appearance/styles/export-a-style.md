@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:export-a-style
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 14
 ---
 
@@ -21,7 +21,7 @@ Choose a format:
 Neither format includes:
 
 - **Changes made in a parent style.** A [child style](../../../concepts/styles-and-languages/style-inheritance.md) exports only its own changes, and the file doesn't say what its parent was. Export the parent as well, or [include its changes](#include-the-parents-changes).
-- **Images uploaded in the style's settings**, such as the logo. Save these from the board and upload them again on the other one.
+- **Images uploaded in the style's settings**, such as the logo. Save these from the board and [upload them again](./upload-a-style-image.md) on the other one.
 
 ## Steps
 
@@ -39,7 +39,11 @@ An archive can hold only certain types of file, which are listed at the top of t
 
 ### Include the parent's changes
 
-On a self-hosted board, you can export a child style together with everything it inherits from its parent styles, as one style. This needs the [command line](../../../installing/command-line/use-the-command-line.md). You can't do it on XenForo Cloud.
+On a self-hosted board, you can export a child style together with everything it inherits from its parent styles, as one style. This needs the [command line](../../../installing/command-line/use-the-command-line.md).
+
+:::note[XenForo Cloud]
+On XenForo Cloud, you can't include the parent's changes, because it needs the command line.
+:::
 
 1. In the admin control panel, go to **Appearance > Styles & templates > Styles** and select the style's title. The number after the style's name in the page's address is its ID: `5` in `styles/club-colors.5/edit`.
 

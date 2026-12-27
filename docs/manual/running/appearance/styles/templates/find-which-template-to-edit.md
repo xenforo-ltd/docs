@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:find-which-template-to-edit
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -34,7 +34,7 @@ Each page on your board is built from several [templates](../../../../concepts/s
    - `post_macros` is the template's name. This is what you look for in the admin control panel.
    - `post`, after the two colons, is the macro: a named block inside that template. Many names don't have this part.
 
-5. [Edit the template](./edit-a-template.md) with that name, in the [style](../../../../concepts/styles-and-languages/styles.md) you're viewing the board in.
+5. [Edit the template](./edit-a-template.md) with that name, in the [style](../../../../concepts/styles-and-languages/styles.md) you're viewing the board in. If your board has more than one style, its name is at the bottom of every page.
 
 ### If the template doesn't contain the part you want
 
@@ -51,9 +51,8 @@ An add-on can also add to a page through a [template modification](../../../../c
 You need the **Manage options** admin permission.
 
 1. In the admin control panel, go to **Setup > Options > Appearance**.
-2. This is an advanced option. If you can't see it, [show advanced options](../../../system/admin-control-panel/show-advanced-options.md).
-3. Select **Embed template names in HTML**, then select **Save**.
-4. Reload the page on the board and inspect it again.
+2. Select **Embed template names in HTML**, then select **Save**. This is an advanced option: if you can't see it, [show advanced options](../../../system/admin-control-panel/show-advanced-options.md) first.
+3. Reload the page on the board and inspect it again.
 
 ## Check that it worked
 

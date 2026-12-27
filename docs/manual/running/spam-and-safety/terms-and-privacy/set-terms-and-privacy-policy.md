@@ -8,7 +8,7 @@ replaces:
   - /manual/configuration/terms
   - /manual/terms-rules
   - /manual/terms-rules/terms
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -57,7 +57,7 @@ Members aren't told about the change. To make them agree to the new version, see
 
 ## Undo the change
 
-- **Wording**: paste your saved text back in. To return to the text supplied with XenForo, [revert the phrase](../../appearance/languages/customize-a-phrase.md) `terms_rules_text` or `privacy_policy_text`.
+- **Wording**: paste your saved text back in. To return to the text supplied with XenForo, [revert](../../appearance/languages/customize-a-phrase.md) the [phrase](../../../concepts/styles-and-languages/phrases.md) `terms_rules_text` or `privacy_policy_text`.
 - **Your own page**: select the option that starts **Default URL:**, then select **Save**.
 
 ## Related

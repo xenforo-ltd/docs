@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:spamTriggerLog
   - route:XF:admin:logs/spam-trigger
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -16,7 +16,7 @@ The spam trigger log lists the registrations and messages that XenForo's [spam c
 ## Steps
 
 1. In the admin control panel, go to **Logs > Spam > Spam trigger log**. The newest entries come first, and XenForo keeps them for 30 days.
-2. Find the entry by username and date. Guests are shown as **Unknown account**. The line below says:
+2. Find the entry by username and date. Guests are shown as **Unknown account**. The line under the name says:
    - **Moderated**: held for someone to approve in the [approval queue](../../../moderating/approvals/approval-queue.md).
    - **Rejected**: refused.
 3. Select the entry to open it. **Request state** shows what the person sent, including the text of a refused message. It can contain personal information such as an email address, so don't post it in public.
@@ -28,7 +28,7 @@ The reason is next to the username. An entry can have more than one.
 | Reason | What it means |
 | --- | --- |
 | "StopForumSpam matched" | The username, email address or IP address is in the Stop Forum Spam database. The numbers are how often each was reported. |
-| "DNSBL matched" | The IP address is on a list of addresses used by spammers, such as Project Honey Pot. |
+| "DNSBL matched" | The IP address is on a DNS block list (DNSBL), a list of addresses used by spammers, such as Project Honey Pot. |
 | "Shared IP with banned users" | A banned member, named in the entry, recently used the same IP address. |
 | "Shared IP with rejected users" | The same, for a member whose registration was rejected. |
 | "Pre-registration action content matched" | The person wrote a post [before registering](../../../using/account/post-before-registering.md), and it looked like spam. |
@@ -45,7 +45,7 @@ If you found the reason, you know which check to change in [Set up spam checks](
 - **Refused registration**: [accept the rejected member](./view-the-rejected-user-log.md).
 - **Refused message**: ask them to post it again after you've changed the check. XenForo didn't save it on the board.
 
-If there's no entry, a spam check didn't stop them. Failed CAPTCHAs and forms sent before the registration timer ended aren't logged here.
+If it happened in the last 30 days and there's no entry, a spam check didn't stop them. Failed CAPTCHAs and forms sent before the registration timer ended aren't logged here.
 
 ## Related
 

@@ -1,15 +1,15 @@
 ---
 title: Set the default language
-description: Choose the language guests and members who haven't picked one see.
+description: Choose the language that guests see and that new members get until they pick another.
 type: how-to
 covers:
   - acp-task:XF:set-the-default-language
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
-The default [language](../../../concepts/styles-and-languages/languages.md) is the one guests see until they choose another. XenForo doesn't detect a visitor's language from their browser, so set the default to the language most of your visitors read. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+The default [language](../../../concepts/styles-and-languages/languages.md) is the one that guests (visitors who aren't logged in) see until they choose another. XenForo doesn't detect a visitor's language from their browser, so set the default to the language most of your visitors read. You need to be an administrator with the **Manage languages and phrases** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
@@ -23,9 +23,9 @@ The default [language](../../../concepts/styles-and-languages/languages.md) is t
 
 The same setting is the **Default language** option under **Setup > Options > Appearance**.
 
-## Existing members
+### Existing members
 
-Changing the default doesn't change the language of members who have already registered. Each account keeps the language the board was in when the member registered, or the one they've chosen since. New members get the default unless they chose another language before registering.
+Changing the default doesn't change the language of members who have already registered. Each account keeps the language they were using when they registered, or the one they've chosen since. New members get the default unless they chose another language before registering.
 
 To move existing members to the new default, you can:
 

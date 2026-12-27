@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:search-phrases
   - acp-navigation:XF:searchPhrases
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 
@@ -37,8 +37,8 @@ When you want to reword something on your board, you usually know the text but n
 
 The results list the titles of the matching phrases, not their text. Select one to see its text and [change it](./customize-a-phrase.md). Phrases changed in this language are marked in red, and those changed in a parent language in orange.
 
-- **Too many results?** Select **Refine and translate** above the list to add to the search. The list shows at most 1,000 phrases.
-- **"No results found."?** Search for fewer words. Part of the text may come from a different phrase, or have HTML in the middle of it. It may also be something you entered elsewhere, such as a [forum](../../../concepts/forums/index.md) title or a notice, which isn't a phrase.
+- **Too many results?** Select **Refine and translate** above the list to narrow the search. The list shows at most 1,000 phrases.
+- **"No results found."?** Search for fewer words. Part of the text may come from a different phrase, or have HTML in the middle of it. It may also be something you entered elsewhere, such as a [forum](../../../concepts/forums/index.md) title or a [notice](../../communication-and-seo/communication/create-a-notice.md), which isn't a phrase.
 
 ## Related
 

@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:set-a-forums-default-sort-order
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 11
 ---
 
@@ -33,7 +33,7 @@ Each [forum](../../../concepts/forums/index.md) lists its [threads](../../../con
 
 6. Select **Save**.
 
-Sticky threads stay at the top, whatever the order, and the date limit doesn't hide them. The settings apply only to this forum, not to the forums inside it.
+[Sticky threads](../../../moderating/threads/stick-a-thread.md), which are kept at the top of the forum, stay there whatever the order, and the date limit doesn't hide them. The settings apply only to this forum, not to the forums inside it.
 
 ## Check that it worked
 
@@ -41,7 +41,7 @@ Open the forum on the board and check the order of the threads. If you set a dat
 
 ## Undo the change
 
-Set **Default sort order** back to **Last message** and **Descending**, and **Thread list date limit** back to **None**.
+Follow the same steps and choose the old values. XenForo's defaults are **Last message** and **Descending** for **Default sort order**, and **None** for **Thread list date limit**.
 
 ## Related
 

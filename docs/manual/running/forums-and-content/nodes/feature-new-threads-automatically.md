@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:automatically-feature-threads
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 13
 ---
 
@@ -31,8 +31,6 @@ The setting affects threads in these ways:
 
 Start a thread in the forum, then go to **What's new > Featured content** on the board. The thread is at the top of the page. In the forum's thread list, it has a **Featured** icon.
 
-To show featured content in other places too, [set up a widget](../../appearance/navigation-and-widgets/set-up-a-widget.md) with the **Featured content** definition.
-
 ## Undo the change
 
 Clear **Automatically feature threads** and select **Save**. Threads that are already featured stay in featured content until a moderator [removes them](../../../moderating/threads/feature-a-thread.md).
@@ -40,4 +38,5 @@ Clear **Automatically feature threads** and select **Save**. Threads that are al
 ## Related
 
 - [Browse featured content](../../../using/finding-content/featured-content.md): what members see
+- [Set up a widget](../../appearance/navigation-and-widgets/set-up-a-widget.md): show featured content in other places too, with the **Featured content** definition
 - [Article forums](../../../concepts/forums/article-forums.md): a forum type that suits news and blogs

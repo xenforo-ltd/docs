@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:templates
   - route:XF:admin:templates
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -32,18 +32,18 @@ The first time you save, the style gets its own copy of the template, even if yo
 
 ### If XenForo doesn't save the template
 
-XenForo checks the template syntax first, and shows an error if it finds a mistake, such as "Line 12: Syntax error" and the template's name. Correct that line, or the one before it, and save again. If the message includes "Template modifications:", your code is valid on its own but not once a [template modification](../../../../concepts/styles-and-languages/template-modifications.md) has been applied to it. Undo your change to the part that the modification alters.
+XenForo checks the template syntax first, and shows an error if it finds a mistake, such as "Line 12: Syntax error" and the template's name. Correct that line, or the one before it, and save again. If the message includes "Template modifications:", your code is valid on its own but not once a [template modification](../../../../concepts/styles-and-languages/template-modifications.md) has been applied to it. Undo your change to the part that the modification alters. [Check a template modification](./check-a-template-modification.md) shows how to see the text a modification looks for.
 
 XenForo doesn't check your HTML. A missing closing tag, such as `</div>`, saves without an error but can break the page's layout.
 
 ## Check that it worked
 
-- For a public template, [switch to the style](../../../../using/settings/choose-a-style.md) on the board and open a page that uses the template.
+- For a public template, [switch to the style](../../../../using/settings/choose-a-style.md) on the board and open a page that uses the template. The current style's name, at the bottom of every page, opens the list of styles.
 - For an email template, check that you edited the style chosen in the **Default email style** [option](../../../../reference/options/appearance.md), then do something that sends the email.
 
 In the list of templates, one you've customized in this style is shown in red. To see exactly what you changed, [compare it with its parent](./compare-a-template-with-its-parent.md).
 
-If an add-on's feature disappears from the page, your change may have removed the text that its template modification looks for. The editor doesn't show modifications, so put the original code back there and check again. See [Check a template modification](./check-a-template-modification.md).
+If an add-on's feature disappears from the page, your change may have removed the text that its template modification looks for. The editor doesn't show modifications, so [compare your template with its parent](./compare-a-template-with-its-parent.md), put the original code back and check again. See [Check a template modification](./check-a-template-modification.md).
 
 ## Undo the change
 

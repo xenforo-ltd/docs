@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:search-templates
   - acp-navigation:XF:searchTemplates
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 

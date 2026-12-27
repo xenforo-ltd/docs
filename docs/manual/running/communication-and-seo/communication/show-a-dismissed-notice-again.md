@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:reset-a-dismissed-notice
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 

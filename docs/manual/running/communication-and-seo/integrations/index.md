@@ -8,11 +8,11 @@ covers:
   - concept:XF:webhooks
 replaces:
   - /manual/reference/rest-api
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
-These pages are for administrators who want other software to work with their [board](../../../concepts/board/index.md): a website that shows your latest [threads](../../../concepts/content/threads-and-posts.md), an app that members log in to, or a chat service that hears about each new report. XenForo has three ways to connect them, all built in. You set them up in the [admin control panel](../../system/admin-control-panel/index.md), but the other software has to support them too, so check what it asks you for.
+These pages are for administrators who want other software to work with their [board](../../../concepts/board/index.md): a website that shows your latest [threads](../../../concepts/content/threads-and-posts.md), an app that members log in to, or a chat service that hears about each new [report](../../../moderating/reports/index.md). XenForo has three ways to connect them, all built in. You set them up in the [admin control panel](../../system/admin-control-panel/index.md), but the other software has to support them too, so check what it asks you for.
 
 ## Which one you need
 
@@ -28,13 +28,13 @@ If no ready-made software does what you want, a developer can build it. Send the
 
 ## The REST API and API keys
 
-An API (application programming interface) is a way for one program to use another. XenForo's REST API lets other software do much of what people do on the board: read threads, post replies, look up members and more. It's on by default, at your board's address followed by `/api/`, but almost every request needs an API key or a member's permission through OAuth2.
+An API (application programming interface) is a way for one program to use another. XenForo's REST API lets other software do much of what people do on the board: read threads, post replies, look up members and more. It's on by default, at your board's address followed by `/api/` (`/index.php?api/` on a board without [friendly URLs](../../../installing/server/set-up-friendly-urls.md)), but almost every request needs an API key or a member's permission through OAuth2.
 
 An API key is a long random code that works like a password for software. Its type decides who the software acts as:
 
 - A **guest key** acts as a visitor who isn't logged in.
 - A **user key** acts as one member you choose. It can see and do only what that member's [permissions](../../../concepts/groups-and-permissions/permissions.md) allow.
-- A **super user key** can act as any member, and can ignore permissions. Anyone who has it can read private forums and post under anyone's name, as far as its scopes allow.
+- A **super user key** can act as any member, and can ignore permissions. Anyone who has it can read private [forums](../../../concepts/forums/index.md) and post under anyone's name, as far as its scopes allow.
 
 Scopes limit every key further. Each scope opens one part of the API, and its name says which: `thread:read` allows reading threads and posts, and `thread:write` allows creating and changing them. A user key needs both the scope and the member's permission. For example, a key with `thread:write` still can't post in a forum where its member can't.
 
@@ -56,11 +56,11 @@ A webhook works the other way round: your board contacts the other service. You 
 
 Webhooks go out as [background jobs](../../../concepts/system/background-jobs.md), so they normally arrive soon after the event, not at the same instant. If the service doesn't answer or answers with an error, XenForo tries again after 5, 10 and then 20 minutes, and gives up after that.
 
-**What they contain.** A webhook ignores permissions, so it includes content from private forums. Threads, posts and members are sent with the member's email address, custom fields and account preferences. Send webhooks only to a service you trust with that information.
+**What they contain.** A webhook ignores permissions, so it includes content from private forums. Threads, posts and members are sent with the member's email address, [custom fields](../../../concepts/content/custom-fields.md) and account preferences. Send webhooks only to a service you trust with that information.
 
 **How the service knows it's your board.** Anyone who finds the service's address could send it a fake message. To prevent that, give the webhook a secret. XenForo sends the secret with every message, in a header called `XF-Webhook-Secret`, and the service should ignore any message without the right one. Developers can find the details in [Receive webhooks](../../../../devs/rest-api/receive-webhooks.md).
 
-## Keep the connections safe
+## Connection safety
 
 - Create a separate key, client or webhook for each piece of software, so you can turn one off without breaking the others.
 - Allow only the scopes and events it needs.

@@ -9,7 +9,7 @@ covers:
 replaces:
   - /manual/users/gamification/user-title-ladder
   - /manual/users/user-title-ladder
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -17,8 +17,8 @@ The user title ladder is the list of titles, such as "New member" and "Active me
 
 ## Before you start
 
-- You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md). To change what the ladder counts, you also need **Manage options**.
 - Make a note of the titles and values you have now. XenForo doesn't keep a copy of the old ladder.
+- You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md). To change what the ladder counts, you also need **Manage options**.
 
 ## Steps
 
@@ -48,4 +48,4 @@ Enter the old titles and values again from your note, then select **Update user 
 - [Create a trophy](./create-a-trophy.md): give members more ways to earn points
 - [Style a user group's names and banners](../groups-and-permissions/style-a-user-group.md): give everyone in a user group the same title
 - [Edit a member](../users/edit-a-member.md): give one member a custom title
-- [User options](../../../reference/options/user.md)
+- [User options](../../../reference/options/user.md): the **User title ladder field** option

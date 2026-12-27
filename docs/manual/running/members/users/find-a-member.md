@@ -1,6 +1,6 @@
 ---
 title: Find a member
-description: Find a user by name, email or IP address with the quick search, Search for users, or the filtered user list.
+description: Find a member by username, email or IP address with the home page search box, the full search, or the list of every account.
 type: how-to
 covers:
   - acp-task:XF:find-a-user
@@ -8,7 +8,7 @@ covers:
   - acp-navigation:XF:searchForUsers
   - route:XF:admin:users
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -16,7 +16,7 @@ Before you can change a member's account, you have to find it in the admin contr
 
 ## Steps
 
-Use the quick search when you know who you want, and the full search when you know only something about them.
+Use the search box on the admin control panel's home page when you know who you want, and the full search when you know only something about them.
 
 ### Look up one member
 
@@ -40,7 +40,7 @@ A number from 0 to 255 is taken as the start of an IP address. To find a member 
    - Account status, such as [user state](../../../concepts/members/user-states.md), [security lock](../../../concepts/members/security-locks.md) or **Banned state**. Everything is selected to begin with, so clear what you don't want. To list only banned members, clear **Not banned**.
    - [Connected accounts](../../../concepts/members/connected-accounts.md) and your own [custom user fields](../profiles-and-trophies/add-a-custom-user-field.md).
 3. Under **Sort**, choose the order.
-4. Select **Search**.
+4. Select **Search**. If only one account matches, it opens.
 
 ### Browse every member
 

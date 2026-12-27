@@ -5,21 +5,21 @@ type: explanation
 covers: []
 replaces:
   - /manual/forums/threads
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
-A [thread](../../../concepts/content/threads-and-posts.md) is a conversation in a forum: a title, a first post and the replies. As an administrator, you can add more structure to threads than that, so members can describe what they're posting and readers can find it. The pages here cover each of the tools for it, and how to change threads that already exist. Members can post without any of them, so set up only what your board needs.
+A [thread](../../../concepts/content/threads-and-posts.md) is a conversation in a [forum](../../../concepts/forums/index.md): a title, a first post and the replies. As an administrator, you can add more structure to threads than that, so members can describe what they're posting and readers can find it. The pages here cover each of the tools for it, and how to change threads that already exist. A board works without any of them, so set up only what it needs.
 
 ## Label threads with prefixes
 
-A [prefix](../../../concepts/content/thread-prefixes.md) is a short label before a thread's title, such as "Sold". Members choose it from a list you make, and can show only the threads that have it.
+A [prefix](../../../concepts/content/thread-prefixes.md) is a short label before a thread's title, such as "Sold". Members choose it from a list you make, and can show only the threads that have it. If readers need to list threads by a value, such as "For sale" or "Wanted", use a prefix, not a custom field.
 
 - [Create a thread prefix](./create-a-thread-prefix.md): start here
-- [Add prefixes to several forums](./make-prefixes-available-in-forums.md)
+- [Set forums for several prefixes](./make-prefixes-available-in-forums.md)
 - [Require a prefix in a forum](./require-a-prefix.md)
 
-## Ask for more information in a thread
+## Guide members as they start a thread
 
 - [Add a custom thread field](./add-a-custom-thread-field.md): ask for a detail such as a price or a version number when a member starts a thread. [Custom fields](../../../concepts/content/custom-fields.md) explains the kinds of field you can add.
 - [Create a thread prompt](./create-a-thread-prompt.md): change the "Thread title" text that members see in the empty title box, for example to a question that suggests what to write.

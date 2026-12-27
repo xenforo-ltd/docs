@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:spamCleanerLog
   - route:XF:admin:logs/spam-cleaner
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 

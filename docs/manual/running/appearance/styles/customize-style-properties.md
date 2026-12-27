@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:styleProperties
   - route:XF:admin:style-properties
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -36,8 +36,9 @@ The [logo](./change-the-logo.md) and [colors](./change-the-colors.md) are style 
 4. Change the value. What you enter depends on the property:
 
    - **A size** needs a unit, such as `15px`. If you enter a whole number on its own, XenForo adds `px`.
+   - **Two fields side by side**, labeled **Default** and **Alternate**, hold the values for the style's light and dark [variations](../../../concepts/styles-and-languages/style-variations.md). Colors, the logo and **Style type** can have them. Changing one doesn't change the other, so check both.
    - **A value that starts with `@xf-`** is the name of another property, and means "the same as that one". If you replace it with a value of your own, it stops following the other property.
-   - **A section with its own heading**, such as **Header/logo row**, holds several settings for one part of the page: text, background, border, padding. Select the heading to open it. Fill in only the fields you need. The **Extra** field takes your own CSS for that part.
+   - **A section with its own heading**, such as **Header/logo row**, holds several settings for one part of the page, such as text, background, border or padding. Select the heading to open it. Fill in only the fields you need. The **Extra** field takes your own CSS for that part.
 
 5. Select **Save**. This saves every property in the group.
 

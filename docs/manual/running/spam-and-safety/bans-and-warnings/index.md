@@ -9,11 +9,11 @@ replaces:
   - /manual/users/discipline
   - /manual/users/discipline/discouragement
   - /manual/users/discouragement
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
-When a member breaks the rules of your [board](../../../concepts/board/index.md), or a visitor causes trouble, XenForo gives you three responses. A warning tells a member what they did wrong and can add up to a penalty. Discouragement makes the board slow and unreliable for someone, without telling them why. A ban shuts them out. These guides are for administrators, who set all three up in the [admin control panel](../../system/admin-control-panel/index.md) under **Users > User discipline**. Moderators can warn and ban members from the board itself, if they have permission.
+When a member breaks the rules of your [board](../../../concepts/board/index.md), or a visitor causes trouble, XenForo gives you three responses. A warning records that a member broke a rule, and warnings can add up to a penalty. Discouragement makes the board slow and unreliable for someone, without telling them why. A ban shuts them out. These guides are for administrators, who set all three up in the [admin control panel](../../system/admin-control-panel/index.md) under **Users > User discipline**. Moderators can warn and ban members from the board itself, if they have [permission](../../../concepts/groups-and-permissions/permissions.md).
 
 ## How bans work
 
@@ -21,7 +21,7 @@ You can ban a member, an email address or an IP address (the number that identif
 
 | Ban | What it stops | What it doesn't stop |
 | --- | --- | --- |
-| Member | Using the board with that account | Reading the board as a guest, or registering another account |
+| Member | Using the board with that account | Reading the board as a guest (a visitor who isn't logged in), or registering another account |
 | Email address | Registering with a matching address, or changing to one | Members who already use a matching address |
 | IP address | Opening the board from that address, for members and guests alike | The same person using another connection |
 
@@ -29,7 +29,7 @@ A banned member who is logged in sees "You have been banned." in place of almost
 
 A ban doesn't remove anything the member has posted. It takes them out of the member lists, and they stop getting alerts. If the ban is permanent, only staff with the **Bypass user privacy** permission can open their profile. A ban isn't the same as a disabled account: see [User states](../../../concepts/members/user-states.md).
 
-By default, XenForo also holds a new registration for approval if a banned member used the same IP address in the last 7 days. The setting is with the [spam management options](../../../reference/options/spam-management.md).
+By default, XenForo also holds a new registration for [approval](../../../moderating/approvals/approve-new-members.md) if a banned member used the same IP address in the last 7 days. The setting is with the [spam management options](../../../reference/options/spam-management.md).
 
 ## How discouragement works
 

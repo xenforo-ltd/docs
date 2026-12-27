@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:cookieConsentLog
   - route:XF:admin:logs/cookie-consent
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -36,7 +36,7 @@ A visitor who changes their mind gets another entry, so the newest one for a per
 
 ## Change how long entries are kept
 
-XenForo deletes entries after 90 days. To change that, go to **Setup > Options > Logging options** and set **Cookie consent log length** to a number of days, or to 0 to keep them for good. This needs the **Manage options** permission.
+XenForo deletes entries after 90 days. To change that, go to **Setup > Options > Logging options** and set **Cookie consent log length** to a number of days, or to 0 to keep them for good. If you shorten the length, the next daily clean-up permanently deletes entries older than that. This needs the **Manage options** permission.
 
 ## Related
 

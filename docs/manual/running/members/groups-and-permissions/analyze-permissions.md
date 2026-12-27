@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:analyzePermissions
   - route:XF:admin:permissions
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
@@ -22,7 +22,7 @@ When a member can or can't do something you didn't expect, the permission analyz
    - A tab for an add-on's own categories, if you have an add-on that adds one.
 3. Enter the member's **Username**. On the **Node permissions** tab, also choose the forum in **Content**. Choose the forum itself, not its category: a category's results show only whether the member can see it.
 4. Select **Analyze**. The results appear above the form, grouped under the same headings as the permission forms.
-5. Find the permission. The final result is next to its name: **Yes** or **No**, or a number for a limit.
+5. Find the permission. The final result is next to its name: **Yes** or **No**, or a number or **Unlimited** for a limit.
 6. Select **(Details)** next to the result to see where it came from.
 
 ## Read the details

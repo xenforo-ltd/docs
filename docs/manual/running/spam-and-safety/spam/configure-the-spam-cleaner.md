@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:configure-the-spam-cleaner
 replaces:
   - /manual/configuration/spam/spam-cleaner
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -31,7 +31,11 @@ The spam cleaner is the tool moderators use to ban a spammer and remove everythi
 
    `0` means no limit. If all three are `0`, the cleaner can be used on any member except administrators and moderators.
 
-3. Under **Spam cleaner default options**, choose which actions are already selected when a moderator opens the cleaner. All of them are by default. The moderator can change them each time, except when choosing **Spam clean** in the [approval queue](../../../moderating/approvals/approval-queue.md), which uses your defaults without asking.
+3. Under **Spam cleaner default options**, choose which actions are already selected when a moderator opens the cleaner: **Move / delete spammer's threads**, **Delete spammer's messages**, **Delete direct messages by spammer**, **Ban spammer** and **Check spammer's IPs**. All of them are by default. The moderator can change them each time, except when choosing **Spam clean** in the [approval queue](../../../moderating/approvals/approval-queue.md), which uses your defaults without asking, apart from the IP check.
+
+   :::warning
+   **Delete direct messages by spammer** always deletes permanently. It removes every [direct message](../../../using/direct-messages/index.md) the spammer started, with all its replies, for everyone in it. If you want to keep them as evidence, clear it here.
+   :::
 
 4. Under **Spam cleaner thread action**, choose what happens to [threads](../../../concepts/content/threads-and-posts.md) the spammer started:
    - **Permanently delete** can't be undone.
@@ -42,15 +46,11 @@ The spam cleaner is the tool moderators use to ban a spammer and remove everythi
 
 6. Select **Save**.
 
-:::warning
-**Delete direct messages by spammer** always deletes permanently. It removes every [direct message](../../../using/direct-messages/index.md) the spammer started, with all its replies, for everyone in it. If you want to keep them as evidence, clear it in the default options.
-:::
-
-If you chose **Move to forum** and later delete that forum, the cleaner can't act on threads until you select another one. Moderators who try see a message that starts "The spam cleaner cannot be run at the moment."
+If you chose **Move to forum** and later delete that forum, the cleaner fails whenever the threads action is selected, without banning or removing posts, until you select another forum. Moderators who try see a message that starts "The spam cleaner cannot be run at the moment."
 
 ## Check that it worked
 
-On the board, find a post by a member who is within the limits and select **Spam** below it. The form shows your default actions. Close it without selecting **Clean**. A member over a limit has no **Spam** link.
+On the board, with the **Use the spam cleaner** permission, find a post by a member who is within the limits and select **Spam** below it. The form shows your default actions. Close it without selecting **Clean**. A member over a limit has no **Spam** link.
 
 ## Undo the change
 

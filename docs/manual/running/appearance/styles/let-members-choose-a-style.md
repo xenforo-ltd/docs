@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:let-members-choose-a-style
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 12
 ---
 
@@ -20,15 +20,15 @@ You don't need a second style to offer light and dark mode. See [Turn on light a
 
 On a narrow screen, the list doesn't show the switch. Select the style's title instead, select or clear **Allow user selection**, then select **Save**.
 
-You can't turn it off for the default style. To stop offering that one, [make another style the default](./set-the-default-style.md) first. To offer no choice at all, turn it off for every style except the default.
+You can't turn it off for the default style, the one that everyone who hasn't chosen sees. To stop offering that one, [make another style the default](./set-the-default-style.md) first. To offer no choice at all, turn it off for every style except the default.
 
-## What members see
+### What members see
 
 With at least two styles to choose from, the name of the current style appears at the bottom of every page. Selecting it opens the list. Members can also choose in their account preferences. See [Choose a style](../../../using/settings/choose-a-style.md).
 
 When you turn a style off:
 
-- Anyone using it sees the default style from the next page they open. XenForo doesn't tell them why. If you turn it on again, they go back to it, unless they've chosen another style or saved their preferences since.
+- Anyone using it sees the default style from the next page they open. XenForo doesn't tell them why. If you turn it on again, they go back to it, unless they've since chosen another style, or saved their preferences while other styles were still offered.
 - Administrators can still choose it. An asterisk after its name shows that other people can't.
 - A forum, category or page that's [set to use the style](../../forums-and-content/nodes/use-a-different-style-in-a-node.md) still shows it to everyone.
 

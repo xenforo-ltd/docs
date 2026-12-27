@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:revert-a-styles-customizations
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 17
 ---
 
@@ -27,17 +27,15 @@ For a single change, see [Revert a template](./templates/revert-a-template.md) o
 
 3. Select the checkbox next to each template and style property to revert. The checkbox in a section's heading selects the whole section, and **Select all** at the bottom selects everything.
 
-   These two also select items that the filter box has hidden. Clear the filter and check the list before you go on.
+   Both of these also select items that the filter box has hidden. Clear the filter and check the list before you go on.
 
 4. Select **Revert**. XenForo shows how many templates and style properties it will revert, and asks you to confirm.
 
    :::danger
-   Reverting permanently deletes this style's version of everything you selected. A template or style property that exists only in this style is deleted completely.
+   Reverting permanently deletes this style's version of everything you selected. A template or style property that exists only in this style is deleted completely. Child styles that inherited these changes lose them too.
    :::
 
 5. Check the numbers, then select **Revert**.
-
-Child styles that inherited the changes lose them too.
 
 ## Check that it worked
 
@@ -45,7 +43,7 @@ Open **Customized components** for the style again. What you reverted is no long
 
 ## Undo the change
 
-[Import the archive](./import-a-style.md) you exported, and choose **Overwrite style** with the same style. This puts back all of the style as it was when you exported it, so any changes you've made since then are lost.
+[Import the archive](./import-a-style.md) you exported, and choose **Overwrite style** with the same style. This puts all of the style's templates and style properties back as they were when you exported it, so any changes you've made since then are lost.
 
 ## Related
 

@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:disable-a-users-two-step-verification
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 

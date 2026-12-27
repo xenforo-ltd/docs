@@ -6,16 +6,16 @@ covers:
   - acp-task:XF:set-up-github-connected-account
 replaces:
   - /manual/configuration/connected-accounts/github
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
-Let people register and log in to your board with their GitHub account, so they don't need a separate password for it. XenForo calls this a [connected account](../../../concepts/members/connected-accounts.md). You register your board with GitHub, then enter the details GitHub gives you in the admin control panel. You need the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+Let people register and log in to your board with their GitHub account, so they don't need a separate password for it. XenForo calls this a [connected account](../../../concepts/members/connected-accounts.md). You register your board with GitHub, then enter the details GitHub gives you in the admin control panel. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
 - Have a GitHub account to own the registration.
-- Work out your redirect URL, the address GitHub sends people back to after they log in. It's your board's address followed by `/connected_account.php`, such as `https://example.com/community/connected_account.php`. Start it with the **Board URL** from **Setup > Options > Basic options**, exactly as it's written there. On XenForo Cloud, use the address shown in the customer area on xenforo.com.
+- Work out your redirect URL, the address GitHub sends people back to after they log in. It's your board's address followed by `/connected_account.php`, such as `https://example.com/community/connected_account.php`. Start it with the **Board URL** from **Setup > Options > Basic options**, exactly as it's written there. On XenForo Cloud, there's no **Board URL** field: start it with your board's address as the customer area on xenforo.com shows it.
 
 ## Steps
 
@@ -29,15 +29,11 @@ XenForo takes an email address from the person's public GitHub profile. If they 
 
 ## Check that it worked
 
-1. In the **Connected accounts** list, select **Test provider** beside **GitHub**, then select **Test**.
-2. If GitHub asks, log in and agree to share your details. You return to the admin control panel and see "Test passed!", with your GitHub name and picture.
-3. Log out of the board and open the login page. **GitHub** is one of the buttons beside **Log in using**.
-
-If the test fails, compare the redirect URL shown in the **Test provider** window with the one you gave GitHub. They must match exactly. Then check the client ID and secret for missing characters or extra spaces. **Name** reads "N/A" if your GitHub profile has no name, which is not a fault.
+[Test the provider](./configure-a-connected-account-provider.md), which also covers what to compare if the test fails. If GitHub asks, log in and agree to share your details. You should see "Test passed!", with your GitHub name and picture. **Name** reads "N/A" if your GitHub profile has no name, which is not a fault.
 
 ## Undo the change
 
-Go to **Setup > Service providers > Connected accounts**, select **GitHub**, then select **Deactivate** and confirm. The GitHub button disappears, and XenForo deletes the client ID and secret you entered.
+[Deactivate the provider](./configure-a-connected-account-provider.md). The GitHub button disappears, and XenForo deletes the client ID and secret you entered.
 
 Members who registered with GitHub and never set a password must [reset their password](../../../using/account/reset-your-password.md) before they can log in, so tell them before you deactivate it.
 

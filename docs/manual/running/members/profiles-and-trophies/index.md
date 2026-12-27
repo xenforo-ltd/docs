@@ -5,11 +5,11 @@ type: explanation
 covers: []
 replaces:
   - /manual/users/gamification
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
-Every member (a person with an account) has a profile, and XenForo shows a title under their name and awards them trophies as they take part. The pages here are for administrators who want to change what members say about themselves, how the board rewards them, and which members it puts on show. You do all of it under **Users** in the admin control panel.
+Every member (a person with an account) has a profile, and XenForo shows a [title](../../../concepts/members/user-titles.md) under their name and awards them [trophies](../../../concepts/members/trophies.md) as they take part. The pages here are for administrators who want to change what members say about themselves, how the board rewards them, and which members it puts on show. You do all of it under **Users** in the admin control panel.
 
 ## Collect more details about members
 
@@ -17,7 +17,7 @@ Every member (a person with an account) has a profile, and XenForo shows a title
 
 ## Reward members for taking part
 
-Trophies and titles are linked. On a new board, each trophy is worth points, and points decide which title a member has.
+Trophies and titles are linked. Each trophy is worth points, and on a new board points decide which title a member has.
 
 - [Create a trophy](./create-a-trophy.md): an award members get automatically when they meet your conditions
 - [Edit the user title ladder](./edit-the-user-title-ladder.md): the titles shown under members' names, such as "New member" and "Active member"

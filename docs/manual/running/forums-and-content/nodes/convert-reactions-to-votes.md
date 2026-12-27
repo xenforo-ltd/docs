@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:convert-suggestion-reactions-to-votes
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 14
 ---
 
@@ -30,7 +30,7 @@ The reactions stay on the posts. A member who has already voted on a suggestion 
 
 1. In the admin control panel, go to **Forums > Nodes**, then select the suggestion forum.
 
-2. Check **Allow suggestions to be downvoted**. If you change it, select **Save**, then open the forum again.
+2. Decide whether suggestions can be voted down, and select or clear **Allow suggestions to be downvoted** to match. If you change it, select **Save**, then open the forum again.
 
 3. Select **Convert reactions to votes**, below the forum's other suggestion settings.
 

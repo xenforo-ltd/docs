@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:make-a-forum-private
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -36,7 +36,7 @@ To hide a forum only from guests (visitors who aren't logged in), let in the **R
 - Log in to the board as a member you let in. The forum is in the forum list.
 - Log out, or open the board in a private browser window. The forum isn't in the list, and opening its address shows the login page.
 
-To check any member without logging in as them, [analyze their permissions](./analyze-permissions.md) in this forum and look at **View node**.
+To check any member without logging in as them, [analyze their permissions](./analyze-permissions.md) in this forum and look at **View node**. This needs the **Manage users and moderators** admin permission.
 
 ## Undo the change
 

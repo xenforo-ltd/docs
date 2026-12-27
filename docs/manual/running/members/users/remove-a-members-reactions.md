@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:remove-a-users-reactions
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 16
 ---
 
@@ -24,12 +24,14 @@ sidebar_position: 16
 3. In **Remove reactions within last**, enter a number and choose **Hours**, **Days**, **Weeks** or **Months**, counted back from now. To remove every reaction the member ever gave, enter a number of months that goes back to before they joined.
 
    :::danger
-   The next step permanently removes the reactions from all types of content, and takes the points they gave away from the authors. This can't be undone.
+   The next step permanently removes the reactions from all types of content, and takes their points back out of the authors' reaction scores. This can't be undone.
    :::
 
 4. Select **Delete**. XenForo shows "Removing reactions" and a count while it works. Keep the page open until it returns to the member's edit page.
 
 Reactions the member received from other people aren't affected.
+
+To stop the member doing it again, turn off their permission to react. See [Set permissions for one member](../groups-and-permissions/set-permissions-for-one-member.md).
 
 ## Check that it worked
 
@@ -38,8 +40,6 @@ Open a post the member reacted to during the period. Their name is no longer amo
 ## Undo the change
 
 You can't bring the reactions back from within XenForo. The only copy is in a backup of the whole board.
-
-To stop the member doing it again, turn off their permission to react. See [Set permissions for one member](../groups-and-permissions/set-permissions-for-one-member.md).
 
 ## Related
 

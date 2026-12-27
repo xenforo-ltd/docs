@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:attachments
   - route:XF:admin:attachments
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -19,9 +19,9 @@ The list includes files from private forums and direct messages, and anyone with
 
 If you plan to delete files, make a backup first. See [Back up your board](../../../installing/back-up-and-move/back-up.md) or, on XenForo Cloud, [Back up now](../../../xenforo-cloud/backups/back-up-now.md).
 
-You don't need to clear out files that were uploaded but never posted. The list marks them **Unassociated**, and XenForo deletes them itself after a day or more.
-
 ## Steps
+
+Find the files first, then delete the ones you don't want.
 
 ### Find an attachment
 
@@ -34,13 +34,13 @@ You don't need to clear out files that were uploaded but never posted. The list 
    - **Attached between**: a first and last date. Files from the last date aren't included, so enter the day after it. **Date presets** fills in the first date for you.
    - **Sort by**: choose **File size** and **Descending** to put the largest files first.
 
-3. Select **Filter**. The filters in use appear above the list. Select one to remove it.
+3. Select **Filter**. The filters in use appear above the list, and you can select one to remove it. If **Username** isn't among them, no member has that exact name, and the list shows everyone's files.
 
 4. Select a file's name to open or download it, or **View host content** to open the post or other content it's attached to.
 
-If **Username** isn't among the filters above the list, no member has that exact name, and the list shows everyone's files.
-
 ### Delete attachments
+
+You don't need to delete files that were uploaded but never posted. The list marks them **Unassociated**, and XenForo deletes them itself after a day or more.
 
 1. To delete one file, select the delete icon at the end of its row. To delete several, select their checkboxes, then select **Delete** below the list. **Select all** selects only the files on the page you're viewing.
 

@@ -9,7 +9,7 @@ covers:
 replaces:
   - /manual/content/bbcode-media-sites
   - /manual/content/embeds/bbcode-media-sites
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -17,9 +17,9 @@ A BB code media site tells XenForo how to turn links to one website into [embedd
 
 ## Before you start
 
-- Look at **Content > BB code > BB code media sites** in the admin control panel. The site may already be there, but turned off.
+- Look at **Content > BB code > BB code media sites** in the admin control panel. The site may already be there, but turned off. If it is, turn on the switch next to it instead of adding it again.
 - Copy a few links to the site's media, and its embed code: the HTML that the site gives people to show its media on their own pages. Look for "Share" or "Embed" next to a video. If the site supports oEmbed, a way for one website to ask another for embed code, find its oEmbed details in the site's own documentation instead.
-- To embed pasted links, the option **Auto-embed media links** must be on, as it is by default. See [Media embedding options](../../../reference/options/media-embedding.md).
+- To embed pasted links, the option **Auto-embed media links** must be on, as it is by default. It's at **Setup > Options > Media embedding**, and appears after you [show advanced options](../../system/admin-control-panel/show-advanced-options.md). See [Media embedding options](../../../reference/options/media-embedding.md).
 
 ## Steps
 
@@ -62,6 +62,8 @@ Describe the site first, then set up its embeds from its embed code or with oEmb
    </div>
    ```
 
+   XenForo fills in `{$siteId}` with your **Media site ID**, so leave it as it is.
+
 2. Select **Save and exit**.
 
 ### Use oEmbed
@@ -75,10 +77,10 @@ Describe the site first, then set up its embeds from its embed code or with oEmb
 
 ### Set the advanced options
 
-Most sites don't need these. Select **Advanced options** on the form to open them:
+Most sites don't need these. To use them, select **Advanced options** on the form before you select **Save and exit**:
 
-- **Regular expression matching**, **URL match callback** and **Embed HTML callback** are for links that a match URL can't describe. The callbacks run PHP code from an add-on: see [Ship a BB code media site](../../../../devs/guides/bb-code/add-a-media-site.md).
-- **Cookie third parties** makes embeds wait for the visitor's agreement, if you [ask for consent to third-party cookies](../../spam-and-safety/terms-and-privacy/set-up-cookie-consent.md). Enter a name for the site, such as `example`. Then [add two phrases](../../appearance/languages/add-a-phrase.md) for the board's cookies page to show: `cookie_consent.third_party_label_example` and `cookie_consent.third_party_description_example`.
+- **Regular expression matching** and **URL match callback** are for links that a match URL can't describe, and **Embed HTML callback** builds the embed code itself. The callbacks run PHP code from an add-on: see [Ship a BB code media site](../../../../devs/guides/bb-code/add-a-media-site.md).
+- **Cookie third parties** makes embeds wait for the visitor's agreement, if you [ask for consent to third-party cookies](../../spam-and-safety/terms-and-privacy/set-up-cookie-consent.md). Enter a name for the site in that field, such as `example`. Then [add two phrases](../../appearance/languages/add-a-phrase.md) for the board's cookies page to show: `cookie_consent.third_party_label_example` and `cookie_consent.third_party_description_example`.
 
 ## Check that it worked
 
@@ -90,7 +92,7 @@ If the link stays a link, compare it with your **Match URLs**. If an oEmbed site
 
 In the **BB code media sites** list, turn off the switch next to the site. New links are no longer embedded, and embeds already in messages disappear with nothing in their place. They come back when you turn the site on again.
 
-You can also delete a site that you added. If you delete it by mistake, add it again with the same **Media site ID** to bring its embeds back. The sites that come with XenForo can't be deleted, only turned off.
+You can also delete a site that you added, with the delete icon next to it. If you delete it by mistake, add it again with the same **Media site ID** to bring its embeds back. The sites that come with XenForo can't be deleted, only turned off.
 
 ## Related
 

@@ -8,7 +8,7 @@ covers:
   - acp-navigation:XF:nodePermissions
   - route:XF:admin:permissions/nodes
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -19,11 +19,11 @@ Two common uses have their own pages: [make a forum private](./make-a-forum-priv
 ## Steps
 
 1. In the admin control panel, go to **Groups & permissions > Permissions > Node permissions**. The same page is at **Forums > Node permissions**. Nodes that already have permissions of their own are highlighted.
-2. Select the node. To change several forums at once, select the category they're in: its permissions apply to every node inside it, unless one of those nodes sets its own.
+2. Select the node. To change several forums at once, select the category they're in: its permissions apply to every node inside it, unless one of those nodes sets its own. **View node** is the exception: whatever hides a category also hides everything inside it.
 3. Choose who the change is for:
    - **A user group:** select it under **User groups**.
    - **One member:** enter their username in **Set permissions for user**, then select **Proceed...**. Members who already have permissions here are listed above the box.
-4. Find the permission. The **Filter...** box shows only the permissions whose name contains what you type. The moderator sections start closed: select a heading to open one.
+4. Find the permission. The **Filter...** box shows only the permissions whose name contains what you type. The sections of moderator permissions start closed when nothing in them is set: select a heading to open one.
 5. Choose a value:
    - **Inherit** makes no change here. The result comes from the node above, or from the member's permissions on the whole board.
    - **Yes** allows it here.
@@ -39,11 +39,13 @@ Your staff are normally in the **Registered** group too. If you set a permission
 
 ## Check that it worked
 
-[Analyze the permissions](./analyze-permissions.md) of a member in the group, using the **Node permissions** tab and the same node. The permission should show the result you wanted.
+[Analyze the permissions](./analyze-permissions.md) of a member in the group, using the **Node permissions** tab and the same node. The permission should show the result you wanted. The analyzer needs the **Manage users and moderators** admin permission.
 
 ## Undo the change
 
-Open the same group or member on the same node, set the permission back to **Inherit** and select **Save**. To clear everything you set there, select **Quick set** at the top of the form, then **Set all to: Inherit**, then **Save**.
+Open the same group or member on the same node, set the permission back to its earlier value (**Inherit**, if you hadn't set it) and select **Save**.
+
+To clear every value for that group or member on the node, including any set before your change, select **Quick set** at the top of the form, then **Set all to: Inherit**, then **Save**.
 
 ## Related
 

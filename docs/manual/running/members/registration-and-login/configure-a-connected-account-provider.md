@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:connected-accounts
 replaces:
   - /manual/configuration/connected-accounts
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -52,16 +52,21 @@ Test the provider with your own account there:
 
 You should return to the admin control panel and see "Test passed!" with the details the provider shared. The test doesn't link the account to yours.
 
-If you see an error instead, compare the values and the redirect URL with those at the provider. The redirect URL must match exactly, including `https://` and any `www`. A test often shows the provider's own error message, which members don't see.
+If you see an error instead, compare the values and the redirect URL with those at the provider. The redirect URL must match exactly, including `https://` and any `www`.
 
 Then open your board's login page in a private browser window. The provider's button is next to **Log in using**.
 
 ## Undo the change
 
 1. In the **Connected accounts** list, select the delete icon (**Deactivate**) next to the provider.
+
+   :::danger
+   Deactivating removes the provider's button and erases the values you entered, so keep a copy if you may want them again. Members can no longer log in with that provider. Those who never set a password have to [reset their password](../../../using/account/reset-your-password.md) before they can log in, so warn them first.
+   :::
+
 2. Select **Deactivate** to confirm.
 
-This removes the button and erases the values you entered, so keep a copy if you may want them again. Members can no longer log in with that provider. Those who never set a password must [reset their password](../../../using/account/reset-your-password.md) first, so warn them. Members' links to the provider are kept, and work again if you enter the details of the same application.
+Members' links to the provider are kept, and work again if you enter the details of the same application.
 
 ## Related
 

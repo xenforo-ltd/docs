@@ -55,6 +55,13 @@ const ALLOWED_PATHS = new Map([
  */
 const PUBLIC_MENUS = new Set(["Members", "What's new"]);
 
+/**
+ * Menus inside a control panel page, such as the **Actions** button of an
+ * open member account. The data has only the navigation, so their paths aren't
+ * checked.
+ */
+const PAGE_MENUS = new Set(["Actions"]);
+
 /** The `>` between the items of a path, not the end of a `<placeholder>`. */
 const SEPARATOR = /(?<!<[^<>]*)>/u;
 
@@ -172,6 +179,7 @@ function checkPath(text, known, forDevelopers) {
     items.length === 1 ||
     known.paths.has(joined) ||
     PUBLIC_MENUS.has(items[0] ?? "") ||
+    PAGE_MENUS.has(items[0] ?? "") ||
     ALLOWED_PATHS.has(joined) ||
     // A comparison, such as "posts > 5"
     items.some((item) => /^\d/u.test(item))

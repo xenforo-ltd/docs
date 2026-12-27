@@ -9,7 +9,7 @@ covers:
 replaces:
   - /manual/users/banning
   - /manual/users/discipline/banning
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -18,7 +18,7 @@ A ban stops a member using your board with their account, permanently or until a
 ## Before you start
 
 - **A ban covers the account, not the person.** They can still read whatever guests can see, or register again. You can also [ban their email address](./ban-an-email-address.md) or [IP address](./ban-an-ip-address.md).
-- **Their posts stay.** To remove a spammer's posts as well, use the [spam cleaner](../../../moderating/members/clean-up-a-spammer.md).
+- **Their [posts](../../../concepts/content/threads-and-posts.md) stay.** To remove a spammer's posts as well, use the [spam cleaner](../../../moderating/members/clean-up-a-spammer.md).
 - **You can't ban an administrator or a moderator.** [Remove the role](../../members/staff/index.md) first.
 - **XenForo doesn't tell other members about the ban.** Moderators who can ban members see the name crossed out. To mark banned members for everyone, [create a user group](../../members/groups-and-permissions/create-a-user-group.md) with its own [name style or banner](../../members/groups-and-permissions/style-a-user-group.md). Then go to **Setup > Options > User discouragement and discipline** and choose the group in **Add user group on ban**. Members you ban after that are in the group until the ban ends.
 
@@ -31,7 +31,7 @@ A ban stops a member using your board with their account, permanently or until a
 5. In **Reason for banning**, say why. The member sees this text. You can leave it empty.
 6. Select **Save**.
 
-If you already have the member's account open in the control panel, select **Actions > Ban user** there and start from step 4.
+If you already have the member's account open in the admin control panel, select **Actions > Ban user** there and start from step 4.
 
 ## Check that it worked
 
@@ -39,7 +39,7 @@ The member is in the **Banned users** list with the end date, or **Permanent**, 
 
 ## Undo the change
 
-In **Banned users**, select the member to change the length or reason, or to select **Lift ban**. See [Edit or lift a ban](../../../moderating/members/lift-a-ban.md).
+In **Banned users**, select the member. You can then change the length or reason, or select **Lift ban**. See [Edit or lift a ban](../../../moderating/members/lift-a-ban.md).
 
 ## Related
 

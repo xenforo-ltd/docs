@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:button-manager
 replaces:
   - /manual/appearance/bbcode-button-manager
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -35,7 +35,7 @@ Each one is set up separately, so repeat a change on every toolbar that needs it
    - **Add**: drag a button from **Available buttons and dropdown menus** into a row. Point at a button to see its name. The list keeps showing buttons you've already used, so check that the toolbar doesn't have the button yet.
    - **Move**: drag a button along its row, or into another row.
    - **Remove**: drag a button out of its row and drop it outside the rows.
-4. To change how many of a group's buttons are always in view, select the tools icon at the end of its row and set **Buttons visible**. The rest are faded in the row. Members open them with the button with three vertical dots next to the group. **Group alignment** puts the group on the left or right of the toolbar.
+4. To change how many of a group's buttons are always in view, select the tools icon at the end of its row and set **Buttons visible**. The rest are faded in the row. Members open them with the **More options...** button (three vertical dots) next to the group. **Group alignment** puts the group on the left or right of the toolbar.
 5. Try the result in the preview at the bottom of the page, then select **Save**.
 
 ### Add a dropdown
@@ -49,6 +49,8 @@ A dropdown is one toolbar button that opens a menu of others. A new board has on
 5. Drag buttons from **Available buttons** into **Dropdown buttons**. Buttons that open a menu of their own, such as **Font family**, aren't offered, because a dropdown can't hold another one.
 6. Select **Save**.
 7. Add the dropdown to each toolbar, as in [Change a toolbar](#change-a-toolbar). It's in the bottom row of the available buttons.
+
+To change a dropdown later, select it under **Editor dropdowns** in the **BB code button manager**. To delete it, select the delete icon next to it, then select **Delete**.
 
 ## Check that it worked
 

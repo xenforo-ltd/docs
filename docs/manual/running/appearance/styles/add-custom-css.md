@@ -5,11 +5,11 @@ type: how-to
 covers:
   - acp-task:XF:add-custom-css
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
-CSS is the code that sets how a page looks. Add your own to a [style](../../../concepts/styles-and-languages/styles.md) when no [style property](../../../concepts/styles-and-languages/style-properties.md), such as a color or font size setting, makes the change you want. It goes in `extra.less`, a [template](../../../concepts/styles-and-languages/templates.md) that XenForo leaves empty for this purpose, so an upgrade doesn't overwrite it or make it outdated. You need to be an administrator with the **Manage styles, style properties, and templates** [admin permission](../../../concepts/groups-and-permissions/administrators.md), and to know some CSS.
+CSS is the code that sets how a page looks. Add your own to a [style](../../../concepts/styles-and-languages/styles.md) when no [style property](../../../concepts/styles-and-languages/style-properties.md), such as a color or font size setting, makes the change you want. It goes in `extra.less`, a [template](../../../concepts/styles-and-languages/templates.md) that XenForo leaves empty for this purpose, so an upgrade doesn't overwrite it or make it outdated. You can write ordinary CSS there, or LESS, a language that adds variables and other shortcuts to CSS. You need to be an administrator with the **Manage styles, style properties, and templates** [admin permission](../../../concepts/groups-and-permissions/administrators.md), and to know some CSS.
 
 ## Before you start
 
@@ -43,12 +43,12 @@ If the box already holds CSS from a parent style, keep it. Saving gives this sty
 
 ## Check that it worked
 
-Open a page of your board in the style you changed, and reload it. The admin control panel doesn't use your CSS, so you won't see a change there.
+Open a page of your board in the style you changed, and reload it. To change style, select the current style's name at the bottom of the page. The admin control panel doesn't use your CSS, so you won't see a change there.
 
 If nothing changed:
 
 - **Only this rule has no effect.** One of XenForo's rules may be more specific. Inspect the part again to see which rule sets its look, and use the same selector in yours.
-- **None of your CSS works any more.** There's probably a mistake in it, such as a missing brace. XenForo doesn't check for these when you save. It leaves out the whole template and records the error in the [server error log](../../system/logs-and-maintenance/review-server-error-log.md).
+- **None of your CSS works anymore.** There's probably a mistake in it, such as a missing brace. XenForo doesn't check for these when you save. It leaves out the whole template and records the error in the [server error log](../../system/logs-and-maintenance/review-server-error-log.md).
 
 ## Undo the change
 

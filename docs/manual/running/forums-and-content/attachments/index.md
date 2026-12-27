@@ -6,7 +6,7 @@ covers: []
 replaces:
   - /manual/content/attachments
   - /manual/content/embeds/attachments
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -17,8 +17,14 @@ If you're setting up a board, start with the limits. The starting maximum, 1,024
 ## Decide what members can attach
 
 - [Set attachment limits](./set-attachment-limits.md): the types of file, their size, and how many go in one message. The limits apply to the whole board.
-- [Set user group permissions](../../members/groups-and-permissions/set-user-group-permissions.md): who can attach files at all
-- [Set node permissions](../../members/groups-and-permissions/set-node-permissions.md): different rules for one forum or category
+
+## Who can attach files
+
+[Permissions](../../../concepts/groups-and-permissions/permissions.md) control who can attach files. For posts, they're **Upload attachments to posts** and **Upload video/audio to posts**, and **View attachments to posts** controls who can view the files. Direct messages and profile posts have their own upload permissions.
+
+On a new board, the **Registered** [user group](../../../concepts/groups-and-permissions/user-groups.md), which every member is in, can attach files, including any video and audio you allow, to posts and profile posts. Only the **Administrative** and **Moderating** groups can attach files to direct messages, and only **Administrative** can attach video or audio there. Guests can't attach files anywhere.
+
+To change this for a whole group, see [Set user group permissions](../../members/groups-and-permissions/set-user-group-permissions.md). To change it for a single [forum or category](../../../concepts/forums/index.md), see [Set node permissions](../../members/groups-and-permissions/set-node-permissions.md).
 
 ## Look after uploaded files
 

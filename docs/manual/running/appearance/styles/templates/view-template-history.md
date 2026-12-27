@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:view-template-history
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -14,6 +14,8 @@ XenForo keeps the earlier versions of each [template](../../../../concepts/style
 By default, a version is kept for 30 days after you replace it. The **Template history length** option, in **Setup > Options > Admin control panel**, sets the number of days, and `0` keeps every version. It's an [advanced option](../../../system/admin-control-panel/show-advanced-options.md), so you may have to show those first. Raising it doesn't bring back versions that are already gone.
 
 ## Steps
+
+Find the version first, then restore it if you want it back.
 
 ### Find the version you want
 
@@ -27,7 +29,7 @@ By default, a version is kept for 30 days after you replace it. The **Template h
 
    If there's no **View history** button, XenForo holds no earlier versions of this template.
 
-5. To read a version, select **View pre-edit version** in its row.
+5. To read a version, select **View pre-edit version** in its row. Its code opens in an overlay, a window over the page.
 
 6. To see what changed between two versions, choose one in the **Old** column and one in the **New** column, then select **Compare**. Lines marked red are only in the old version, and lines marked green are only in the new one. The list starts with your last edit chosen, so you can select **Compare** straight away to see it.
 
@@ -38,7 +40,7 @@ If the style has no customized copy of the template, the history belongs to the 
 There's no restore button. You copy the old version into the editor and save it.
 
 :::warning
-Restoring a version from before an upgrade also takes out anything you merged from that upgrade. Saving marks the template as up to date, so it won't appear under **Outdated templates**. [Compare it with the parent](./compare-a-template-with-its-parent.md) afterward to see what's missing.
+Restoring a version from before an upgrade also takes out anything you merged from that upgrade. Saving marks the template as up to date, so it won't appear on the list under **Appearance > Styles & templates > Outdated templates**. [Compare it with the parent](./compare-a-template-with-its-parent.md) afterward to see what's missing.
 :::
 
 1. Select **View pre-edit version** in the row of the version you want, then select and copy all of its code.

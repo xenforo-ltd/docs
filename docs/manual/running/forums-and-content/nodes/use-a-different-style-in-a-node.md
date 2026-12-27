@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:force-a-style-in-a-node
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 15
 ---
 
@@ -26,7 +26,9 @@ The style also applies to every node inside this one, and to the threads in them
 
 ## Check that it worked
 
-Open the node on the board. It has the style you chose, and other parts of the board don't. For a category, open one of the forums inside it: the forum list itself keeps its usual style, because categories don't have a page of their own unless you turn on [**Create pages for categories**](../../../reference/options/node-and-forum-list.md).
+Open the node on the board. It has the style you chose, and other parts of the board don't.
+
+A category has no page of its own unless you turn on [**Create pages for categories**](../../../reference/options/node-and-forum-list.md). Without one, open a forum inside the category to see the style. The forum list itself keeps its usual style.
 
 ## Undo the change
 

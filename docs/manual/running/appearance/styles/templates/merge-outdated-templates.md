@@ -6,13 +6,13 @@ covers:
   - acp-task:XF:merge-outdated-templates
   - acp-navigation:XF:outdatedTemplates
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 
 When you customize a [template](../../../../concepts/styles-and-languages/templates.md), your [style](../../../../concepts/styles-and-languages/styles.md) gets its own copy, which upgrades don't change. If an upgrade changes the original, your copy is [outdated](../../../../concepts/styles-and-languages/outdated-templates-and-phrases.md) and can miss fixes and features. Merging adds the original's changes to your copy and keeps yours. You need to be an administrator with the **Manage styles, style properties, and templates** [admin permission](../../../../concepts/groups-and-permissions/administrators.md).
 
-Do this soon after each XenForo or add-on upgrade. After one that leaves outdated templates, the front page of the admin control panel shows "There are templates that may be outdated. Click here to review them." Merging needs the earlier version of the original, which XenForo keeps for 30 days by default after the upgrade replaces it.
+Do this soon after each XenForo or add-on upgrade. After one that leaves outdated templates, the front page of the admin control panel shows "There are templates that may be outdated. Click here to review them." Merging needs the earlier version of the original, which XenForo keeps for 30 days by default after the upgrade replaces it (the [Template history length](./view-template-history.md) option). After that, you have to [copy the changes by hand](#copy-the-changes-by-hand).
 
 ## Before you start
 
@@ -22,19 +22,23 @@ Do this soon after each XenForo or add-on upgrade. After one that leaves outdate
 
 ## Steps
 
+Merge automatically first, then deal with the templates that are left.
+
 ### Merge automatically
 
-Start here. XenForo merges every template where your changes and the original's are in different places, and skips the rest.
+XenForo merges every template where your changes and the original's are in different places, and skips the rest.
 
 1. In the admin control panel, go to **Appearance > Styles & templates > Outdated templates**. The list is grouped by style.
 2. Select **Automatically merge** at the top of the page.
 3. Select **Merge**, and keep the page open until it finishes.
 
-You return to the list with the message "All automatically mergeable templates have been processed." Any templates still listed need you to choose what to keep.
+You return to the list with the message "All automatically mergeable templates have been processed. Any remaining templates will need to be manually processed." Any templates still listed need you to choose what to keep, or to copy the changes by hand.
 
 If you customize the same template in both a parent style and its child, merging the parent's copy can put the child's back on the list. Run the automatic merge again.
 
 ### Choose what to keep
+
+On these screens, "parent" means the version yours is compared with: the original from XenForo or the add-on, or a parent style's copy if it has one.
 
 1. In the list, select **Merge** at the end of the template's row. The merged template opens. Lines changed by you or by the upgrade are blue.
 2. Find each yellow block. This is a conflict: you and the upgrade changed the same lines. The parent's version is above the buttons and yours is below. Select one:

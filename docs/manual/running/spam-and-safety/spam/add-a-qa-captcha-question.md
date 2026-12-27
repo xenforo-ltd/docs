@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:qAndACaptcha
   - route:XF:admin:captcha-questions
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -18,7 +18,7 @@ The question & answer (Q&A) CAPTCHA asks guests a question you wrote before they
 1. In the admin control panel, go to **Setup > Q&A CAPTCHA**.
 2. Select **Add question**.
 3. In **Question**, enter a question of up to 250 characters that your future members can answer without help. For a gardening board: "What color are the leaves of a healthy lawn?"
-4. In **Correct answer(s)**, enter an answer. Another empty box appears each time you fill one in, so add every reasonable version, such as `4` and `four`. A guest has to match one of them exactly, apart from capital letters. For accented and non-Latin letters, add the capital and small forms as separate answers.
+4. In **Correct answer(s)**, enter an answer. Another empty box appears each time you fill one in, so add every reasonable version, such as `4` and `four`. A guest has to match one of them exactly. Capital letters make no difference, except for accented and non-Latin letters: add their capital and small forms as separate answers.
 5. Leave **Question is active** selected.
 6. Select **Save**.
 7. Repeat for a few more questions. XenForo picks an active one at random each time.
@@ -34,7 +34,7 @@ Open your board in a private browser window and select **Register** at the top o
 
 ## Undo the change
 
-On the **Question and answer CAPTCHAs** page, use the switch beside a question to stop using it, or the delete icon to remove it. If it's your last active question, first choose another CAPTCHA type, or guests won't be able to register.
+Go to **Setup > Q&A CAPTCHA**. On the **Question and answer CAPTCHAs** page, use the switch beside a question to stop using it, or the delete icon to remove it. If it's your last active question, first choose another CAPTCHA type, or guests won't be able to register.
 
 ## Related
 

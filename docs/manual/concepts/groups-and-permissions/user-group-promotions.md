@@ -45,5 +45,5 @@ To take everyone out, either remove the group from those members with a [batch u
 ## Related
 
 - [Promote members automatically](../../running/members/groups-and-permissions/promote-members-automatically.md)
-- [Change a member's user groups](../../running/members/groups-and-permissions/promote-or-demote-a-member.md)
+- [Change a member's user groups](../../running/members/users/edit-a-member.md)
 - [Criteria](../../reference/criteria.md): every condition you can use

@@ -6,28 +6,27 @@ covers:
   - acp-task:XF:force-privacy-policy-agreement
   - acp-navigation:XF:forceAgreementPrivacy
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
 People agree to your privacy policy when they register, and XenForo doesn't ask them again if you change it. When you start using personal data in a new way, an administrator can make every member accept the policy again. Until they do, almost every page of the [board](../../../concepts/board/index.md) sends them to a page that asks them to accept.
 
-This affects all existing members, including you and your staff. Guests aren't asked. The terms and rules have [their own request](./make-members-accept-updated-terms.md). If you make both, members accept the privacy policy first, then the terms.
+This affects all existing members, including you and your staff. Guests aren't asked, and the admin control panel isn't affected. The terms and rules have [their own request](./make-members-accept-updated-terms.md). If you make both, members accept the privacy policy first, then the terms.
 
 ## Before you start
 
-- You need the **Manage options** [admin permission](../../../concepts/groups-and-permissions/administrators.md). The menu item also needs **Manage help**.
+- You need the **Manage options** [admin permission](../../../concepts/groups-and-permissions/administrators.md). To see the menu item, you also need the **Manage help** admin permission.
 - [Update your privacy policy](./set-terms-and-privacy-policy.md) first, in every language your board uses. Members are asked once, so finish all the changes before you ask.
 
 ## Steps
 
-:::warning
-You can't withdraw the request once you've made it. It interrupts every member the next time they open a page.
-:::
-
 1. In the admin control panel, go to **Communication > Help > Force privacy policy agreement**. The page shows when you last did this, or **Never**.
 2. Select the link to your privacy policy and check that it's the version you want members to accept.
-3. Select the first **Save** button, below the question. The second one, under **Options**, only saves **Force privacy policy agreement route whitelist**: the addresses members can open before they accept. It works like [the list for the terms](./make-members-accept-updated-terms.md#let-members-open-other-pages-first), and only when your policy is at an address of your own.
+   :::danger
+   You can't withdraw the request once you've made it. It interrupts every member the next time they open a page.
+   :::
+3. Select the first **Save** button, below the question. The second one, under **Options**, only saves **Force privacy policy agreement route whitelist**: the addresses members can open before they accept. It applies only when your policy is at an address of your own, and you fill it in like [the list for the terms](./make-members-accept-updated-terms.md#let-members-open-other-pages-first).
 
 ## Check that it worked
 

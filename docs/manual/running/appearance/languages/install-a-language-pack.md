@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:install-a-language-pack
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -46,7 +46,7 @@ Use this for a newer version of a pack, or to put an add-on's translation in the
 
 XenForo names the file after the add-on when it's exported for one, such as `language-French-XFMG.xml`. Import a pack that covers everything first, then the ones for single add-ons.
 
-## If XenForo refuses the file
+### If XenForo refuses the file
 
 XenForo checks the file before importing it. For the first three messages here, you can select **Skip import checks** and import again if you're sure that you want to continue.
 

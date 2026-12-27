@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:set-up-microsoft-connected-account
 replaces:
   - /manual/configuration/connected-accounts/microsoft
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 11
 ---
 
@@ -14,12 +14,12 @@ sidebar_position: 11
 It hasn't been confirmed that Microsoft still supports the service XenForo 2.3 uses to read a member's details. Run the test on this page as soon as you've saved the details, and keep Microsoft login only if it passes.
 :::
 
-Let people register and log in to your board with their personal Microsoft account, such as an Outlook.com or Xbox account, so they don't need a separate password for it. XenForo calls this a [connected account](../../../concepts/members/connected-accounts.md). You register your board with Microsoft, then enter the details Microsoft gives you in the admin control panel. You need the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md). Work and school accounts can't be used.
+Let people register and log in to your board with their personal Microsoft account, such as an Outlook.com or Xbox account, so they don't need a separate password for it. XenForo calls this a [connected account](../../../concepts/members/connected-accounts.md). You register your board with Microsoft, then enter the details Microsoft gives you in the admin control panel. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
 - Have a Microsoft account that can register applications in Microsoft Entra, Microsoft's service for managing them.
-- Work out your redirect URL, the address Microsoft sends people back to after they log in. It's your board's address followed by `/connected_account.php`, such as `https://example.com/community/connected_account.php`. Start it with the **Board URL** from **Setup > Options > Basic options**, exactly as it's written there. On XenForo Cloud, use the address shown in the customer area on xenforo.com. Microsoft accepts only addresses that start with `https://`.
+- Work out your redirect URL, the address Microsoft sends people back to after they log in. It's your board's address followed by `/connected_account.php`, such as `https://example.com/community/connected_account.php`. Start it with the **Board URL** from **Setup > Options > Basic options**, exactly as it's written there. On XenForo Cloud, there's no **Board URL** field: start it with your board's address as the customer area on xenforo.com shows it. Microsoft accepts only addresses that start with `https://`.
 
 ## Steps
 
@@ -33,17 +33,13 @@ Let people register and log in to your board with their personal Microsoft accou
 
 ## Check that it worked
 
-1. In the **Connected accounts** list, select **Test provider** beside **Microsoft**, then select **Test**.
-2. If Microsoft asks, log in and agree to share your details. You return to the admin control panel and see "Test passed!", with your Microsoft name and picture.
-3. Log out of the board and open the login page. **Microsoft** is one of the buttons beside **Log in using**.
+[Test the provider](./configure-a-connected-account-provider.md), which also covers what to compare if the test fails. If Microsoft asks, log in and agree to share your details. You should see "Test passed!", with your Microsoft name and picture.
 
-If the test fails, compare the redirect URL shown in the **Test provider** window with the one you gave Microsoft. They must match exactly. Then check the client ID and secret for missing characters or extra spaces.
-
-If those are right and the test still fails, deactivate the provider, because members can't use it either.
+If the values and redirect URL match and the test still fails, deactivate the provider, because members can't use it either.
 
 ## Undo the change
 
-Go to **Setup > Service providers > Connected accounts**, select **Microsoft**, then select **Deactivate** and confirm. The Microsoft button disappears, and XenForo deletes the client ID and secret you entered.
+[Deactivate the provider](./configure-a-connected-account-provider.md). The Microsoft button disappears, and XenForo deletes the client ID and secret you entered.
 
 Members who registered with Microsoft and never set a password must [reset their password](../../../using/account/reset-your-password.md) before they can log in, so tell them before you deactivate it.
 

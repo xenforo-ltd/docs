@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:import-or-export-smilies
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -13,7 +13,7 @@ Smilies are small pictures that replace text such as `:)` in messages. If you ha
 
 ## Before you start
 
-- **The XML file doesn't contain the images**, only their addresses. Get the images as well as the file. Smilies that use an emoji instead of an image don't need them.
+- The XML file doesn't contain the images, only their addresses. Get the images as well as the file. Smilies that use an emoji instead of an image don't need them.
 - Two smilies can't replace the same text. If the set uses text that one of your smilies already has, such as `:)`, you'll need to change it or leave that smilie out.
 
 ## Steps
@@ -34,7 +34,7 @@ Smilies are small pictures that replace text such as `:)` in messages. If you ha
 
 5. Select **Proceed...**. XenForo lists the smilies in the file, but hasn't added them yet.
 
-6. Check each smilie. Clear **Import this smilie** for any you don't want. To change a smilie's image address, category or display order, select **More options**. Categories in the file are added too, unless you already have one with the same name.
+6. Check each smilie. Clear **Import this smilie** for any you don't want. To change a smilie's image address, [category](./create-a-smilie-category.md) or display order, select **More options**. Categories in the file are added too, unless you already have one with the same name.
 
 7. Select **Import**.
 

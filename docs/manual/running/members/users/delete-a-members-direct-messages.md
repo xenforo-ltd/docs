@@ -5,13 +5,13 @@ type: how-to
 covers:
   - acp-task:XF:delete-a-users-direct-messages
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 15
 ---
 
 A [direct message](../../../using/direct-messages/index.md) is a private conversation between two or more members. You can delete every one that a member has started, for example after they sent abusive or unwanted messages to many people. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
-If the member is a spammer, the spam cleaner can delete their direct messages and ban them in one step. See [Clean up a spammer](../../../moderating/members/clean-up-a-spammer.md).
+If the member is a spammer, the [spam cleaner](../../spam-and-safety/spam/index.md), the tool that removes a spammer's content, can delete their direct messages and ban them in one step. See [Clean up a spammer](../../../moderating/members/clean-up-a-spammer.md).
 
 ## Before you start
 

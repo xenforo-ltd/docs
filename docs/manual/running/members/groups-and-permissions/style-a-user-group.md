@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:style-a-user-group
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -15,16 +15,17 @@ You can make the members of a [user group](../../../concepts/groups-and-permissi
 
 - [Create the user group](./create-a-user-group.md) if you don't have it yet.
 - To style usernames, you need to know a little CSS, the language that sets how web pages look. The title and banner don't need it.
+- To design your own banner with a CSS class, you also need the **Manage styles, style properties, and templates** admin permission.
 
 ## Steps
 
 1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Groups & permissions > User groups**, then select the group.
 
-2. In **Display styling priority**, enter a higher number than the other groups its members are in. A member's title and username style come from only one of their groups: the one with the highest number. On a new board, **Registered** has 0, **Moderating** has 900 and **Administrative** has 1000.
+2. In **Display styling priority**, enter a higher number than the other groups its members are in. A member's title and username style come from only one of their groups: the one with the highest number. Note the old number, in case you want to put it back. On a new board, **Registered** has 0, **Moderating** has 900 and **Administrative** has 1000.
 
-3. To give members a [title](../../../concepts/members/user-titles.md), select **Use the following user title** under **User title override** and enter it, such as "Supporter". Otherwise, leave **Use the default user title ladder** selected.
+3. To give members a [title](../../../concepts/members/user-titles.md), select **Use the following user title** under **User title override** and enter it, such as "Supporter". Otherwise, leave **Use the default user title ladder** selected. A custom title set for one member shows instead of either.
 
-4. In **Username CSS**, enter CSS rules without a selector, for example:
+4. In **Username CSS**, enter CSS rules without a selector (the part that says what to style), for example:
 
    ```css
    color: #c2410c;
@@ -35,13 +36,15 @@ You can make the members of a [user group](../../../concepts/groups-and-permissi
 
 5. In **User banner text**, enter the text of the banner. Leave it empty for no banner.
 
-6. In **User banner styling**, select a color. The first choice shows the text with no box around it. To design your own, select **Other, using custom CSS class name**, enter a class name such as `userBanner--gold`, then [add custom CSS](../../appearance/styles/add-custom-css.md) for that class to your style.
+6. In **User banner styling**, select a color. The first choice shows the text with no box around it. To design your own, select **Other, using custom CSS class name**, and enter a class name such as `userBanner--gold`.
 
 7. Select **Save**.
 
+If you entered a class name of your own, [add custom CSS](../../appearance/styles/add-custom-css.md) for that class to your style.
+
 ### Choose which banners appear
 
-By default, a member shows the banners of all their groups, highest priority first. Members with **Display user as staff** selected on their edit page also get a "Staff member" banner in front of those. To change this for the whole board:
+By default, a member shows the banners of all their groups, highest priority first. Members with **Display user as staff** selected when you [edit them](../users/edit-a-member.md) also get a "Staff member" banner in front of those. To change this for the whole board, which needs the **Manage options** admin permission:
 
 1. Go to **Setup > Options > User options**.
 2. Under **User banners**, change these settings:
@@ -59,7 +62,9 @@ If the title or username style is wrong, another of the member's groups probably
 
 ## Undo the change
 
-Edit the group again, clear **Username CSS** and **User banner text**, select **Use the default user title ladder**, then select **Save**.
+Edit the group again, clear **Username CSS** and **User banner text**, select **Use the default user title ladder**, set **Display styling priority** back to its old number, then select **Save**.
+
+If you changed **User banners**, set it back under **Setup > Options > User options**. On a new board, **Show staff banner** and **Allow banner stacking** are on, and the other two settings are off.
 
 ## Related
 

@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:create-a-warning-action
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -20,7 +20,7 @@ A warning action is a penalty that XenForo applies by itself when a member's [wa
 
 1. In the admin control panel, go to **Users > User discipline > Warnings**.
 
-2. Select **Add warning action**.
+2. Select **Add warning action**, or select an existing action to change it.
 
 3. In **Points threshold**, enter the number of points that sets off the penalty.
 
@@ -31,8 +31,8 @@ A warning action is a penalty that XenForo applies by itself when a member's [wa
    | Choice | The penalty ends |
    | --- | --- |
    | **While at or above points threshold** | When the member's points fall below the threshold, as warnings expire or staff delete them |
-   | **Permanent** | When an administrator ends it, even if the points expire |
-   | **Temporary** | After the time you enter, whatever happens to the points |
+   | **Permanent** | When staff end it, even if the points expire. Deleting a warning can also end it (see below) |
+   | **Temporary** | After the time you enter, even if the points expire. Deleting a warning can also end it (see below) |
 
 6. Select **Save**.
 
@@ -44,7 +44,7 @@ Add more actions for a series of penalties, such as a group that can't post at 3
 
 The action is under **Warning actions**, below the warning types. It doesn't affect members who already have that many points: their total has to fall below the threshold and reach it again.
 
-To see it work, warn a test member with enough points to reach the threshold, then look at their account in the control panel. Afterwards, delete the warning, which also ends the penalty.
+To see it work, [warn](../../../moderating/warnings/warn-for-content.md) a test member with enough points to reach the threshold, then look at their account in the admin control panel. Afterwards, delete the warning, which also ends the penalty.
 
 ## Undo the change
 

@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:oAuthClients
   - route:XF:admin:oauth2/clients
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -29,7 +29,7 @@ Get these from the application's author or its documentation:
 4. In **Client type**, select **Confidential** or **Public**.
 5. In **Redirect URIs**, enter each address exactly as the application gives it. Another box appears when you fill in the last one.
 6. If you like, enter a **Homepage URL**, which the application's name links to, and add a logo in **Image URL**.
-7. In **Allowed scopes**, select only the ones the application needs. Leave `auth`, `auth:login_token` and `alert:write` clear: they work only with a super user [API key](./create-an-api-key.md).
+7. In **Allowed scopes**, select only the ones the application needs. Don't select `auth`, `auth:login_token` or `alert:write`: they work only with a super user [API key](./create-an-api-key.md).
 8. Leave **Client is active** selected, then select **Save**.
 9. Select the client in the list. Copy these into the application:
    - **Client ID**
@@ -52,11 +52,13 @@ If someone else may have seen the secret, open the client, select **Regenerate s
 
 To stop the application for everyone, use the switch beside it in the list. While it's off, the application can't use any member's account. If you turn it back on, access that members gave earlier can work again.
 
-:::warning
-Clearing a scope doesn't take it away from members who have already agreed. They have to revoke the application and authorize it again. To cut off everyone at once, delete the client.
+Clearing a scope in **Allowed scopes** doesn't take it away from members who have already agreed. The application keeps that scope for them until they revoke the application.
+
+:::danger
+Deleting a client also deletes every member's agreement, and this can't be undone. If you create the client again, it gets a different ID and secret, and each member has to agree again.
 :::
 
-To remove it for good, select the delete icon beside it and confirm. This also deletes every member's agreement. If you create the client again, it gets a different ID and secret, and each member must agree again.
+To remove the application for good, select the delete icon beside it in the list and confirm.
 
 ## Related
 

@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:view-a-styles-customizations
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 16
 ---
 
@@ -16,7 +16,7 @@ XenForo can list every [template](../../../concepts/styles-and-languages/templat
 1. In the admin control panel, go to **Appearance > Styles & templates > Styles**.
 2. Select the three dots in the style's row, then **Customized components**.
 3. Look through the two sections. Leave the checkboxes alone: they're for [reverting customizations](./revert-a-styles-customizations.md).
-   - **Templates** lists the templates changed or added in this style. "Customized in 2.3.10.", for example, is the version of XenForo or the [add-on](../../../concepts/board/add-ons.md) when the template was last saved. CSS that you [added to the style](./add-custom-css.md) is in the `extra.less` template.
+   - **Templates** lists the templates changed or added in this style. Each one that comes from XenForo or an add-on shows the version of XenForo, or of that [add-on](../../../concepts/board/add-ons.md), when the template was last saved, for example "Customized in 2.3.10.". CSS that you [added to the style](./add-custom-css.md) is in the `extra.less` template.
    - **Style properties** lists the changed settings, such as a color or a font size.
 4. To see a change, select it:
    - A template opens in the editor. Select **View custom changes** to [compare it with the parent's version](./templates/compare-a-template-with-its-parent.md).
@@ -24,7 +24,7 @@ XenForo can list every [template](../../../concepts/styles-and-languages/templat
 
 To look at another style, use the **Style:** menu above the list.
 
-If you see "This style contains no customized templates or style properties.", the style looks the same as its parent.
+If you see "This style contains no customized templates or style properties.", the style has no templates or style properties of its own.
 
 ## What the list leaves out
 

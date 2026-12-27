@@ -5,11 +5,15 @@ type: how-to
 covers:
   - acp-task:XF:edit-or-remove-a-moderator
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
 You can change what a [moderator](../../../moderating/concepts/moderators.md) is allowed to do, or take the role away when they stop helping. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+
+## Before you start
+
+Note the moderator's permissions, user groups and staff setting, in case you want to go back. There's no button to restore them.
 
 ## Steps
 
@@ -44,11 +48,11 @@ When someone loses the whole role, XenForo clears the moderator permissions set 
 
 ## Check that it worked
 
-The **Moderators** page shows the change. Someone who has lost the whole role no longer has the **Moderator** menu at the top of the board. If they can still use a moderation tool, one of their user groups allows it: [analyze their permissions](../groups-and-permissions/analyze-permissions.md) to find which.
+The **Moderators** page shows the change. Someone who has lost the whole role no longer has the **Moderator** menu at the top of the board. If they can still use a moderation tool, one of their user groups, or a permission set for them in that forum, allows it: [analyze their permissions](../groups-and-permissions/analyze-permissions.md) to find which.
 
 ## Undo the change
 
-There's no button to restore the old settings, so note them before you make the change. Then edit the moderator again, or add them again, and select the same permissions and user groups.
+Edit the moderator again, or add them again, and select the same permissions, user groups and staff setting.
 
 ## Related
 

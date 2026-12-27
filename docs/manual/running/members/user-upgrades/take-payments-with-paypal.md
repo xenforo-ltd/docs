@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:set-up-paypal-payments
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -18,6 +18,7 @@ XenForo lists two PayPal providers. This page is about **PayPal**, the one to us
 - You need a PayPal Business account to take live payments.
 - Your board's address must start with `https://` and be reachable from the internet, because PayPal sends messages about payments to it.
 - In PayPal's developer dashboard, open or create an app and copy its live client ID and secret key. See [PayPal's guide to getting started](https://developer.paypal.com/api/rest/). An app here is only a set of credentials that lets your board use your PayPal account. Make sure you copy the live credentials, not the sandbox (test) ones.
+- To check the profile with a test purchase, you also need the **Manage user upgrades** and **View logs** admin permissions.
 
 ## Steps
 
@@ -31,10 +32,8 @@ XenForo lists two PayPal providers. This page is about **PayPal**, the one to us
 
 ## Check that it worked
 
-You also need the **Manage user upgrades** and **View logs** admin permissions for this.
-
 1. [Create a user upgrade](./create-a-user-upgrade.md) and select the PayPal profile in its **Payment profile** setting.
-2. [Buy the upgrade](../../../using/account/buy-a-user-upgrade.md) with a test member's account, paying from a different PayPal account. This takes a real payment, which you can refund in PayPal. Self-hosted boards can [use PayPal's test system](../../../installing/config/admin-api-and-payments.md) instead.
+2. [Buy the upgrade](../../../using/account/buy-a-user-upgrade.md) with a test member's account, paying from a PayPal account other than your own. This takes a real payment, which you can refund in PayPal. Self-hosted boards can [use PayPal's test system](../../../installing/config/admin-api-and-payments.md) on a [test copy of your board](../../../installing/back-up-and-move/create-a-test-copy.md) instead.
 3. Go to **Logs > Miscellaneous > Payment provider log**. One of the newest entries reads "Payment received, upgraded/extended." An "OK, no action" entry next to it is normal.
 
 If an entry says that the webhook "could not be verified as being valid", or your board's address or the app's credentials have changed, make XenForo create the webhook again:

@@ -1555,8 +1555,8 @@
     {
       "path": "docs/manual/running/forums-and-content/threads/make-prefixes-available-in-forums.md",
       "url": "/manual/running/forums-and-content/threads/make-prefixes-available-in-forums",
-      "title": "Add prefixes to several forums",
-      "description": "Use quick set to choose the forums several prefixes (or prompts) can be used in.",
+      "title": "Set forums for several prefixes",
+      "description": "Use quick set to choose which forums offer several thread prefixes, all at once.",
       "type": "how-to",
       "section": "running/forums-and-content/threads",
       "covers": [
@@ -1896,7 +1896,7 @@
       "path": "docs/manual/running/members/users/find-a-member.md",
       "url": "/manual/running/members/users/find-a-member",
       "title": "Find a member",
-      "description": "Find a user by name, email or IP address with the quick search, Search for users, or the filtered user list.",
+      "description": "Find a member by username, email or IP address with the home page search box, the full search, or the list of every account.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -1939,7 +1939,7 @@
       "path": "docs/manual/running/members/users/edit-a-member.md",
       "url": "/manual/running/members/users/edit-a-member",
       "title": "Edit a member",
-      "description": "Change a user's username, email, user groups, user state, profile, preferences and privacy settings.",
+      "description": "Change a member's username, email, user groups, user state, profile, preferences and privacy settings.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -1954,7 +1954,7 @@
       "path": "docs/manual/running/members/users/change-a-members-password.md",
       "url": "/manual/running/members/users/change-a-members-password",
       "title": "Change a member's password",
-      "description": "Set a new password for a user, or lock the account until they change or reset their password.",
+      "description": "Set a new password for a member, email them a reset link, or lock the account until they choose a new one.",
       "type": "how-to",
       "section": "running/members/users",
       "covers": [
@@ -3185,7 +3185,7 @@
       "path": "docs/manual/running/appearance/index.md",
       "url": "/manual/running/appearance",
       "title": "Customize your board's appearance",
-      "description": "Change how the board looks with styles and templates, translate it with languages and phrases, and set up navigation and widgets.",
+      "description": "Change how the board looks with styles and templates, translate it with languages and phrases, and set up navigation, widgets and ads.",
       "type": "explanation",
       "section": "running/appearance",
       "covers": [],
@@ -3581,7 +3581,7 @@
       "path": "docs/manual/running/appearance/languages/create-a-language.md",
       "url": "/manual/running/appearance/languages/create-a-language",
       "title": "Create a language",
-      "description": "Add a language, usually to translate the forum, with its date and number formats and text direction.",
+      "description": "Add a language, usually to translate your board, with its date and number formats and text direction.",
       "type": "how-to",
       "section": "running/appearance/languages",
       "covers": [
@@ -3622,7 +3622,7 @@
       "path": "docs/manual/running/appearance/languages/set-the-default-language.md",
       "url": "/manual/running/appearance/languages/set-the-default-language",
       "title": "Set the default language",
-      "description": "Choose the language guests and members who haven't picked one see.",
+      "description": "Choose the language that guests see and that new members get until they pick another.",
       "type": "how-to",
       "section": "running/appearance/languages",
       "covers": [
@@ -3635,7 +3635,7 @@
       "path": "docs/manual/running/appearance/languages/let-members-choose-a-language.md",
       "url": "/manual/running/appearance/languages/let-members-choose-a-language",
       "title": "Let members choose a language",
-      "description": "Turn a language's user selection on or off.",
+      "description": "Choose which of your board's languages members and guests can switch to.",
       "type": "how-to",
       "section": "running/appearance/languages",
       "covers": [
@@ -4067,7 +4067,7 @@
       "path": "docs/manual/running/communication-and-seo/integrations/add-google-analytics.md",
       "url": "/manual/running/communication-and-seo/integrations/add-google-analytics",
       "title": "Add Google Analytics",
-      "description": "Enter a Google Analytics property ID so every page reports to Google Analytics.",
+      "description": "Enter your Google Analytics measurement ID so visits to the board's public pages are counted.",
       "type": "how-to",
       "section": "running/communication-and-seo/integrations",
       "covers": [
@@ -4157,7 +4157,7 @@
       "path": "docs/manual/running/system/admin-control-panel/change-an-option.md",
       "url": "/manual/running/system/admin-control-panel/change-an-option",
       "title": "Change an option",
-      "description": "Find an option in Setup > Options (by group or with the filter) and change its value.",
+      "description": "Find a board-wide setting by its group or with the quick search, change its value and save it.",
       "type": "how-to",
       "section": "running/system/admin-control-panel",
       "covers": [
@@ -4172,7 +4172,7 @@
       "path": "docs/manual/running/system/admin-control-panel/show-advanced-options.md",
       "url": "/manual/running/system/admin-control-panel/show-advanced-options",
       "title": "Show advanced options",
-      "description": "Turn on advanced mode to show the control panel options that are hidden by default.",
+      "description": "Turn on advanced mode to show the admin control panel options that are hidden by default.",
       "type": "how-to",
       "section": "running/system/admin-control-panel",
       "covers": [
@@ -4199,7 +4199,7 @@
       "path": "docs/manual/running/system/board-settings/index.md",
       "url": "/manual/running/system/board-settings",
       "title": "Change board settings",
-      "description": "Set the board's title, address, index page, help pages, app and push notification settings, and image proxy.",
+      "description": "Find the guides for your board's name and address, its first page, help pages, app and push notifications, and outside images and links.",
       "type": "explanation",
       "section": "running/system/board-settings",
       "covers": [],
@@ -4210,7 +4210,7 @@
       "path": "docs/manual/running/system/board-settings/set-the-board-title-and-url.md",
       "url": "/manual/running/system/board-settings/set-the-board-title-and-url",
       "title": "Set the board title and URL",
-      "description": "Set the forum's title, description, URL, home page URL and the contact and default email addresses in Basic options.",
+      "description": "Set your board's name, description and address, the email addresses it uses, and the links to your website and contact page.",
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
@@ -4223,7 +4223,7 @@
       "path": "docs/manual/running/system/board-settings/choose-the-index-page.md",
       "url": "/manual/running/system/board-settings/choose-the-index-page",
       "title": "Choose the board's index page",
-      "description": "Choose what visitors see first at the forum's root URL: the forum list, new posts, or another route.",
+      "description": "Choose what visitors see first when they open your board: the forum list, new posts, or another page such as one you wrote yourself.",
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
@@ -4239,7 +4239,7 @@
       "path": "docs/manual/running/system/board-settings/create-a-help-page.md",
       "url": "/manual/running/system/board-settings/create-a-help-page",
       "title": "Create a help page",
-      "description": "Add a page to the help section; built-in help pages allow only some fields to be edited.",
+      "description": "Add your own page to the board's Help section, and hide or reorder the pages that came with XenForo.",
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
@@ -4256,7 +4256,7 @@
       "path": "docs/manual/running/system/board-settings/make-the-board-installable.md",
       "url": "/manual/running/system/board-settings/make-the-board-installable",
       "title": "Make the board installable as an app",
-      "description": "Check the forum meets the requirements to be installed as a progressive web app and set its name, icons and colors.",
+      "description": "Meet the requirements for people to install your board as a progressive web app (PWA), and set the app's name, icons and colors.",
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
@@ -4273,7 +4273,7 @@
       "path": "docs/manual/running/system/board-settings/turn-on-push-notifications.md",
       "url": "/manual/running/system/board-settings/turn-on-push-notifications",
       "title": "Turn on push notifications",
-      "description": "Let members receive browser push notifications for alerts; needs HTTPS.",
+      "description": "Let members get their alerts on a phone or computer when the board isn't open, and give them the permission they need.",
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
@@ -4286,7 +4286,7 @@
       "path": "docs/manual/running/system/board-settings/turn-on-the-image-and-link-proxy.md",
       "url": "/manual/running/system/board-settings/turn-on-the-image-and-link-proxy",
       "title": "Turn on the image and link proxy",
-      "description": "Serve embedded images and outgoing links through your forum so members aren't exposed to third-party sites and images over HTTP still load.",
+      "description": "Load images from other websites through your own board, and count how often people follow links to other websites.",
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
@@ -4304,7 +4304,7 @@
       "path": "docs/manual/running/system/board-settings/view-the-image-and-link-proxy-logs.md",
       "url": "/manual/running/system/board-settings/view-the-image-and-link-proxy-logs",
       "title": "View the image and link proxy logs",
-      "description": "See which images the image proxy has cached and which links members followed through the link proxy.",
+      "description": "See which images from other websites your board has served, which links people followed, how often, and from which pages.",
       "type": "how-to",
       "section": "running/system/board-settings",
       "covers": [
@@ -4389,7 +4389,7 @@
       "path": "docs/manual/running/system/add-ons/upgrade-an-add-on.md",
       "url": "/manual/running/system/add-ons/upgrade-an-add-on",
       "title": "Upgrade an add-on",
-      "description": "Upload an add-on's new files and run its upgrade.",
+      "description": "Move an add-on to its developer's latest version by uploading it, or have XenForo download updates to official add-ons.",
       "type": "how-to",
       "section": "running/system/add-ons",
       "covers": [
@@ -4467,7 +4467,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/index.md",
       "url": "/manual/running/system/logs-and-maintenance",
       "title": "Check logs and maintain the board",
-      "description": "Read the board's logs and statistics, close the board, rebuild caches, run jobs and test connections.",
+      "description": "Read the logs and statistics, close the board, rebuild stored data, manage scheduled work and test the server.",
       "type": "explanation",
       "section": "running/system/logs-and-maintenance",
       "covers": [],
@@ -4481,7 +4481,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/search-the-logs.md",
       "url": "/manual/running/system/logs-and-maintenance/search-the-logs",
       "title": "Search the logs",
-      "description": "Search several logs at once for a word or value, limited to chosen log types and a date range.",
+      "description": "Look for a word, username or web address in several of XenForo's logs at once, and choose which logs to include.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4496,7 +4496,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/view-the-admin-log.md",
       "url": "/manual/running/system/logs-and-maintenance/view-the-admin-log",
       "title": "View the admin log",
-      "description": "See which administrator did what in the admin control panel, and from which IP.",
+      "description": "See which administrator did what in the admin control panel, when, and from which IP address.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4511,7 +4511,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/view-the-moderator-log.md",
       "url": "/manual/running/system/logs-and-maintenance/view-the-moderator-log",
       "title": "View the moderator log",
-      "description": "See the actions moderators have taken on content and users.",
+      "description": "See what moderators have done to threads, posts and members, and filter the list by moderator.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4526,7 +4526,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/view-the-user-change-log.md",
       "url": "/manual/running/system/logs-and-maintenance/view-the-user-change-log",
       "title": "View the user change log",
-      "description": "See changes made to members' account details, by whom and when, for every member or for one.",
+      "description": "See what changed on members' accounts, with the old and new values, for the whole board, one member or one person who made changes.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4541,7 +4541,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/view-the-username-change-log.md",
       "url": "/manual/running/system/logs-and-maintenance/view-the-username-change-log",
       "title": "View the username change log",
-      "description": "See username changes, their reasons, and hide a change from the user's public username history.",
+      "description": "See members' username changes with the reasons given, and hide a change so other members can't see the previous name.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4556,7 +4556,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/view-the-email-bounce-log.md",
       "url": "/manual/running/system/logs-and-maintenance/view-the-email-bounce-log",
       "title": "View the email bounce log",
-      "description": "See the bounced emails XenForo has received and what it did about each.",
+      "description": "See which emails were returned, why, and what XenForo did about each one.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4570,7 +4570,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/view-the-oembed-log.md",
       "url": "/manual/running/system/logs-and-maintenance/view-the-oembed-log",
       "title": "View the oEmbed log",
-      "description": "See the media embeds fetched through oEmbed and whether they succeeded.",
+      "description": "See which embedded media XenForo has fetched from other websites, how often it was shown, and on which pages.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4585,7 +4585,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/view-board-statistics.md",
       "url": "/manual/running/system/logs-and-maintenance/view-board-statistics",
       "title": "View board statistics",
-      "description": "Chart registrations, threads, posts and other activity by day, week or month.",
+      "description": "Draw a graph of registrations, active members, threads, posts and other activity by day, week or month.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4600,7 +4600,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/rebuild-daily-statistics.md",
       "url": "/manual/running/system/logs-and-maintenance/rebuild-daily-statistics",
       "title": "Rebuild daily statistics",
-      "description": "Recalculate the daily statistics behind the statistics page for past days.",
+      "description": "Work out the figures behind the statistics page again, for example after an import or when some days are missing.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4613,7 +4613,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/rebuild-the-search-index.md",
       "url": "/manual/running/system/logs-and-maintenance/rebuild-the-search-index",
       "title": "Rebuild the search index",
-      "description": "Rebuild the search index for all content or one content type, for example after an import.",
+      "description": "Index all content again, or one type of it, so that searches find it, for example after an import.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4626,7 +4626,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/view-php-information.md",
       "url": "/manual/running/system/logs-and-maintenance/view-php-information",
       "title": "View PHP information",
-      "description": "Open the phpinfo() page to see the server's PHP version, extensions and settings.",
+      "description": "Open PHP's own information page to see the server's PHP version, extensions, settings and php.ini location.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4640,7 +4640,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/close-the-board.md",
       "url": "/manual/running/system/logs-and-maintenance/close-the-board",
       "title": "Close the board for maintenance",
-      "description": "Make the board unavailable to everyone but administrators, with a message.",
+      "description": "Stop everyone except administrators from using the board, show visitors a message, and open the board again.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4656,7 +4656,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/rebuild-caches.md",
       "url": "/manual/running/system/logs-and-maintenance/rebuild-caches",
       "title": "Rebuild caches and counters",
-      "description": "Recalculate counters, thumbnails, the search index and other stored data.",
+      "description": "Correct wrong counts, last posts and other stored figures, and see what each tool on the Rebuild caches page does.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4672,7 +4672,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/rebuild-master-data.md",
       "url": "/manual/running/system/logs-and-maintenance/rebuild-master-data",
       "title": "Rebuild master data",
-      "description": "Restore the core templates, phrases and settings from the files.",
+      "description": "Restore XenForo's original templates, phrases and option definitions from its files when some are missing or damaged.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4685,7 +4685,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/run-outstanding-jobs.md",
       "url": "/manual/running/system/logs-and-maintenance/run-outstanding-jobs",
       "title": "Run outstanding jobs",
-      "description": "Continue waiting rebuild and background jobs from the control panel or command line.",
+      "description": "Finish rebuilds and mass messages that were interrupted, and run overdue background jobs, from the admin control panel or the command line.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4698,7 +4698,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/manage-cron-entries.md",
       "url": "/manual/running/system/logs-and-maintenance/manage-cron-entries",
       "title": "Manage cron entries",
-      "description": "View, run, disable or change the scheduled tasks XenForo runs.",
+      "description": "See when XenForo's scheduled tasks run next, run one now, turn one off or change its schedule.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4712,7 +4712,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/review-server-error-log.md",
       "url": "/manual/running/system/logs-and-maintenance/review-server-error-log",
       "title": "Review the server error log",
-      "description": "Read, search and clear the errors XenForo has recorded.",
+      "description": "Read the errors XenForo has recorded, work out what caused one, and clear the log.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4727,7 +4727,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/test-image-proxy.md",
       "url": "/manual/running/system/logs-and-maintenance/test-image-proxy",
       "title": "Test the image proxy",
-      "description": "Check that the server can fetch a remote image.",
+      "description": "Find out why an image from another website doesn't load through your board, by fetching it from the control panel.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -4741,7 +4741,7 @@
       "path": "docs/manual/running/system/logs-and-maintenance/test-url-unfurling.md",
       "url": "/manual/running/system/logs-and-maintenance/test-url-unfurling",
       "title": "Test URL unfurling",
-      "description": "Check what XenForo reads from a link.",
+      "description": "See the title, description and picture XenForo reads from a web page, or why a link gets no rich preview.",
       "type": "how-to",
       "section": "running/system/logs-and-maintenance",
       "covers": [
@@ -8287,7 +8287,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/config-not-found.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/config-not-found",
       "title": "The installer can't find config.php",
-      "description": "config.php is missing or in the wrong place.",
+      "description": "Put the configuration file where XenForo looks for it, or restore it on a board that has stopped working.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8300,7 +8300,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/already-installed.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/already-installed",
       "title": "The installer says XenForo is already installed",
-      "description": "The install lock file stops a reinstall.",
+      "description": "Find out whether you need the installer at all, and how to start again safely if you do want to reinstall.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8313,7 +8313,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/tables-already-exist.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/tables-already-exist",
       "title": "The installer says database tables already exist",
-      "description": "Installation cannot continue until old XenForo tables are removed.",
+      "description": "Check whose data is in the database, then install into an empty one or remove tables you no longer need.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8326,7 +8326,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/installer-offers-fresh-install.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/installer-offers-fresh-install",
       "title": "The installer doesn't find the upgrade",
-      "description": "Files were uploaded to the wrong place or not merged.",
+      "description": "Fix files uploaded to the wrong folder, and put back files that the upload replaced, so that the upgrade can start.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8339,7 +8339,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/uploaded-files-incomplete.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/uploaded-files-incomplete",
       "title": "The upgrader says files are incomplete",
-      "description": "An upgrade step is newer than the files, so they need uploading again.",
+      "description": "Upload XenForo's files again when some are missing, changed or from a different version, so the upgrade can run safely.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8352,7 +8352,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/upgrade-stopped.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/upgrade-stopped",
       "title": "The upgrade stopped partway",
-      "description": "The upgrade did not complete and has to be resumed.",
+      "description": "Carry on with an upgrade that timed out, failed or was closed, and find out what each failure message means.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8365,7 +8365,7 @@
       "path": "docs/manual/troubleshooting/installing-and-upgrading/site-being-upgraded.md",
       "url": "/manual/troubleshooting/installing-and-upgrading/site-being-upgraded",
       "title": "The site says it's being upgraded",
-      "description": "Visitors see an upgrade message because the files and database versions differ.",
+      "description": "Reopen a board that stays closed because its files and database are from different XenForo versions.",
       "type": "troubleshooting",
       "section": "troubleshooting/installing-and-upgrading",
       "covers": [
@@ -8480,7 +8480,7 @@
       "path": "docs/manual/troubleshooting/errors/unexpected-error.md",
       "url": "/manual/troubleshooting/errors/unexpected-error",
       "title": "\"Oops! We ran into some problems\" appears",
-      "description": "A generic error appears and the details are in the server error log.",
+      "description": "Work out whether an error page is a normal message or a fault, find the details in the server error log, and fix the cause.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8493,7 +8493,7 @@
       "path": "docs/manual/troubleshooting/errors/database-error.md",
       "url": "/manual/troubleshooting/errors/database-error",
       "title": "You see a database error",
-      "description": "Pages show an unexpected database error, often because the connection settings or server are wrong.",
+      "description": "Find the exact database error, then fix the connection, the login details in config.php, or the table that causes it.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8506,7 +8506,7 @@
       "path": "docs/manual/troubleshooting/errors/server-errors-logged.md",
       "url": "/manual/troubleshooting/errors/server-errors-logged",
       "title": "\"Server errors have been logged\" appears",
-      "description": "The dashboard warns you about entries in the server error log.",
+      "description": "Read the entries in the server error log, match each one to its fix, and clear the warning from the dashboard.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8519,7 +8519,7 @@
       "path": "docs/manual/troubleshooting/errors/out-of-memory.md",
       "url": "/manual/troubleshooting/errors/out-of-memory",
       "title": "PHP runs out of memory",
-      "description": "A page, job or upgrade fails because PHP reached its memory limit.",
+      "description": "Find what used too much memory when a page, job or upgrade stops, then raise PHP's limit or fix the add-on or image behind it.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8532,7 +8532,7 @@
       "path": "docs/manual/troubleshooting/errors/board-is-slow.md",
       "url": "/manual/troubleshooting/errors/board-is-slow",
       "title": "The board is slow",
-      "description": "Find why pages load slowly, from the server and the cache to add-ons and jobs, and fix each cause.",
+      "description": "Find out whether an add-on, the server, the database or background jobs make pages load slowly, and fix each cause.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [],
@@ -8543,7 +8543,7 @@
       "path": "docs/manual/troubleshooting/errors/directory-not-writable.md",
       "url": "/manual/troubleshooting/errors/directory-not-writable",
       "title": "A directory isn't writable",
-      "description": "XenForo cannot write files, or says a directory must be writable.",
+      "description": "Let XenForo save files again when it says its data or internal_data folder must be writable.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8556,7 +8556,7 @@
       "path": "docs/manual/troubleshooting/errors/command-line-wrong-user.md",
       "url": "/manual/troubleshooting/errors/command-line-wrong-user",
       "title": "Command line tools refuse to run",
-      "description": "Commands run as the wrong system user.",
+      "description": "Fix forceCliUser errors from cmd.php, and files that your website can't change because a command ran as the wrong user.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8569,7 +8569,7 @@
       "path": "docs/manual/troubleshooting/errors/cache-errors.md",
       "url": "/manual/troubleshooting/errors/cache-errors",
       "title": "Cache settings cause errors",
-      "description": "A provider is invalid, deprecated or missing required settings.",
+      "description": "Get your board back after a cache setting breaks it, find the wrong setting, and fix a cache that does nothing.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8582,7 +8582,7 @@
       "path": "docs/manual/troubleshooting/errors/jobs-not-running.md",
       "url": "/manual/troubleshooting/errors/jobs-not-running",
       "title": "Scheduled jobs aren't running",
-      "description": "The dashboard says jobs are outstanding and things like email or cron tasks are not happening.",
+      "description": "Get jobs running again when the dashboard says they're outstanding, or emails and scheduled tasks don't happen.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8595,7 +8595,7 @@
       "path": "docs/manual/troubleshooting/errors/rebuild-jobs-waiting.md",
       "url": "/manual/troubleshooting/errors/rebuild-jobs-waiting",
       "title": "Rebuild jobs are waiting or stuck",
-      "description": "The dashboard says manual rebuild jobs are awaiting completion.",
+      "description": "Finish, restart or cancel a rebuild when the dashboard says manual rebuild jobs are awaiting completion.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8608,7 +8608,7 @@
       "path": "docs/manual/troubleshooting/errors/emoji-not-saving.md",
       "url": "/manual/troubleshooting/errors/emoji-not-saving",
       "title": "Emoji can't be saved",
-      "description": "fullUnicode is on but the database was not converted.",
+      "description": "Fix emoji that disappear or cause an error when you save, by matching the fullUnicode setting to your database.",
       "type": "troubleshooting",
       "section": "troubleshooting/errors",
       "covers": [
@@ -8632,7 +8632,7 @@
       "path": "docs/manual/troubleshooting/access/cannot-stay-logged-in.md",
       "url": "/manual/troubleshooting/access/cannot-stay-logged-in",
       "title": "You can't log in or stay logged in",
-      "description": "Cookie settings, the board URL or a cache stop the session being kept.",
+      "description": "Find out why the board refuses a login or keeps logging people out, from a mistyped name to cookie, address and cache settings.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
       "covers": [
@@ -8656,7 +8656,7 @@
       "path": "docs/manual/troubleshooting/access/account-locked.md",
       "url": "/manual/troubleshooting/access/account-locked",
       "title": "An account is locked after failed logins",
-      "description": "Too many wrong passwords have been entered.",
+      "description": "Why too many wrong passwords or codes lock an account, how long the lock lasts, and how to get back in sooner.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
       "covers": [
@@ -8669,7 +8669,7 @@
       "path": "docs/manual/troubleshooting/access/admin-locked-out-two-step.md",
       "url": "/manual/troubleshooting/access/admin-locked-out-two-step",
       "title": "Two-step verification locks out an admin",
-      "description": "Turn two-step verification off temporarily to get back in.",
+      "description": "Get back into the admin control panel when you've lost your phone or codes, or when it says you must turn on two-step verification.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
       "covers": [
@@ -8682,7 +8682,7 @@
       "path": "docs/manual/troubleshooting/access/security-error.md",
       "url": "/manual/troubleshooting/access/security-error",
       "title": "\"Security error occurred\" when submitting a form",
-      "description": "The security token is rejected, often because of cookies or caching.",
+      "description": "Fix the security error that stops people from posting, logging in or saving a form on the board.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
       "covers": [
@@ -8695,7 +8695,7 @@
       "path": "docs/manual/troubleshooting/access/board-closed.md",
       "url": "/manual/troubleshooting/access/board-closed",
       "title": "Visitors see that the board is closed",
-      "description": "Only administrators can reach the board until it is reopened.",
+      "description": "Reopen a board that shows visitors a message saying it's unavailable, and get in while it's closed.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
       "covers": [
@@ -8708,7 +8708,7 @@
       "path": "docs/manual/troubleshooting/access/wrong-board-url.md",
       "url": "/manual/troubleshooting/access/wrong-board-url",
       "title": "The board redirects to the wrong address",
-      "description": "A wrong board URL with canonicalization on makes the public site unreachable.",
+      "description": "Get back into a board that sends every visitor to a wrong address or redirects forever, and correct its Board URL.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
       "covers": [
@@ -8721,7 +8721,7 @@
       "path": "docs/manual/troubleshooting/access/friendly-urls-not-found.md",
       "url": "/manual/troubleshooting/access/friendly-urls-not-found",
       "title": "Friendly URLs return \"not found\"",
-      "description": "The web server rewrite rules are missing or wrong.",
+      "description": "Fix forum and thread links that lead to \"not found\" errors after you turn on friendly URLs.",
       "type": "troubleshooting",
       "section": "troubleshooting/access",
       "covers": [
@@ -8745,7 +8745,7 @@
       "path": "docs/manual/troubleshooting/add-ons/add-on-broke-the-board.md",
       "url": "/manual/troubleshooting/add-ons/add-on-broke-the-board",
       "title": "An add-on has broken the board",
-      "description": "Disable add-on code from config.php or the command line to get back in.",
+      "description": "Disable an add-on that causes errors, even if you can't open the admin control panel.",
       "type": "troubleshooting",
       "section": "troubleshooting/add-ons",
       "covers": [
@@ -8758,7 +8758,7 @@
       "path": "docs/manual/troubleshooting/add-ons/add-on-stuck.md",
       "url": "/manual/troubleshooting/add-ons/add-on-stuck",
       "title": "An add-on is stuck part-way",
-      "description": "An install, upgrade or uninstall did not finish.",
+      "description": "Finish an add-on installation, upgrade, rebuild or uninstall that stopped before it was done.",
       "type": "troubleshooting",
       "section": "troubleshooting/add-ons",
       "covers": [
@@ -8771,7 +8771,7 @@
       "path": "docs/manual/troubleshooting/add-ons/archive-install-fails.md",
       "url": "/manual/troubleshooting/add-ons/archive-install-fails",
       "title": "An add-on archive won't install",
-      "description": "Archive installs are disabled, directories are not writable or the archive is invalid.",
+      "description": "Find the message you see when you upload an add-on's ZIP file, and fix the setting, folder or file behind it.",
       "type": "troubleshooting",
       "section": "troubleshooting/add-ons",
       "covers": [
@@ -8795,7 +8795,7 @@
       "path": "docs/manual/troubleshooting/email/email-not-sending.md",
       "url": "/manual/troubleshooting/email/email-not-sending",
       "title": "Email isn't sending",
-      "description": "Members do not receive email, or the control panel says mail is disabled.",
+      "description": "Find out why members aren't getting email from your board, and fix the settings, the queue or their account.",
       "type": "troubleshooting",
       "section": "troubleshooting/email",
       "covers": [
@@ -8808,7 +8808,7 @@
       "path": "docs/manual/troubleshooting/email/email-goes-to-spam.md",
       "url": "/manual/troubleshooting/email/email-goes-to-spam",
       "title": "Email goes to spam",
-      "description": "Your board's email is delivered to junk folders or rejected.",
+      "description": "Keep your board's email out of spam folders by proving it's yours and by emailing only people who want it.",
       "type": "troubleshooting",
       "section": "troubleshooting/email",
       "covers": [
@@ -8821,7 +8821,7 @@
       "path": "docs/manual/troubleshooting/email/email-bouncing.md",
       "url": "/manual/troubleshooting/email/email-bouncing",
       "title": "Email to a member is bouncing",
-      "description": "A member is told to update their email address after bounces.",
+      "description": "Restore a member whose account was limited after email to their address bounced, and find out why it happened.",
       "type": "troubleshooting",
       "section": "troubleshooting/email",
       "covers": [
@@ -8845,7 +8845,7 @@
       "path": "docs/manual/troubleshooting/features/uploads-fail.md",
       "url": "/manual/troubleshooting/features/uploads-fail",
       "title": "Uploads fail or files are too large",
-      "description": "Attachments or other uploads are rejected by XenForo or by the server.",
+      "description": "Match the message a member sees when an upload is refused to its fix, from the board's own limits to the server's.",
       "type": "troubleshooting",
       "section": "troubleshooting/features",
       "covers": [
@@ -8858,7 +8858,7 @@
       "path": "docs/manual/troubleshooting/features/images-not-processed.md",
       "url": "/manual/troubleshooting/features/images-not-processed",
       "title": "Images can't be processed",
-      "description": "An image is rejected or thumbnails are missing.",
+      "description": "Fix images that XenForo refuses as invalid or too big, and attached images that have no thumbnail.",
       "type": "troubleshooting",
       "section": "troubleshooting/features",
       "covers": [
@@ -8871,7 +8871,7 @@
       "path": "docs/manual/troubleshooting/features/proxied-images-not-loading.md",
       "url": "/manual/troubleshooting/features/proxied-images-not-loading",
       "title": "Proxied images don't load",
-      "description": "Images from other sites show as broken with the image proxy on.",
+      "description": "Find out why images from other websites show a \"missing image\" picture when the image proxy is on, and fix it.",
       "type": "troubleshooting",
       "section": "troubleshooting/features",
       "covers": [
@@ -8884,7 +8884,7 @@
       "path": "docs/manual/troubleshooting/features/link-previews-missing.md",
       "url": "/manual/troubleshooting/features/link-previews-missing",
       "title": "Link previews don't appear",
-      "description": "Pasted links are not turned into rich previews.",
+      "description": "Find out why a pasted link stays an ordinary link instead of becoming a preview with the page's title, description and picture.",
       "type": "troubleshooting",
       "section": "troubleshooting/features",
       "covers": [
@@ -8897,7 +8897,7 @@
       "path": "docs/manual/troubleshooting/features/search-results-missing.md",
       "url": "/manual/troubleshooting/features/search-results-missing",
       "title": "Search returns missing or no results",
-      "description": "The index needs rebuilding or indexing failed.",
+      "description": "Find out why searches miss threads and posts that exist, from ignored words to a search index that needs rebuilding.",
       "type": "troubleshooting",
       "section": "troubleshooting/features",
       "covers": [
@@ -8910,7 +8910,7 @@
       "path": "docs/manual/troubleshooting/features/push-notifications-cannot-enable.md",
       "url": "/manual/troubleshooting/features/push-notifications-cannot-enable",
       "title": "Push notifications can't be enabled",
-      "description": "PHP extensions, HTTPS or key generation is missing.",
+      "description": "Fix the administrator's option when it's grayed out or won't save, and the member's button when it says blocked or not supported.",
       "type": "troubleshooting",
       "section": "troubleshooting/features",
       "covers": [
@@ -8923,7 +8923,7 @@
       "path": "docs/manual/troubleshooting/features/payments-not-processing.md",
       "url": "/manual/troubleshooting/features/payments-not-processing",
       "title": "Payments aren't upgrading accounts",
-      "description": "Live payments are off or the provider callback is failing.",
+      "description": "Use the payment provider log to find out why a member paid but didn't get their upgrade, then fix it.",
       "type": "troubleshooting",
       "section": "troubleshooting/features",
       "covers": [

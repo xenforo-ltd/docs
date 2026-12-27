@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:create-a-page
   - route:XF:admin:pages
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -14,7 +14,7 @@ A page is a [node](../../../concepts/forums/index.md) that shows content you wri
 
 ## Steps
 
-1. In the admin control panel, go to **Forums > Nodes**, then select **Add node**.
+1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Forums > Nodes**, then select **Add node**.
 
 2. Under **Node type**, select **Page**, then select **Proceed...**.
 
@@ -22,7 +22,7 @@ A page is a [node](../../../concepts/forums/index.md) that shows content you wri
 
 4. Enter a **Title** of up to 50 characters. XenForo shows it as the page's heading, so you don't need to repeat it in the content.
 
-5. In **Parent node** and **Display order**, choose [where the page appears](./reorder-nodes.md) on the forum list. To leave it off the list and link to it from somewhere else, clear **Display in the node list**.
+5. In **Parent node**, select the category or other node the page goes in, and set **Display order**. Among nodes with the same parent, [lower numbers come first](../../../concepts/board/display-order.md). To leave it off the list and link to it from somewhere else, clear **Display in the node list**.
 
 6. In **Template HTML**, enter the content. For example:
 
@@ -38,17 +38,17 @@ A page is a [node](../../../concepts/forums/index.md) that shows content you wri
 
 7. Change any of the [optional settings](#optional-settings), then select **Save**.
 
-## Optional settings
+### Optional settings
 
 - **Log and count visits to this page** shows the date the page was published and its number of views below the content.
 - **List sibling nodes** and **List child nodes** add a menu at the side of the page. Siblings are the nodes with the same parent, and children are the nodes inside the page. This suits a guide made of several pages. The menu leaves out nodes that aren't displayed in the node list.
 - **PHP callback** runs a developer's PHP code each time the page is viewed, to fetch data or change the page. Enter the class and the method. Both must already be on your board, for example in an [add-on](../../../concepts/board/add-ons.md), and the method must be public and static.
 - **Advanced mode** removes the box XenForo puts around the content, so your HTML controls the whole layout.
-- **Override user style choice** shows the page in [one style](./use-a-different-style-in-a-node.md) for everyone.
+- **Override user style choice** shows the page in one [style](../../../concepts/styles-and-languages/styles.md) for everyone. See [Use a different style in one node](./use-a-different-style-in-a-node.md).
 
 ## Check that it worked
 
-Open the forum list on your board and select the page. If you left it off the list, add `pages/board-rules/` to the end of your board's address, with your own **URL portion** in place of `board-rules`.
+Open the forum list on your board and select the page. If you left it off the list, add `index.php?pages/board-rules/` to the end of your board's address, with your own **URL portion** in place of `board-rules`.
 
 ## Undo the change
 

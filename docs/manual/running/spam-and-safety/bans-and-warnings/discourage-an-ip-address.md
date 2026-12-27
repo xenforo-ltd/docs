@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:discourage-an-ip-address
   - acp-navigation:XF:discouragedIps
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -38,15 +38,17 @@ An IP address identifies an internet connection. Discouraging one makes your boa
 
 You can also start from a member. [Open their account](../../members/users/find-a-member.md), select the **IP addresses** tab, open the **•••** menu next to an address and select **Discourage**.
 
-To copy the list to another board, select **Export** at the top of the page, then **Import** on the same page of the other board. The import skips addresses that are already in the list.
-
 ## Check that it worked
 
-The address or range is in the list. When someone next opens the board from it, the **Last triggered** column shows the time. It doesn't change for a member who is [discouraged by account](./discourage-a-member.md), because XenForo checks that first.
+The address or range is in the list. When someone next opens the board from it, the **Last triggered** column shows the time. The column doesn't change when the visitor is a member who is [discouraged by account](./discourage-a-member.md), because XenForo checks the account first.
 
 ## Undo the change
 
-In the list, select the checkbox next to the address, then select **Delete**. XenForo doesn't ask you to confirm.
+In the list, select the checkbox next to the address, then select **Delete**. XenForo doesn't ask you to confirm. You can't edit an entry, so to change one, delete it and add it again.
+
+## Copy the list to another board
+
+On the first board, select **Export** at the top of the **Discouraged IP addresses** page, then select **Import** on the same page of the other board. The import skips addresses that are already in the list.
 
 ## Related
 

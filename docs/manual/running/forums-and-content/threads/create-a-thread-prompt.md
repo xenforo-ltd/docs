@@ -10,7 +10,7 @@ covers:
 replaces:
   - /manual/forums/thread-prompts
   - /manual/forums/threads/thread-prompts
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -54,6 +54,8 @@ Open the forum as a member who can start threads in it. The prompt is in the tit
 ## Undo the change
 
 In the list of prompts, select the delete icon beside the prompt, then **Delete**. To keep the prompt but stop using it in a forum, edit it and hold Ctrl or Command to clear that forum. A forum left with no prompts shows the default again.
+
+To get the original default prompt back after changing it, [revert the phrase](../../appearance/languages/customize-a-phrase.md).
 
 ## Related
 

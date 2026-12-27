@@ -5,11 +5,11 @@ type: how-to
 covers:
   - acp-task:XF:find-users-by-ip-address
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
-An IP address identifies the internet connection that someone used to reach your board. XenForo records it when a member registers, logs in, posts, sends a direct message or changes certain account settings. You can list the addresses a member has used, and the members who have used an address, for example to check whether a banned member has come back with a second account. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+An IP address identifies the internet connection that someone used to reach your board. XenForo records it when a member registers, logs in, [posts](../../../concepts/content/threads-and-posts.md), sends a [direct message](../../../using/direct-messages/index.md) or changes certain account settings. You can list the addresses a member has used, and the members who have used an address, for example to check whether a banned member has come back with a second account. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 

@@ -1,10 +1,10 @@
 ---
 title: Customize your board's appearance
-description: Change how the board looks with styles and templates, translate it with languages and phrases, and set up navigation and widgets.
+description: Change how the board looks with styles and templates, translate it with languages and phrases, and set up navigation, widgets and ads.
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -23,7 +23,7 @@ A [style](../../concepts/styles-and-languages/styles.md) is a complete look for 
 When no style property does what you want, you can write code:
 
 - [Add custom CSS to a style](./styles/add-custom-css.md): CSS is the code that sets colors, spacing and layout
-- [Templates in a style](./styles/templates/index.md): change the HTML that pages are built from. After an upgrade, you may have to update the [templates](../../concepts/styles-and-languages/templates.md) you've edited.
+- [Templates in a style](./styles/templates/index.md): change the HTML in the [templates](../../concepts/styles-and-languages/templates.md) that pages are built from. After an upgrade, you may have to update the ones you've edited.
 
 ## Change or translate the text
 
@@ -40,7 +40,7 @@ You set these up once for the whole board, separately from its styles.
 - [Set up navigation, widgets and ads](./navigation-and-widgets/index.md): all the tasks for these features
 - [Add or edit a navigation entry](./navigation-and-widgets/add-a-navigation-entry.md): change the [tabs and links](../../concepts/board/public-navigation.md) near the top of every page
 - [Set up a widget](./navigation-and-widgets/set-up-a-widget.md): a [widget](../../concepts/board/widgets.md) is a block of content, such as a list of new posts, that you place beside, above or below a page's main content
-- [Create an advertisement](./navigation-and-widgets/create-an-advertisement.md)
+- [Create an advertisement](./navigation-and-widgets/create-an-advertisement.md): place an ad, such as code from an advertising network, in a set position on the board
 
 ## Who can make these changes
 

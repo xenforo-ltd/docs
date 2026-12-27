@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:notices
 replaces:
   - /manual/communication/notices
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -22,7 +22,7 @@ A notice is a message that appears on your board's pages, such as news of planne
 
 3. In **Title**, enter a name that helps you recognize the notice in the list. Visitors don't see it unless you put `{title}` in the message.
 
-4. In **Message**, enter the text. You can use HTML. XenForo replaces `{name}` with the visitor's username (or "Guest" if they aren't logged in) and `{user_id}` with their ID number. For example:
+4. In **Message**, enter the text. You can use HTML. XenForo replaces `{name}` with the visitor's username (or "Guest" if they aren't logged in). For example:
 
    ```html
    Hello {name}. The board will be offline on Sunday from 09:00 to 10:00 UTC.
@@ -45,13 +45,13 @@ A notice is a message that appears on your board's pages, such as news of planne
 
    For a floating notice, you can also set how long it waits before it appears and how long it stays. Both are in milliseconds, so 5 seconds is `5000`. A display duration of 0 keeps it on screen until it's dismissed.
 
-9. Under **Options**, clear **Notice may be dismissed** if people shouldn't be able to close the notice. For a floating notice with a display duration, **Automatically dismiss notice when it is faded out** means that each person sees it once.
+9. Under **Options**, clear **Notice may be dismissed** if people shouldn't be able to close the notice. If they can, and it's a floating notice with a display duration, **Automatically dismiss notice when it is faded out** stops it from coming back after they've seen it.
 
-10. In **Display order**, enter a number. Notices of the same type appear from the [lowest number to the highest](../../../concepts/board/display-order.md).
+10. In **Display order**, enter a number. Notices of the same type appear from the lowest number to the highest (see [Display order](../../../concepts/board/display-order.md)).
 
 11. Choose who sees it, and where, on the other tabs. If you select nothing, everyone sees it on every page. Everything you select has to be true: see [User and page criteria](../../../concepts/board/criteria.md).
-    - **User criteria** and **User field criteria** are about the person. For example, **User is a guest** shows the notice only to people who aren't logged in.
-    - **Page criteria** is about the page and the time. To show the notice between two dates, select both **Current date and time is after** and **Current date and time is before**. To show it only in some [forums](../../../concepts/forums/index.md), use **Page is within nodes**.
+    - **User criteria** are about the person, and **User field criteria** are about their answers in your [custom user fields](../../../concepts/content/custom-fields.md). For example, **User is a guest** shows the notice only to people who aren't logged in.
+    - **Page criteria** is about the page and the time. To show the notice between two dates, select both **Current date and time is after** and **Current date and time is before**. For each, you choose the visitor's time zone or one that you select. To show it only in some forums, use **Page is within nodes**: forums are one type of [node](../../../concepts/forums/index.md), the building blocks of your board.
 
 12. Select **Save**.
 

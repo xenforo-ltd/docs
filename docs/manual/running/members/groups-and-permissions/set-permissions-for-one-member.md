@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:userPermissions
   - route:XF:admin:permissions/users
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -32,7 +32,7 @@ A member normally gets their [permissions](../../../concepts/groups-and-permissi
 
 You can also reach these settings from the **Permissions** tab when you [edit a member](../users/edit-a-member.md).
 
-These permissions apply across the whole board. To treat a member differently in one forum, [set node permissions](./set-node-permissions.md) for them there.
+These permissions apply across the whole board. To treat a member differently in one forum, [set node permissions](./set-node-permissions.md) for them there, which needs the **Manage nodes** admin permission.
 
 ## Check that it worked
 
@@ -40,7 +40,7 @@ The member is listed under **Users with permissions set** on the **User permissi
 
 ## Undo the change
 
-Select the member under **Users with permissions set**, set what you changed back to **No**, or 0 for a limit, then save. Once nothing is set for them, they leave the list.
+Select the member under **Users with permissions set**, set what you changed back to its earlier value (**No**, or 0 for a limit, if you hadn't set it), then save. Once nothing is set for them, they leave the list.
 
 ## Related
 

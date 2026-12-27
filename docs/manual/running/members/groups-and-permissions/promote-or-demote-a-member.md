@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:promote-or-demote-a-user-manually
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 12
 ---
 
@@ -24,7 +24,7 @@ To put a member in a group that has no promotion, [edit the member](../users/edi
 3. Under **Manually promote user**, enter the member's **Username**.
 4. Choose the **Promotion**. Pick one by name: **(Any)** only works in the search form above.
 5. Under **Action**, choose one:
-   - **Promote this user** adds the member to the promotion's groups. They keep it even if they don't meet the conditions.
+   - **Promote this user** adds the member to the promotion's groups. They stay in them even if they don't meet the conditions.
    - **Prevent this user from receiving this promotion automatically** removes the member from the promotion's groups if they have it, and stops them getting it later. This removes them from those groups even if you had also added them by editing their account. They stay in a group that another promotion or a user upgrade gives them.
 6. Select **Save**. The page reloads without a message.
 
@@ -46,6 +46,8 @@ To let the conditions decide again, find the member in the promotion history:
 
 - **If you blocked them:** select **Enable promotion**, then **Enable promotion for user**. Their entry disappears.
 - **If you promoted them:** select **Disable promotion**, then **Demote user**. This takes them out of the groups and blocks them. Then select **Enable promotion** and **Enable promotion for user** to remove the block.
+
+If you blocked a member whom you had also added to one of those groups by hand, add them again by [editing the member](../users/edit-a-member.md).
 
 If the member meets the conditions, XenForo promotes them again at the [next check](../../../concepts/groups-and-permissions/user-group-promotions.md).
 

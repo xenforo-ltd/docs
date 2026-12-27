@@ -5,11 +5,11 @@ type: how-to
 covers:
   - acp-task:XF:change-a-users-avatar-or-banner
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
-An avatar is the small picture shown beside a member's name, and a profile banner is the wide image across the top of their profile. Members normally [set their own](../../../using/profiles/set-your-avatar.md). An administrator can upload one for them, or remove one that breaks the board's rules. You need the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md). Only a super administrator can change another super administrator's.
+An avatar is the small picture shown beside a member's name, and a profile banner is the wide image across the top of their profile. Members normally [set their own](../../../using/profiles/set-your-avatar.md). An administrator can upload one for them, or remove one that breaks the board's rules. You need the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md). Only a super administrator can change another super administrator's avatar or banner.
 
 ## Before you start
 
@@ -25,7 +25,7 @@ An avatar is the small picture shown beside a member's name, and a profile banne
 
 XenForo shows the middle of an image that doesn't fit the space. The member can move it from their own account. If you delete an avatar, a default one takes its place, usually the first letter of the member's username.
 
-XenForo doesn't tell the member about the change. They can also upload the same image again. To prevent that, set **Upload an avatar** or **Upload a profile banner** to **Never** in their [permissions](../groups-and-permissions/set-permissions-for-one-member.md).
+XenForo doesn't tell the member about the change, and the member can upload the same image again. To prevent that, set **Upload an avatar** or **Upload a profile banner** to **Never** in their [permissions](../groups-and-permissions/set-permissions-for-one-member.md).
 
 ## Check that it worked
 

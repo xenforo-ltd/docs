@@ -6,11 +6,11 @@ covers:
   - acp-task:XF:create-a-smilie-category
   - route:XF:admin:smilie-categories
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
-A smilie is a small picture that replaces a piece of text, such as `:)`, in a message. Smilie categories group your smilies under headings in the menu where members pick them, which helps when you've [added your own](./add-a-smilie.md) or imported a set. You need to be an administrator with the **Manage BB codes and smilies** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+A smilie is a small picture that replaces a piece of text, such as `:)`, in a message. Smilie categories group your smilies under headings in the menu where members pick them, which helps when you've [added your own](./add-a-smilie.md) or [imported a set](./import-or-export-smilies.md). You need to be an administrator with the **Manage BB codes and smilies** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Steps
 
@@ -19,17 +19,16 @@ A smilie is a small picture that replaces a piece of text, such as `:)`, in a me
 3. Enter a **Title**. Members see it as the heading.
 4. Set **Display order**, a number that decides where the category goes: [lower numbers come first](../../../concepts/board/display-order.md). Smilies without a category always come before the categories.
 5. Select **Save**. The category is added to the **Smilies** page, with no smilies in it yet.
-6. Select the three dots at the top of the page, then **Sort**.
-7. Drag each smilie by its handle to the category you want, and into the order you want.
-8. Select **Save**.
+6. On the **Smilies** page, select a smilie that belongs in the category.
+7. Choose the category in **Smilie category**, then select **Save**. Repeat for each smilie.
 
-To move one smilie, you can select it on the **Smilies** page instead, choose a **Smilie category**, and save it.
+To change the order of the smilies in a category, select the three dots at the top of the **Smilies** page, then **Sort**. Drag each smilie by its handle to its place in the same category, then select **Save**.
 
 To rename a category or change its display order, select its title on the **Smilies** page.
 
 ## Check that it worked
 
-On the board, start writing a message and select **Smilies** on the editor's toolbar. Your category is a heading in the menu, with its smilies below it. If you don't see it, select each **More options...** button (three dots) on the toolbar: on a narrow screen, some buttons move there.
+On the board, start writing a message and select **Smilies** on the editor's toolbar. Your category is a heading in the menu, with its smilies below it. If you don't see the **Smilies** button, select each **More options...** button (three dots) on the toolbar: on a narrow screen, some buttons move there.
 
 A category appears there only if at least one of its smilies has **Show this smilie in the text editor** selected.
 

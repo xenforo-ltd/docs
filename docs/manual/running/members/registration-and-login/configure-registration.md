@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:configure-registration
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -17,7 +17,7 @@ New accounts are confirmed by email by default, so make sure your board can [sen
 
 ## Steps
 
-All these settings are on one page. Change the ones you need, then save once.
+All these settings are on one page, with one **Save** button for all of them.
 
 ### Choose who can register
 
@@ -27,7 +27,7 @@ All these settings are on one page. Change the ones you need, then save once.
 
    | Setting | What it does | Default |
    | --- | --- | --- |
-   | **Enable registration** | Lets visitors create accounts. When it's off, existing members can still log in, and you can still [create accounts yourself](../users/create-a-member.md). | On |
+   | **Enable registration** | Lets visitors create accounts. When it's off, existing members can still log in, and you can still [create accounts yourself](../users/create-a-member.md). Nobody can register with a connected account either. | On |
    | **Enable email confirmation** | New members must follow a link in an email before their account is in full use. | On |
    | **Enable manual approval** | Each new account waits until someone [approves it](../../../moderating/approvals/approve-new-members.md). With email confirmation also on, the account waits for approval after the email is confirmed. | Off |
    | **Require date of birth** | Adds a required date of birth to the form. | Off |
@@ -49,13 +49,15 @@ XenForo sends the welcome once the account is confirmed and, if you require it, 
 
 1. Under **New user welcome**, select **Send welcome direct message on registration**, **Send welcome email on registration**, or both.
 2. For a [direct message](../../../using/direct-messages/index.md), enter the sender's username in **Other participants**. If you enter more than one, the first is the sender.
-3. Enter a title and body. `{name}` is replaced with the new member's username.
+3. Enter a title and body: **Direct message title** and **Direct message body**, or **Email title** and **Email body**. `{name}` is replaced with the new member's username.
 
 ### Let guests write before they register
 
 Under **Writing before registering setup**, select **Enable writing before registering**. Guests can then write a post, and XenForo asks them to register before it's published. Leave **Inherit permissions from** set to **Registered** unless new members join a different [user group](../../../concepts/groups-and-permissions/user-groups.md). See [Post before registering](../../../using/account/post-before-registering.md).
 
-Select **Save** when you've finished.
+### Save your changes
+
+Select **Save** when you've changed everything you need.
 
 ## Check that it worked
 
@@ -63,7 +65,9 @@ Open your board in a private browser window and select **Register** at the top o
 
 ## Undo the change
 
-Change the settings back and save. The [default values](../../../reference/options/user-registration.md) are listed with the options. Accounts that are already waiting for confirmation or approval keep waiting when you turn either setting off.
+Change the settings back and save. To return to XenForo's defaults, see [User registration options](../../../reference/options/user-registration.md).
+
+Turning off **Enable email confirmation** or **Enable manual approval** doesn't release accounts that are already waiting. They keep waiting.
 
 ## Related
 

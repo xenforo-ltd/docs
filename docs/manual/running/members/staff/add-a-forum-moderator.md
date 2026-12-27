@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:add-a-forum-moderator
   - route:XF:admin:moderators/content
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -24,7 +24,7 @@ A forum moderator is a [moderator](../../../moderating/concepts/moderators.md) w
 3. In **Moderator username**, enter the member's username.
 4. In **Type of moderator**, select **Forum moderator**, then choose the forum or category from the list next to it.
 5. Select **Add moderator...**. A form opens, with the forum's name at the top. They aren't added until you save it.
-6. Leave **Display user as staff** selected to show the member publicly as staff, for example in the **Staff members** list on the members page. It gives them no extra powers.
+6. Leave **Display user as staff** selected to show the member publicly as staff, for example in the **Staff members** list on the [members page](../../../using/profiles/members-list.md), which the **Members** tab at the top of the board opens. It gives them no extra powers.
 7. In **Add moderator to user groups**, you can select [user groups](../../../concepts/groups-and-permissions/user-groups.md) to put them in for as long as they're a moderator, such as **Moderating**. This is optional.
 8. Under [**Forum moderator permissions**](../../../reference/permissions/forum-moderator.md), at the end of the form, select what they can do in this forum. None is selected for you.
 9. Look at the other groups, such as [**General moderator permissions**](../../../reference/permissions/general-moderator.md). These [permissions](../../../concepts/groups-and-permissions/permissions.md) apply to the whole board, even for a forum moderator. For example, **Ban users** lets them ban a member from the board, not only from this forum. Select only the ones you want them to have everywhere, and don't use the **Select all** checkbox above the groups, which selects these too.
@@ -34,7 +34,7 @@ To make the same person a moderator of another forum, repeat the steps. The foru
 
 ## Check that it worked
 
-Under **Content moderators**, the member's name has the forum below it. When they next open the board, they see a **Moderator** menu in a bar at the top of the page, and the tools you selected work on threads in that forum.
+On the **Moderators** page, under **Content moderators**, the member's name has the forum below it. When they next open the board, they see a **Moderator** menu in a bar at the top of the page, and the tools you selected work on threads in that forum.
 
 ## Undo the change
 

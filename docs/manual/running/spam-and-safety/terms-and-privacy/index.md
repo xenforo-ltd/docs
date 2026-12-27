@@ -4,7 +4,7 @@ description: Publish terms and a privacy policy, ask members to accept changes, 
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

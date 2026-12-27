@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:set-up-xenforo-connected-account
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 13
 ---
 
@@ -17,19 +17,19 @@ These steps let people log in to **your board** with an account from **the other
 
 - The other board must run XenForo 2.3 or later.
 - The other board's web server must accept [friendly URLs](../../../installing/server/set-up-friendly-urls.md). To check, open `<other-board-url>/oauth2/authorize` in a browser, with that board's address in place of `<other-board-url>`. If the page has that board's own header and style, even with a login form or an error message, it's ready. If it's a plain "not found" page without them, set up friendly URLs there first.
-- The other board's REST API, which XenForo uses to read the member's details, must be on. It is unless someone turned it off in [`config.php`](../../../installing/config/admin-api-and-payments.md).
+- The other board's REST API (the way other programs exchange data with a board), which XenForo uses to read the member's details, must be on. It is unless someone turned it off in [`config.php`](../../../installing/config/admin-api-and-payments.md).
 - You can connect your board to only one other XenForo board this way.
 
 ## Steps
 
 ### Create an OAuth2 client on the other board
 
-An OAuth2 client is the record that lets your board ask the other one who a person is.
+An [OAuth2 client](../../communication-and-seo/integrations/create-an-oauth2-client.md) is the record that lets your board ask the other one who a person is.
 
 1. In the other board's admin control panel, go to **Setup > Service providers > OAuth2 clients** and select **Add OAuth2 client**. You may be asked for your password.
 2. In **Title**, enter your board's name. People see it when the other board asks them to agree.
 3. Leave **Client type** set to **Confidential**.
-4. In **Redirect URIs**, enter your board's address followed by `/connected_account.php`, such as `https://example.com/community/connected_account.php`. The first part must match your board's **Board URL**, in **Setup > Options > Basic options**. On XenForo Cloud, use the address shown in the customer area on xenforo.com.
+4. In **Redirect URIs**, enter your board's address followed by `/connected_account.php`, such as `https://example.com/community/connected_account.php`. The first part must match your board's **Board URL**, in **Setup > Options > Basic options**. On XenForo Cloud, there's no **Board URL** field: use your board's address as the customer area on xenforo.com shows it.
 5. In **Allowed scopes**, select `user:read`. Your board needs no others.
 6. Make sure **Client is active** is selected, then select **Save**.
 7. Select the client in the list. Copy the **Client ID**, then select **View secret** and copy the **Client secret**.
@@ -46,17 +46,19 @@ To let people log in the other way round too, repeat both parts with the boards 
 
 ## Check that it worked
 
-1. In the **Connected accounts** list, select **Test provider** beside the other board's name, then select **Test**.
-2. Log in to the other board if it asks, then select **Authorize**. You return to your admin control panel and see "Test passed!", with your name and picture from the other board.
-3. Log out of your board and open the login page. The other board's name is one of the buttons beside **Log in using**.
+[Test the provider](./configure-a-connected-account-provider.md), which is listed under the other board's name. Log in to the other board if it asks, then select **Authorize**. You should see "Test passed!", with your name and picture from the other board.
 
 If the other board says "The provided redirect URI is not valid or does not match a registered redirect URI.", copy the URL shown in the **Test provider** window into the client's **Redirect URIs**.
 
 ## Undo the change
 
-On your board, go to **Setup > Service providers > Connected accounts**, select the other board's name, then select **Deactivate** and confirm. XenForo deletes the details you entered. Then delete the client on the other board, or clear **Client is active**.
+Members who registered this way and never set a password must [reset their password](../../../using/account/reset-your-password.md) before they can log in, so tell them first. Then, on your board, [deactivate the provider](./configure-a-connected-account-provider.md). XenForo deletes the details you entered.
 
-Members who registered this way and never set a password must [reset their password](../../../using/account/reset-your-password.md) before they can log in, so tell them before you deactivate it.
+:::danger
+Deleting the client on the other board also deletes every member's agreement to it, and this can't be undone.
+:::
+
+On the other board, delete the client, or clear **Client is active**.
 
 ## Related
 

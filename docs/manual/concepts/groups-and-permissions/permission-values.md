@@ -39,7 +39,7 @@ A value set for the member alone counts in the same way as one more group. It do
 
 XenForo checks for **Never** first. Once it finds one, no **Yes** from another group, the member's own settings or a single forum can bring the permission back. The only way to restore it is to remove the **Never**, or take the member out of the group that has it.
 
-That makes **Never** the right value for a restriction that must hold whatever else the member has. An example is a "Restricted" group for members who break the rules, with **Post new thread** set to **Never**. [Adding a member to it](../../running/members/groups-and-permissions/promote-or-demote-a-member.md) stops them starting threads, even if they're also a supporter.
+That makes **Never** the right value for a restriction that must hold whatever else the member has. An example is a "Restricted" group for members who break the rules, with **Post new thread** set to **Never**. [Adding a member to it](../../running/members/users/edit-a-member.md) stops them starting threads, even if they're also a supporter.
 
 :::warning
 Don't use **Never** in the **Registered** group. Everyone with an account is normally in it, including you, so nobody could have that permission.

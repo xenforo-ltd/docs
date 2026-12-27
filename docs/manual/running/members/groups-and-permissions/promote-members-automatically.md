@@ -12,7 +12,7 @@ replaces:
   - /manual/access-privileges/promotions/examples
   - /manual/access-privileges/promotions/examples/promotion-birthday
   - /manual/access-privileges/promotions/examples/promotion-new-users
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 11
 ---
 
@@ -22,7 +22,7 @@ A [user group promotion](../../../concepts/groups-and-permissions/user-group-pro
 
 [Create the user group](./create-a-user-group.md) that the promotion adds members to, with the permissions or banner they should get. Two examples:
 
-- **Check new members' first posts:** set **Submit content without approval** to **No** for the **Registered** group, so that posts wait for a [moderator's approval](../../../moderating/approvals/approval-queue.md). Then create a "Trusted" group with it set to **Yes**.
+- **Check new members' first posts:** [set **Submit content without approval**](./set-user-group-permissions.md) to **No** for the **Registered** group, so that posts wait for a [moderator's approval](../../../moderating/approvals/approval-queue.md). Then create a "Trusted" group with it set to **Yes**.
 - **Birthday banner:** create a "Birthday today" group with a [banner](./style-a-user-group.md) such as "It's my birthday!" and no permissions.
 
 ## Steps
@@ -31,8 +31,8 @@ A [user group promotion](../../../concepts/groups-and-permissions/user-group-pro
 2. Select **Add promotion**.
 3. Enter a **Title**. Only administrators see it.
 4. Under **Add user to user groups**, select the group.
-5. Select the **Apply this promotion while...** tab, then select the [criteria](../../../reference/criteria.md) (the conditions). A member must meet all of them, and you need at least one. For the examples:
-   - "Trusted": **User has posted at least X messages**, with 5.
+5. Select the **Apply this promotion while...** tab, then select the [criteria](../../../concepts/board/criteria.md) (the conditions). A member must meet all of them, and you need at least one. For the examples:
+   - "Trusted": **User has posted at least X messages**, with 5. A post that waits for approval counts only once it's approved.
    - "Birthday today": **User's birthday is today**.
 6. Leave **Promotion is active** selected on the **Promotion options** tab, then select **Save**.
 
@@ -44,19 +44,20 @@ To check every member, including those who haven't visited lately, go to **Tools
 
 On the **User group promotions** page, select **Manage promoted users**. Under **Search promotion history**, choose your promotion and select **Search**. Each member who has it is listed with the date and "Automatically promoted".
 
-Members lose the group at the next check after they stop meeting the criteria. Someone who stays away isn't checked, so a birthday banner can stay on a member's posts until they next visit.
+Members lose the group at the next check after they stop meeting the criteria, even if an administrator had also added them to it by hand. Someone who stays away isn't checked, so a birthday banner can stay on a member's posts until they next visit.
 
 ## Undo the change
 
 Turning off or deleting a promotion leaves its members in the group. To take them out first:
 
 1. Select the promotion in the list. On the **Apply this promotion while...** tab, also select **User is a guest**. No member meets that, so nobody qualifies any more. Select **Save**.
-2. Run **Rebuild user group promotions**, as described under [Steps](#steps). XenForo removes everyone who was promoted automatically, except from groups that another promotion or a user upgrade also gives them.
+2. Run **Rebuild user group promotions**, as described under [Steps](#steps), which needs the **Rebuild caches** admin permission. XenForo removes everyone who was promoted automatically, except from groups that another promotion or a user upgrade also gives them.
 3. [Demote any member you promoted by hand](./promote-or-demote-a-member.md).
 4. Turn off the switch next to the promotion in the list, or delete it with the delete icon. Deleting it also deletes its history.
 
 ## Related
 
+- [Criteria](../../../reference/criteria.md): every condition you can use
 - [Promote or demote a member](./promote-or-demote-a-member.md): overrule the criteria for one person
 - [Batch update members](../users/batch-update-members.md): change many members' groups once
 - [Create a user upgrade](../user-upgrades/create-a-user-upgrade.md): add members to a group when they pay

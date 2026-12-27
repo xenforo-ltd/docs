@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:dataPortabilityExport
   - route:XF:admin:data-portability
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 

@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:activity-summary
 replaces:
   - /manual/communication/activity-summary
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -25,7 +25,7 @@ The activity summary is an email that XenForo sends to members who haven't visit
 
 2. Look at the list of sections, which are the parts of the email. A new board has **Latest threads** and **Latest posts**. At least one section must be turned on, or nothing is sent. To change them, see [Add an activity summary section](./add-an-activity-summary-section.md).
 
-3. Below the list, select **Enable activity summary email**, or clear it to turn the email off.
+3. Below the list, select **Enable activity summary email**, or clear it to turn the email off. Turning it off also puts the three numbers of days in step 4 back to their defaults, so note yours first if you might turn it on again.
 
 4. Set the number of days in each field:
 
@@ -39,7 +39,7 @@ The activity summary is an email that XenForo sends to members who haven't visit
 
 6. Select **Save**.
 
-7. At the top of the page, select **Send test email**, then **Send test email** again to confirm. The test goes to your own address, even while the summary email is turned off. It also turns the summary email on in your own preferences.
+7. At the top of the page, select **Send test email**, then **Send test email** again to confirm. The test goes to your own address, even while the summary email is turned off. If you had turned the summary email off in your own preferences, a test that sends an email turns it on again.
 
 ## Check that it worked
 
@@ -50,12 +50,12 @@ If it doesn't arrive, there may have been nothing to put in it: XenForo shows th
 The real emails are sent by the **Send activity summary email** [cron entry](../../../concepts/system/cron-entries.md), a scheduled task. It runs every day at 14:20 UTC by default, and does nothing while an import from other forum software is running.
 
 :::note[XenForo Cloud]
-On XenForo Cloud, the time of day can be different. To see it, go to **Tools > Cron entries** and look at **Next run** under **Send activity summary email**.
+On XenForo Cloud, the time of day can be different. To see it, go to **Tools > Cron entries** and look at **Next run** under **Send activity summary email**. You need the **Manage cron entries** admin permission.
 :::
 
 ## Undo the change
 
-Clear **Enable activity summary email** and save to stop the emails. This also puts the three numbers of days back to their defaults, so note yours first if you might turn it on again.
+Clear **Enable activity summary email** and save to stop the emails. Note your numbers of days first, as step 3 explains.
 
 ## Related
 

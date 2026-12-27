@@ -9,7 +9,7 @@ covers:
 replaces:
   - /manual/content/attributes/tags
   - /manual/content/tags
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -55,7 +55,7 @@ If you see "Tags must be unique. The specified tag already exists.", [merge the 
 
 2. Select **Delete**, and wait while XenForo updates the content.
 
-Members who can create tags can make the same one again. To prevent that, add it to **Disallowed words in tags** when you [configure tagging](./turn-on-tagging.md).
+Members who can create tags can make the same one again. To prevent that, add it to **Disallowed words in tags** when you [configure tagging](./turn-on-tagging.md). That also blocks longer tags that contain the word.
 
 ## Check that it worked
 

@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:member-stats
 replaces:
   - /manual/users/member-stats
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -40,7 +40,7 @@ A member statistic is a list of members on the members page, which people open f
 
 9. Set **User limit**, the number of members on the full list, and **Display order**. Lists with lower numbers come first.
 
-10. Leave **Enable cache and cache for X minutes** selected. XenForo then saves the list and works it out again after that time, 60 minutes unless you change it, rather than each time someone opens the page.
+10. Leave **Enable cache and cache for X minutes** selected. XenForo then saves the list and works it out again after that time, 60 minutes unless you change it, rather than each time someone opens the page. Changes you save to who is on the list, its order or its **User limit** show straight away.
 
 11. Leave **Member stat is active** selected, then select **Save**.
 
@@ -57,6 +57,7 @@ To hide a list, turn off the switch next to it in **Users > Member statistics**.
 ## Related
 
 - [Browse the members list](../../../using/profiles/members-list.md): what members see
+- [User and page criteria](../../../concepts/board/criteria.md): how **Searcher criteria** works as a search
 - [Set up a widget](../../appearance/navigation-and-widgets/set-up-a-widget.md): show a member statistic on other pages with the **Member stat** widget
 - [User options](../../../reference/options/user.md): turn on a list of all registered members
 - [General permissions](../../../reference/permissions/general.md): **View member lists** decides who can open the members page

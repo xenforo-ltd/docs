@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:censor-words
 replaces:
   - /manual/content/censoring
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 
@@ -44,11 +44,11 @@ Censoring changes what people see, not what's stored. It applies at once to mess
 
 ## Check that it worked
 
-Open a post that contains one of the words, or write one in a forum that only staff can see. The word is replaced.
+Open a post that contains one of the words, or write such a post in a [forum](../../../concepts/forums/index.md) that only staff can see. The word is replaced.
 
 ## Undo the change
 
-Clear the word from its box in **Words to censor** and select **Save**. The original text shows again. The exception is a post that was quoted while the word was censored: the quote keeps the replacement.
+Clear the word from its box in **Words to censor** and select **Save**. The original text shows again. The exception is a quote made while the word was censored: it keeps the replacement.
 
 ## Related
 

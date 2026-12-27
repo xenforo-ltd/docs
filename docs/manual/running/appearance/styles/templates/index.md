@@ -4,7 +4,7 @@ description: Find, edit, compare and revert the templates that build the board's
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -43,7 +43,7 @@ If you do edit templates, work in a [child style](../../../../concepts/styles-an
 
 ## Use template modifications
 
-A [template modification](../../../../concepts/styles-and-languages/template-modifications.md) finds text in a template and replaces it, in every style, without making a copy of the template. Most come with [add-ons](../../../../concepts/board/add-ons.md).
+A [template modification](../../../../concepts/styles-and-languages/template-modifications.md) finds text in a template and replaces it or adds to it, in every style, without making a copy of the template. Most come with [add-ons](../../../../concepts/board/add-ons.md).
 
 - [Check a template modification](./check-a-template-modification.md): find out why an add-on's change isn't showing
 - [Create a template modification](./create-a-template-modification.md)

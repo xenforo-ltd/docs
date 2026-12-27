@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:delete-a-user
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
@@ -15,6 +15,7 @@ Deleting a member removes their account but keeps what they posted. Do it when s
 
 - [Back up your board](../../../installing/back-up-and-move/back-up.md). On XenForo Cloud, [start a backup](../../../xenforo-cloud/backups/back-up-now.md) instead.
 - To keep someone out, [ban them](../../spam-and-safety/bans-and-warnings/ban-a-member.md) instead. Deleting an account also deletes its ban, so the person can register again.
+- To check the result afterward, note a [thread](../../../concepts/content/threads-and-posts.md) the member posted in.
 - For a spammer, [clean up their posts](../../../moderating/members/clean-up-a-spammer.md) first. You can't do that once the account is gone.
 - If the member pays for a [user upgrade](../../../concepts/members/user-upgrades-and-payments.md) with recurring payments, cancel the payments first, in your account with the payment provider. Deleting the member doesn't stop them.
 
@@ -24,7 +25,7 @@ These things go and stay:
 | --- | --- |
 | Email address, password, profile, avatar and settings | Threads, posts and uploaded attachments |
 | Messages other people left on the member's profile | Messages the member left on other profiles |
-| Poll votes, bookmarks, trophies, warnings and user upgrades | Direct messages they sent, for the other people in them |
+| Poll votes, bookmarks, [trophies](../../../concepts/members/trophies.md), warnings and user upgrades | Direct messages they sent, for the other people in them |
 
 ## Steps
 
@@ -48,7 +49,7 @@ Renaming doesn't change what people typed. The old name can still appear in quot
 
 ## Check that it worked
 
-Go to **Users > Search for users** and search for the username. XenForo finds no match. Then open one of the member's old threads: the posts are there, under the name you chose.
+Go to **Users > Search for users**, enter the old username in **Username**, select **Exact match**, then select **Search**. XenForo shows "No records matched." Then open the thread you noted: the member's posts are there, under the name you chose.
 
 XenForo removes the last of the account's data in the background, so some of it can take a little longer to go.
 

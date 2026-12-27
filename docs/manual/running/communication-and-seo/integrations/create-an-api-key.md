@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:api-keys
 replaces:
   - /manual/configuration/api-keys
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -34,9 +34,9 @@ For a user key, choose the member it will act as. A separate member with only th
    - **Super user key**: any member. It can also ignore permissions, so choose it only if the software needs it.
 5. In **Allowed scopes**, leave **Selected scopes only** chosen and select the scopes the software needs. Each one has a short description. **All scopes** also includes any that are added later.
 6. Leave **API key is active** selected, then select **Save**.
-7. The list of keys opens with the new key at the top. Copy it into the other software, and keep it as safe as a password.
+7. The list of keys opens, with the new key in a box above it. Copy the key into the other software, and keep it as safe as a password.
 
-Every super administrator gets an email about the new key. They also get one when a key is regenerated or its scopes change, so nobody can do this unnoticed.
+Every super administrator gets an email about the new key. They also get one when a key is regenerated or its scopes change, so an unexpected one stands out.
 
 ## Check that it worked
 
@@ -46,8 +46,8 @@ If the software reports an error, its message often names the cause:
 
 | Message | What to do |
 | --- | --- |
-| "API key provided in request was not found." | Copy the whole key again. |
-| "API key provided in request is no longer enabled." | Turn the key on. |
+| "API key provided in request was not found." | Copy the whole key again, using **View full key** (see [View, change or replace a key](#view-change-or-replace-a-key)). |
+| "API key provided in request is no longer enabled." | Turn the key on with the switch beside it in the list. |
 | "This request requires access to the following scope:" and a scope | Add that scope to the key. |
 
 ## View, change or replace a key

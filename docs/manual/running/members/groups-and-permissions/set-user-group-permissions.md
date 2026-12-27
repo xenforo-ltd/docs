@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:userGroupPermissions
   - route:XF:admin:permissions/user-groups
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -15,29 +15,40 @@ A [permission](../../../concepts/groups-and-permissions/permissions.md) is one t
 
 ## Before you start
 
+- If you plan to use **Quick set**, which changes many permissions at once, [back up your board](../../../installing/back-up-and-move/back-up.md). On XenForo Cloud, [back up now](../../../xenforo-cloud/backups/back-up-now.md) instead.
 - Choose the right group. For something every member should have, that's **Registered**. For guests, and members whose account isn't confirmed, it's **Unregistered / Unconfirmed**. Guests can't do some things whatever you set. See [The built-in user groups](../../../concepts/groups-and-permissions/built-in-user-groups.md).
 - Write down any values you're about to change. XenForo doesn't keep the old ones.
 
 ## Steps
 
 1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Groups & permissions > Permissions > User group permissions**.
+
 2. Select the group. Its permissions are listed in sections, such as **General permissions** and **Forum permissions**. [Add-ons](../../../concepts/board/add-ons.md) can add their own.
+
 3. Find the permission. You can type part of its name in the **Filter...** box above the list. Sections of moderator permissions are closed when nothing in them is set. Select a section's heading to open it.
+
 4. Choose a value:
    - **Yes** allows it.
    - **No** means this group doesn't give it. A member can still have it from another group.
    - **Never** refuses it, even if another group says **Yes**. Don't use **Never** in **Registered**: everyone with an account is normally in that group, including you.
+
 5. If the permission is a limit, such as **Maximum direct message recipients**, enter a number or select **Unlimited**. A member in several groups gets the highest limit, and 0 means this group adds nothing.
+
+   :::danger
+   **Quick set** overwrites every permission it covers. After you save, XenForo can't bring back the old values.
+   :::
+
 6. To change many permissions together, select **Quick set**, then **Set all to: Yes**, **Set all to: No** or **Set all to: Never**. The button above the list changes every permission on the page, and the one inside a section changes only that section.
+
 7. Select **Save**.
 
-The settings under **Forum permissions** apply in every forum. To allow or refuse something in one forum only, [set node permissions](./set-node-permissions.md) there instead.
+The settings under **Forum permissions** apply in every forum. To allow or refuse something in one [forum](../../../concepts/forums/index.md) only, [set node permissions](./set-node-permissions.md) there instead.
 
 The same permissions are on the group's edit page, under **Groups & permissions > User groups**. Changing them in either place has the same effect.
 
 ## Check that it worked
 
-[Analyze the permissions](./analyze-permissions.md) of a member of the group. XenForo shows the final result for each permission and the value that each of their groups gave. For more on how those combine, see [Permission values](../../../concepts/groups-and-permissions/permission-values.md).
+[Analyze the permissions](./analyze-permissions.md) of a member of the group. XenForo shows the final result for each permission and the value that each of their groups gave. The analyzer needs the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md). For more on how those combine, see [Permission values](../../../concepts/groups-and-permissions/permission-values.md).
 
 ## Undo the change
 

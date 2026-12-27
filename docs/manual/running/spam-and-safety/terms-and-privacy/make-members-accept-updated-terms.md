@@ -6,27 +6,26 @@ covers:
   - acp-task:XF:force-terms-agreement
   - acp-navigation:XF:forceAgreementTerms
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
 People agree to your terms and rules when they register, and XenForo doesn't ask them again if you change the text. When a change matters, an administrator can make every member accept the terms again. Until they do, almost every page of the [board](../../../concepts/board/index.md) sends them to a page that asks them to accept.
 
-This affects all existing members, including you and your staff. Guests aren't asked. The privacy policy has [its own request](./make-members-accept-an-updated-privacy-policy.md).
+This affects all existing members, including you and your staff. Guests aren't asked, and the admin control panel isn't affected. The privacy policy has [its own request](./make-members-accept-an-updated-privacy-policy.md).
 
 ## Before you start
 
-- You need the **Manage options** [admin permission](../../../concepts/groups-and-permissions/administrators.md). The menu item also needs **Manage help**.
+- You need the **Manage options** [admin permission](../../../concepts/groups-and-permissions/administrators.md). To see the menu item, you also need the **Manage help** admin permission.
 - [Update your terms](./set-terms-and-privacy-policy.md) first, in every language your board uses. Members are asked once, so finish all the changes before you ask.
 
 ## Steps
 
-:::warning
-You can't withdraw the request once you've made it. It interrupts every member the next time they open a page.
-:::
-
 1. In the admin control panel, go to **Communication > Help > Force terms and rules agreement**. The page shows when you last did this, or **Never**.
 2. Select the link to your terms and check that they're the version you want members to accept.
+   :::danger
+   You can't withdraw the request once you've made it. It interrupts every member the next time they open a page.
+   :::
 3. Select the first **Save** button, below the question. The second one, under **Options**, only saves the setting described next.
 
 ### Let members open other pages first

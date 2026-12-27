@@ -5,11 +5,11 @@ type: how-to
 covers:
   - acp-task:XF:set-up-stripe-payments
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
-Stripe is a payment service that can take payments for the [user upgrades](../../../concepts/members/user-upgrades-and-payments.md) you sell: paid access that members buy from their account. Members pay on a page run by Stripe. To use it, an administrator tells Stripe where to send messages about payments, then adds a payment profile, the record that holds your Stripe account details. You need the **Manage payment providers** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+Stripe is a payment provider that can take payments for the [user upgrades](../../../concepts/members/user-upgrades-and-payments.md) you sell: paid access that members buy from their account. Members pay on a page run by Stripe. To use it, an administrator tells Stripe where to send messages about payments, then adds a payment profile, the record that holds your Stripe account details. You need the **Manage payment providers** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
@@ -17,12 +17,14 @@ Stripe is a payment service that can take payments for the [user upgrades](../..
 - Your board's address must start with `https://` and be reachable from the internet. Stripe doesn't send live messages to any other address.
 - Get your live publishable key and a live secret key from Stripe. See [Stripe's guide to API keys](https://docs.stripe.com/keys). Stripe shows a live secret key only once, so keep a copy somewhere safe.
 - If you limit what the secret key can do, it still needs access to your account details, customers, products, plans, Checkout sessions, subscriptions, invoices, setup intents and payment methods. XenForo uses all of them.
+- If you already use the Stripe account, don't upgrade its API version, unless you've checked that XenForo supports the newer one.
+- To check the profile with a test purchase, you also need the **Manage user upgrades** and **View logs** admin permissions.
 
 ## Steps
 
 ### Send payment messages to your board
 
-XenForo starts an upgrade only when Stripe tells it that the payment succeeded. Stripe calls these messages webhooks. Without them, members pay and get nothing.
+XenForo starts an upgrade only when Stripe tells it that the payment succeeded. Stripe calls these messages webhooks, and the address that receives them a webhook endpoint. Without them, members pay and get nothing.
 
 1. In your Stripe account, create a webhook endpoint. See [Stripe's guide to webhooks](https://docs.stripe.com/webhooks).
 
@@ -49,8 +51,6 @@ XenForo starts an upgrade only when Stripe tells it that the payment succeeded. 
 
 5. Copy the endpoint's signing secret. XenForo uses it to check that a message came from Stripe.
 
-If you already use the Stripe account, don't upgrade its API version, unless you've checked that XenForo supports the newer one.
-
 ### Add the payment profile
 
 1. In the admin control panel, go to **Setup > Service providers > Payment profiles**.
@@ -63,17 +63,15 @@ If you already use the Stripe account, don't upgrade its API version, unless you
 
 ## Check that it worked
 
-You also need the **Manage user upgrades** and **View logs** admin permissions for this.
-
 1. [Create a user upgrade](./create-a-user-upgrade.md) and select the Stripe profile in its **Payment profile** setting.
 2. [Buy the upgrade](../../../using/account/buy-a-user-upgrade.md) with a test member's account. This takes a real payment, which you can refund in Stripe.
 3. Go to **Logs > Miscellaneous > Payment provider log**. One of the newest entries reads "Payment received, upgraded/extended." An "OK, no action" entry next to it is normal.
 
-If there's no entry, Stripe's messages aren't reaching your board. If the entry reads "Webhook received from Stripe could not be verified as being valid.", the signing secret in the profile is wrong.
+If there's no entry, Stripe's messages aren't reaching your board, or the endpoint isn't sending the events listed above. If the entry reads "Webhook received from Stripe could not be verified as being valid.", the signing secret in the profile is wrong.
 
 ### Test without real money
 
-Self-hosted boards can use Stripe's test system by [turning off live payments](../../../installing/config/admin-api-and-payments.md) in `config.php`. Do this on a [test copy of your board](../../../installing/back-up-and-move/create-a-test-copy.md), not on a board that sells to members. In the profile, enter the **Test publishable key** and **Test secret key**. Create a separate webhook endpoint in Stripe's test system too, and use its signing secret, which is different from the live one.
+Self-hosted boards can use Stripe's test system, where no real money moves, by [turning off live payments](../../../installing/config/admin-api-and-payments.md) in `config.php`. Do this on a [test copy of your board](../../../installing/back-up-and-move/create-a-test-copy.md), not on a board that sells to members. In the profile, enter the **Test publishable key** and **Test secret key**. Create a separate webhook endpoint in Stripe's test system too, and use its signing secret, which is different from the live one.
 
 ## Undo the change
 

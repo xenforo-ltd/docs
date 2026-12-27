@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:send-an-alert-to-users
   - acp-navigation:XF:alertUsers
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 6
 ---
 
@@ -20,7 +20,7 @@ You can send an alert, a short message in the list where members also see [who r
 
 3. To make the alert open a page, enter its full address in **Link URL** and the text to show for it in **Link title**.
 
-4. Write the message in **Alert body**. You can use HTML. XenForo replaces `{name}` with the member's username, `{id}` with their ID number and `{link}` with the link. If you leave `{link}` out, the link goes at the end. For example:
+4. Write the message in **Alert body**. You can use HTML. XenForo replaces `{name}` with the member's username, `{id}` with their ID number and `{link}` with the link. If you leave `{link}` out, the link goes at the end. You can also use `{phrase:phrase_title}`, which becomes that phrase in each recipient's language, if the phrase's title has no dot in it. For example:
 
    ```text
    Hello {name}, we've updated the rules. Please read {link}.

@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:smilies
 replaces:
   - /manual/content/smilies
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -32,9 +32,11 @@ New boards already have a set of smilies, which you can change in the same way a
 
 4. Choose the picture, using one or both of these:
    - **Emoji replacement**: enter an emoji, or its short name, such as `:tada:`.
-   - **Image replacement URL**: select the upload button at the end of the field and choose your image, or enter the image's address. If you made a larger copy, add it in **2x image replacement URL**.
+   - **Image replacement URL**: select the upload button at the end of the field and choose your image, or enter the image's address. If you made a larger copy, add it in **2x image replacement URL**. Give the two files different names, because an upload replaces an earlier one with the same name.
 
    If you use both, members see the image. The emoji is used where smilie images aren't supported, such as in emails.
+
+   **Sprite mode** is for one image file that holds many smilies: you enter the size and position of this one within it. Leave it off for an ordinary image.
 
 5. If you have [smilie categories](./create-a-smilie-category.md), choose one in **Smilie category**.
 
@@ -44,16 +46,15 @@ New boards already have a set of smilies, which you can change in the same way a
 
 8. Select **Save**.
 
-**Sprite mode** is for one image file that holds many smilies: you enter the size and position of this one within it. Leave it off for an ordinary image.
-
-### Edit or reorder smilies
+### Edit, reorder or delete smilies
 
 - To edit a smilie, select it in the **Smilies** list, make your changes and select **Save**.
 - To reorder smilies, select the button with three dots at the top of the list, then **Sort**. Drag the smilies into order and select **Save**.
+- To delete a smilie, see [Undo the change](#undo-the-change).
 
 ## Check that it worked
 
-On the board, start a post and open the **Smilies** menu, the smiling face on the editor's toolbar. In a narrow editor, the button may be behind one of the buttons with three vertical dots. Select your smilie, then preview the post.
+On the board, start a post and open the **Smilies** menu, the smiling face on the editor's toolbar. In a narrow editor, the button may be behind one of the buttons with three vertical dots. Select your smilie, then preview the post. If you cleared **Show this smilie in the text editor**, type the smilie's text instead.
 
 Messages already on the board change too, wherever they contain the text.
 

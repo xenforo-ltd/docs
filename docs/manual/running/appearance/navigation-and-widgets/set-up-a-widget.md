@@ -7,11 +7,11 @@ covers:
   - acp-navigation:XF:widgets
   - route:XF:admin:widgets
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
-A [widget](../../../concepts/board/widgets.md) is a block of content you can place around your board, such as a list of new posts or the members who are online. Add one to fill a sidebar, show statistics or put your own HTML on a page. This is a task for an administrator with the **Manage widgets** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+A [widget](../../../concepts/board/widgets.md) is a block of content you can place around your board, such as a list of new posts or the members who are online. Add one to fill the sidebar (the column on the right of a page), show statistics or put your own HTML on a page. This is a task for an administrator with the **Manage widgets** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
@@ -24,15 +24,15 @@ Decide two things:
 
 ### Add a widget
 
-1. In the admin control panel, go to **Appearance > Widgets**.
+1. In the [admin control panel](../../../concepts/board/index.md), go to **Appearance > Widgets**.
 2. Select **Add widget**.
 3. Choose a **Widget definition**, such as **New posts**, **Members online** or **HTML**, and select **Add widget**.
 4. In **Widget key**, enter a unique name of up to 50 letters, numbers and underscores, such as `sidebar_new_posts`. Visitors don't see it on the page.
 5. Enter a **Title** to use as the widget's heading, or leave it empty for the standard one. Some widgets don't show a heading.
-6. Under **Display in positions**, select each position you want. A number box appears beside each one. It's the widget's [display order](../../../concepts/board/display-order.md) there: lower numbers come first. The widgets in the forum list's sidebar on a new board are numbered from 10 to 50, so 5 goes above them and 60 below.
+6. Under **Display in positions**, select each position you want. A number box appears beside each one. It's the widget's [display order](../../../concepts/board/display-order.md) there: lower numbers come first. The widgets in the [forum list](../../../concepts/forums/index.md)'s sidebar on a new board are numbered from 10 to 50, so 5 goes above them and 60 below.
 7. To limit who sees the widget, enter a **Display condition** in XenForo's [template syntax](../../../concepts/styles-and-languages/template-syntax.md). `$xf.visitor.user_id` shows it only to logged-in members, and `!$xf.visitor.user_id` only to guests. Leave it empty to show the widget to everyone.
 8. Set the options at the bottom of the form, which depend on the definition:
-   - **New posts** has a **Maximum entries** number and a **Forum limit** list, to show threads from certain forums only. For **Display style**, choose **Simple** in a sidebar, because **Standard** is a full-size thread list.
+   - **New posts** has a **Maximum entries** number and a **Forum limit** list, to show [threads](../../../concepts/content/threads-and-posts.md) from certain [forums](../../../concepts/forums/index.md) only. For **Display style**, choose **Simple** in a sidebar, because **Standard** is a full-size thread list.
    - **Members online** has a **Maximum usernames** number.
    - **HTML** has a **Template** box for your HTML. XenForo puts it inside a standard block, like other widgets. Select **Advanced mode** to show only your HTML, without the block.
 9. Select **Save**.
@@ -49,7 +49,7 @@ The list at **Appearance > Widgets** shows each widget under every position it's
 
 Open a page that has the position you chose. On a narrow screen, the sidebar is below the page's main content.
 
-If you can't see the widget, check that it has a position on that page, that you meet its display condition, and that there's something for it to show. For a guest's view, open the board in a private browser window.
+If you can't see the widget, check that it has a position on that page, that you meet its display condition, and that there's something for it to show. The **Today's birthdays**, [**Member stat**](../../members/profiles-and-trophies/create-a-member-statistic.md), **Members online** and **Newest members** widgets show only to people with the **View member lists** [permission](../../../concepts/groups-and-permissions/permissions.md). For a guest's view, open the board in a private browser window.
 
 ## Undo the change
 

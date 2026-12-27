@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:change-a-forums-type
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
@@ -24,7 +24,7 @@ A [forum's type](../../../concepts/forums/forum-types.md) decides how it lists [
 
 3. In **New forum type**, choose the type, then select **Continue...**.
 
-4. Choose the settings for the new type. If you're changing to **General discussion**, select every kind of thread you want to keep in **Allowed thread types**. For example, select **Questions** to keep existing questions, with their votes and solutions. Threads of a type you don't select become ordinary discussions.
+4. Choose the settings for the new type. If you're changing to **General discussion**, select every kind of thread you want to keep in **Allowed thread types**. For example, select **Questions** to keep existing questions, with their votes and solutions. Threads of a [type](../../../concepts/forums/thread-types.md) you don't select become ordinary discussions.
 
    :::danger
    Converting threads permanently deletes the polls, votes and solutions that belong to their old type. Changing the forum back doesn't restore them.

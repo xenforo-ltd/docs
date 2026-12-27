@@ -4,7 +4,7 @@ description: Send notices, alerts and email to members, help search engines inde
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -30,12 +30,16 @@ XenForo can also write to members for you. The activity summary is an email abou
 
 ## Help people find the board in search engines
 
-Search engines can read only what a guest can see, so they can't read the threads in a private forum. For the pages guests can see, XenForo builds an XML sitemap: a list of their addresses, written for search engines. A new board rebuilds the sitemap automatically, but doesn't submit it to any search engine until you set that up.
+Search engines can read only what a guest can see, so they can't read the threads in a private [forum](../../concepts/forums/index.md). For the pages guests can see, XenForo builds an XML sitemap: a list of their addresses, written for search engines. A new board rebuilds the sitemap automatically, but you tell search engines where it is yourself.
+
+:::note[XenForo Cloud]
+On XenForo Cloud, the board's default `robots.txt` file, which tells search engines what to leave alone, already gives them the sitemap's address.
+:::
 
 - [Help search engines index the board](./search-engines/index.md): all the tasks for search engines
-- [Set up the XML sitemap](./search-engines/set-up-the-xml-sitemap.md)
-- [Control indexing of a forum](./search-engines/control-search-engine-indexing-for-a-forum.md): keep a public forum's threads out of search results
-- [Create a route filter](./search-engines/create-a-route-filter.md): change the address of a page, such as `/forums/` to `/community/`
+- [Set up the XML sitemap](./search-engines/set-up-the-xml-sitemap.md): choose what goes in it and tell search engines where it is
+- [Control indexing of a forum](./search-engines/control-search-engine-indexing-for-a-forum.md): ask search engines to leave a public forum's threads out of their results
+- [Create a route filter](./search-engines/create-a-route-filter.md): change a word in your page addresses, such as `forums` to `community`, or redirect an old address
 
 ## Connect other software
 
@@ -57,11 +61,11 @@ If a menu or page is missing, your administrator account may not have the [admin
 | --- | --- | --- |
 | Notices | **Communication > Notices** | **Manage notices** |
 | Alerts, direct messages and email | **Communication > Contact users** | **Manage users and moderators** |
-| The activity summary email | **Communication > Activity summary** | **Manage activity summary** |
+| The activity summary email | **Communication > Activity summary** | **Manage activity summary**, and **Manage options** to change the settings |
 | The XML sitemap | **Setup > Options > XML sitemap generation** | **Manage options** |
 | Indexing of a forum | **Forums > Nodes** | **Manage nodes** |
 | Route filters | **Setup > Navigation > Route filters** | **Manage options** |
-| API keys | **Setup > Service providers > API keys** | None: only a super administrator can manage them |
+| API keys | **Setup > Service providers > API keys** | None: only a super administrator (one with access to everything) can manage them |
 | OAuth2 clients | **Setup > Service providers > OAuth2 clients** | **Manage OAuth2 clients** |
 | Webhooks | **Setup > Service providers > Webhooks** | **Manage webhooks** |
 | Google Analytics | **Setup > Options > Search engine optimization (SEO)** | **Manage options** |

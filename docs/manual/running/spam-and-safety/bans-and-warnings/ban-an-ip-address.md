@@ -6,15 +6,15 @@ covers:
   - acp-task:XF:ban-an-ip-address
   - acp-navigation:XF:bannedIps
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-An IP address identifies an internet connection. Banning one stops everyone who uses that connection from opening any page of your board, whether or not they're logged in. Do this when someone keeps coming back with new accounts, or when unwanted visits come from one network. You need to be an administrator with the **Manage bans** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+An IP address identifies an internet connection. Banning one stops everyone who uses that connection from opening your board (apart from the admin control panel), whether or not they're logged in. Do this when someone keeps coming back with new accounts, or when unwanted visits come from one network. You need to be an administrator with the **Manage bans** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
-- **Check who else uses the address.** A household, school, office or mobile network can share one. [Find members by IP address](../../members/users/find-members-by-ip-address.md) lists the members who have used it.
+- **Check who else uses the address.** A household, school, office or mobile network can share one. [Find members by IP address](../../members/users/find-members-by-ip-address.md) lists the members who have used it, and the addresses that a member, including you, has used.
 - **It may not last.** The person can come back from another connection, and someone else may be given the address later.
 - **Don't ban your own address.** The ban applies to staff too. It doesn't cover the admin control panel, so if you do ban yourself, you can still go there and delete the ban.
 
@@ -38,14 +38,6 @@ An IP address identifies an internet connection. Banning one stops everyone who 
 
 You can also start from a member. [Open their account](../../members/users/find-a-member.md), select the **IP addresses** tab, open the **•••** menu next to an address and select **Ban**.
 
-## Copy the list to another board
-
-1. On the first board, go to **Users > User discipline > Banned IP addresses** and select **Export**. Your browser downloads an XML file.
-2. On the other board, open the same page and select **Import**.
-3. In **Import from uploaded XML file**, choose the file, then select **Import**.
-
-The import adds to the list. It skips bans that are already there and removes nothing.
-
 ## Check that it worked
 
 The address or range is in the list. Anyone who opens the board from it sees "Your IP address has been banned." The **Last triggered** column then shows when that last happened.
@@ -53,6 +45,14 @@ The address or range is in the list. Anyone who opens the board from it sees "Yo
 ## Undo the change
 
 In the list, select the checkbox next to the ban, then select **Delete**. XenForo doesn't ask you to confirm. You can't edit a ban, so to change one, delete it and add it again.
+
+## Copy the list to another board
+
+1. On the first board, go to **Users > User discipline > Banned IP addresses** and select **Export**. Your browser downloads an XML file.
+2. On the other board, open the same page and select **Import**.
+3. In **Import from uploaded XML file**, choose the file, then select **Import**.
+
+The import adds to the list. It skips bans that are already there and removes nothing.
 
 ## Related
 

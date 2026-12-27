@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:import-a-style
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 13
 ---
 
@@ -13,6 +13,7 @@ A [style](../../../concepts/styles-and-languages/styles.md) is a complete look f
 
 ## Before you start
 
+- If you're updating a style you've already installed, [export it](./export-a-style.md) as an archive first, so that you can go back to it.
 - Find the file to import. It's one of these:
   - **An archive**: a ZIP file that holds the style and its images. It has a file called `style.xml` at its top level.
   - **An XML file**: the style's settings and [templates](../../../concepts/styles-and-languages/templates.md) only. If the style has images or other files, copy them to your board's server first, in the folders the style's maker gives.
@@ -41,19 +42,17 @@ To change an installed style, [create a child of it](./create-a-style.md) and wo
 
 Importing over a style keeps its title, its parent, and the members and forums that use it. If you installed the style from an archive, update it from an archive too. An XML file doesn't bring the images with it.
 
-1. [Export the installed style](./export-a-style.md) as an archive, so that you can go back to it.
+1. In the admin control panel, go to **Appearance > Styles & templates > Styles**, then select **Import**.
 
-2. In the admin control panel, go to **Appearance > Styles & templates > Styles**, then select **Import**.
+2. Choose the new file.
 
-3. Choose the new file.
-
-4. Under **Import as**, select **Overwrite style**, then choose the style to update.
+3. Under **Import as**, select **Overwrite style**, then choose the style to update.
 
    :::danger
-   The file replaces what's in the style. Templates and [style properties](../../../concepts/styles-and-languages/style-properties.md) you changed in that style, including your CSS in its `extra.less` template, are overwritten or removed. The only way back is a copy you exported.
+   The file replaces what's in the style. Templates and [style properties](../../../concepts/styles-and-languages/style-properties.md) you changed in that style, including your CSS in its `extra.less` template, are overwritten or removed. The only way back to the style as it was is a copy you exported.
    :::
 
-5. Select **Import**.
+4. Select **Import**.
 
 ### If XenForo refuses the file
 

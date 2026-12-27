@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:set-up-facebook-connected-account
 replaces:
   - /manual/configuration/connected-accounts/facebook
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -33,13 +33,13 @@ You can let people register and log in to your board with their Facebook account
 2. Enter the ID in **App ID** and the secret in **App secret**.
 3. Select **Save**.
 
+People who register with Facebook still have to confirm their email address if [your registration settings](./configure-registration.md) ask for it.
+
 ## Check that it worked
 
 [Test the provider](./configure-a-connected-account-provider.md#check-that-it-worked). You should see "Test passed!" with your Facebook name, email address and picture. **N/A** means Facebook didn't share that detail, for example because the account has no email address or picture.
 
 Then ask someone who has no part in the Facebook app to log in with Facebook, to check that it's open to everyone.
-
-People who register this way still have to confirm their email address if [your registration settings](./configure-registration.md) ask for it.
 
 ## Undo the change
 

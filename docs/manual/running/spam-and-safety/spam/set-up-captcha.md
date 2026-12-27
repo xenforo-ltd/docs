@@ -7,7 +7,7 @@ covers:
 replaces:
   - /manual/configuration/captcha
   - /manual/configuration/options-list/captcha
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -52,7 +52,7 @@ Guests always have to pass it to register, to post where they have [permission](
 
 ## Check that it worked
 
-Open your board in a private browser window and select **Register** at the top of the page. The CAPTCHA is on the form, unless you chose an invisible one. Complete the form to make sure a genuine person can get through, then [delete the test account](../../members/users/delete-a-member.md).
+Open your board in a private browser window and select **Register** at the top of the page. The CAPTCHA is on the form, unless you chose an invisible one. hCaptcha also doesn't load on a board at a local address, such as `localhost`, where everyone passes it. Complete the form to make sure a genuine person can get through, then [delete the test account](../../members/users/delete-a-member.md).
 
 If XenForo can't reach the CAPTCHA service, it lets people through and records the problem in the [server error log](../../system/logs-and-maintenance/review-server-error-log.md). Look there if spam accounts suddenly increase.
 

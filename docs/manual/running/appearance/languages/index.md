@@ -5,7 +5,7 @@ type: explanation
 covers: []
 replaces:
   - /manual/appearance/ui-text
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -34,7 +34,7 @@ Translating the board's text doesn't translate its content. [Posts](../../../con
 
 ## Choose who sees each language
 
-- [Set the default language](./set-the-default-language.md): what guests see until they choose one
+- [Set the default language](./set-the-default-language.md): what visitors who aren't logged in (guests) see until they choose one
 - [Let members choose a language](./let-members-choose-a-language.md): hide a language until its translation is ready
 
 ## Keep a translation up to date

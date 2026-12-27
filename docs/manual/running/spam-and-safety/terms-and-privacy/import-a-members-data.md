@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:import-a-users-data
   - acp-navigation:XF:dataPortabilityImport
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -39,7 +39,7 @@ Select the new member at the top of the list and look through their details. The
 
 Answers to custom user fields come across only where your board has a [field](../../../concepts/content/custom-fields.md) with the same field ID. XenForo ignores the rest.
 
-The new member hasn't agreed to your terms or privacy policy. XenForo asks them to only if you've ever [required members to accept the terms](./make-members-accept-updated-terms.md) or [the privacy policy](./make-members-accept-an-updated-privacy-policy.md) again. If you haven't, send them links to both.
+The new member hasn't agreed to your terms or privacy policy. XenForo asks them to accept one only if you've ever required members to accept it again: see [Require acceptance of new terms](./make-members-accept-updated-terms.md) and [Require acceptance of a privacy policy](./make-members-accept-an-updated-privacy-policy.md). Send them a link to any that XenForo won't ask them about.
 
 ## Undo the change
 

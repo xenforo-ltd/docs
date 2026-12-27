@@ -5,19 +5,19 @@ type: how-to
 covers:
   - acp-task:XF:revert-a-users-message-edits
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 17
 ---
 
 If a member blanks or vandalizes their [posts](../../../concepts/content/threads-and-posts.md) by editing them, for example before leaving in anger, you can undo all their recent edits together. Each message goes back to the text it had before the member's first edit in the period you choose. You need to be an administrator with the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
-This works on posts, on comments in [XenForo Media Gallery](../../../official-add-ons/media-gallery/index.md), and on updates and descriptions in [XenForo Resource Manager](../../../official-add-ons/resource-manager/index.md). It doesn't restore profile posts, direct messages, thread titles or deleted posts.
+This works on posts, on comments in [XenForo Media Gallery](../../../official-add-ons/media-gallery/index.md), and on updates and descriptions in [XenForo Resource Manager](../../../official-add-ons/resource-manager/index.md). It doesn't restore [profile posts](../../../using/profiles/post-on-profiles.md), [direct messages](../../../using/direct-messages/index.md), thread titles or deleted posts.
 
 ## Before you start
 
 - [Back up your board](../../../installing/back-up-and-move/back-up.md). On XenForo Cloud, see [Back up now](../../../xenforo-cloud/backups/back-up-now.md).
 - Stop the member making more edits, for example by [banning them](../../../moderating/members/ban-a-member.md).
-- Check that edit history is on. XenForo can only restore text it saved at the time of the edit. The option is **Enable edit history tracking and prune after:**, in **Setup > Options > Logging options**, and it's one of the [advanced options](../../system/admin-control-panel/show-advanced-options.md) that are hidden at first. It's on by default and keeps 60 days of edits. Turning it on now doesn't recover earlier edits.
+- Check that [edit history](../../../moderating/posts/edit-history.md), the saved earlier versions of edited messages, is on. XenForo can only restore text it saved at the time of the edit. The option is **Enable edit history tracking and prune after:**, in **Setup > Options > Logging options**, and it's one of the [advanced options](../../system/admin-control-panel/show-advanced-options.md) that are hidden at first. It's on by default and keeps 60 days of edits. Turning it on now doesn't recover earlier edits.
 
 ## Steps
 
@@ -28,7 +28,7 @@ This works on posts, on comments in [XenForo Media Gallery](../../../official-ad
 3. In **Revert edits within last**, enter a number and choose **Hours**, **Days**, **Weeks** or **Months**, counted back from now. Choose a period that starts after the member's last genuine edits, because those are undone too.
 
    :::danger
-   The next step replaces the current text of each message the member edited in the period, including other people's messages if the member could edit them. If someone else edited a message after the member did, that edit is lost as well.
+   The next step replaces the current text of each message the member edited in the period, including other people's messages if the member could edit them. If someone else edited a message after the member did, that edit is undone as well.
    :::
 
 4. Select **Revert edits**. XenForo shows "Reverting edits" and a count while it works. Keep the page open until it returns to the member's edit page.

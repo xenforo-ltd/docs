@@ -4,19 +4,19 @@ description: Choose how people register and log in, including two-step verificat
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
 People need an account to take part in most boards. The guides in this section are for administrators who want to decide who can register, what they must tell you, and how members prove who they are when they log in.
 
-A new [board](../../../concepts/board/index.md) already accepts registrations: anyone can sign up with a username, email address and password, and must confirm the email address. Members can also turn on [two-step verification](../../../concepts/members/two-step-verification.md), a second check after the password. You only need these guides to change that.
+By default, a [board](../../../concepts/board/index.md) accepts registrations: anyone can sign up with a username, email address and password, and must confirm the email address. Members can also turn on [two-step verification](../../../concepts/members/two-step-verification.md), a second check after the password. You only need these guides to change that.
 
 ## Registration
 
 - [Configure registration](./configure-registration.md): turn registration on or off, approve new members by hand, set a minimum age, and send a welcome message
 
-If you're getting spam accounts, also [set up CAPTCHA](../../spam-and-safety/spam/set-up-captcha.md) and [set up spam checks](../../spam-and-safety/spam/set-up-spam-checks.md).
+If you're getting spam accounts, also [set up CAPTCHA](../../spam-and-safety/spam/set-up-captcha.md) (a test that tells people from bots) and [set up spam checks](../../spam-and-safety/spam/set-up-spam-checks.md).
 
 ## Two-step verification
 
@@ -25,7 +25,7 @@ If you're getting spam accounts, also [set up CAPTCHA](../../spam-and-safety/spa
 
 ## Logging in with another service
 
-A [connected account](../../../concepts/members/connected-accounts.md) lets someone register and log in with an account they already have elsewhere. None is set up on a new board. [Configure a connected account provider](./configure-a-connected-account-provider.md) covers the steps they share, including how to test one. Each service also has its own guide:
+A [connected account](../../../concepts/members/connected-accounts.md) lets someone register and log in with an account they already have elsewhere. None is set up by default. [Configure a connected account provider](./configure-a-connected-account-provider.md) covers the steps they share, including how to test one. Each service also has its own guide:
 
 - [Apple](./log-in-with-apple.md)
 - [Facebook](./log-in-with-facebook.md)

@@ -9,7 +9,7 @@ covers:
 replaces:
   - /manual/forums/thread-batch-update
   - /manual/forums/threads/thread-batch-update
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
@@ -41,7 +41,7 @@ A batch update makes the same change to many [threads](../../../concepts/content
 
 1. Choose one or more changes:
 
-   - **Move to forum** leaves no [redirect](../../../concepts/forums/thread-types.md) in the old forum. A [prefix](../../../concepts/content/thread-prefixes.md) that the new forum doesn't have is removed.
+   - **Move to forum** leaves no [redirect](../../../concepts/forums/thread-types.md) in the old forum. A [prefix](../../../concepts/content/thread-prefixes.md) that the new forum doesn't have is removed. Answers to custom thread fields that the new forum doesn't use are permanently deleted.
    - **Change thread type** skips threads in forums that don't allow the type.
    - **Set a prefix** replaces each thread's prefix. If a thread's forum doesn't have the prefix you choose, the thread ends up with none.
    - The remaining boxes stick, lock, approve, [feature](../../../using/finding-content/featured-content.md) or [soft-delete](../../../concepts/content/soft-and-permanent-deletion.md) the threads, or do the opposite. **Approve threads** also brings back any soft-deleted threads in the match.
@@ -64,12 +64,12 @@ A batch update makes the same change to many [threads](../../../concepts/content
 
 ## Check that it worked
 
-Open a few of the threads on the board. For deleted threads, run the same search again. It should say "No items matched your filter."
+Open a few of the threads on the board. If you permanently deleted every match, run the same search again. It should say "No items matched your filter."
 
 ## Undo the change
 
-- **Stuck, locked, unapproved or featured threads:** find them again and choose the opposite change.
-- **Soft-deleted threads:** search with only **Deleted** ticked under **State**, then choose **Approve threads**.
+- **Stuck, locked, unapproved or featured threads:** find them again and choose the opposite change. The search can also match threads that were already that way before your update, so check the matches.
+- **Soft-deleted threads:** run your search again with only **Deleted** ticked under **State**, then choose **Approve threads**. This also brings back matching threads that were deleted before your update, so check the matches first.
 - **Moved threads, prefixes and types:** XenForo can't put them back as a group. If you're also a [moderator](../../../moderating/concepts/moderators.md), the [moderator log](../../system/logs-and-maintenance/view-the-moderator-log.md) records each thread's old forum, prefix and type.
 - **Permanently deleted threads, polls and votes:** you can only [restore a backup](../../../installing/back-up-and-move/restore.md), which loses everything posted since.
 

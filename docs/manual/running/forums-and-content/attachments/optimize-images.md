@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:optimize-images
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -15,10 +15,12 @@ XenForo can convert images to WebP, a format designed for small image files. Whe
 
 - Before you convert existing images, make a backup. Each original is replaced by the converted file. See [Back up your board](../../../installing/back-up-and-move/back-up.md) or, on XenForo Cloud, [Back up now](../../../xenforo-cloud/backups/back-up-now.md).
 - Some old browsers, such as those on Apple systems released before September 2020, can't show WebP images.
-- Check that `webp` is one of the [allowed file extensions](./set-attachment-limits.md). If it isn't, XenForo refuses the images it converts.
+- Check that `webp` is one of the [allowed file extensions](./set-attachment-limits.md). If it isn't, XenForo refuses the images it converts as they're uploaded.
 - GIFs stay as they are unless the board uses [ImageMagick](../../../installing/server/choose-image-library.md) 7.0.8-68 or later, which can keep the animation. Images that are too large for XenForo to process also stay as they are.
 
 ## Steps
+
+Turning optimization on, converting existing images and rebuilding thumbnails are separate tasks. Do the ones you need.
 
 ### Turn on image optimization
 
@@ -28,10 +30,12 @@ XenForo can convert images to WebP, a format designed for small image files. Whe
 
 ### Convert existing images
 
+[Turn on image optimization](#turn-on-image-optimization) first.
+
 1. Go to **Tools > Data maintenance > Rebuild caches**.
 
    :::danger
-   The next step replaces the original images with converted ones. The only way back is to restore a backup.
+   The next two steps replace the original images with converted ones. The only way back is to restore a backup.
    :::
 
 2. Under **Optimize attachments**, select **Rebuild now**. Keep the page open until it says "Cache rebuilt successfully."
@@ -61,7 +65,7 @@ From a terminal, the command is `php cmd.php xf-rebuild:attachment-thumbnails`.
 
 Go to **Content > Attachments**. The names of converted images end in `.webp`. If none do, check that you saved the **Optimize images** setting: with it off, the rebuild reports success without converting anything.
 
-After rebuilding thumbnails, open a [post](../../../concepts/content/threads-and-posts.md) that has a thumbnail in its text. It should be the new size.
+After rebuilding thumbnails, open a [post](../../../concepts/content/threads-and-posts.md) that has a thumbnail in its text. If you changed the dimensions, it should be the new size.
 
 ## Undo the change
 

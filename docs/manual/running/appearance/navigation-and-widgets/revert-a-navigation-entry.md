@@ -5,11 +5,11 @@ type: how-to
 covers:
   - acp-task:XF:restore-a-default-navigation-entry
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
-If you've changed one of the tabs or links that came with XenForo or an [add-on](../../../concepts/board/add-ons.md), you can put back its original settings. Do this if a link you edited no longer works, or if you want an upgrade to be able to update the entry again. XenForo keeps your version of a changed [navigation entry](../../../concepts/board/public-navigation.md) when it or the add-on is upgraded. This is a task for an administrator with the **Manage navigation** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+If you've changed one of the tabs or links that came with XenForo or an [add-on](../../../concepts/board/add-ons.md), you can put back its original settings. Do this if a link you edited no longer works, or if you want an upgrade to be able to update the entry again. XenForo keeps your version of a changed [navigation entry](../../../concepts/board/public-navigation.md) when XenForo or the add-on is upgraded. This is a task for an administrator with the **Manage navigation** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
@@ -24,7 +24,7 @@ XenForo doesn't keep your version. If you might want it again, copy its settings
 
 ## Steps
 
-1. In the admin control panel, go to **Setup > Navigation > Public navigation**.
+1. In the [admin control panel](../../../concepts/board/index.md), go to **Setup > Navigation > Public navigation**.
 2. Select the title of the entry. If it's been changed, a message at the top says "This navigation entry has been customized."
 3. Select **Revert** at the top of the page.
 4. Select **Revert** again to confirm.
@@ -34,7 +34,7 @@ If there's no **Revert** button, the settings that reverting restores are alread
 To put back the rest:
 
 - **Order or on/off:** [edit the entry](./add-a-navigation-entry.md), or [reorder the navigation](./reorder-the-navigation.md).
-- **Title:** revert the phrase you changed to rename it. See [Customize a phrase](../languages/customize-a-phrase.md).
+- **Title:** revert the [phrase](../../../concepts/styles-and-languages/phrases.md) you changed to rename it. See [Customize a phrase](../languages/customize-a-phrase.md).
 
 ## Check that it worked
 

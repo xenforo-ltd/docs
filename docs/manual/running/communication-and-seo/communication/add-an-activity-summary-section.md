@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:add-an-activity-summary-section
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -28,9 +28,8 @@ A new board has two sections, **Latest threads** and **Latest posts**. To change
    - **Include threads** (threads only) picks between threads with a recent reply (**Updated since last email**) and threads started recently (**Created since last email**).
    - **Only include threads with** or **Only include posts with** sets a lowest [reaction score](../../../concepts/content/reactions.md) or, for threads, number of replies.
    - **Sort** sets what comes first, such as **Reaction score** with **Descending** for the highest score first.
+   - Every section covers a fixed number of recent days, even where a label says "since last email": the number in **Start sending summary email when user has been inactive for**, which is 14 by default.
 9. Select **Save**.
-
-A section covers a fixed number of recent days, whatever the labels say about the last email: the number in **Start sending summary email when user has been inactive for**, which is 14 by default.
 
 To reorder the sections later, select **Sort** at the top of the list, drag them into place and select **Save**.
 

@@ -10,7 +10,7 @@ covers:
 replaces:
   - /manual/forums/thread-prefixes
   - /manual/forums/threads/thread-prefixes
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
@@ -18,11 +18,13 @@ A [thread prefix](../../../concepts/content/thread-prefixes.md) is a short label
 
 ## Steps
 
+If you want your prefixes grouped, create a group before the prefixes that go in it. If you have only a few, go straight to [Create the prefix](#create-the-prefix).
+
 ### Create a prefix group
 
-A prefix group is a heading that keeps related prefixes together in the list members choose from. Skip this part if you have only a few prefixes.
+A prefix group is a heading that keeps related prefixes together in the list members choose from.
 
-1. In the admin control panel, go to **Forums > Thread properties > Thread prefixes**.
+1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Forums > Thread properties > Thread prefixes**.
 2. Select **Add prefix group**.
 3. Enter a **Title**, such as "Status". Members see it.
 4. Set **Display order**. Groups with [lower numbers come first](../../../concepts/board/display-order.md), and prefixes without a group come after all of them.
@@ -50,7 +52,7 @@ On the board, open one of the forums you chose and start a thread. Select the pr
 
 To stop members using a prefix but keep it on the threads that have it, select it in the **Thread prefixes** list and set **Usable by user groups** to **Selected user groups** with no groups selected. Then select **Save**.
 
-Don't clear **Applicable forums** for this. A thread whose forum no longer offers its prefix loses the prefix the next time someone edits its title or first post.
+Don't clear **Applicable forums** for this. A thread whose forum no longer offers its prefix loses the prefix the next time someone who can change its title edits its title or first post.
 
 To delete the prefix:
 
@@ -62,11 +64,11 @@ To delete the prefix:
 
 2. Select **Delete**.
 
-Deleting a prefix group doesn't delete its prefixes. They become ungrouped.
+Deleting a prefix group doesn't delete its prefixes. They become ungrouped. To delete a group, select the delete icon next to its name in the **Thread prefixes** list, then select **Delete**.
 
 ## Related
 
-- [Add prefixes to several forums](./make-prefixes-available-in-forums.md): change many prefixes together
+- [Set forums for several prefixes](./make-prefixes-available-in-forums.md): change many prefixes together
 - [Require a prefix in a forum](./require-a-prefix.md)
 - [Use thread prefixes](../../../using/forums/thread-prefixes.md): what members do
 - [Batch update threads](./batch-update-threads.md): put a prefix on threads that already exist

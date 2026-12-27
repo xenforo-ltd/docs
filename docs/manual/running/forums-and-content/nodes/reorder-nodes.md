@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:reorder-nodes
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -18,8 +18,8 @@ The **Sort** screen lets you drag [nodes](../../../concepts/forums/index.md), su
 
 ## Steps
 
-1. In the admin control panel, go to **Forums > Nodes**.
-2. Select **Sort**, next to **Add node**.
+1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Forums > Nodes**.
+2. Select **Sort**, next to **Add node**. The **Sort nodes** screen opens.
 3. Drag a node by the icon at its left:
    - **To change its order**, drag it up or down.
    - **To put it inside another node**, drag it directly below that node, then to the right.
@@ -36,7 +36,7 @@ Open the forum list on your board. The nodes are in the new order. If you moved 
 
 ## Undo the change
 
-If you haven't saved, close the **Sort nodes** screen. If you have, open it again and drag the nodes back.
+If you haven't saved, leave the **Sort nodes** screen without selecting **Save**. If you have, open it again and drag the nodes back.
 
 ## Related
 

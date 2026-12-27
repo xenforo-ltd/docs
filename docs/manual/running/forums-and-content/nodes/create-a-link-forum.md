@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:create-a-link-forum
   - route:XF:admin:link-forums
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -14,9 +14,9 @@ A link forum looks like a forum on the forum list, but selecting it takes the vi
 
 ## Steps
 
-1. In the admin control panel, go to **Forums > Nodes**, then select **Add node**.
+1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Forums > Nodes**, then select **Add node**.
 2. Under **Node type**, select **Link forum**, then select **Proceed...**.
-3. Enter a **Title** of up to 50 characters. If the link leaves your board, say so here or in the **Description**, because the forum list shows only a link icon next to it.
+3. Enter a **Title** of up to 50 characters. If the link leaves your board, say so in the title, because the forum list shows only a link icon next to it, and in the default style a **Description** appears only when someone points at the title.
 4. In **Link URL**, enter the full address, including `https://`. It can be up to 150 characters long.
 5. In **Parent node**, select the category or other node the link goes in.
 6. Set **Display order**. Among nodes with the same parent, [lower numbers come first](../../../concepts/board/display-order.md).

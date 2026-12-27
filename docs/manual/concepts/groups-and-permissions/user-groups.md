@@ -49,6 +49,6 @@ Banners are different. By default, members show the banners of all their groups,
 
 - [Create a user group](../../running/members/groups-and-permissions/create-a-user-group.md)
 - [Style a user group's names and banners](../../running/members/groups-and-permissions/style-a-user-group.md)
-- [Change a member's user groups](../../running/members/groups-and-permissions/promote-or-demote-a-member.md)
+- [Change a member's user groups](../../running/members/users/edit-a-member.md)
 - [Batch update members](../../running/members/users/batch-update-members.md): change the groups of many members at once
 - [Delete a user group](../../running/members/groups-and-permissions/delete-a-user-group.md)

@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:add-a-phrase
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -13,7 +13,7 @@ A [phrase](../../../concepts/styles-and-languages/phrases.md) is a named piece o
 
 ## Before you start
 
-Choose a title: the name you'll use to refer to the phrase. Use only letters, numbers and underscores, up to 100 characters. Start it with a prefix of your own, as in `custom_welcome_text`, so that it's unlikely to match a phrase from XenForo or an add-on.
+Choose a title: the name you'll use to refer to the phrase. Use only letters, numbers and underscores, up to 100 characters. Start it with a prefix of your own, as in `custom_welcome_text`, so that it's unlikely to match a phrase from XenForo or an [add-on](../../../concepts/board/add-ons.md).
 
 [Search phrases](./search-phrases.md) to check that the title isn't taken. If it belongs to one of XenForo's or an add-on's phrases, XenForo doesn't warn you: your text replaces theirs in that language.
 
@@ -24,7 +24,7 @@ Choose a title: the name you'll use to refer to the phrase. Use only letters, nu
 3. Select **Add phrase**.
 4. Enter the **Title** and the **Phrase text**. The text can include HTML.
 5. Select **Save and exit**.
-6. Repeat these steps, with the same title, in every language that has **(No parent)** as its **Parent language**. The phrase exists only in the language you add it to and the languages below it. A language without it shows the title instead of the text.
+6. Repeat these steps, with the same title, in every language that has **(No parent)** as its **Parent language**. In the list at **Appearance > Languages & phrases > Languages**, those are the ones that aren't indented under another. The phrase exists only in the language you add it to and the languages below it. A language without it shows the title instead of the text.
 7. Put the phrase where you want the text to appear:
    - In a template or an [advertisement](../navigation-and-widgets/create-an-advertisement.md), use the `phrase()` function:
 
@@ -42,7 +42,7 @@ To translate the phrase for a language that has a parent, [customize it](./custo
 
 ## Check that it worked
 
-Open the page that uses the phrase in each of your languages. If you see `custom_welcome_text` instead of your text, the title is misspelled or the phrase is missing from that language.
+Open the page that uses the phrase in each of your languages. For an email or an alert, use **Send test** before you send it, which sends it only to you. For a direct message, select **Preview** on the confirmation page. It shows the text in the language of your admin control panel. If you see `custom_welcome_text` instead of your text, the title is misspelled or the phrase is missing from that language.
 
 ## Undo the change
 

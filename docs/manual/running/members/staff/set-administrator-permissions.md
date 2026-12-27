@@ -5,11 +5,16 @@ type: how-to
 covers:
   - acp-task:XF:set-administrator-permissions
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 3
 ---
 
-Admin permissions decide which parts of the [admin control panel](../../system/admin-control-panel/index.md) an [administrator](../../../concepts/groups-and-permissions/administrators.md) can use. Change them when someone's job changes, or when a page they need is missing from their menu. Only a super administrator, an administrator with every permission, can do this. You need your own password.
+Admin permissions decide which parts of the [admin control panel](../../system/admin-control-panel/index.md) an [administrator](../../../concepts/groups-and-permissions/administrators.md) can use. Change them when someone's job changes, or when a page they need is missing from their menu. Only a super administrator, an administrator with every permission, can do this.
+
+## Before you start
+
+- Have your own password ready. XenForo asks for it before it saves the change.
+- Note which permissions are selected now, in case you want to go back. There's no button to restore them.
 
 ## Steps
 
@@ -59,7 +64,7 @@ Open the administrator's record again to see the permissions that were saved. Th
 
 ## Undo the change
 
-Follow the same steps and select the permissions they had before. Note the old selection before you change it, because there's no button to restore it. To bring back someone you removed, [add them again](./add-an-administrator.md) and choose their permissions again.
+Follow the same steps and select the permissions they had before. To bring back someone you removed, [add them again](./add-an-administrator.md) and choose their permissions again.
 
 ## Related
 

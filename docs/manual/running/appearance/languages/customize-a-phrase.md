@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:phrases
   - route:XF:admin:phrases
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -16,7 +16,7 @@ Almost all the text XenForo shows, such as buttons, menus, error messages and em
 ## Before you start
 
 - Find the phrase's title, the name XenForo knows it by. The title of "Post reply" is `post_reply`. If you know only the text, [search for it](./search-phrases.md), open the phrase from the results, and start at step 4.
-- Decide which [language](../../../concepts/styles-and-languages/languages.md) to change. A change applies to that language and to any language that has it as a parent, unless the child has its own version of the phrase. For other languages, repeat the steps in each one.
+- Decide which [language](../../../concepts/styles-and-languages/languages.md) to change. A change applies to that language and to the languages that have it as their parent, except any with their own version of the phrase. For other languages, repeat the steps in each one.
 
 ## Steps
 
@@ -28,11 +28,11 @@ Almost all the text XenForo shows, such as buttons, menus, error messages and em
    - Names in braces, such as `{forumTitle}`. XenForo replaces them with real values. You can move one within the text, but don't translate or rename it.
 5. Select **Save and exit** to return to the list, or **Save** to keep the phrase open.
 
-The privacy policy, the terms and rules, and the extra text in the footer of pages and emails are phrases too. You can edit them together: go to **Appearance > Languages & phrases > Languages**, select the language, then select the **Commonly edited phrases** tab.
+The privacy policy, the terms and rules, and the extra text in the footer of pages and emails are phrases too. You can edit them together: go to **Appearance > Languages & phrases > Languages**, select the language, then select the **Commonly edited phrases** tab. Select **Save** when you finish.
 
 ## Check that it worked
 
-In the list, the phrase is marked in red, which means it's changed in this language. Then open a page of your board that shows the phrase, using the same language. If you still see the old text, the page probably uses a different phrase with the same wording. Search for the text again to find it.
+In the list, the phrase is marked in red, which means it's changed in this language. Then [switch your account to that language](../../../using/settings/choose-a-language.md) and open a page of your board that shows the phrase. If you still see the old text, the page probably uses a different phrase with the same wording. Search for the text again to find it.
 
 ## Undo the change
 

@@ -4,11 +4,11 @@ description: Change the board's navigation menu, place widgets, and show adverti
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
-Navigation, widgets and advertisements all add something around your board's content: links at the top of the page, blocks beside it, and ads in between. These pages are for administrators, who set them up in the [admin control panel](../../../concepts/board/index.md). They apply to the whole board, whichever [style](../../../concepts/styles-and-languages/styles.md) a visitor uses.
+Navigation, widgets and advertisements all add something around your board's content: links at the top of the page, blocks of content beside, above or below it, and ads in set positions. These pages are for administrators, who set them up in the [admin control panel](../../../concepts/board/index.md). They apply to the whole board, whichever [style](../../../concepts/styles-and-languages/styles.md) a visitor uses.
 
 ## Change the navigation
 

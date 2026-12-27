@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:configure-tagging
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 7
 ---
 
@@ -35,7 +35,7 @@ You need the **Manage options** [admin permission](../../../concepts/groups-and-
 
 **Tag validation** and **Minimum tag cloud uses** are hidden until you [show advanced options](../../system/admin-control-panel/show-advanced-options.md).
 
-The length and validation limits apply only when a member creates a tag, so tags that already exist can still be used. **Disallowed words in tags** matches parts of words: "tar" also blocks "star". Tags can't contain your board's [censored words](../posting/censor-words.md) either.
+The length and validation limits apply only when a member creates a tag, so tags that already exist can still be used. Under **Tag validation**, **Disallowed words in tags** matches parts of words: "tar" also blocks "star". Tags can't contain your board's [censored words](../posting/censor-words.md) either.
 
 ### Choose who can tag
 

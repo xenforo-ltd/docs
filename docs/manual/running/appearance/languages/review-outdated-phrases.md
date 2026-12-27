@@ -6,7 +6,7 @@ covers:
   - acp-task:XF:review-outdated-phrases
   - acp-navigation:XF:outdatedPhrases
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 11
 ---
 
@@ -14,11 +14,11 @@ When you translate or reword a [phrase](../../../concepts/styles-and-languages/p
 
 ## Before you start
 
-If a [language](../../../concepts/styles-and-languages/languages.md) came from a language pack, look for a version of the pack made for your XenForo version. [Installing it](./install-a-language-pack.md) over the language can update many phrases at once, but it can also delete changes of your own that you made in that language.
+If a [language](../../../concepts/styles-and-languages/languages.md) came from a language pack, look for a version of the pack made for your XenForo version. [Installing it](./install-a-language-pack.md) over the language can update many phrases at once, but it also deletes changes of your own in that language, so [export the language](./export-a-language.md) first.
 
 ## Steps
 
-1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Appearance > Languages & phrases > Outdated phrases**. The phrases are grouped by language. **Custom version** is the version your text was last saved for, and **Parent version** is the later one in which the original changed.
+1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Appearance > Languages & phrases > Outdated phrases**. The phrases are grouped by language. **Custom version** is the version your text was last saved for, and **Parent version** is the later one in which the original changed. These are versions of XenForo, or of the add-on that the phrase belongs to.
 2. Select a phrase.
 3. Compare **Phrase text**, which is yours, with **Master value**, which is the original as it is now. XenForo doesn't show what the original said before. Look for a different meaning, and for names in braces, such as `{name}`, that your version doesn't have.
 4. Update **Phrase text** if it needs it. If it's still right, leave it alone.

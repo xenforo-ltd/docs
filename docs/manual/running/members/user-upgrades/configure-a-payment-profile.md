@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:payment-profiles
 replaces:
   - /manual/configuration/payments
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
@@ -25,6 +25,8 @@ A payment profile connects your board to your account with a payment provider, s
   | [Braintree](./take-payments-with-braintree.md) | Every 1 to 12 months, matching a plan you create in Braintree |
   | [2Checkout](./take-payments-with-2checkout.md) | Every 1 to 12 months, or 1 year |
   | [PayPal (Legacy)](./take-payments-with-paypal-legacy.md) | Every 1 to 90 days, 1 to 24 months, or 1 to 5 years. Not recommended for new profiles. |
+
+  If you set an upgrade's length in days, XenForo allows no more than 255, whatever the provider supports.
 
 - Make sure your board can be reached from the internet. Providers confirm payments by sending messages to it, so a board on your own computer, or behind a password set on the web server, misses them.
 

@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:add-a-template
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 5
 ---
 
@@ -46,7 +46,7 @@ Add your own [template](../../../../concepts/styles-and-languages/templates.md),
 
 ### Use the template
 
-1. [Edit the template](./edit-a-template.md) of the page where it should appear, in the same style.
+1. [Edit the template](./edit-a-template.md) of the page where it should appear, in the same style. To find its name, see [Find which template renders a page](./find-which-template-to-edit.md).
 
 2. Add this line where you want it, with your template's name:
 
@@ -64,14 +64,19 @@ Add your own [template](../../../../concepts/styles-and-languages/templates.md),
 
 ## Check that it worked
 
-[Switch to the style](../../../../using/settings/choose-a-style.md) on the board and open the page. If the new part is missing, check that the name matches exactly and that both templates are in the same style. XenForo records an attempt to include a template that doesn't exist in the [server error log](../../../system/logs-and-maintenance/review-server-error-log.md).
+[Switch to the style](../../../../using/settings/choose-a-style.md) on the board and open the page. The current style's name, at the bottom of every page, opens the list of styles. If the new part is missing, check that the name matches exactly and that both templates are in the same style. XenForo records an attempt to include a template that doesn't exist in the [server error log](../../../system/logs-and-maintenance/review-server-error-log.md).
 
 ## Undo the change
 
 1. Remove the line that includes the template from every template you added it to.
-2. Open your template in the style you added it to, select **Revert**, then select **Revert** again to confirm.
 
-Reverting normally returns a template to its parent's version. Yours has no parent version, so this deletes it. Copy the code somewhere first if you might want it again.
+2. Copy your template's code into a text file if you might want it again.
+
+   :::danger
+   Reverting normally returns a template to its parent's version. Yours has no parent version, so reverting it permanently deletes it, and its code isn't added to the template's history.
+   :::
+
+3. Open your template in the style you added it to, select **Revert**, then select **Revert** again to confirm.
 
 ## Related
 

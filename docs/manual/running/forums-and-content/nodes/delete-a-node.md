@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:delete-a-node
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 
@@ -36,6 +36,8 @@ If you only want a forum out of sight, [make it private](../../members/groups-an
 4. Select **Delete**.
 
 If the forum has many threads, XenForo shows its progress as it deletes them. Keep the page open until it finishes.
+
+Members keep their message counts, but lose the [reaction score](../../../concepts/content/reactions.md) they got from the deleted posts.
 
 Nodes that moved up a level no longer inherit [permissions](../../../concepts/groups-and-permissions/node-permissions.md), a style or moderators from the deleted node. They inherit from their new parent, so check who can view them.
 

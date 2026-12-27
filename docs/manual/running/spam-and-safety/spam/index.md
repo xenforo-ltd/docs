@@ -7,7 +7,7 @@ covers:
   - concept:XF:spam-cleaner-limits
 replaces:
   - /manual/configuration/spam
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -28,11 +28,11 @@ A new board already uses a CAPTCHA (hCaptcha), the registration timer and the St
 
 ## Who is checked
 
-The registration checks apply to everyone who creates their own account. Message checks apply to guests, and to members until they have posted 5 messages, a number you can change. Administrators, moderators and anyone with the **Bypass spam check** [permission](../../../concepts/groups-and-permissions/permissions.md) skip them.
+The registration checks apply to everyone who creates their own account. Message checks apply to guests, and to members until they have posted 5 [messages](../../../concepts/content/threads-and-posts.md), a number you can change. Administrators, moderators and anyone with the **Bypass spam check** [permission](../../../concepts/groups-and-permissions/permissions.md) skip them.
 
 ## Who the spam cleaner can be used on
 
-The spam cleaner can remove everything a member has written, so XenForo limits it to accounts that look like a spammer's: recent, with little activity. By default, it's available only for a member who:
+Using the spam cleaner needs the **Use the spam cleaner** permission. It can remove everything a member has written, so XenForo limits it to accounts that look like a spammer's: recent, with little activity. By default, it's available only for a member who:
 
 - has 30 messages or fewer;
 - registered in the last 30 days;
@@ -40,7 +40,7 @@ The spam cleaner can remove everything a member has written, so XenForo limits i
 
 The member must meet all three limits. This protects an established member from a mistake. You can [change the limits or turn them off](./configure-the-spam-cleaner.md).
 
-Whatever the limits, the cleaner never works on administrators, moderators, guests or your own account. When it isn't available, the **Spam** link doesn't appear. For an established member who starts posting spam, [ban them](../../../moderating/members/ban-a-member.md) and [delete their threads](../../../moderating/threads/delete-threads.md) and [posts](../../../moderating/posts/delete-posts.md) instead.
+Whatever the limits, the cleaner never works on administrators, moderators, guests or your own account. When it isn't available for a member, the **Spam** link below their posts doesn't appear. For an established member who starts posting spam, [ban them](../../../moderating/members/ban-a-member.md) and [delete their threads](../../../moderating/threads/delete-threads.md) and [posts](../../../moderating/posts/delete-posts.md) instead.
 
 ## Remove spam
 

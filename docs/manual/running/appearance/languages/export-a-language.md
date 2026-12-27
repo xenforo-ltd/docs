@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:export-a-language
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -25,7 +25,7 @@ Phrases that the language gets from a parent language aren't in the file. To bac
 
 Before you share the file, open it in a text editor and look for text that's only for your board. The privacy policy, terms and email footers are phrases, so your versions are included.
 
-## Include the untranslated phrases
+### Include the untranslated phrases
 
 Select **Get unmodified phrases** to add every other phrase to the file, with the text it has now. You, or a translator without access to your admin control panel, can then translate the text in the file and import it.
 

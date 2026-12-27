@@ -7,11 +7,11 @@ covers:
 replaces:
   - /manual/content/embeds/giphy
   - /manual/content/giphy
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
-[GIPHY](https://giphy.com/) is a library of GIFs, short animated pictures. When you connect your board to it, members can search for a GIF and add it to a message without leaving the editor. You need to be an administrator with the **Manage options** [admin permission](../../../concepts/groups-and-permissions/administrators.md), and an account with GIPHY.
+[GIPHY](https://giphy.com/) is a library of GIFs, short animated pictures. When you connect your board to it, members can search for a GIF and add it to a message without leaving the [editor](../../../using/editor/index.md). You need to be an administrator with the **Manage options** [admin permission](../../../concepts/groups-and-permissions/administrators.md), and an account with GIPHY.
 
 ## Before you start
 
@@ -32,10 +32,10 @@ If you've removed **Smilies** from the toolbar, XenForo doesn't add the button. 
 
 ## Check that it worked
 
-1. On the board, start writing a message and select **Insert GIF** on the editor's toolbar. Popular GIFs appear. If you don't see it, select each **More options...** button (three dots) on the toolbar: on a narrow screen, some buttons move there.
+1. On the board, start writing a message and select **Insert GIF** on the editor's toolbar. Popular GIFs appear. If you don't see the button, select each **More options...** button (three dots) on the toolbar: on a narrow screen, some buttons move there.
 2. Search for a word, then select a GIF. It's added to the message.
 
-If you see "GIPHY integration is not currently available. Please try again later.", XenForo couldn't get an answer from GIPHY. Look for "GIPHY API error" or "GIPHY connection error" in the [server error log](../../system/logs-and-maintenance/review-server-error-log.md), and check the key.
+If you see "GIPHY integration is not currently available. Please try again later.", XenForo's request to GIPHY failed. Look for "GIPHY API error" or "GIPHY connection error" in the [server error log](../../system/logs-and-maintenance/review-server-error-log.md), and check the key.
 
 Each GIF counts toward the **Maximum images per message** option, in the same group of options.
 

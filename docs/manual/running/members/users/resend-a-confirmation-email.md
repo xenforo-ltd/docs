@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:resend-a-confirmation-email
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 
@@ -15,7 +15,7 @@ Members can also [send it again themselves](../../../using/account/confirm-your-
 
 ## Before you start
 
-The member's [user state](../../../concepts/members/user-states.md), which says whether their account is in full use, must be **Awaiting email confirmation** or **Awaiting email confirmation (from edit)**. To list everyone who's waiting, go to **Users > Search for users** and clear every box under **User state** except those two.
+The member's [user state](../../../concepts/members/user-states.md), which says whether their account is in full use, must be **Awaiting email confirmation** or **Awaiting email confirmation (from edit)**. To list everyone who's waiting, go to **Users > Search for users** clear every box under **User state** except those two, then select **Search**.
 
 ## Steps
 

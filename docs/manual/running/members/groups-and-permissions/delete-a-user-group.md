@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:delete-a-user-group
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -17,8 +17,8 @@ Delete a [user group](../../../concepts/groups-and-permissions/user-groups.md), 
 - Check what the group does, because all of its permissions go with it:
   - **Restrictions end.** If the group uses [**Never**](../../../concepts/groups-and-permissions/permission-values.md) to stop its members doing something, they may be able to do it again.
   - **Private forums can disappear.** If this is the only group that can see a [private forum](./make-a-forum-private.md), nobody can see that forum afterward, including you. Give another group access first.
-- If members should move to another group, [batch update them](../users/batch-update-members.md) first. Once the group is gone, you can't search for the members who were in it.
-- Take the group out of any [user group promotion](./promote-members-automatically.md) or [user upgrade](../user-upgrades/create-a-user-upgrade.md) that adds members to it. Deleting the group doesn't change them.
+- If members should move to another group, [batch update them](../users/batch-update-members.md) first. Once the group is gone, you can't search for the members who were in it. A batch update needs the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+- Take the group out of any [user group promotion](./promote-members-automatically.md) that adds members to it (**Add user to user groups**), and any [user upgrade](../user-upgrades/create-a-user-upgrade.md) (**Additional user groups**). Deleting the group doesn't change them.
 
 ## Steps
 
@@ -41,6 +41,8 @@ The group is no longer in the list at **Groups & permissions > User groups**. If
 ## Undo the change
 
 You can't restore a deleted group from within XenForo. [Create it again](./create-a-user-group.md), set its permissions, then add its members.
+
+To get the group back as it was, you'd have to [restore the whole board from a backup](../../../installing/back-up-and-move/restore.md), which also loses everything posted since.
 
 ## Related
 

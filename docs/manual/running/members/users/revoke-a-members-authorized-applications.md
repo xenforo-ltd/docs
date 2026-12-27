@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:revoke-a-users-authorized-applications
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 18
 ---
 

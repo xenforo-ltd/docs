@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:revert-a-template
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 8
 ---
 
@@ -42,7 +42,7 @@ In the template list, the template no longer has a red line or a delete icon. Op
 
 ## Undo the change
 
-Open the template in the style, paste in the code you saved, and select **Save**.
+Open the template in the style, paste in the code you saved, and select **Save**. If reverting deleted the whole template, [add it again](./add-a-template.md) with the saved code.
 
 If you didn't save a copy, your last version is lost, but you may be able to recover an earlier one. Make any small change to the template and save it, so that the style has its own copy again. Reload the page, then select **View history**. Versions you had replaced before the revert are listed, if they're still within the time XenForo keeps them.
 

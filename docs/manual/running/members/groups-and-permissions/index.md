@@ -4,7 +4,7 @@ description: Create user groups, set what each group, member and forum allows, a
 type: explanation
 covers: []
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 

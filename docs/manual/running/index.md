@@ -5,7 +5,7 @@ type: explanation
 covers: []
 replaces:
   - /manual/configuration
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -17,7 +17,7 @@ If your board is new, [Set up your first board](../get-started/set-up-your-first
 
 ## Forums and content
 
-[Set up forums and content](./forums-and-content/index.md) covers the places where members post and what they can put in a post:
+[Set up forums and content](./forums-and-content/index.md) covers the places where members post, and what they can put in a [post](../concepts/content/threads-and-posts.md):
 
 - [Set up forums and categories](./forums-and-content/nodes/index.md): build the list of forums
 - [Set up thread fields, prefixes and tags](./forums-and-content/threads/index.md): help members label and find threads
@@ -26,13 +26,13 @@ If your board is new, [Set up your first board](../get-started/set-up-your-first
 
 ## Members and staff
 
-[Manage members and staff](./members/index.md) covers accounts and what each person is allowed to do:
+[Manage members and staff](./members/index.md) covers accounts and what each person is allowed to do, which depends mainly on their [user groups](../concepts/groups-and-permissions/user-groups.md) and [permissions](../concepts/groups-and-permissions/permissions.md):
 
 - [Manage member accounts](./members/users/index.md): find, edit, merge or delete an account
 - [Set up registration and logging in](./members/registration-and-login/index.md)
 - [Set up user groups and permissions](./members/groups-and-permissions/index.md): decide who can see and do what
 - [Add administrators and moderators](./members/staff/index.md)
-- [Set up profiles and trophies](./members/profiles-and-trophies/index.md)
+- [Set up profiles and trophies](./members/profiles-and-trophies/index.md): profile fields, and awards that members earn automatically
 - [Sell user upgrades](./members/user-upgrades/index.md): charge for extra access
 
 ## Spam, bans and privacy
@@ -43,9 +43,11 @@ If your board is new, [Set up your first board](../get-started/set-up-your-first
 - [Ban, discourage and warn members](./spam-and-safety/bans-and-warnings/index.md)
 - [Set up terms, privacy and cookie consent](./spam-and-safety/terms-and-privacy/index.md)
 
+If a spammer is posting now, go straight to [Clean up a spammer](../moderating/members/clean-up-a-spammer.md), which you do on the board.
+
 ## Appearance and wording
 
-[Customize your board's appearance](./appearance/index.md) covers what visitors see around the content:
+[Customize your board's appearance](./appearance/index.md) covers how the board looks (its [style](../concepts/styles-and-languages/styles.md), which other software calls a theme), what its text says and what appears around its content:
 
 - [Change how the board looks](./appearance/styles/index.md): the logo, colors and layout
 - [Translate and reword the board](./appearance/languages/index.md)
@@ -61,15 +63,16 @@ If your board is new, [Set up your first board](../get-started/set-up-your-first
 
 ## Settings, add-ons and maintenance
 
-[Configure and maintain the board](./system/index.md) covers the board as a whole:
+[Configure and maintain the board](./system/index.md) covers the board as a whole, including [add-ons](../concepts/board/add-ons.md), which are packages that add features to XenForo:
 
+- [Change an option](./system/admin-control-panel/change-an-option.md): find and change one of the board's settings
 - [Change board settings](./system/board-settings/index.md): its title, its address and the page visitors see first
-- [Install and manage add-ons](./system/add-ons/index.md): add features to XenForo
+- [Install and manage add-ons](./system/add-ons/index.md)
 - [Check logs and maintain the board](./system/logs-and-maintenance/index.md): look into errors, close the board or rebuild its data
 
 ## Work that's covered elsewhere
 
-- [Moderating a board](../moderating/index.md): approving, editing, moving and deleting what people post. This happens on the board, not in the admin control panel.
+- [Moderating a board](../moderating/index.md): approving, editing, moving and deleting what people post. This happens on the board.
 - [Installing and hosting XenForo](../installing/index.md): for a board on your own server, installing, upgrades, backups and server settings.
 - [XenForo Cloud](../xenforo-cloud/index.md): for a board that XenForo hosts, its subscription, backups and files.
 

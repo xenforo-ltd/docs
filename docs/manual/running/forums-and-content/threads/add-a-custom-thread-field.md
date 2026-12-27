@@ -9,11 +9,11 @@ covers:
 replaces:
   - /manual/forums/thread-fields
   - /manual/forums/threads/thread-fields
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
-A custom thread field asks for a specific detail when a member starts a [thread](../../../concepts/content/threads-and-posts.md), such as a price in a marketplace forum or a version number in a support forum. The answer has its own label on the thread, so readers don't have to search the text for it. Replies don't have fields. Adding one is a task for an administrator with the **Manage threads and posts** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+A custom thread field asks for a specific detail when a member starts a [thread](../../../concepts/content/threads-and-posts.md), such as a price in a marketplace [forum](../../../concepts/forums/index.md) or a version number in a support forum. The answer has its own label on the thread, so readers don't have to search the text for it. Replies don't have fields. Adding one is a task for an administrator with the **Manage threads and posts** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
@@ -22,7 +22,7 @@ A custom thread field asks for a specific detail when a member starts a [thread]
 
 ## Steps
 
-1. In the admin control panel, go to **Forums > Thread properties > Custom thread fields**.
+1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Forums > Thread properties > Custom thread fields**.
 2. Select **Add field**.
 3. In **Field ID**, enter a name for XenForo to use internally, such as `price`. Use up to 25 letters, numbers and underscores. You can't change it later.
 4. Enter a **Title**, which is the label members and readers see. If you want, add a **Description** to tell members what to enter. It appears with the field on the form.
@@ -35,7 +35,7 @@ A custom thread field asks for a specific detail when a member starts a [thread]
    - **For the text boxes**, use **Options for text fields** to check what members enter. For a price, select **Number** under **Value match requirements**. **Maximum length** limits the number of characters.
    - **For the types with a list of choices**, enter each choice under **Possible choices**. The first box is the value XenForo stores: up to 25 letters, numbers and underscores. The second is the text people see. Another row appears as you type.
    - **Star rating** has no options.
-9. Under **General options**, select **Field is required** if members can't post without an answer. To limit who can fill the field in, choose **Selected user groups** under **Editable by user groups**. Members outside those [user groups](../../../concepts/groups-and-permissions/user-groups.md) aren't asked for it, even when it's required.
+9. Under **General options**, select **Field is required** if members can't post without an answer. To limit who can fill the field in, choose **Selected user groups** under **Editable by user groups**. Members outside those [user groups](../../../concepts/groups-and-permissions/user-groups.md) aren't asked for it, even when it's required. This doesn't hide the answer: everyone who can read the thread sees it.
 10. If you know HTML and want to change how the answer looks, for example to turn it into a link, use **Value display HTML** and **Wrapper display HTML**. Otherwise, leave them empty.
 11. Select **Save**.
 

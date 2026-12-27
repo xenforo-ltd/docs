@@ -7,15 +7,15 @@ covers:
   - acp-navigation:XF:navigation
   - route:XF:admin:navigation
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 2
 ---
 
-The [public navigation](../../../concepts/board/public-navigation.md) is the row of tabs near the top of every page of your board, and the links under each tab. Each tab or link is a navigation entry. Add one to send visitors to your shop, your rules or a busy forum, or turn off one you don't need. This is a task for an administrator with the **Manage navigation** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+The [public navigation](../../../concepts/board/public-navigation.md) is the row of tabs near the top of every page of your board, and the links under each tab. Each tab or link is a navigation entry. Add one to send visitors to your shop, your rules or a busy [forum](../../../concepts/forums/index.md), or turn off one you don't need. This is a task for an administrator with the **Manage navigation** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Steps
 
-Every task starts at **Setup > Navigation > Public navigation** in the admin control panel.
+Every task starts at **Setup > Navigation > Public navigation** in the [admin control panel](../../../concepts/board/index.md).
 
 ### Add an entry
 
@@ -28,10 +28,9 @@ Every task starts at **Setup > Navigation > Public navigation** in the admin con
    - **Basic** links to any address. Enter it in **Link**, including `https://`.
    - **Node** links to a [node](../../../concepts/forums/index.md), such as a forum. Choose it from the **Node** list. Only visitors who can view the node see the entry. Select **Display children in navigation** to list the nodes inside it as well.
    - **Callback** runs PHP code, and is for developers.
-7. To limit who sees a **Basic** entry, enter a **Display condition** in XenForo's [template syntax](../../../concepts/styles-and-languages/template-syntax.md). `$xf.visitor.user_id` shows it only to logged-in members, and `!$xf.visitor.user_id` only to guests. Leave it empty to show the entry to everyone.
-8. Leave **Enabled** selected, then select **Save**.
-
-To open the link in a new browser tab, add an attribute under **Extra attributes**: enter `target` as the name and `_blank` as the value.
+7. To limit who sees a **Basic** entry, enter a **Display condition** in XenForo's [template syntax](../../../concepts/styles-and-languages/template-syntax.md). `$xf.visitor.user_id` shows it only to logged-in members, and `!$xf.visitor.user_id` only to guests. Leave it empty to show the entry to everyone. Hiding an entry doesn't stop anyone from opening the page it leads to: [permissions](../../../concepts/groups-and-permissions/permissions.md) do that.
+8. To open the link in a new browser tab, add an attribute under **Extra attributes**: enter `target` as the name and `_blank` as the value.
+9. Leave **Enabled** selected, then select **Save**.
 
 If you made a tab for a node, also [edit the node](../../forums-and-content/nodes/edit-a-node.md) and set its **Navigation section** to your tab. Otherwise a different tab, normally **Forums**, is selected while people are in it.
 
@@ -41,7 +40,7 @@ If you made a tab for a node, also [edit the node](../../forums-and-content/node
 2. To turn it off or on, use the switch next to it. This takes effect straight away. Turning off an entry also hides everything under it.
 3. To change it, select its title, make your changes, and select **Save**.
 
-You can't change the **Navigation ID** or **Title** of an entry that came with XenForo or an [add-on](../../../concepts/board/add-ons.md). To rename one, [customize its phrase](../languages/customize-a-phrase.md). The phrase's name is `nav.` followed by the navigation ID, such as `nav.whatsNew` for **What's new**.
+You can't change the **Navigation ID** or **Title** of an entry that came with XenForo or an [add-on](../../../concepts/board/add-ons.md). The title is a [phrase](../../../concepts/styles-and-languages/phrases.md), so to rename the entry, [customize the phrase](../languages/customize-a-phrase.md). The phrase's name is `nav.` followed by the navigation ID, such as `nav.whatsNew` for **What's new**.
 
 ### Delete an entry
 
@@ -59,7 +58,7 @@ You can delete only entries you added. Turn off the others instead.
 
 ## Check that it worked
 
-Open your board and look at the tabs. For a link under a tab, select the tab or open its menu with the arrow beside it. If the entry has a display condition, or links to a private forum, also check it as someone who shouldn't see it. For a guest's view, open the board in a private browser window.
+Open your board and look at the tabs. For a link under a tab, select the tab or open its menu with the arrow beside it. On a narrow screen, such as a phone, the tabs and links are in a menu opened by the button at the left of the navigation bar. If the entry has a display condition, or links to a private forum, also check it as someone who shouldn't see it. For a guest's view, open the board in a private browser window.
 
 ## Undo the change
 

@@ -5,7 +5,7 @@ type: explanation
 covers: []
 replaces:
   - /manual/appearance
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -36,7 +36,7 @@ Use these when no style property does what you want.
 - [Add custom CSS to a style](./add-custom-css.md)
 - [Upload an image for a style](./upload-a-style-image.md): for use in your CSS or templates
 - [Set a style's asset locations](./set-a-styles-asset-locations.md): where the style's image files are kept
-- [Templates in a style](./templates/index.md): change the HTML that pages are built from
+- [Templates in a style](./templates/index.md): change the HTML of the [templates](../../../concepts/styles-and-languages/templates.md) that pages are built from
 
 ## Add, share or remove a style
 
@@ -49,7 +49,7 @@ Use these when no style property does what you want.
 
 - [Set the default style](./set-the-default-style.md): the one that guests and new members see
 - [Let members choose a style](./let-members-choose-a-style.md)
-- [Use a different style in one node](../../forums-and-content/nodes/use-a-different-style-in-a-node.md): for example, in a single forum
+- [Use a different style in one node](../../forums-and-content/nodes/use-a-different-style-in-a-node.md): for example, give a single forum its own look. A forum is one type of [node](../../../concepts/forums/index.md).
 
 ## Review your changes
 

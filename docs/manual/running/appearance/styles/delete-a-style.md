@@ -5,7 +5,7 @@ type: how-to
 covers:
   - acp-task:XF:delete-a-style
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 15
 ---
 
@@ -45,7 +45,11 @@ The style is no longer listed at **Appearance > Styles & templates > Styles**. I
 
 ## Undo the change
 
-There's no way to bring a deleted style back from within XenForo. If you exported it, [import the file](./import-a-style.md) as a new style. Members have to choose it again, and you have to set it again on any forums that used it.
+There's no way to bring a deleted style back from within XenForo. If you exported it, [import the file](./import-a-style.md) as a new style. If it had a parent style, choose that parent during the import, because the file doesn't record it. Then:
+
+- Members have to choose the style again.
+- Set it again on any forums that used it, and as your **Default email style** if it was that.
+- For each style that was its child, select the style's title in the list and set **Parent style** to the imported style.
 
 ## Related
 

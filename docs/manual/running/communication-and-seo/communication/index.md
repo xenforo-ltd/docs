@@ -7,7 +7,7 @@ replaces:
   - /manual/communication
   - /manual/communication/contact
   - /manual/communication/overview
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
@@ -27,12 +27,12 @@ You can edit a notice or turn it off at any time. Once sent, an alert, direct me
 
 For all but the activity summary, you choose who is included with [criteria](../../../concepts/board/criteria.md): rules such as which [user groups](../../../concepts/groups-and-permissions/user-groups.md) someone is in.
 
-## Show a message on the board
+## Messages on the board
 
 - [Create a notice](./create-a-notice.md)
 - [Show a dismissed notice again](./show-a-dismissed-notice-again.md): bring it back for members who closed it
 
-## Send something to members now
+## Messages sent right away
 
 These need the **Manage users and moderators** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
@@ -40,9 +40,9 @@ These need the **Manage users and moderators** [admin permission](../../../conce
 - [Send a direct message to members](./message-members.md)
 - [Email members](./email-members.md)
 
-## Email members who have been away
+## Email for members who have been away
 
-The activity summary email shows recent [threads and posts](../../../concepts/content/threads-and-posts.md) to members who haven't visited for two weeks or more. It's on by default, and goes only to members who agreed to receive it.
+The activity summary email shows recent [threads and posts](../../../concepts/content/threads-and-posts.md) to members who haven't visited for two weeks or more, by default. It's on by default, and goes only to members who have it turned on.
 
 - [Set up the activity summary email](./set-up-the-activity-summary-email.md): turn it on or off, choose when it's sent, and test it
 - [Add an activity summary section](./add-an-activity-summary-section.md): choose what it contains

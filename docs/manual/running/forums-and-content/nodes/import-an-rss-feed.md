@@ -8,7 +8,7 @@ covers:
   - route:XF:admin:feeds
 replaces:
   - /manual/forums/thread-rss-importer
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 16
 ---
 
@@ -33,7 +33,7 @@ The first import starts a thread for every item in the feed, not only the latest
    - **Post as guest, use name information from feed data.** shows the item's author, or the feed's title if it doesn't name one.
    - **Post as the following user:** uses the member you enter.
 5. In **Destination forum**, choose the forum.
-6. To change what's posted, edit **Title template** and **Message template**. XenForo replaces `{title}`, `{description}`, `{content}`, `{author}` and `{link}` with details from the item. If you leave **Title template** empty, the thread gets the item's title. The message starts as the item's content and a link to the original.
+6. To change what's posted, edit **Title template** and **Message template**. XenForo replaces `{title}`, `{description}`, `{content}`, `{author}` and `{link}` with details from the item. If you leave **Title template** empty, the thread gets the item's title. **Message template** is already filled in to post the item's content and a link to the original.
 7. Under **Options**, choose how the threads are posted:
    - **Post immediately** makes them visible at once, even if the forum [requires approval](./require-approval-in-a-forum.md). Clear it to send them to the [approval queue](../../../moderating/approvals/approval-queue.md).
    - **Unlocked** lets members reply.
@@ -53,7 +53,7 @@ XenForo imports each item once. It doesn't update the thread if the website chan
 
 To pause a feed, turn off the switch next to it in the list. To stop it for good, select the delete icon, then **Delete**. If you add the same feed again later, all of its items are imported again.
 
-Neither removes threads that were already imported. [Delete those](../../../moderating/threads/delete-threads.md) on the board.
+Neither pausing nor deleting a feed removes threads that were already imported. [Delete those](../../../moderating/threads/delete-threads.md) on the board.
 
 ## Related
 

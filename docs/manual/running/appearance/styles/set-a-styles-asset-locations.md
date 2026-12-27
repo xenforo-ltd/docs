@@ -5,13 +5,13 @@ type: how-to
 covers:
   - acp-task:XF:set-a-styles-asset-locations
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 9
 ---
 
 An asset location is a short name for a folder that holds files your [style](../../../concepts/styles-and-languages/styles.md) uses, such as images and fonts. [Templates](../../../concepts/styles-and-languages/templates.md) and [style properties](../../../concepts/styles-and-languages/style-properties.md) then use the name instead of the full path. You can move the folder and change its path in one place, and XenForo includes the files when you [export the style as an archive](./export-a-style.md).
 
-This is mostly for people who design styles. For a logo or favicon alone, [upload the image](./upload-a-style-image.md) from its style property. You need to be an administrator with the **Manage styles, style properties, and templates** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
+This is mostly for people who design styles. For a logo or favicon (the small icon on a browser tab) alone, [upload the image](./upload-a-style-image.md) from its style property. You need to be an administrator with the **Manage styles, style properties, and templates** [admin permission](../../../concepts/groups-and-permissions/administrators.md).
 
 ## Before you start
 
@@ -22,6 +22,8 @@ You can't add files to the `styles` folder on XenForo Cloud. [Upload your images
 :::
 
 ## Steps
+
+### Add a location
 
 1. In the [admin control panel](../../system/admin-control-panel/index.md), go to **Appearance > Styles & templates > Styles**, then select the style's title.
 
@@ -36,10 +38,10 @@ You can't add files to the `styles` folder on XenForo Cloud. [Upload your images
    | Where | Write |
    | --- | --- |
    | A style property that holds a path | `%ASSET:riverside%/banner.png` |
-   | A page template | `<img src="{{ asset('riverside', 'banner.png') }}" alt="" />` |
+   | An HTML template | `<img src="{{ asset('riverside', 'banner.png') }}" alt="" />` |
    | A `.less` template, such as [`extra.less`](./add-custom-css.md) | `background-image: url("{{ asset('riverside', 'banner.png') }}");` |
 
-## Use a different folder in a child style
+### Use a different folder in a child style
 
 A [child style](../../../concepts/styles-and-languages/style-inheritance.md) inherits its parent's locations. Its edit page shows them in fields you can't type in. To use another folder in the child, select the button beside the location (its tooltip is **Modify in this style**), change the **Asset path** and save. Everything that uses the name then takes its files from the child's folder, so give that folder files with the same names.
 

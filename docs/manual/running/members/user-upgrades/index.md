@@ -6,13 +6,13 @@ covers: []
 replaces:
   - /manual/users/paid-upgrades
   - /manual/users/user-upgrades
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 1
 ---
 
 A [user upgrade](../../../concepts/members/user-upgrades-and-payments.md) is something members pay for, once or on a schedule. While a member has one, XenForo adds them to the [user groups](../../../concepts/groups-and-permissions/user-groups.md) you choose, so they get whatever those groups allow, such as access to a private [forum](../../../concepts/forums/index.md). These pages are for administrators who want to charge for access and look after the members who have paid.
 
-You need an account with a payment provider, the company that charges the member and pays you. In the [admin control panel](../../system/admin-control-panel/index.md), a payment profile connects your board to that account. Set up the profile first, because you can't add an upgrade without one.
+You need an account with a payment provider, the company that charges the member and pays you. A payment profile, which you set up in the [admin control panel](../../system/admin-control-panel/index.md), connects your board to that account. Set up the profile first, because you can't add an upgrade without one.
 
 ## Connect a payment provider
 

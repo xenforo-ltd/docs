@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:styles
   - route:XF:admin:styles
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 10
 ---
 
@@ -28,21 +28,21 @@ To add a style that someone else made, [install it](./import-a-style.md) instead
 
 ## Check that it worked
 
-The style is in the list, indented under its parent. To see it on your board, open any page, select the name of the style you're using at the bottom, then choose the new one. An asterisk marks a style that only administrators can choose. It looks the same as its parent until you change it.
+The style is in the list, indented under its parent. To see it on your board, open any page, select the name of the style you're using at the bottom of the page, then choose the new one. An asterisk marks a style that only administrators can choose. It looks the same as its parent until you change it.
+
+## Undo the change
+
+[Delete the style](./delete-a-style.md). Its own changes go with it, and its parent isn't affected.
 
 ## Change the style
 
 Everything about a style starts from its row in the list at **Appearance > Styles & templates > Styles**. On a narrow screen, some of these are in the menu behind the three dots.
 
-- **The title** opens the settings above, so you can change them at any time.
+- **The title** opens the settings you filled in above, so you can change them at any time.
 - **Style properties** has the style's [colors, fonts, sizes and logo](./customize-style-properties.md). Start here.
 - **Templates** has the [code its pages are built from](./templates/edit-a-template.md).
 - **The three dots** open a menu to [export the style](./export-a-style.md) or [see what it has customized](./see-what-a-style-has-customized.md).
 - **The switch and the round button** beside the title set whether [members can choose the style](./let-members-choose-a-style.md) and which style is [the default](./set-the-default-style.md).
-
-## Undo the change
-
-[Delete the style](./delete-a-style.md). Its own changes go with it, and its parent isn't affected.
 
 ## Related
 

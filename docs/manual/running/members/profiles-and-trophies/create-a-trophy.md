@@ -7,7 +7,7 @@ covers:
   - acp-navigation:XF:trophies
   - route:XF:admin:trophies
 replaces: []
-verified: ""
+verified: "2.3.15@0d08fab"
 sidebar_position: 4
 ---
 
@@ -36,7 +36,7 @@ A [trophy](../../../concepts/members/trophies.md) is an award that XenForo gives
 
 7. Select **Save**.
 
-XenForo checks members who have been active in the last two hours once an hour, and other members when they come back to the board. Each member who gets the trophy receives an alert.
+XenForo checks whether a member has earned a trophy when they register and when they come back to the board after a break. It also checks members who have been active in the last two hours once an hour. Each member who gets the trophy receives an [alert](../../../using/notifications/read-your-alerts.md), unless they've turned those alerts off.
 
 To check every member now, go to **Tools > Data maintenance > Rebuild caches** and, under **Rebuild trophies**, select **Rebuild now**. This needs the **Rebuild caches** admin permission. On a board with many existing members, a condition that's easy to meet can send a lot of alerts at once.
 
